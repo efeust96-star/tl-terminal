@@ -206,6 +206,28 @@ def fetch():
         sys.exit('every EVDS call failed')
 
 
+def meta():
+    """Series lists for the datagroups named in meta/request.txt -> meta/series.tsv (no-op without a request)."""
+    req = ROOT / 'meta' / 'request.txt'
+    if not req.exists():
+        print('meta: no request')
+        return
+    key = os.environ.get('EVDS_API_KEY', '').strip()
+    out = []
+    for dg in [l.strip() for l in req.read_text(encoding='utf-8').splitlines() if l.strip()]:
+        try:
+            r = urllib.request.Request(API + f'serieList/code={dg}&type=json', headers={'key': key, 'User-Agent': 'tl-terminal'})
+            with urllib.request.urlopen(r, timeout=60) as f:
+                items = json.loads(f.read().decode('utf-8'))
+            for it in items:
+                out.append('\t'.join([dg, str(it.get('SERIE_CODE', '')), str(it.get('SERIE_NAME', '')), str(it.get('FREQUENCY_STR', '')), str(it.get('START_DATE', '')), str(it.get('END_DATE', ''))]))
+        except Exception as e:  # noqa: BLE001
+            out.append(f'{dg}\tERROR\t{type(e).__name__}: {e}')
+    (ROOT / 'meta' / 'series.tsv').write_text('\n'.join(out) + '\n', encoding='utf-8')
+    req.unlink()
+    print(f'meta: {len(out)} series')
+
+
 def parse(text):
     """-> (prefix lines, header cells, {key: cells}, key order)"""
     lines = text.splitlines()
@@ -278,4 +300,4 @@ def merge():
 
 
 if __name__ == '__main__':
-    {'plan': plan, 'fetch': fetch, 'merge': merge}.get(sys.argv[1] if len(sys.argv) > 1 else '', lambda: sys.exit(__doc__))()
+    {'plan': plan, 'fetch': fetch, 'merge': merge, 'meta': meta}.get(sys.argv[1] if len(sys.argv) > 1 else '', lambda: sys.exit(__doc__))()
