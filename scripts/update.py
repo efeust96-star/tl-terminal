@@ -71,6 +71,18 @@ FEEDS = {
     'ed_ds': ('TP.TEVDSUV.A2-TP.TEVDSUV.A3-TP.TEVDSUV.A4-TP.TODEAPARA.A12-TP.TODEAPARA.A13-TP.TODEAPARA.A14-TP.TODEDFAIZ.A11-TP.TODEDFAIZ.A12-TP.TODEDFAIZ.A112-TP.TODEDFAIZ.A113-TP.TODEDFAIZ.A114', '', 120),
     'ed_wk': ('TP.D1TOP-TP.D2HAZ-TP.D3DIG-TP.D4TCMB-TP.D5IMF', '', 35),
     'rs_lr': ('TP.AB.B6-TP.AB.B4-TP.AB.B2-TP.AB.B1-TP.AB.B3-TP.RKDRK01', '5', 120),
+    # backfilled by the workflow on first run (4th field = start of history)
+    'und_tih': ('TP.UNDNAKLIYE.TIH.TOPLAM.ADET-TP.UNDNAKLIYE.TIH.DE.ADET-TP.UNDNAKLIYE.TIH.IQ.ADET-TP.UNDNAKLIYE.TIH.IT.ADET-TP.UNDNAKLIYE.TIH.RO.ADET-TP.UNDNAKLIYE.TIH.BG.ADET-TP.UNDNAKLIYE.TIH.RU.ADET-TP.UNDNAKLIYE.TIH.FR.ADET-TP.UNDNAKLIYE.TIH.GE.ADET-TP.UNDNAKLIYE.TIH.IR.ADET-TP.UNDNAKLIYE.TIH.AZ.ADET-TP.UNDNAKLIYE.TIH.BY.ADET', '', 120, '2015-01-01'),
+    'und_tit': ('TP.UNDNAKLIYE.TIT.TOPLAM.ADET-TP.UNDNAKLIYE.TIT.DE.ADET-TP.UNDNAKLIYE.TIT.IQ.ADET-TP.UNDNAKLIYE.TIT.IT.ADET-TP.UNDNAKLIYE.TIT.RO.ADET-TP.UNDNAKLIYE.TIT.BG.ADET-TP.UNDNAKLIYE.TIT.RU.ADET-TP.UNDNAKLIYE.TIT.FR.ADET-TP.UNDNAKLIYE.TIT.GE.ADET-TP.UNDNAKLIYE.TIT.IR.ADET-TP.UNDNAKLIYE.TIT.AZ.ADET-TP.UNDNAKLIYE.TIT.BY.ADET', '', 120, '2015-01-01'),
+    'und_yih': ('TP.UNDNAKLIYE.YIH.TOPLAM.ADET-TP.UNDNAKLIYE.YIH.DE.ADET-TP.UNDNAKLIYE.YIH.IQ.ADET-TP.UNDNAKLIYE.YIH.IT.ADET-TP.UNDNAKLIYE.YIH.RO.ADET-TP.UNDNAKLIYE.YIH.BG.ADET-TP.UNDNAKLIYE.YIH.RU.ADET-TP.UNDNAKLIYE.YIH.FR.ADET-TP.UNDNAKLIYE.YIH.GE.ADET-TP.UNDNAKLIYE.YIH.IR.ADET-TP.UNDNAKLIYE.YIH.AZ.ADET-TP.UNDNAKLIYE.YIH.BY.ADET', '', 120, '2015-01-01'),
+    'und_yit': ('TP.UNDNAKLIYE.YIT.TOPLAM.ADET-TP.UNDNAKLIYE.YIT.DE.ADET-TP.UNDNAKLIYE.YIT.IQ.ADET-TP.UNDNAKLIYE.YIT.IT.ADET-TP.UNDNAKLIYE.YIT.RO.ADET-TP.UNDNAKLIYE.YIT.BG.ADET-TP.UNDNAKLIYE.YIT.RU.ADET-TP.UNDNAKLIYE.YIT.FR.ADET-TP.UNDNAKLIYE.YIT.GE.ADET-TP.UNDNAKLIYE.YIT.IR.ADET-TP.UNDNAKLIYE.YIT.AZ.ADET-TP.UNDNAKLIYE.YIT.BY.ADET', '', 120, '2015-01-01'),
+    'und_tbg': ('TP.UNDNAKLIYE.TBG.TOPLAM.ADET-TP.UNDNAKLIYE.TBG.DE.ADET-TP.UNDNAKLIYE.TBG.IQ.ADET-TP.UNDNAKLIYE.TBG.IT.ADET-TP.UNDNAKLIYE.TBG.RO.ADET-TP.UNDNAKLIYE.TBG.BG.ADET-TP.UNDNAKLIYE.TBG.RU.ADET-TP.UNDNAKLIYE.TBG.FR.ADET-TP.UNDNAKLIYE.TBG.GE.ADET-TP.UNDNAKLIYE.TBG.IR.ADET-TP.UNDNAKLIYE.TBG.AZ.ADET-TP.UNDNAKLIYE.TBG.BY.ADET', '', 120, '2015-01-01'),
+    'und_ybg': ('TP.UNDNAKLIYE.YBG.TOPLAM.ADET-TP.UNDNAKLIYE.YBG.DE.ADET-TP.UNDNAKLIYE.YBG.IQ.ADET-TP.UNDNAKLIYE.YBG.IT.ADET-TP.UNDNAKLIYE.YBG.RO.ADET-TP.UNDNAKLIYE.YBG.BG.ADET-TP.UNDNAKLIYE.YBG.RU.ADET-TP.UNDNAKLIYE.YBG.FR.ADET-TP.UNDNAKLIYE.YBG.GE.ADET-TP.UNDNAKLIYE.YBG.IR.ADET-TP.UNDNAKLIYE.YBG.AZ.ADET-TP.UNDNAKLIYE.YBG.BY.ADET', '', 120, '2015-01-01'),
+    'tr_zyvs': ('TP.TURIZMZYVS.GK178885-TP.TURIZMZYVS.GK178889', '', 120, '2015-01-01'),
+    'ed_kvdk': ('TP.KVADEDOVKOMP.USDTOPLAM-TP.KVADEDOVKOMP.USDEUR-TP.KVADEDOVKOMP.USDCHF-TP.KVADEDOVKOMP.USDGBP-TP.KVADEDOVKOMP.USDJPY-TP.KVADEDOVKOMP.USDTRY-TP.KVADEDOVKOMP.USDDIGER', '', 400, '2010-01-01'),
+    'iip_dep': ('TP.PYAMEVD.KB1-TP.PYAMEVD.KB2-TP.PYAMEVD.KB3-TP.PYAMEVD.KB4-TP.PYAMEVD.KB5-TP.PYAMEVD.KB6-TP.PYAMEVD.KB7', '', 400, '2010-01-01'),
+    'rs_irfcl': ('TP.REZVARPD.K1-TP.REZVARPD.K2-TP.REZVARPD.K3-TP.REZVARPD.K4-TP.REZVARPD.K5-TP.REZVARPD.K6-TP.REZVARPD.K7-TP.REZVARPD.K8-TP.REZVARPD.K9-TP.REZVARPD.K10-TP.REZVARPD.K11-TP.REZVARPD.K16-TP.DOVVARNC.K2-TP.DOVVARNC.K3-TP.DOVVARNC.K4-TP.DOVVARNC.K5-TP.DOVVARNC.K15-TP.DOVVARNC.K16-TP.DOVVARNC.K17-TP.DOVVARNC.K18-TP.DOVVARNC.K19-TP.DOVVARNC.K24-TP.DOVVARNC.K28-TP.DOVVARNC.K32', '', 120, '2012-01-01'),
+    'bp_uv': ('TP.DT.IH.FIY.D02.2010-TP.DT.IH.FIY.D05.2010-TP.DT.IH.FIY.D12.2010-TP.DT.IH.MIK.D02.2010-TP.DT.IH.MIK.D05.2010-TP.DT.IH.MIK.D12.2010-TP.DT.IT.FIY.D02.2010-TP.DT.IT.FIY.D05.2010-TP.DT.IT.FIY.D12.2010-TP.DT.IT.MIK.D02.2010-TP.DT.IT.MIK.D05.2010-TP.DT.IT.MIK.D12.2010', '', 120, '2013-01-01'),
     'bp_st': ('TP.KALANVADE.K20-TP.KALANVADE.K1-TP.KALANVADE.K4-TP.KALANVADE.K5-TP.KALANVADE.K12-TP.ODEROLL.K3-TP.ODEROLL.K4-TP.AB.TOPLAM', '5', 120),
 }
 
@@ -79,7 +91,7 @@ def plan():
     today = dt.datetime.now(TZ).date()
     last_fri = today - dt.timedelta(days=(today.weekday() - 4) % 7)
     print('Call mcp__EVDS__get_series_data once per line (full_data=true), save each answer verbatim to data/delta/<id>.txt:')
-    for i, (codes, freq, back) in FEEDS.items():
+    for i, (codes, freq, back, *_) in FEEDS.items():
         end = last_fri if freq == '3' else today
         start = end - dt.timedelta(days=back)
         args = f'series_code={codes} start_date={start} end_date={end} full_data=true'
@@ -94,9 +106,12 @@ API = os.environ.get('EVDS_API_URL', 'https://evds3.tcmb.gov.tr/igmevdsms-dis/')
 def windows():
     today = dt.datetime.now(TZ).date()
     last_fri = today - dt.timedelta(days=(today.weekday() - 4) % 7)
-    for i, (codes, freq, back) in FEEDS.items():
+    for i, (codes, freq, back, *since) in FEEDS.items():
         end = last_fri if freq == '3' else today
-        yield i, codes, freq, end - dt.timedelta(days=back), end
+        start = end - dt.timedelta(days=back)
+        if since and not (DATA / f'{i}.txt').exists():
+            start = dt.date.fromisoformat(since[0])
+        yield i, codes, freq, start, end
 
 
 def norm_date(v, like):
@@ -136,8 +151,12 @@ def fetch():
     log = []
     for i, codes, freq, start, end in windows():
         target = DATA / f'{i}.txt'
-        _, head, rows, order = parse(target.read_text(encoding='utf-8'))
-        like = order[-1] if order else ''
+        new_feed = not target.exists()
+        if new_feed:
+            head, like = None, ''
+        else:
+            _, head, rows, order = parse(target.read_text(encoding='utf-8'))
+            like = order[-1] if order else ''
         q = f'series={codes}&startDate={start:%d-%m-%Y}&endDate={end:%d-%m-%Y}&type=json'
         if freq:
             q += f'&frequency={freq}'
@@ -155,6 +174,9 @@ def fetch():
             bad += 1
             log.append(f'{i}: FAILED {err}')
             continue
+        if new_feed:
+            cols = [c.replace('.', '_') for c in codes.split('-')]
+            head = ['Tarih'] + (['YEARWEEK'] if any('YEARWEEK' in it for it in items) else []) + ['TP_' + c[3:] if c.startswith('TP_') else c for c in cols]
         out = ['| ' + ' | '.join(head) + ' |', '| ' + ' | '.join(['---'] * len(head)) + ' |']
         n = 0
         for it in items:
@@ -170,9 +192,13 @@ def fetch():
                     cells.append(cell(it.get(h)))
             out.append('| ' + ' | '.join(cells) + ' |')
             n += 1
-        (DELTA / f'{i}.txt').write_text('API\n\n' + '\n'.join(out) + '\n', encoding='utf-8')
+        if new_feed:
+            target.write_text(dt.datetime.now(TZ).strftime('Bugünün tarihi: %d-%m-%Y') + '\n\n' + '\n'.join(out) + f'\n\n({n} satır.)\n', encoding='utf-8')
+            log.append(f'{i}: NEW, {n} rows of history')
+        else:
+            (DELTA / f'{i}.txt').write_text('API\n\n' + '\n'.join(out) + '\n', encoding='utf-8')
+            log.append(f'{i}: {n} rows')
         ok += 1
-        log.append(f'{i}: {n} rows')
     print('\n'.join(log))
     print(f'fetched {ok} feeds, {bad} failed')
     (DATA / 'fetchlog.txt').write_text(dt.datetime.now(TZ).strftime('%d.%m.%Y %H:%M') + '\n' + '\n'.join(log) + '\n', encoding='utf-8')
