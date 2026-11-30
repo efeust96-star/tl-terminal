@@ -355,17 +355,34 @@ def groups():
             except ValueError:
                 f0 = dt.date(2010, 1, 1)
             start = max(f0, dt.date.fromisoformat(dflt))
-        q = f'datagroup={dg}&startDate={start:%d-%m-%Y}&endDate={today:%d-%m-%Y}&type=json'
-        items = None
-        for attempt in range(3):
-            try:
-                req = urllib.request.Request(API + q, headers={'key': key, 'User-Agent': 'tl-terminal'})
-                with urllib.request.urlopen(req, timeout=120) as r:
-                    items = json.loads(r.read().decode('utf-8'))['items']
+        # the API returns at most 1,000 rows per call: daily groups are backfilled in windows
+        try:
+            f0 = dt.datetime.strptime(first, '%d-%m-%Y').date()
+        except ValueError:
+            f0 = None
+        if freq[:1] == 'G' and old and f0 and old['d'] and dt.date.fromisoformat(old['d'][0]) > f0 + dt.timedelta(days=60):
+            start = max(f0, dt.date(2016, 1, 1))
+        wins, w0 = [], start
+        while w0 <= today:
+            w1 = min(today, w0 + dt.timedelta(days=900 if freq[:1] == 'G' else 100000))
+            wins.append((w0, w1)); w0 = w1 + dt.timedelta(days=1)
+        items, err = [], ''
+        for a, b in wins:
+            q = f'datagroup={dg}&startDate={a:%d-%m-%Y}&endDate={b:%d-%m-%Y}&type=json'
+            got = None
+            for attempt in range(3):
+                try:
+                    req = urllib.request.Request(API + q, headers={'key': key, 'User-Agent': 'tl-terminal'})
+                    with urllib.request.urlopen(req, timeout=120) as r:
+                        got = json.loads(r.read().decode('utf-8'))['items']
+                    break
+                except Exception as e:  # noqa: BLE001
+                    err = f'{type(e).__name__}: {e}'
+                    time.sleep(3 * (attempt + 1))
+            if got is None:
+                items = None
                 break
-            except Exception as e:  # noqa: BLE001
-                err = f'{type(e).__name__}: {e}'
-                time.sleep(3 * (attempt + 1))
+            items.extend(got)
         if items is None:
             log.append(f'{dg}: FAILED {err}')
             continue

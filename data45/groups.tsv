@@ -175,9 +175,6 @@ bie_huetakvm	500303	Hizmet Üretim Endeksi - Takvim Etkisinden Arındırılmış
 bie_insaatur	500305	İnşaat Üretim Endeksi (TÜİK)	AYLIK	01-01-2017
 bie_insaaturmevtk	500305	İnşaat Üretim Endeksi - Mevsim ve Takvim Etkisinden Arındırılmış (TÜİK)	AYLIK	01-01-2017
 bie_insaaturtkvm	500305	İnşaat Üretim Endeksi - Takvim Etkisinden Arındırılmış (TÜİK)	AYLIK	01-01-2017
-bie_ticsatend	500306	Ticaret Satış Hacim Endeksi (TÜİK)	AYLIK	
-bie_ticsatendmtea	500306	Ticaret Satış Hacim Endeksi - Mevsim ve Takvim Etkisinden Arındırılmış (TÜİK)	AYLIK	
-bie_ticsatendtea	500306	Ticaret Satış Hacim Endeksi - Takvim Etkisinden Arındırılmış (TÜİK)	AYLIK	
 bie_sekbila1001	500401	Bilanço - Dönen Varlıklar	YILLIK	01-01-2023
 bie_sekbila1057	500401	Bilanço - Duran Varlıklar	YILLIK	01-01-2023
 bie_sekbila1122	500401	Bilanço - Aktif (Varlıklar)	YILLIK	01-01-2023
@@ -251,7 +248,6 @@ bie_sekbild02b	500603	Karlılık Oranları - Brüt Satış Karı (Zararı) / Net
 bie_sekbild02c	500603	Karlılık Oranları - Net Kar (Zarar) / Net Satışlar Oranı.	YILLIK	01-01-2009
 bie_sekbild02e	500603	Karlılık Oranları - Faaliyet Giderleri / Net Satışlar Oranı.	YILLIK	01-01-2009
 bie_sekbild02f	500603	Karlılık Oranları - Faiz Giderleri / Net Satışlar Oranı.	YILLIK	01-01-2009
-bie_sekbily01a	500603	Devir Hızları - Borç Devir Hızı.	YILLIK	
 bie_sekbiltga	500604	Sektör Riski - Tasfiye Olunacak Kredi.	YILLIK	01-01-2009
 bie_sekbiltpgn	500604	Sektör Riski - Gayri Nakdi (TL).	YILLIK	01-01-2009
 bie_sekbiltpn	500604	Sektör Riski - Nakdi (TL).	YILLIK	01-01-2009
