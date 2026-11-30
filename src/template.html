@@ -193,7 +193,7 @@ table.hm td { padding: 3px 6px; }
     <button role="tab" data-tab="macro"><span class="k">2</span>BÜYÜME · İSTİHDAM · MALİYE</button>
     <button role="tab" data-tab="ext"><span class="k">3</span>ÖDEMELER DENGESİ · DIŞ SEKTÖR</button>
   </nav>
-  <div class="cmdline"><label for="cmd">&lt;GO&gt;</label><input id="cmd" type="text" autocomplete="off" spellcheck="false" placeholder="Type a function and press Enter: CBLQ, CBBS, CBRS, GRW, LAB, FIS, BOP, TRD, FDI, EXD, TOU, IIP, RES   ( / to focus · 1–3 pages · [ ] functions )" aria-label="Command line"></div>
+  <div class="cmdline"><label for="cmd">&lt;GO&gt;</label><input id="cmd" type="text" autocomplete="off" spellcheck="false" placeholder="Type a function and press Enter: CBLQ, CBBS, CBRS, CLI, FIS, DEBT, LAB, GDP, GDPA, PRV, BOP, TRD, FDI, EXD, TOU, IIP, RES   ( / to focus · 1–3 pages · [ ] functions )" aria-label="Command line"></div>
 
   <!-- T TCMB -->
   <section class="page" id="tcmb" hidden>
@@ -257,20 +257,40 @@ table.hm td { padding: 3px 6px; }
       <div><div class="l">LEADING INDICATOR</div><div class="v" data-draw="mc-k-cli">—</div><div class="c" data-draw="mc-k-cli-c">—</div></div>
     </div>
 <div style="margin-top:4px"><div class="pn"><h2><span class="n">STORY</span>The picture in five lines<span class="s">written from the latest data on this page</span></h2><div class="bd" data-draw="mc-story"></div></div></div>
-<div class="fnbar" style="margin-top:4px" role="tablist"><button data-fn="GRW" aria-selected="true"><b>GRW</b>Growth</button><button data-fn="LAB" aria-selected="false"><b>LAB</b>Labour market</button><button data-fn="FIS" aria-selected="false"><b>FIS</b>Public finance</button></div>
-<div class="fsub" data-fn="GRW">
-<div style="margin-top:4px"><div class="pn"><h2><span class="n">GRW 1</span>What drives growth: demand side<span class="s">real GDP % y/y · stacked: contributions in pp</span></h2><div class="bd"><div class="tt-chart" style="min-height:330px" data-draw="mc-g-exp" aria-label="GDP growth contributions by expenditure"></div><p class="note">Contribution = change in the chain-linked volume of each component over four quarters ÷ GDP a year earlier. Chain-linked components do not add up exactly, so stocks and the chain-linking discrepancy are shown together as the residual.</p></div></div></div>
+<div class="fnbar" style="margin-top:4px" role="tablist"><button data-fn="CLI" aria-selected="true"><b>CLI</b>Bileşik öncü göstergeler</button><button data-fn="FIS" aria-selected="false"><b>FIS</b>Kamu finansmanı</button><button data-fn="DEBT" aria-selected="false"><b>DEBT</b>İç borç</button><button data-fn="LAB" aria-selected="false"><b>LAB</b>İşgücü</button><button data-fn="GDP" aria-selected="false"><b>GDP</b>Dönemsel GSYH</button><button data-fn="GDPA" aria-selected="false"><b>GDPA</b>Yıllık GSYH</button><button data-fn="PRV" aria-selected="false"><b>PRV</b>Özelleştirme gelirleri</button></div>
+<div class="fsub" data-fn="CLI">
+<div style="margin-top:4px"><div class="pn"><h2><span class="n">CLI 1</span>Leading indicator<span class="s">CBRT composite leading indicator, cycle</span></h2><div class="bd"><div class="tt-chart" style="min-height:200px" data-draw="mc-g-cli" aria-label="Leading indicator"></div><p class="note">Above 100 the economy is running above its trend; the direction usually leads GDP by a few months.</p></div></div></div>
 <div class="g w2" style="margin-top:4px">
-<div class="pn"><h2><span class="n">GRW 2</span>Supply side: which sectors grow<span class="s">real GDP % y/y · contributions in pp</span></h2><div class="bd"><div class="tt-chart" style="min-height:300px" data-draw="mc-g-sec" aria-label="GDP growth by sector"></div></div></div>
-<div class="pn"><h2><span class="n">GRW 3</span>Demand components<span class="s">% y/y, real</span></h2><div class="bd"><div class="tt-chart" style="min-height:240px" data-draw="mc-g-dem" aria-label="Demand components growth"></div><p class="note">Consumption running ahead of exports and investment means growth is driven by domestic demand; imports usually follow consumption.</p></div></div>
+<div class="pn"><h2><span class="n">CLI 2</span>Composite leading indicator<span class="s">CBRT, trend-including level</span></h2><div class="bd"><div class="tt-chart" style="min-height:260px" data-draw="m-c-lvl" aria-label="Composite leading indicator"></div><p class="note">The CLI combines indicators that turn before GDP (orders, confidence, credit, financial prices). Its direction matters more than its level.</p></div></div>
+<div class="pn"><h2><span class="n">CLI 3</span>Leading indicator momentum<span class="s">12-month % change</span></h2><div class="bd"><div class="tt-chart" style="min-height:260px" data-draw="m-c-yoy" aria-label="Leading indicator momentum"></div><p class="note">Falling below zero has usually preceded slowdowns by around six months.</p></div></div>
+</div>
+</div>
+<div class="fsub" data-fn="FIS" hidden>
+<div class="g w2" style="margin-top:4px">
+<div class="pn"><h2><span class="n">FIS 1</span>Revenue vs spending<span class="s">central government budget, 12-month sums, tn TRY</span></h2><div class="bd"><div class="tt-chart" style="min-height:300px" data-draw="mc-f-flow" aria-label="Revenue and spending"></div><p class="note">When the green line sits below the bars the budget is in deficit; the red slice is what goes to interest.</p></div></div>
+<div class="pn"><h2><span class="n">FIS 2</span>Budget balance, % of GDP<span class="s">4-quarter sums · stacked: primary balance and interest</span></h2><div class="bd"><div class="tt-chart" style="min-height:280px" data-draw="mc-f-gdp" aria-label="Budget balance to GDP"></div></div></div>
+</div>
+<div style="margin-top:4px"><div class="pn"><h2><span class="n">FIS 3</span>Where tax revenue comes from<span class="s">central government, 12-month sums, % of GDP at quarter ends</span></h2><div class="bd"><div class="tt-chart" style="min-height:320px" data-draw="m-f-tax" aria-label="Where tax revenue comes from"></div><p class="note">Consumption taxes (VAT and ÖTV) carry the budget; income and corporate taxes rise with inflation-driven bracket creep and profits.</p></div></div></div>
+<div class="g w2" style="margin-top:4px">
+<div class="pn"><h2><span class="n">FIS 4</span>Non-tax revenue<span class="s">12-month sums, % of GDP</span></h2><div class="bd"><div class="tt-chart" style="min-height:280px" data-draw="m-f-ntax" aria-label="Non-tax revenue"></div><p class="note">Includes CBRT profit transfers and dividends (enterprise income), asset sales and fines.</p></div></div>
+<div class="pn"><h2><span class="n">FIS 5</span>How the deficit is financed<span class="s">general budget, 12-month sums, % of GDP</span></h2><div class="bd"><div class="tt-chart" style="min-height:280px" data-draw="m-f-fin" aria-label="How the deficit is financed"></div><p class="note">Net borrowing at home and abroad plus privatisation receipts; positive bars add funds.</p></div></div>
+</div>
+<div style="margin-top:4px"><div class="pn"><h2><span class="n">FIS 6</span>Spending by economic type<span class="s">central government, 12-month sums, % of GDP</span></h2><div class="bd"><div class="tt-chart" style="min-height:320px" data-draw="m-f-exp" aria-label="Spending by economic type"></div><p class="note">Transfers (mostly to the social security system) and personnel are the largest items; interest is the one that moves with monetary policy.</p></div></div></div>
+<div class="g w2" style="margin-top:4px">
+<div class="pn"><h2><span class="n">FIS 7</span>Current transfers in detail<span class="s">12-month sums, % of GDP</span></h2><div class="bd"><div class="tt-chart" style="min-height:280px" data-draw="m-f-tr" aria-label="Current transfers in detail"></div></div></div>
+<div class="pn"><h2><span class="n">FIS 8</span>Interest: domestic vs external debt<span class="s">12-month sums, % of GDP</span></h2><div class="bd"><div class="tt-chart" style="min-height:260px" data-draw="m-f-intd" aria-label="Interest: domestic vs external debt"></div></div></div>
 </div>
 <div class="g w2" style="margin-top:4px">
-<div class="pn"><h2><span class="n">GRW 4</span>Momentum<span class="s">% q/q, seasonally and calendar adjusted</span></h2><div class="bd"><div class="tt-chart" style="min-height:200px" data-draw="mc-g-qoq" aria-label="Quarterly growth"></div></div></div>
-<div class="pn"><h2><span class="n">GRW 5</span>Level of output<span class="s">real GDP index, 2019 = 100</span></h2><div class="bd"><div class="tt-chart" style="min-height:200px" data-draw="mc-g-idx" aria-label="GDP level"></div></div></div>
+<div class="pn"><h2><span class="n">FIS 9</span>Interest burden<span class="s">interest ÷ tax revenue, 12-month sums</span></h2><div class="bd"><div class="tt-chart" style="min-height:220px" data-draw="mc-f-int" aria-label="Interest burden"></div></div></div>
+<div class="pn"><h2><span class="n">FIS 10</span>Nominal growth of revenue, spending and interest<span class="s">12-month sums, % y/y</span></h2><div class="bd"><div class="tt-chart" style="min-height:220px" data-draw="mc-f-grow" aria-label="Nominal growth"></div></div></div>
 </div>
+<div style="margin-top:4px"><div class="pn"><h2><span class="n">FIS 11</span>Monthly budget<span class="s">last 36 months, tn TRY</span></h2><div class="bd"><div class="tt-chart" style="min-height:220px" data-draw="mc-f-month" aria-label="Monthly budget"></div></div></div></div>
+</div>
+<div class="fsub" data-fn="DEBT" hidden>
+<div style="margin-top:4px"><div class="pn"><h2><span class="n">DEBT 1</span>Domestic debt<span class="s">ratios to GDP at quarter ends</span></h2><div class="bd"><div class="tt-chart" style="min-height:220px" data-draw="mc-f-debtg" aria-label="Debt to GDP"></div><p class="note">Central government domestic debt stock (TRY) over the last four quarters’ nominal GDP. Ratios stop at the latest published GDP quarter.</p></div></div></div>
 <div class="g w2" style="margin-top:4px">
-<div class="pn"><h2><span class="n">GRW 6</span>Sector heat map<span class="s">last 8 quarters, real value added % y/y</span></h2><div class="bd"><div class="tw"><table class="tb hm"><thead></thead><tbody data-draw="mc-g-heat"></tbody></table></div></div></div>
-<div class="pn"><h2><span class="n">GRW 7</span>Leading indicator<span class="s">CBRT composite leading indicator, cycle</span></h2><div class="bd"><div class="tt-chart" style="min-height:200px" data-draw="mc-g-cli" aria-label="Leading indicator"></div><p class="note">Above 100 the economy is running above its trend; the direction usually leads GDP by a few months.</p></div></div>
+<div class="pn"><h2><span class="n">DEBT 2</span>Domestic debt stock by instrument<span class="s">central government, month-end, tn TRY</span></h2><div class="bd"><div class="tt-chart" style="min-height:300px" data-draw="m-d-stk" aria-label="Domestic debt stock by instrument"></div></div></div>
+<div class="pn"><h2><span class="n">DEBT 3</span>Debt growth and non-cash share<span class="s">%</span></h2><div class="bd"><div class="tt-chart" style="min-height:260px" data-draw="m-d-gr" aria-label="Debt growth and non-cash share"></div><p class="note">Non-cash bonds were issued for bank recapitalisations and transfers rather than sold for cash; their share shows legacy debt.</p></div></div>
 </div>
 </div>
 <div class="fsub" data-fn="LAB" hidden>
@@ -282,21 +302,56 @@ table.hm td { padding: 3px 6px; }
 <div class="pn"><h2><span class="n">LAB 3</span>Job creation<span class="s">employment, change over 12 months</span></h2><div class="bd"><div class="tt-chart" style="min-height:220px" data-draw="mc-l-emp" aria-label="Job creation"></div></div></div>
 <div class="pn"><h2><span class="n">LAB 4</span>Employed people<span class="s">mn, seasonally adjusted</span></h2><div class="bd"><div class="tt-chart" style="min-height:220px" data-draw="mc-l-lvl" aria-label="Employment level"></div></div></div>
 </div>
-<div style="margin-top:4px"><div class="pn"><h2><span class="n">LAB 5</span>Labour monitor<span class="s">latest month</span></h2><div class="bd"><p class="note" data-cap="1" style="margin:0 0 4px"></p><div class="tw"><table class="tb"><thead><tr><th>Indicator</th><th class="r">Level</th><th class="r">1M</th><th class="r">12M</th></tr></thead><tbody data-draw="mc-l-table"></tbody></table></div></div></div></div>
-</div>
-<div class="fsub" data-fn="FIS" hidden>
 <div class="g w2" style="margin-top:4px">
-<div class="pn"><h2><span class="n">FIS 1</span>Revenue vs spending<span class="s">central government budget, 12-month sums, tn TRY</span></h2><div class="bd"><div class="tt-chart" style="min-height:300px" data-draw="mc-f-flow" aria-label="Revenue and spending"></div><p class="note">When the green line sits below the bars the budget is in deficit; the red slice is what goes to interest.</p></div></div>
-<div class="pn"><h2><span class="n">FIS 2</span>Budget balance, % of GDP<span class="s">4-quarter sums · stacked: primary balance and interest</span></h2><div class="bd"><div class="tt-chart" style="min-height:280px" data-draw="mc-f-gdp" aria-label="Budget balance to GDP"></div></div></div>
+<div class="pn"><h2><span class="n">LAB 5</span>Women and men<span class="s">unemployment and participation, %, seasonally adjusted</span></h2><div class="bd"><div class="tt-chart" style="min-height:270px" data-draw="m-l-gen" aria-label="Women and men"></div><p class="note">Women’s participation is far below men’s — one of the largest gaps in the OECD and a key long-run growth lever.</p></div></div>
+<div class="pn"><h2><span class="n">LAB 6</span>Young people (15–24)<span class="s">%, seasonally adjusted</span></h2><div class="bd"><div class="tt-chart" style="min-height:270px" data-draw="m-l-youth" aria-label="Young people (15–24)"></div></div></div>
 </div>
 <div class="g w2" style="margin-top:4px">
-<div class="pn"><h2><span class="n">FIS 3</span>Interest burden<span class="s">interest ÷ tax revenue, 12-month sums</span></h2><div class="bd"><div class="tt-chart" style="min-height:220px" data-draw="mc-f-int" aria-label="Interest burden"></div></div></div>
-<div class="pn"><h2><span class="n">FIS 4</span>Nominal growth of revenue, spending and interest<span class="s">12-month sums, % y/y</span></h2><div class="bd"><div class="tt-chart" style="min-height:220px" data-draw="mc-f-grow" aria-label="Nominal growth"></div></div></div>
+<div class="pn"><h2><span class="n">LAB 7</span>Working-age population<span class="s">mn, seasonally adjusted</span></h2><div class="bd"><div class="tt-chart" style="min-height:280px" data-draw="m-l-pop" aria-label="Working-age population"></div></div></div>
+<div class="pn"><h2><span class="n">LAB 8</span>Jobs created, women vs men<span class="s">employment change over 12 months, thousands</span></h2><div class="bd"><div class="tt-chart" style="min-height:260px" data-draw="m-l-jobs" aria-label="Jobs created, women vs men"></div></div></div>
 </div>
 <div class="g w2" style="margin-top:4px">
-<div class="pn"><h2><span class="n">FIS 5</span>Monthly budget<span class="s">last 36 months, tn TRY</span></h2><div class="bd"><div class="tt-chart" style="min-height:220px" data-draw="mc-f-month" aria-label="Monthly budget"></div></div></div>
-<div class="pn"><h2><span class="n">FIS 6</span>Domestic debt<span class="s">ratios to GDP at quarter ends</span></h2><div class="bd"><div class="tt-chart" style="min-height:220px" data-draw="mc-f-debtg" aria-label="Debt to GDP"></div><p class="note">Central government domestic debt stock (TRY) over the last four quarters’ nominal GDP. Ratios stop at the latest published GDP quarter.</p></div></div>
+<div class="pn"><h2><span class="n">LAB 9</span>Adjusted vs unadjusted<span class="s">unemployment rate, %</span></h2><div class="bd"><div class="tt-chart" style="min-height:260px" data-draw="m-l-nsa" aria-label="Adjusted vs unadjusted"></div><p class="note">Raw data swing with the seasons (agriculture, tourism, construction); compare a month with the same month a year earlier or use the adjusted series.</p></div></div>
+<div class="pn"><h2><span class="n">LAB 10</span>Labour monitor<span class="s">latest month</span></h2><div class="bd"><p class="note" data-cap="1" style="margin:0 0 4px"></p><div class="tw"><table class="tb"><thead><tr><th>Indicator</th><th class="r">Level</th><th class="r">1M</th><th class="r">12M</th></tr></thead><tbody data-draw="mc-l-table"></tbody></table></div></div></div>
 </div>
+</div>
+<div class="fsub" data-fn="GDP" hidden>
+<div style="margin-top:4px"><div class="pn"><h2><span class="n">GDP 1</span>What drives growth: demand side<span class="s">real GDP % y/y · stacked: contributions in pp</span></h2><div class="bd"><div class="tt-chart" style="min-height:330px" data-draw="mc-g-exp" aria-label="GDP growth contributions by expenditure"></div><p class="note">Contribution = change in the chain-linked volume of each component over four quarters ÷ GDP a year earlier. Chain-linked components do not add up exactly, so stocks and the chain-linking discrepancy are shown together as the residual.</p></div></div></div>
+<div style="margin-top:4px"><div class="pn"><h2><span class="n">GDP 2</span>Supply side: which sectors grow<span class="s">real GDP % y/y · contributions in pp</span></h2><div class="bd"><div class="tt-chart" style="min-height:300px" data-draw="mc-g-sec" aria-label="GDP growth by sector"></div></div></div></div>
+<div class="g w2" style="margin-top:4px">
+<div class="pn"><h2><span class="n">GDP 3</span>Demand components<span class="s">% y/y, real</span></h2><div class="bd"><div class="tt-chart" style="min-height:240px" data-draw="mc-g-dem" aria-label="Demand components growth"></div><p class="note">Consumption running ahead of exports and investment means growth is driven by domestic demand; imports usually follow consumption.</p></div></div>
+<div class="pn"><h2><span class="n">GDP 4</span>Momentum<span class="s">% q/q, seasonally and calendar adjusted</span></h2><div class="bd"><div class="tt-chart" style="min-height:200px" data-draw="mc-g-qoq" aria-label="Quarterly growth"></div></div></div>
+</div>
+<div class="g w2" style="margin-top:4px">
+<div class="pn"><h2><span class="n">GDP 5</span>Demand components, quarter on quarter<span class="s">% q/q, seasonally and calendar adjusted</span></h2><div class="bd"><div class="tt-chart" style="min-height:270px" data-draw="m-g-qc" aria-label="Demand components, quarter on quarter"></div></div></div>
+<div class="pn"><h2><span class="n">GDP 6</span>Level of output<span class="s">real GDP index, 2019 = 100</span></h2><div class="bd"><div class="tt-chart" style="min-height:200px" data-draw="mc-g-idx" aria-label="GDP level"></div></div></div>
+</div>
+<div style="margin-top:4px"><div class="pn"><h2><span class="n">GDP 7</span>Sector heat map<span class="s">last 8 quarters, real value added % y/y</span></h2><div class="bd"><div class="tw"><table class="tb hm"><thead></thead><tbody data-draw="mc-g-heat"></tbody></table></div></div></div></div>
+<div style="margin-top:4px"><div class="pn"><h2><span class="n">GDP 8</span>Sectors quarter on quarter<span class="s">heat map, last 8 quarters</span></h2><div class="bd"><p class="note" data-cap="1" style="margin:0 0 4px"></p><div class="tw"><table class="tb hm"><thead><tr></tr></thead><tbody data-draw="m-g-sqh"></tbody></table></div></div></div></div>
+<div class="g w2" style="margin-top:4px">
+<div class="pn"><h2><span class="n">GDP 9</span>Who gets the income<span class="s">income approach, % of GDP</span></h2><div class="bd"><div class="tt-chart" style="min-height:270px" data-draw="m-g-inc" aria-label="Who gets the income"></div><p class="note">Labour’s share of GDP versus profits and mixed income — a measure of how growth is shared.</p></div></div>
+<div class="pn"><h2><span class="n">GDP 10</span>GDP under different adjustments<span class="s">chain-linked volume, 2019 = 100</span></h2><div class="bd"><div class="tt-chart" style="min-height:260px" data-draw="m-g-adj" aria-label="GDP under different adjustments"></div><p class="note">TÜİK publishes the same GDP unadjusted, calendar adjusted and seasonally adjusted; the adjusted lines are the ones to read momentum from.</p></div></div>
+</div>
+<div class="g w2" style="margin-top:4px">
+<div class="pn"><h2><span class="n">GDP 11</span>Investment by asset<span class="s">real, % y/y</span></h2><div class="bd"><div class="tt-chart" style="min-height:260px" data-draw="m-g-gf" aria-label="Investment by asset"></div><p class="note">Machinery investment is the cyclical, productivity-relevant part; construction follows housing and public works.</p></div></div>
+<div class="pn"><h2><span class="n">GDP 12</span>Investment mix<span class="s">% of nominal investment</span></h2><div class="bd"><div class="tt-chart" style="min-height:260px" data-draw="m-g-gfs" aria-label="Investment mix"></div></div></div>
+</div>
+<div class="g w2" style="margin-top:4px">
+<div class="pn"><h2><span class="n">GDP 13</span>Household spending by durability<span class="s">% of nominal household consumption</span></h2><div class="bd"><div class="tt-chart" style="min-height:260px" data-draw="m-g-hh" aria-label="Household spending by durability"></div><p class="note">Rising durable-goods share usually means households front-run price increases or credit is cheap.</p></div></div>
+<div class="pn"><h2><span class="n">GDP 14</span>Economy by sector<span class="s">nominal shares</span></h2><div class="bd"><p class="note" data-cap="1" style="margin:0 0 4px"></p><div class="tw"><table class="tb hm"><thead><tr></tr></thead><tbody data-draw="m-g-nsh"></tbody></table></div></div></div>
+</div>
+</div>
+<div class="fsub" data-fn="GDPA" hidden>
+<div class="g w2" style="margin-top:4px">
+<div class="pn"><h2><span class="n">GDPA 1</span>GDP per person<span class="s">annual, current $</span></h2><div class="bd"><div class="tt-chart" style="min-height:260px" data-draw="m-a-pc" aria-label="GDP per person"></div><p class="note">Dollar per-capita GDP moves with real growth, inflation and the exchange rate together.</p></div></div>
+<div class="pn"><h2><span class="n">GDPA 2</span>Annual growth<span class="s">real, % y/y</span></h2><div class="bd"><div class="tt-chart" style="min-height:260px" data-draw="m-a-gr" aria-label="Annual growth"></div></div></div>
+</div>
+<div style="margin-top:4px"><div class="pn"><h2><span class="n">GDPA 3</span>All 20 sectors (A21)<span class="s">annual heat map</span></h2><div class="bd"><p class="note" data-cap="1" style="margin:0 0 4px"></p><div class="tw"><table class="tb hm"><thead><tr></tr></thead><tbody data-draw="m-a-a21"></tbody></table></div></div></div></div>
+<div style="margin-top:4px"><div class="pn"><h2><span class="n">GDPA 4</span>What households spend on (COICOP)<span class="s">annual heat map</span></h2><div class="bd"><p class="note" data-cap="1" style="margin:0 0 4px"></p><div class="tw"><table class="tb hm"><thead><tr></tr></thead><tbody data-draw="m-a-coi"></tbody></table></div></div></div></div>
+</div>
+<div class="fsub" data-fn="PRV" hidden>
+<div style="margin-top:4px"><div class="pn"><h2><span class="n">PRV 1</span>Privatisation revenue by method<span class="s">annual, $ bn</span></h2><div class="bd"><div class="tt-chart" style="min-height:300px" data-draw="m-p-prv" aria-label="Privatisation revenue by method"></div><p class="note">The big years (2005–2013) were telecoms, refineries, ports, power grids and bridges; recent receipts are small.</p></div></div></div>
+<div style="margin-top:4px"><div class="pn"><h2><span class="n">PRV 2</span>Privatisation revenue in lira<span class="s">annual, bn TRY</span></h2><div class="bd"><div class="tt-chart" style="min-height:240px" data-draw="m-p-tl" aria-label="Privatisation revenue in lira"></div></div></div></div>
 </div>
   </section>
 
