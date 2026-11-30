@@ -1,4 +1,4 @@
-30.11.2026 23:45
+30.11.2026 23:55
 bie_pbpanal1: 14 rows fetched, 202 stored
 bie_pbpanal2: 14 rows fetched, 202 stored
 bie_pbtablo2: 14 rows fetched, 202 stored
@@ -66,7 +66,7 @@ bie_mt210ags: 13 rows fetched, 201 stored
 bie_kt210aisl: 13 rows fetched, 171 stored
 bie_mt210ak: 13 rows fetched, 201 stored
 bie_mt210as: 13 rows fetched, 178 stored
-bie_reesavans: 41 rows fetched, 1000 stored
+bie_reesavans: 3987 rows fetched, 3987 stored
 bie_kybkatfon: 8 rows fetched, 568 stored
 bie_tldthvade: 8 rows fetched, 307 stored
 bie_zorundth: 8 rows fetched, 568 stored
@@ -153,113 +153,109 @@ bie_finhestnks6102: 8 rows fetched, 51 stored
 bie_kartmetre: 13 rows fetched, 138 stored
 bie_kkhartut: 9 rows fetched, 569 stored
 bie_kkislade: 9 rows fetched, 569 stored
-bie_kko2: 239 rows fetched, 239 stored (NEW)
-bie_kkoisma: 239 rows fetched, 239 stored (NEW)
-bie_akonutsat1: 166 rows fetched, 166 stored (NEW)
-bie_akonutsat2: 166 rows fetched, 166 stored (NEW)
-bie_akonutsat3: 166 rows fetched, 166 stored (NEW)
-bie_akonutsat4: 166 rows fetched, 166 stored (NEW)
-bie_inypkl2: 201 rows fetched, 201 stored (NEW)
-bie_inyprh2: 201 rows fetched, 201 stored (NEW)
-bie_ackap2: 202 rows fetched, 202 stored (NEW)
-bie_elektuketim: 1000 rows fetched, 1000 stored (NEW)
-bie_tsanay2021: 261 rows fetched, 261 stored (NEW)
-bie_tsanaymt2021: 261 rows fetched, 261 stored (NEW)
-bie_tsanaytkvm2021: 261 rows fetched, 261 stored (NEW)
-bie_uroto: 262 rows fetched, 262 stored (NEW)
-bie_ciroend: 261 rows fetched, 261 stored (NEW)
-bie_ciroendmtea: 261 rows fetched, 261 stored (NEW)
-bie_ciroendtea: 261 rows fetched, 261 stored (NEW)
-bie_hue: 117 rows fetched, 117 stored (NEW)
-bie_huemevtkvm: 117 rows fetched, 117 stored (NEW)
-bie_huetakvm: 117 rows fetched, 117 stored (NEW)
-bie_insaatur: 117 rows fetched, 117 stored (NEW)
-bie_insaaturmevtk: 117 rows fetched, 117 stored (NEW)
-bie_insaaturtkvm: 117 rows fetched, 117 stored (NEW)
-bie_ticsatend: FAILED HTTPError: HTTP Error 400: Bad Request
-bie_ticsatendmtea: FAILED HTTPError: HTTP Error 400: Bad Request
-bie_ticsatendtea: FAILED HTTPError: HTTP Error 400: Bad Request
-bie_sekbila1001: 3 rows fetched, 3 stored (NEW)
-bie_sekbila1057: 3 rows fetched, 3 stored (NEW)
-bie_sekbila1122: 3 rows fetched, 3 stored (NEW)
-bie_sekbila3001: 3 rows fetched, 3 stored (NEW)
-bie_sekbila3051: 3 rows fetched, 3 stored (NEW)
-bie_sekbila3086: 3 rows fetched, 3 stored (NEW)
-bie_sekbila3111: 3 rows fetched, 3 stored (NEW)
-bie_sekbila5001: 3 rows fetched, 3 stored (NEW)
-bie_sekbila5009: 3 rows fetched, 3 stored (NEW)
-bie_sekbila5010: 3 rows fetched, 3 stored (NEW)
-bie_sekbila5015: 3 rows fetched, 3 stored (NEW)
-bie_sekbila5016: 3 rows fetched, 3 stored (NEW)
-bie_sekbila5020: 3 rows fetched, 3 stored (NEW)
-bie_sekbila5039: 3 rows fetched, 3 stored (NEW)
-bie_sekbila5050: 3 rows fetched, 3 stored (NEW)
-bie_sekbila5051: 3 rows fetched, 3 stored (NEW)
-bie_sekbilaa01a: 3 rows fetched, 3 stored (NEW)
-bie_sekbilaa02a: 3 rows fetched, 3 stored (NEW)
-bie_sekbilaa03a: 3 rows fetched, 3 stored (NEW)
-bie_sekbilab01a: 3 rows fetched, 3 stored (NEW)
-bie_sekbilab02a: 3 rows fetched, 3 stored (NEW)
-bie_sekbilab13a: 3 rows fetched, 3 stored (NEW)
-bie_sekbilab14a: 3 rows fetched, 3 stored (NEW)
-bie_sekbilab15a: 3 rows fetched, 3 stored (NEW)
-bie_sekbilab16a: 3 rows fetched, 3 stored (NEW)
-bie_sekbilac02a: 2 rows fetched, 2 stored (NEW)
-bie_sekbilac03a: 2 rows fetched, 2 stored (NEW)
-bie_sekbilad01d: 3 rows fetched, 3 stored (NEW)
-bie_sekbilad02a: 3 rows fetched, 3 stored (NEW)
-bie_sekbilad02b: 3 rows fetched, 3 stored (NEW)
-bie_sekbilad02c: 3 rows fetched, 3 stored (NEW)
-bie_sekbilad02e: 3 rows fetched, 3 stored (NEW)
-bie_sekbilad02f: 3 rows fetched, 3 stored (NEW)
-bie_sekbilay01a: 2 rows fetched, 2 stored (NEW)
-bie_sekbilatga: 3 rows fetched, 3 stored (NEW)
-bie_sekbilatpgn: 3 rows fetched, 3 stored (NEW)
-bie_sekbilatpn: 3 rows fetched, 3 stored (NEW)
-bie_sekbilaypgn: 3 rows fetched, 3 stored (NEW)
-bie_sekbilaypn: 3 rows fetched, 3 stored (NEW)
-bie_fdvy: 261 rows fetched, 261 stored (NEW)
-bie_sekbil1001: 15 rows fetched, 15 stored (NEW)
-bie_sekbil1057: 15 rows fetched, 15 stored (NEW)
-bie_sekbil1122: 15 rows fetched, 15 stored (NEW)
-bie_sekbil3001: 15 rows fetched, 15 stored (NEW)
-bie_sekbil3051: 15 rows fetched, 15 stored (NEW)
-bie_sekbil3086: 15 rows fetched, 15 stored (NEW)
-bie_sekbil3111: 15 rows fetched, 15 stored (NEW)
-bie_sekbil5001: 15 rows fetched, 15 stored (NEW)
-bie_sekbil5009: 15 rows fetched, 15 stored (NEW)
-bie_sekbil5010: 15 rows fetched, 15 stored (NEW)
-bie_sekbil5015: 15 rows fetched, 15 stored (NEW)
-bie_sekbil5016: 15 rows fetched, 15 stored (NEW)
-bie_sekbil5020: 15 rows fetched, 15 stored (NEW)
-bie_sekbil5039: 15 rows fetched, 15 stored (NEW)
-bie_sekbil5050: 15 rows fetched, 15 stored (NEW)
-bie_sekbil5051: 15 rows fetched, 15 stored (NEW)
-bie_sekbila01a: 15 rows fetched, 15 stored (NEW)
-bie_sekbila02a: 15 rows fetched, 15 stored (NEW)
-bie_sekbila03a: 15 rows fetched, 15 stored (NEW)
-bie_sekbilb01a: 15 rows fetched, 15 stored (NEW)
-bie_sekbilb02a: 15 rows fetched, 15 stored (NEW)
-bie_sekbilb13a: 15 rows fetched, 15 stored (NEW)
-bie_sekbilb14a: 15 rows fetched, 15 stored (NEW)
-bie_sekbilb15a: 15 rows fetched, 15 stored (NEW)
-bie_sekbilb16a: 15 rows fetched, 15 stored (NEW)
-bie_sekbilc02a: 15 rows fetched, 15 stored (NEW)
-bie_sekbilc03a: 15 rows fetched, 15 stored (NEW)
-bie_sekbild01d: 15 rows fetched, 15 stored (NEW)
-bie_sekbild02a: 15 rows fetched, 15 stored (NEW)
-bie_sekbild02b: 15 rows fetched, 15 stored (NEW)
-bie_sekbild02c: 15 rows fetched, 15 stored (NEW)
-bie_sekbild02e: 15 rows fetched, 15 stored (NEW)
-bie_sekbild02f: 15 rows fetched, 15 stored (NEW)
-bie_sekbily01a: FAILED HTTPError: HTTP Error 400: Bad Request
-bie_sekbiltga: 15 rows fetched, 15 stored (NEW)
-bie_sekbiltpgn: 15 rows fetched, 15 stored (NEW)
-bie_sekbiltpn: 15 rows fetched, 15 stored (NEW)
-bie_sekbilypgn: 15 rows fetched, 15 stored (NEW)
-bie_sekbilypn: 15 rows fetched, 15 stored (NEW)
-bie_urkisi21: 70 rows fetched, 70 stored (NEW)
-bie_ursaat21: 70 rows fetched, 70 stored (NEW)
-bie_isgucgrd: 71 rows fetched, 71 stored (NEW)
-bie_isgucgrdmtea: 71 rows fetched, 71 stored (NEW)
-bie_isgucgrdtea: 71 rows fetched, 71 stored (NEW)
+bie_kko2: 15 rows fetched, 239 stored
+bie_kkoisma: 15 rows fetched, 239 stored
+bie_akonutsat1: 14 rows fetched, 166 stored
+bie_akonutsat2: 14 rows fetched, 166 stored
+bie_akonutsat3: 14 rows fetched, 166 stored
+bie_akonutsat4: 14 rows fetched, 166 stored
+bie_inypkl2: 13 rows fetched, 201 stored
+bie_inyprh2: 13 rows fetched, 201 stored
+bie_ackap2: 14 rows fetched, 202 stored
+bie_elektuketim: 3986 rows fetched, 3986 stored
+bie_tsanay2021: 13 rows fetched, 261 stored
+bie_tsanaymt2021: 13 rows fetched, 261 stored
+bie_tsanaytkvm2021: 13 rows fetched, 261 stored
+bie_uroto: 14 rows fetched, 262 stored
+bie_ciroend: 13 rows fetched, 261 stored
+bie_ciroendmtea: 13 rows fetched, 261 stored
+bie_ciroendtea: 13 rows fetched, 261 stored
+bie_hue: 13 rows fetched, 117 stored
+bie_huemevtkvm: 13 rows fetched, 117 stored
+bie_huetakvm: 13 rows fetched, 117 stored
+bie_insaatur: 13 rows fetched, 117 stored
+bie_insaaturmevtk: 13 rows fetched, 117 stored
+bie_insaaturtkvm: 13 rows fetched, 117 stored
+bie_sekbila1001: 2 rows fetched, 3 stored
+bie_sekbila1057: 2 rows fetched, 3 stored
+bie_sekbila1122: 2 rows fetched, 3 stored
+bie_sekbila3001: 2 rows fetched, 3 stored
+bie_sekbila3051: 2 rows fetched, 3 stored
+bie_sekbila3086: 2 rows fetched, 3 stored
+bie_sekbila3111: 2 rows fetched, 3 stored
+bie_sekbila5001: 2 rows fetched, 3 stored
+bie_sekbila5009: 2 rows fetched, 3 stored
+bie_sekbila5010: 2 rows fetched, 3 stored
+bie_sekbila5015: 2 rows fetched, 3 stored
+bie_sekbila5016: 2 rows fetched, 3 stored
+bie_sekbila5020: 2 rows fetched, 3 stored
+bie_sekbila5039: 2 rows fetched, 3 stored
+bie_sekbila5050: 2 rows fetched, 3 stored
+bie_sekbila5051: 2 rows fetched, 3 stored
+bie_sekbilaa01a: 2 rows fetched, 3 stored
+bie_sekbilaa02a: 2 rows fetched, 3 stored
+bie_sekbilaa03a: 2 rows fetched, 3 stored
+bie_sekbilab01a: 2 rows fetched, 3 stored
+bie_sekbilab02a: 2 rows fetched, 3 stored
+bie_sekbilab13a: 2 rows fetched, 3 stored
+bie_sekbilab14a: 2 rows fetched, 3 stored
+bie_sekbilab15a: 2 rows fetched, 3 stored
+bie_sekbilab16a: 2 rows fetched, 3 stored
+bie_sekbilac02a: 2 rows fetched, 2 stored
+bie_sekbilac03a: 2 rows fetched, 2 stored
+bie_sekbilad01d: 2 rows fetched, 3 stored
+bie_sekbilad02a: 2 rows fetched, 3 stored
+bie_sekbilad02b: 2 rows fetched, 3 stored
+bie_sekbilad02c: 2 rows fetched, 3 stored
+bie_sekbilad02e: 2 rows fetched, 3 stored
+bie_sekbilad02f: 2 rows fetched, 3 stored
+bie_sekbilay01a: 2 rows fetched, 2 stored
+bie_sekbilatga: 2 rows fetched, 3 stored
+bie_sekbilatpgn: 2 rows fetched, 3 stored
+bie_sekbilatpn: 2 rows fetched, 3 stored
+bie_sekbilaypgn: 2 rows fetched, 3 stored
+bie_sekbilaypn: 2 rows fetched, 3 stored
+bie_fdvy: 13 rows fetched, 261 stored
+bie_sekbil1001: 0 rows fetched, 15 stored
+bie_sekbil1057: 0 rows fetched, 15 stored
+bie_sekbil1122: 0 rows fetched, 15 stored
+bie_sekbil3001: 0 rows fetched, 15 stored
+bie_sekbil3051: 0 rows fetched, 15 stored
+bie_sekbil3086: 0 rows fetched, 15 stored
+bie_sekbil3111: 0 rows fetched, 15 stored
+bie_sekbil5001: 0 rows fetched, 15 stored
+bie_sekbil5009: 0 rows fetched, 15 stored
+bie_sekbil5010: 0 rows fetched, 15 stored
+bie_sekbil5015: 0 rows fetched, 15 stored
+bie_sekbil5016: 0 rows fetched, 15 stored
+bie_sekbil5020: 0 rows fetched, 15 stored
+bie_sekbil5039: 0 rows fetched, 15 stored
+bie_sekbil5050: 0 rows fetched, 15 stored
+bie_sekbil5051: 0 rows fetched, 15 stored
+bie_sekbila01a: 0 rows fetched, 15 stored
+bie_sekbila02a: 0 rows fetched, 15 stored
+bie_sekbila03a: 0 rows fetched, 15 stored
+bie_sekbilb01a: 0 rows fetched, 15 stored
+bie_sekbilb02a: 0 rows fetched, 15 stored
+bie_sekbilb13a: 0 rows fetched, 15 stored
+bie_sekbilb14a: 0 rows fetched, 15 stored
+bie_sekbilb15a: 0 rows fetched, 15 stored
+bie_sekbilb16a: 0 rows fetched, 15 stored
+bie_sekbilc02a: 0 rows fetched, 15 stored
+bie_sekbilc03a: 0 rows fetched, 15 stored
+bie_sekbild01d: 0 rows fetched, 15 stored
+bie_sekbild02a: 0 rows fetched, 15 stored
+bie_sekbild02b: 0 rows fetched, 15 stored
+bie_sekbild02c: 0 rows fetched, 15 stored
+bie_sekbild02e: 0 rows fetched, 15 stored
+bie_sekbild02f: 0 rows fetched, 15 stored
+bie_sekbiltga: 0 rows fetched, 15 stored
+bie_sekbiltpgn: 0 rows fetched, 15 stored
+bie_sekbiltpn: 0 rows fetched, 15 stored
+bie_sekbilypgn: 0 rows fetched, 15 stored
+bie_sekbilypn: 0 rows fetched, 15 stored
+bie_urkisi21: 8 rows fetched, 70 stored
+bie_ursaat21: 8 rows fetched, 70 stored
+bie_isgucgrd: 9 rows fetched, 71 stored
+bie_isgucgrdmtea: 9 rows fetched, 71 stored
+bie_isgucgrdtea: 9 rows fetched, 71 stored
