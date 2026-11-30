@@ -176,19 +176,26 @@ a.nlink:hover { color: var(--am); text-decoration: underline; }
 p.soon { color: var(--mu); margin: 2px 0 6px; }
 ul.soon { margin: 0 0 4px 16px; padding: 0; color: var(--tx); line-height: 1.7; }
 ul.soon li::marker { color: var(--am); }
+.story { margin: 0 0 5px; line-height: 1.55; color: var(--tx); }
+.story b { color: var(--am); font-weight: 700; letter-spacing: .06em; display: inline-block; min-width: 76px; }
+table.hm td { padding: 3px 6px; }
 </style>
 
 <div class="bt">
   <header class="bt-top">
     <h1>AĞABABA TERMINAL</h1>
-    <span class="tag">TCMB · LIQUIDITY · BALANCE SHEET · RESERVES</span>
+    <span class="tag">LIQUIDITY &amp; RESERVES · GROWTH · EMPLOYMENT · PUBLIC FINANCE</span>
     <span class="upd"><span class="blink">●</span> UPDATED: __ASOF__</span>
     <span class="clk">ISTANBUL <span data-draw="saat">—</span></span>
   </header>
-  <div class="cmdline"><label for="cmd">&lt;GO&gt;</label><input id="cmd" type="text" autocomplete="off" spellcheck="false" placeholder="Type a function and press Enter: CBLQ, CBBS, CBRS   ( / to focus · [ ] functions )" aria-label="Command line"></div>
+  <nav class="tabs" role="tablist">
+    <button role="tab" data-tab="tcmb"><span class="k">1</span>LİKİDİTE VE REZERV</button>
+    <button role="tab" data-tab="macro"><span class="k">2</span>BÜYÜME · İSTİHDAM · MALİYE</button>
+  </nav>
+  <div class="cmdline"><label for="cmd">&lt;GO&gt;</label><input id="cmd" type="text" autocomplete="off" spellcheck="false" placeholder="Type a function and press Enter: CBLQ, CBBS, CBRS, GRW, LAB, FIS   ( / to focus · 1–2 pages · [ ] functions )" aria-label="Command line"></div>
 
   <!-- T TCMB -->
-  <section class="page" id="tcmb">
+  <section class="page" id="tcmb" hidden>
 <div class="kv">
       <div><div class="l">TRY LIQUIDITY (WEEKLY)</div><div class="v" data-draw="cb-k-liq">—</div><div class="c" data-draw="cb-k-liq-c">—</div></div>
       <div><div class="l">OMO POSITION (DAILY)</div><div class="v" data-draw="cb-k-day">—</div><div class="c" data-draw="cb-k-day-c">—</div></div>
@@ -236,10 +243,67 @@ ul.soon li::marker { color: var(--am); }
 </div>
   </section>
 
+
+
+  <!-- 2 GROWTH · EMPLOYMENT · PUBLIC FINANCE -->
+  <section class="page" id="macro" hidden>
+<div class="kv">
+      <div><div class="l">REAL GDP</div><div class="v" data-draw="mc-k-gdp">—</div><div class="c" data-draw="mc-k-gdp-c">—</div></div>
+      <div><div class="l">UNEMPLOYMENT (SA)</div><div class="v" data-draw="mc-k-ur">—</div><div class="c" data-draw="mc-k-ur-c">—</div></div>
+      <div><div class="l">EMPLOYMENT (SA)</div><div class="v" data-draw="mc-k-emp">—</div><div class="c" data-draw="mc-k-emp-c">—</div></div>
+      <div><div class="l">BUDGET BALANCE (12M)</div><div class="v" data-draw="mc-k-bal">—</div><div class="c" data-draw="mc-k-bal-c">—</div></div>
+      <div><div class="l">INTEREST BURDEN</div><div class="v" data-draw="mc-k-int">—</div><div class="c" data-draw="mc-k-int-c">—</div></div>
+      <div><div class="l">LEADING INDICATOR</div><div class="v" data-draw="mc-k-cli">—</div><div class="c" data-draw="mc-k-cli-c">—</div></div>
+    </div>
+<div style="margin-top:4px"><div class="pn"><h2><span class="n">STORY</span>The picture in five lines<span class="s">written from the latest data on this page</span></h2><div class="bd" data-draw="mc-story"></div></div></div>
+<div class="fnbar" style="margin-top:4px" role="tablist"><button data-fn="GRW" aria-selected="true"><b>GRW</b>Growth</button><button data-fn="LAB" aria-selected="false"><b>LAB</b>Labour market</button><button data-fn="FIS" aria-selected="false"><b>FIS</b>Public finance</button></div>
+<div class="fsub" data-fn="GRW">
+<div style="margin-top:4px"><div class="pn"><h2><span class="n">GRW 1</span>What drives growth: demand side<span class="s">real GDP % y/y · stacked: contributions in pp</span></h2><div class="bd"><div class="tt-chart" style="min-height:330px" data-draw="mc-g-exp" aria-label="GDP growth contributions by expenditure"></div><p class="note">Contribution = change in the chain-linked volume of each component over four quarters ÷ GDP a year earlier. Chain-linked components do not add up exactly, so stocks and the chain-linking discrepancy are shown together as the residual.</p></div></div></div>
+<div class="g w2" style="margin-top:4px">
+<div class="pn"><h2><span class="n">GRW 2</span>Supply side: which sectors grow<span class="s">real GDP % y/y · contributions in pp</span></h2><div class="bd"><div class="tt-chart" style="min-height:300px" data-draw="mc-g-sec" aria-label="GDP growth by sector"></div></div></div>
+<div class="pn"><h2><span class="n">GRW 3</span>Demand components<span class="s">% y/y, real</span></h2><div class="bd"><div class="tt-chart" style="min-height:240px" data-draw="mc-g-dem" aria-label="Demand components growth"></div><p class="note">Consumption running ahead of exports and investment means growth is driven by domestic demand; imports usually follow consumption.</p></div></div>
+</div>
+<div class="g w2" style="margin-top:4px">
+<div class="pn"><h2><span class="n">GRW 4</span>Momentum<span class="s">% q/q, seasonally and calendar adjusted</span></h2><div class="bd"><div class="tt-chart" style="min-height:200px" data-draw="mc-g-qoq" aria-label="Quarterly growth"></div></div></div>
+<div class="pn"><h2><span class="n">GRW 5</span>Level of output<span class="s">real GDP index, 2019 = 100</span></h2><div class="bd"><div class="tt-chart" style="min-height:200px" data-draw="mc-g-idx" aria-label="GDP level"></div></div></div>
+</div>
+<div class="g w2" style="margin-top:4px">
+<div class="pn"><h2><span class="n">GRW 6</span>Sector heat map<span class="s">last 8 quarters, real value added % y/y</span></h2><div class="bd"><div class="tw"><table class="tb hm"><thead></thead><tbody data-draw="mc-g-heat"></tbody></table></div></div></div>
+<div class="pn"><h2><span class="n">GRW 7</span>Leading indicator<span class="s">CBRT composite leading indicator, cycle</span></h2><div class="bd"><div class="tt-chart" style="min-height:200px" data-draw="mc-g-cli" aria-label="Leading indicator"></div><p class="note">Above 100 the economy is running above its trend; the direction usually leads GDP by a few months.</p></div></div>
+</div>
+</div>
+<div class="fsub" data-fn="LAB" hidden>
+<div class="g w2" style="margin-top:4px">
+<div class="pn"><h2><span class="n">LAB 1</span>Unemployment<span class="s">monthly, %, seasonally adjusted</span></h2><div class="bd"><div class="tt-chart" style="min-height:260px" data-draw="mc-l-ur" aria-label="Unemployment"></div></div></div>
+<div class="pn"><h2><span class="n">LAB 2</span>Participation and employment rates<span class="s">monthly, %, seasonally adjusted</span></h2><div class="bd"><div class="tt-chart" style="min-height:260px" data-draw="mc-l-part" aria-label="Participation"></div><p class="note">A falling unemployment rate with falling participation means people leaving the labour force, not more jobs; watch the employment rate.</p></div></div>
+</div>
+<div class="g w2" style="margin-top:4px">
+<div class="pn"><h2><span class="n">LAB 3</span>Job creation<span class="s">employment, change over 12 months</span></h2><div class="bd"><div class="tt-chart" style="min-height:220px" data-draw="mc-l-emp" aria-label="Job creation"></div></div></div>
+<div class="pn"><h2><span class="n">LAB 4</span>Employed people<span class="s">mn, seasonally adjusted</span></h2><div class="bd"><div class="tt-chart" style="min-height:220px" data-draw="mc-l-lvl" aria-label="Employment level"></div></div></div>
+</div>
+<div style="margin-top:4px"><div class="pn"><h2><span class="n">LAB 5</span>Labour monitor<span class="s">latest month</span></h2><div class="bd"><p class="note" data-cap="1" style="margin:0 0 4px"></p><div class="tw"><table class="tb"><thead><tr><th>Indicator</th><th class="r">Level</th><th class="r">1M</th><th class="r">12M</th></tr></thead><tbody data-draw="mc-l-table"></tbody></table></div></div></div></div>
+</div>
+<div class="fsub" data-fn="FIS" hidden>
+<div class="g w2" style="margin-top:4px">
+<div class="pn"><h2><span class="n">FIS 1</span>Revenue vs spending<span class="s">central government budget, 12-month sums, tn TRY</span></h2><div class="bd"><div class="tt-chart" style="min-height:300px" data-draw="mc-f-flow" aria-label="Revenue and spending"></div><p class="note">When the green line sits below the bars the budget is in deficit; the red slice is what goes to interest.</p></div></div>
+<div class="pn"><h2><span class="n">FIS 2</span>Budget balance, % of GDP<span class="s">4-quarter sums · stacked: primary balance and interest</span></h2><div class="bd"><div class="tt-chart" style="min-height:280px" data-draw="mc-f-gdp" aria-label="Budget balance to GDP"></div></div></div>
+</div>
+<div class="g w2" style="margin-top:4px">
+<div class="pn"><h2><span class="n">FIS 3</span>Interest burden<span class="s">interest ÷ tax revenue, 12-month sums</span></h2><div class="bd"><div class="tt-chart" style="min-height:220px" data-draw="mc-f-int" aria-label="Interest burden"></div></div></div>
+<div class="pn"><h2><span class="n">FIS 4</span>Nominal growth of revenue, spending and interest<span class="s">12-month sums, % y/y</span></h2><div class="bd"><div class="tt-chart" style="min-height:220px" data-draw="mc-f-grow" aria-label="Nominal growth"></div></div></div>
+</div>
+<div class="g w2" style="margin-top:4px">
+<div class="pn"><h2><span class="n">FIS 5</span>Monthly budget<span class="s">last 36 months, tn TRY</span></h2><div class="bd"><div class="tt-chart" style="min-height:220px" data-draw="mc-f-month" aria-label="Monthly budget"></div></div></div>
+<div class="pn"><h2><span class="n">FIS 6</span>Domestic debt<span class="s">ratios to GDP at quarter ends</span></h2><div class="bd"><div class="tt-chart" style="min-height:220px" data-draw="mc-f-debtg" aria-label="Debt to GDP"></div><p class="note">Central government domestic debt stock (TRY) over the last four quarters’ nominal GDP. Ratios stop at the latest published GDP quarter.</p></div></div>
+</div>
+</div>
+  </section>
+
   <details class="foot">
     <summary>SOURCES &amp; METHODOLOGY</summary>
     <p>Source: CBRT EVDS — analytical balance sheet (TP.AB.*), weekly international reserves (TP.AB.TOPLAM, C1, C2), CBRT swap stocks with domestic counterparties (TP.SWAPTEKTAR.*), IRFCL reserve template (TP.REZVARPD.*, TP.DOVVARNC.K14), CBRT net funding (TP.APIFON3) and the CBRT USD buying rate.</p>
     <p>Liquidity identity: OMO position (P.2Ba) = (foreign assets − FX liabilities) + Treasury claims + credit to banks + other items + valuation − currency in circulation − required reserves − free deposits − public deposits − funds and non-bank deposits. Net reserves = (foreign assets − total FX liabilities) ÷ USD/TRY; excluding swaps subtracts the CBRT’s net swap stock (buy-direction − sell-direction).</p>
+    <p>Growth, labour and budget data: EVDS national accounts (TP.GSYIH20.*, TP.GSYIH30.*, TP.GSYIH40.*), seasonally adjusted labour force indicators (TP.MEA.*), CBRT composite leading indicator (TP.CLI2.*), general budget (TP.KB.GEN*) and domestic debt stock (TP.KB.A09).</p>
     <p>Data are refreshed every weekday morning by a scheduled task that fetches only the latest weeks and merges them into the stored series; an open tab reloads itself every 30 minutes.</p>
   </details>
 </div>

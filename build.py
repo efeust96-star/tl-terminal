@@ -9,7 +9,7 @@ import pathlib
 import sys
 
 ROOT = pathlib.Path(__file__).resolve().parent
-IDS = ['cb_ab', 'cb_res', 'cb_irfcl', 'cb_liqd']
+IDS = ['cb_ab', 'cb_res', 'cb_irfcl', 'cb_liqd', 'mc_gdp', 'mc_sec', 'mc_lab', 'mc_fis']
 
 
 def read(p):
@@ -22,7 +22,7 @@ def main():
         f = ROOT / 'data' / f'{i}.txt'
         raw[i] = f.read_text(encoding='utf-8') if f.exists() else ''
     # sanity checks so a bad fetch never replaces a good page
-    for i, n in (('cb_ab', 50), ('cb_res', 50), ('cb_liqd', 50), ('cb_irfcl', 12)):
+    for i, n in (('cb_ab', 50), ('cb_res', 50), ('cb_liqd', 50), ('cb_irfcl', 12), ('mc_gdp', 20), ('mc_sec', 20), ('mc_lab', 24), ('mc_fis', 24)):
         if raw[i].count('\n|') < n:
             sys.exit(f'{i}.txt looks empty or malformed; not building')
     asof = read('data/asof.txt').strip()
@@ -39,7 +39,7 @@ def main():
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta http-equiv="refresh" content="1800">
-<title>Ağababa Terminal · TCMB</title>
+<title>Ağababa Terminal · TCMB &amp; Makro</title>
 {style}
 <script>{read('vendor/d3.min.js')}</script>
 <script>{safe(data_js)}</script>
@@ -53,6 +53,7 @@ def main():
 <script>{read('src/logic.js')}</script>
 <script>{read('src/clock.js')}</script>
 <script>{read('src/cbrt.js')}</script>
+<script>{read('src/macro.js')}</script>
 <script>{read('src/nav.js')}</script>
 </body>
 </html>

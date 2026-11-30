@@ -1,30 +1,40 @@
-// Navigation for the single TCMB page: function bar, deep links (#tcmb/CBLQ), command line and [ ] keys.
+// Navigation: page tabs, function bars, deep links (#page/FUNCTION), command line and keys (1–2 pages, [ ] functions, / command line).
 (function () {
-  const PAGE = 'tcmb';
-  let cur = null;
-  const fns = () => Array.from(document.querySelectorAll('#' + PAGE + ' > .fnbar button[data-fn]')).map((b) => b.dataset.fn);
-  const ALIAS = { TCMB: 'CBLQ', CBRT: 'CBLQ', LIQ: 'CBLQ', LIKIT: 'CBLQ', ABS: 'CBBS', BS: 'CBBS', RES: 'CBRS', NIR: 'CBRS', RESERVES: 'CBRS', SWAP: 'CBRS' };
-  function setFn(fn) {
-    if (!fns().includes(fn)) fn = fns()[0];
-    cur = fn;
-    const sec = document.getElementById(PAGE);
-    sec.querySelectorAll(':scope > .fsub').forEach((s) => { s.hidden = s.dataset.fn !== fn; });
-    sec.querySelectorAll(':scope > .fnbar button[data-fn]').forEach((b) => b.setAttribute('aria-selected', String(b.dataset.fn === fn)));
-    try { history.replaceState(null, '', '#' + PAGE + '/' + fn); localStorage.setItem('tlft-cb-fn', fn); } catch (e) { /* file:// or storage blocked */ }
-    const sub = sec.querySelector(':scope > .fsub[data-fn="' + fn + '"]');
-    if (sub && TT.motion()) sub.querySelectorAll('.pn').forEach((p, i) => { p.classList.remove('enter'); void p.offsetWidth; p.style.animationDelay = (i * 50) + 'ms'; p.classList.add('enter'); });
+  const PAGES = ['tcmb', 'macro'];
+  const KEYS = { '1': 'tcmb', '2': 'macro' };
+  const ALIAS = { TCMB: ['tcmb', 'CBLQ'], CBRT: ['tcmb', 'CBLQ'], LIQ: ['tcmb', 'CBLQ'], LIKIT: ['tcmb', 'CBLQ'], ABS: ['tcmb', 'CBBS'], RES: ['tcmb', 'CBRS'], NIR: ['tcmb', 'CBRS'], SWAP: ['tcmb', 'CBRS'],
+    MACRO: ['macro', 'GRW'], ECO: ['macro', 'GRW'], GDP: ['macro', 'GRW'], GROWTH: ['macro', 'GRW'], BUYUME: ['macro', 'GRW'], JOBS: ['macro', 'LAB'], ISTIHDAM: ['macro', 'LAB'], UNEMP: ['macro', 'LAB'], BUDGET: ['macro', 'FIS'], BUTCE: ['macro', 'FIS'], DEBT: ['macro', 'FIS'], MALIYE: ['macro', 'FIS'] };
+  let cur = 'tcmb';
+  const fnOf = {}; try { Object.assign(fnOf, JSON.parse(localStorage.getItem('tlft-fns2') || '{}')); } catch (e) { /* storage blocked */ }
+  const fnsIn = (page) => Array.from(document.querySelectorAll('#' + page + ' > .fnbar button[data-fn]')).map((b) => b.dataset.fn);
+  const save = () => { try { localStorage.setItem('tlft-fns2', JSON.stringify(fnOf)); localStorage.setItem('tlft-page', cur); } catch (e) { /* ignore */ } };
+  function render(root) {
+    if (root && TT.motion()) root.querySelectorAll('.pn').forEach((p, i) => { if (p.offsetParent === null) return; p.classList.remove('enter'); void p.offsetWidth; p.style.animationDelay = (i * 50) + 'ms'; p.classList.add('enter'); });
     TT.anim = true; if (window.TTrun) window.TTrun(); TT.anim = false;
-    return true;
   }
-  function step(d) { const f = fns(); setFn(f[(f.indexOf(cur) + d + f.length) % f.length]); }
+  function show(page, fn) {
+    if (!PAGES.includes(page)) page = 'tcmb';
+    cur = page; const fns = fnsIn(page);
+    if (fn && fns.includes(fn)) fnOf[page] = fn; if (!fns.includes(fnOf[page])) fnOf[page] = fns[0];
+    document.querySelectorAll('section.page').forEach((s) => { s.hidden = s.id !== page; });
+    document.querySelectorAll('.tabs button[data-tab]').forEach((b) => b.setAttribute('aria-selected', String(b.dataset.tab === page)));
+    const sec = document.getElementById(page);
+    sec.querySelectorAll(':scope > .fsub').forEach((s) => { s.hidden = s.dataset.fn !== fnOf[page]; });
+    sec.querySelectorAll(':scope > .fnbar button[data-fn]').forEach((b) => b.setAttribute('aria-selected', String(b.dataset.fn === fnOf[page])));
+    try { history.replaceState(null, '', '#' + page + '/' + fnOf[page]); } catch (e) { /* file:// */ }
+    save(); render(sec);
+  }
+  const setFn = (fn) => { show(cur, fn); return true; };
+  function step(d) { const f = fnsIn(cur); show(cur, f[(f.indexOf(fnOf[cur]) + d + f.length) % f.length]); }
   function go(text) {
     const v = String(text || '').trim().toUpperCase().replace(/\s*<?GO>?$/, '');
-    const fn = fns().includes(v) ? v : ALIAS[v];
-    if (!fn) return false; setFn(fn); return true;
+    let t = ALIAS[v]; if (!t) for (const p of PAGES) if (fnsIn(p).includes(v)) { t = [p, v]; break; }
+    if (!t) return false; show(t[0], t[1]); return true;
   }
-  window.FIfn = setFn; window.TTgo = go;
+  window.FIfn = setFn; window.TTshow = show; window.TTgo = go;
   document.addEventListener('DOMContentLoaded', () => {
-    document.querySelectorAll('.fnbar button[data-fn]').forEach((b) => b.addEventListener('click', () => setFn(b.dataset.fn)));
+    document.querySelectorAll('.tabs button[data-tab]').forEach((b) => b.addEventListener('click', () => show(b.dataset.tab)));
+    document.querySelectorAll('.fnbar button[data-fn]').forEach((b) => b.addEventListener('click', () => { const pg = b.closest('section.page').id; show(pg, b.dataset.fn); }));
     const cmd = document.getElementById('cmd');
     if (cmd) cmd.addEventListener('keydown', (e) => {
       if (e.key === 'Escape') { cmd.value = ''; cmd.blur(); return; }
@@ -34,12 +44,14 @@
     document.addEventListener('keydown', (e) => {
       if (e.target && /input|textarea|select/i.test(e.target.tagName)) return;
       if (e.metaKey || e.ctrlKey || e.altKey) return;
+      if (KEYS[e.key]) return show(KEYS[e.key]);
       if (e.key === ']' || e.key === '.') return step(1);
       if (e.key === '[' || e.key === ',') return step(-1);
       if (e.key === '/' && cmd) { e.preventDefault(); cmd.focus(); }
     });
     const h = (location.hash || '').slice(1).split('/');
-    let saved = null; try { saved = localStorage.getItem('tlft-cb-fn'); } catch (e) { /* ignore */ }
-    setFn((h[1] || ALIAS[(h[0] || '').toUpperCase()] || saved || 'CBLQ').toUpperCase());
+    let saved = null; try { saved = localStorage.getItem('tlft-page'); } catch (e) { /* ignore */ }
+    if (h[0] && PAGES.includes(h[0])) show(h[0], h[1] && h[1].toUpperCase());
+    else if (h[0] && go(h[0])) { /* alias */ } else show(saved || 'tcmb');
   });
 })();

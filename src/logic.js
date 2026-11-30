@@ -15,7 +15,7 @@
         const v = c[i] == null ? '' : c[i];
         if (h === 'tarih') {
           const p = v.split('-');
-          o.tarih = p.length === 3 ? p[2] + '-' + p[1] + '-' + p[0] : p[0] + '-' + String(p[1]).padStart(2, '0') + '-01';
+          const q = /^Q(\d)$/.exec(p[1] || ''); o.tarih = p.length === 3 ? p[2] + '-' + p[1] + '-' + p[0] : q ? p[0] + '-' + String(Number(q[1]) * 3 - 2).padStart(2, '0') + '-01' : p[0] + '-' + String(p[1]).padStart(2, '0') + '-01';
         } else if (h === 'YEARWEEK') o[h] = v;
         else o[h] = num(v);
       });

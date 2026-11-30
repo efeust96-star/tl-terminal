@@ -114,12 +114,12 @@
     svg.insert('g', ':first-child').attr('class', 'grid').attr('transform', `translate(${m.l},0)`).call(d3.axisLeft(y).ticks(6).tickSize(-(W - m.l - m.r)).tickFormat(''));
     const x = d3.scaleBand().domain(data.map((d) => +d.x)).range([m.l, W - m.r]).padding(o.pad == null ? 0.18 : o.pad);
     const every = Math.max(1, Math.ceil(data.length / Math.max(2, Math.floor((W - m.l - m.r) / 62))));
-    const span = (data[data.length - 1].x - data[0].x) / 864e5; const xF = span > 250 ? TT.mShort : TT.dShort;
+    const span = (data[data.length - 1].x - data[0].x) / 864e5; const xF = o.xFmt || (span > 250 ? TT.mShort : TT.dShort);
     svg.append('g').attr('class', 'axis').attr('transform', `translate(0,${H - m.b})`).call(d3.axisBottom(x).tickValues(x.domain().filter((d, i) => i % every === 0)).tickFormat((d) => xF(new Date(d))).tickSizeOuter(0));
     svg.append('line').attr('x1', m.l).attr('x2', W - m.r).attr('y1', y(0)).attr('y2', y(0)).style('stroke', '#8a8a8a');
     const anim = TT.anim && TT.motion();
     const r = svg.append('g').selectAll('rect').data(segs.flat()).join('rect')
-      .attr('x', (s) => x(+s.d.x)).attr('width', x.bandwidth()).style('fill', (s) => s.k.color).style('opacity', 0.92)
+      .attr('x', (s) => x(+s.d.x)).attr('width', x.bandwidth()).style('fill', (s) => o.signColors ? (s.v >= 0 ? o.signColors[0] : o.signColors[1]) : s.k.color).style('opacity', 0.92)
       .attr('y', (s) => anim ? y(0) : y(Math.max(s.y0, s.y1))).attr('height', (s) => anim ? 0 : Math.abs(y(s.y0) - y(s.y1)));
     if (anim) r.transition().delay((s, i) => Math.floor(i / keys.length) * 12).duration(500).ease(d3.easeCubicOut).attr('y', (s) => y(Math.max(s.y0, s.y1))).attr('height', (s) => Math.abs(y(s.y0) - y(s.y1)));
     if (ln.length) {

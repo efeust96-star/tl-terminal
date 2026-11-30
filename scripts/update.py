@@ -24,6 +24,11 @@ FEEDS = {
     'cb_res': ('TP.AB.TOPLAM-TP.AB.C1-TP.AB.C2-TP.SWAPTEKTAR.TOTALSTOKALIMYONLU-TP.SWAPTEKTAR.TOTALSTOKSATIMYONLU', '3', 35),
     'cb_liqd': ('TP.APIFON3', '', 14),
     'cb_irfcl': ('TP.REZVARPD.K3-TP.REZVARPD.K4-TP.REZVARPD.K8-TP.REZVARPD.K9-TP.REZVARPD.K10-TP.DOVVARNC.K14', '', 120),
+    # growth, employment, public finance (released monthly/quarterly; a short window catches revisions)
+    'mc_gdp': ('TP.GSYIH20.CY.B1GQ-TP.GSYIH20.CY.P311-TP.GSYIH20.CY.P312-TP.GSYIH20.CY.P32-TP.GSYIH20.CY.P51G-TP.GSYIH20.CY.P6-TP.GSYIH20.CY.P7-TP.GSYIH30.HY.B1GQ-TP.GSYIH20.BY.B1GQ', '', 400),
+    'mc_sec': ('TP.GSYIH40.IFC.B1GQ-TP.GSYIH40.IFC.A-TP.GSYIH40.IFC.BTE-TP.GSYIH40.IFC.C-TP.GSYIH40.IFC.F-TP.GSYIH40.IFC.GTI-TP.GSYIH40.IFC.J-TP.GSYIH40.IFC.K-TP.GSYIH40.IFC.L-TP.GSYIH40.IFC.MN-TP.GSYIH40.IFC.OTQ-TP.GSYIH40.IFC.RTU-TP.GSYIH40.IFC.D21X31', '', 400),
+    'mc_lab': ('TP.MEA.TOPLAM.TIG03-TP.MEA.TOPLAM.TIG06-TP.MEA.TOPLAM.TIG07-TP.MEA.TOPLAM.TIG08-TP.MEA.KADIN.TIG06-TP.MEA.TOPLAM.08-TP.CLI2.A02-TP.CLI2.A03', '', 120),
+    'mc_fis': ('TP.KB.GEN01-TP.KB.GEN02-TP.KB.GEN12-TP.KB.GEN13-TP.KB.GEN17-TP.KB.GEN34-TP.KB.GEN35-TP.KB.A09', '', 120),
 }
 
 
@@ -61,6 +66,8 @@ def key_sort(k):
     p = k.split('-')
     if len(p) == 3:      # DD-MM-YYYY
         return (int(p[2]), int(p[1]), int(p[0]))
+    if len(p) == 2 and p[1].startswith('Q'):   # YYYY-Qn (quarterly)
+        return (int(p[0]), int(p[1][1:]) * 3 - 2, 0)
     if len(p) == 2:      # YYYY-M (monthly)
         return (int(p[0]), int(p[1]), 0)
     return (0, 0, 0)
