@@ -7,7 +7,7 @@ on:
   workflow_dispatch:            # "Run workflow" button in the Actions tab
   push:
     branches: [main]
-    paths: ['.github/workflows/refresh.yml', 'scripts/update.py', 'meta/request.txt']
+    paths: ['.github/workflows/refresh.yml', 'scripts/update.py', 'meta/request.txt', 'data45/groups.tsv']
 
 permissions:
   contents: write
@@ -19,7 +19,7 @@ concurrency:
 jobs:
   refresh:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
       - name: Series metadata (only when meta/request.txt exists)
@@ -30,6 +30,11 @@ jobs:
         env:
           EVDS_API_KEY: ${{ secrets.EVDS_API_KEY }}
         run: python3 scripts/update.py fetch
+      - name: Whole datagroups for page 4 (data45)
+        continue-on-error: true
+        env:
+          EVDS_API_KEY: ${{ secrets.EVDS_API_KEY }}
+        run: python3 scripts/update.py groups
       - name: Merge and build
         run: |
           python3 scripts/update.py merge
@@ -40,7 +45,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           rm -rf data/delta
-          git add -A data index.html meta
+          git add -A data index.html meta data45
           if git diff --cached --quiet; then echo "nothing changed"; exit 0; fi
           git commit -m "Data refresh $(TZ=Europe/Istanbul date +'%d.%m.%Y %H:%M') [actions]"
           git push

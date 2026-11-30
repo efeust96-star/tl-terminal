@@ -279,6 +279,109 @@ def meta():
     print(f'meta: {len(out)} series')
 
 
+DATA45 = ROOT / 'data45'
+HEAVY = ('vade',)   # maturity-distribution groups have hundreds of weekly series: shorter history
+
+
+def iso_date(v):
+    v = str(v).strip()
+    m = re.fullmatch(r'(\d{1,2})-(\d{1,2})-(\d{4})', v)
+    if m:
+        return f'{m.group(3)}-{int(m.group(2)):02d}-{int(m.group(1)):02d}'
+    m = re.fullmatch(r'(\d{4})-Q(\d)', v)
+    if m:
+        return f'{m.group(1)}-{(int(m.group(2)) - 1) * 3 + 1:02d}-01'
+    m = re.fullmatch(r'(\d{4})-(\d{1,2})', v)
+    if m:
+        return f'{m.group(1)}-{int(m.group(2)):02d}-01'
+    m = re.fullmatch(r'(\d{4})', v)
+    if m:
+        return f'{v}-01-01'
+    return v
+
+
+def num(v):
+    if v is None or v == '' or str(v).lower() in ('null', 'nan', 'none'):
+        return None
+    try:
+        x = float(str(v).replace(',', ''))
+        return int(x) if x.is_integer() and abs(x) < 1e15 else round(x, 6)
+    except ValueError:
+        return None
+
+
+def groups():
+    """Whole EVDS datagroups (category 45) -> data45/<dg>.json, lazily loaded by page 4."""
+    key = os.environ.get('EVDS_API_KEY', '').strip()
+    if not key:
+        sys.exit('EVDS_API_KEY is not set')
+    names = {}
+    for line in (DATA45 / 'series.tsv').read_text(encoding='utf-8').splitlines():
+        f = line.split('\t')
+        if len(f) >= 3:
+            names.setdefault(f[0], []).append((f[1], f[2]))
+    today = dt.datetime.now(TZ).date()
+    log = []
+    for line in (DATA45 / 'groups.tsv').read_text(encoding='utf-8').splitlines():
+        dg, cat, title, freq, first = (line.split('\t') + [''] * 5)[:5]
+        path = DATA45 / f'{dg}.json'
+        old = json.loads(path.read_text(encoding='utf-8')) if path.exists() else None
+        if old:
+            back = {'G': 40, 'H': 70, 'A': 430}.get(freq[:1], 800)
+            start = today - dt.timedelta(days=back)
+        else:
+            dflt = '2021-01-01' if any(h in dg for h in HEAVY) else '2016-01-01' if freq[:1] in 'GH' else '2010-01-01'
+            try:
+                f0 = dt.datetime.strptime(first, '%d-%m-%Y').date()
+            except ValueError:
+                f0 = dt.date(2010, 1, 1)
+            start = max(f0, dt.date.fromisoformat(dflt))
+        q = f'datagroup={dg}&startDate={start:%d-%m-%Y}&endDate={today:%d-%m-%Y}&type=json'
+        items = None
+        for attempt in range(3):
+            try:
+                req = urllib.request.Request(API + q, headers={'key': key, 'User-Agent': 'tl-terminal'})
+                with urllib.request.urlopen(req, timeout=120) as r:
+                    items = json.loads(r.read().decode('utf-8'))['items']
+                break
+            except Exception as e:  # noqa: BLE001
+                err = f'{type(e).__name__}: {e}'
+                time.sleep(3 * (attempt + 1))
+        if items is None:
+            log.append(f'{dg}: FAILED {err}')
+            continue
+        codes = [c for c, _ in names.get(dg, [])]
+        nm = dict(names.get(dg, []))
+        seen = {k for it in items for k in it if k.startswith('TP_')}
+        for k in sorted(seen):     # series that the list did not know about
+            c = 'TP.' + k[3:].replace('_', '.')
+            if k not in {x.replace('.', '_') for x in codes}:
+                codes.append(c)
+        keys = [c.replace('.', '_') for c in codes]
+        table = {}
+        if old:
+            ok = {c: i for i, c in enumerate(old['c'])}
+            for j, d in enumerate(old['d']):
+                table[d] = [old['v'][ok[c]][j] if c in ok else None for c in codes]
+        for it in items:
+            if not it.get('Tarih'):
+                continue
+            d = iso_date(it['Tarih'])
+            row = table.get(d, [None] * len(codes))
+            for i, k in enumerate(keys):
+                x = num(it.get(k))
+                if x is not None:
+                    row[i] = x
+            table[d] = row
+        dates = sorted(d for d, r in table.items() if any(x is not None for x in r))
+        out = {'g': dg, 't': title, 'cat': cat, 'f': freq, 'c': codes, 'n': [nm.get(c, c) for c in codes], 'd': dates,
+               'v': [[table[d][i] for d in dates] for i in range(len(codes))]}
+        path.write_text(json.dumps(out, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
+        log.append(f'{dg}: {len(items)} rows fetched, {len(dates)} stored' + ('' if old else ' (NEW)'))
+    (DATA45 / 'log.txt').write_text(dt.datetime.now(TZ).strftime('%d.%m.%Y %H:%M') + '\n' + '\n'.join(log) + '\n', encoding='utf-8')
+    print(f'groups: {sum("FAILED" not in l for l in log)} ok, {sum("FAILED" in l for l in log)} failed')
+
+
 def parse(text):
     """-> (prefix lines, header cells, {key: cells}, key order)"""
     lines = text.splitlines()
@@ -351,4 +454,4 @@ def merge():
 
 
 if __name__ == '__main__':
-    {'plan': plan, 'fetch': fetch, 'merge': merge, 'meta': meta}.get(sys.argv[1] if len(sys.argv) > 1 else '', lambda: sys.exit(__doc__))()
+    {'plan': plan, 'fetch': fetch, 'merge': merge, 'meta': meta, 'groups': groups}.get(sys.argv[1] if len(sys.argv) > 1 else '', lambda: sys.exit(__doc__))()
