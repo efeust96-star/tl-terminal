@@ -1,4 +1,4 @@
-30.11.2026 22:04
+30.11.2026 22:07
 cb_ab: 6 rows
 cb_res: 6 rows
 cb_liqd: 11 rows
@@ -50,4 +50,25 @@ ed_kvdk: 4 rows
 iip_dep: 4 rows
 rs_irfcl: 3 rows
 bp_uv: 2 rows
+cli: NEW, 322 rows of history
+fis_gen: NEW, 202 rows of history
+fis_gel: NEW, 202 rows of history
+fis_gid: NEW, 202 rows of history
+fis_debt: NEW, 262 rows of history
+lab_sa: NEW, 154 rows of history
+lab_y: NEW, 154 rows of history
+lab_nsa: NEW, 154 rows of history
+lab_ynsa: NEW, 154 rows of history
+gdp_sa: NEW, 66 rows of history
+gdp_inc: NEW, 66 rows of history
+gdp_prod: NEW, 66 rows of history
+gdp_prsa: NEW, 66 rows of history
+gdp_gfcf: NEW, 66 rows of history
+gdp_hh: NEW, 66 rows of history
+gdpa_main: NEW, 31 rows of history
+gdpa_a21: NEW, 26 rows of history
+gdpa_a21z: NEW, 26 rows of history
+gdpa_coi: NEW, 17 rows of history
+gdpa_coiz: NEW, 17 rows of history
+prv: NEW, 40 rows of history
 bp_st: 4 rows
