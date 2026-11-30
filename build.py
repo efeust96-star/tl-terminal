@@ -32,7 +32,11 @@ def main():
     part = read('src/template.html').replace('__ASOF__', asof)
     style_start, style_end = part.index('<style>'), part.index('</style>') + len('</style>')
     style, body = part[style_start:style_end], (part[:style_start] + part[style_end:]).strip()
-    data_js = 'window.TT_ASOF = ' + json.dumps(asof) + ';\nwindow.TT_RAW = ' + json.dumps(raw, ensure_ascii=False) + ';'
+    g45 = []
+    gf = ROOT / 'data45' / 'groups.tsv'
+    if gf.exists():
+        g45 = [l.split('\t')[:5] for l in gf.read_text(encoding='utf-8').splitlines() if l.strip() and (ROOT / 'data45' / (l.split('\t')[0] + '.json')).exists()]
+    data_js = 'window.TT_ASOF = ' + json.dumps(asof) + ';\nwindow.TT_RAW = ' + json.dumps(raw, ensure_ascii=False) + ';\nwindow.TT_G45 = ' + json.dumps(g45, ensure_ascii=False) + ';'
     safe = lambda s: s.replace('</script', '<\\/script')
 
     html = f'''<!DOCTYPE html>
@@ -41,7 +45,7 @@ def main():
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta http-equiv="refresh" content="1800">
-<title>Ağababa Terminal · TCMB · Makro · Dış Sektör</title>
+<title>Ağababa Terminal · TCMB · Makro · Dış Sektör · Para ve Finans</title>
 {style}
 <script>{read('vendor/d3.min.js')}</script>
 <script>{safe(data_js)}</script>
@@ -60,6 +64,8 @@ def main():
 <script>{read('src/bop.js')}</script>
 <script>{read('src/bop2.js')}</script>
 <script>{read('src/bop3.js')}</script>
+<script>{read('src/fin1.js')}</script>
+<script>{read('src/fin2.js')}</script>
 <script>{read('src/nav.js')}</script>
 </body>
 </html>
