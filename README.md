@@ -1,6 +1,6 @@
 # Ağababa Terminal · TCMB & Makro
 
-A self-contained page with two tabs.
+A self-contained page with three tabs.
 
 **1 · Likidite ve Rezerv** – the Central Bank of the Republic of Türkiye:
 
@@ -13,6 +13,13 @@ A self-contained page with two tabs.
 - **GRW** – GDP growth by demand component and by sector, momentum, level, sector heat map, leading indicator
 - **LAB** – unemployment, participation, job creation
 - **FIS** – central government revenue, spending, interest burden, balance and debt as % of GDP
+
+**3 · Ödemeler Dengesi · Dış Sektör** – EVDS “balance of payments and external statistics”:
+
+- **CAB** – current account by component, energy/gold vs core balance, monthly pattern and seasonality
+- **FIN** – how the deficit is financed (FDI, portfolio, loans, errors & omissions, reserves), portfolio and borrowing detail, rollover ratios
+- **TRD** – exports vs imports by broad category, terms of trade, volumes, tourism
+- **EXD** – gross/net external debt, short-term debt vs reserves, international investment position
 
 Live: https://efeust96-star.github.io/tl-terminal/
 

@@ -1,9 +1,10 @@
-// Navigation: page tabs, function bars, deep links (#page/FUNCTION), command line and keys (1–2 pages, [ ] functions, / command line).
+// Navigation: page tabs, function bars, deep links (#page/FUNCTION), command line and keys (1–3 pages, [ ] functions, / command line).
 (function () {
-  const PAGES = ['tcmb', 'macro'];
-  const KEYS = { '1': 'tcmb', '2': 'macro' };
+  const PAGES = ['tcmb', 'macro', 'ext'];
+  const KEYS = { '1': 'tcmb', '2': 'macro', '3': 'ext' };
   const ALIAS = { TCMB: ['tcmb', 'CBLQ'], CBRT: ['tcmb', 'CBLQ'], LIQ: ['tcmb', 'CBLQ'], LIKIT: ['tcmb', 'CBLQ'], ABS: ['tcmb', 'CBBS'], RES: ['tcmb', 'CBRS'], NIR: ['tcmb', 'CBRS'], SWAP: ['tcmb', 'CBRS'],
-    MACRO: ['macro', 'GRW'], ECO: ['macro', 'GRW'], GDP: ['macro', 'GRW'], GROWTH: ['macro', 'GRW'], BUYUME: ['macro', 'GRW'], JOBS: ['macro', 'LAB'], ISTIHDAM: ['macro', 'LAB'], UNEMP: ['macro', 'LAB'], BUDGET: ['macro', 'FIS'], BUTCE: ['macro', 'FIS'], DEBT: ['macro', 'FIS'], MALIYE: ['macro', 'FIS'] };
+    MACRO: ['macro', 'GRW'], ECO: ['macro', 'GRW'], GDP: ['macro', 'GRW'], GROWTH: ['macro', 'GRW'], BUYUME: ['macro', 'GRW'], JOBS: ['macro', 'LAB'], ISTIHDAM: ['macro', 'LAB'], UNEMP: ['macro', 'LAB'], BUDGET: ['macro', 'FIS'], BUTCE: ['macro', 'FIS'], DEBT: ['macro', 'FIS'], MALIYE: ['macro', 'FIS'],
+    BOP: ['ext', 'CAB'], CA: ['ext', 'CAB'], CARI: ['ext', 'CAB'], ODEMELER: ['ext', 'CAB'], FINANCE: ['ext', 'FIN'], FINANSMAN: ['ext', 'FIN'], TRADE: ['ext', 'TRD'], TICARET: ['ext', 'TRD'], TURIZM: ['ext', 'TRD'], TOURISM: ['ext', 'TRD'], EXTDEBT: ['ext', 'EXD'], DISBORC: ['ext', 'EXD'], IIP: ['ext', 'EXD'], UYP: ['ext', 'EXD'] };
   let cur = 'tcmb';
   const fnOf = {}; try { Object.assign(fnOf, JSON.parse(localStorage.getItem('tlft-fns2') || '{}')); } catch (e) { /* storage blocked */ }
   const fnsIn = (page) => Array.from(document.querySelectorAll('#' + page + ' > .fnbar button[data-fn]')).map((b) => b.dataset.fn);
