@@ -107,6 +107,14 @@
     if (/^(dibs|yiosba|yiesg)/.test(g)) return [1e6, 'TL'];
     if (/^(kt\d|mt\d|fs101|reesavans)/.test(g)) return [1, '%'];
     if (/^(kavramsal|kartmetre)/.test(g)) return [1, 'idx'];
+    if (/^sekbila?[cy]\d/.test(g)) return [1, 'idx'];
+    if (/^sekbila?[abd]\d/.test(g)) return [1, '%'];
+    if (/^sekbil/.test(g)) return [1e3, 'TL'];
+    if (g === 'fdvy') return [1e6, '$'];
+    if (/^kko/.test(g)) return [1, '%'];
+    if (/^(tsanay|ciroend|hue|insaatur|isgucgrd|urkisi|ursaat)/.test(g)) return [1, 'idx'];
+    if (/^(akonutsat|uroto|elektuketim)/.test(g)) return [1, 'n'];
+    if (/^(inyp|ackap)/.test(g)) return /\(TL\)|Sermaye TL/.test(name) ? [1, 'TL'] : [1, 'n'];
     if (g === 'kkislade') return [1, 'n'];
     return [1e3, 'TL'];
   }
@@ -151,12 +159,13 @@
     return a >= 0 ? 'rgba(46,230,107,' + (0.06 + 0.5 * a).toFixed(2) + ')' : 'rgba(255,69,69,' + (0.06 + 0.5 * -a).toFixed(2) + ')';
   }
 
-  window.F45 = { store, ld, need, D, S, F, col, near, last, yago, yoy, roll, ann, from, lastN, usd, usdEnd, N, SG, big, ML, QL, WL, MY, QY, LN, STK, ln, C, PAL, tone, heatBg, isN, ok, z, msg, PD, unitOf, scaler, fmtB, hidden, G45 };
+  window.F45 = { store,  ld, need, D, S, F, col, near, last, yago, yoy, roll, ann, from, lastN, usd, usdEnd, N, SG, big, ML, QL, WL, MY, QY, LN, STK, ln, C, PAL, tone, heatBg, isN, ok, z, msg, PD, unitOf, scaler, fmtB, hidden, G45 };
 
   // ---- data browser: every group of a screen, every series, four transforms, CSV ----
-  const SCREEN = { 4501: 'MNY', 4502: 'WKLY', 4503: 'SEC', 4504: 'NBFI', 4505: 'RATE', 4506: 'RRQ', 4507: 'FINA', 4508: 'CARD' };
+  const SCREEN = { 4501: 'MNY', 4502: 'WKLY', 4503: 'SEC', 4504: 'NBFI', 4505: 'RATE', 4506: 'RRQ', 4507: 'FINA', 4508: 'CARD', 5001: 'KKO', 5002: 'HOUS', 5003: 'ACT', 5004: 'BS25', 5005: 'FXP', 5006: 'BS09', 5007: 'PRDV' };
+  const pageOf = (cat) => String(cat).startsWith('50') ? 'real' : 'fin';
   const screenOf = (cat) => SCREEN[String(cat).slice(0, 4)];
-  const FREQ = { 'AYLIK': 'monthly', 'HAFTALIK(CUMA)': 'weekly', 'ÜÇ AYLIK': 'quarterly', 'GÜNLÜK': 'daily' };
+  const FREQ = { 'AYLIK': 'monthly', 'HAFTALIK(CUMA)': 'weekly', 'ÜÇ AYLIK': 'quarterly', 'GÜNLÜK': 'daily', 'YILLIK': 'annual' };
   const fq = (f) => FREQ[f] || (f || '').toLowerCase();
   const TRS = [['lv', 'LEVEL'], ['yy', '% Y/Y'], ['dy', 'Δ Y/Y'], ['pp', '% PERIOD']];
   const RGS = [['2', '2Y'], ['5', '5Y'], ['10', '10Y'], ['0', 'ALL']];
@@ -213,7 +222,7 @@
       td(k, 'mu'); const tn = td(j.n[i], 'nm'); tn.title = j.n[i];
       if (li < 0) { td('—', 'r'); td('', 'r'); td('', 'r'); td('', 'r'); return; }
       const val = v[li] * u[0];
-      td(fmtB(val, u[1]), 'r'); td(fq(j.f) === 'quarterly' ? QL(j.d[li]) : fq(j.f) === 'monthly' ? ML(j.d[li]) : TT.dt(j.d[li]), 'r mu');
+      td(fmtB(val, u[1]), 'r'); td(fq(j.f) === 'annual' ? j.d[li].slice(0, 4) : fq(j.f) === 'quarterly' ? QL(j.d[li]) : fq(j.f) === 'monthly' ? ML(j.d[li]) : TT.dt(j.d[li]), 'r mu');
       let pi = li - 1; while (pi >= 0 && v[pi] == null) pi--;
       const ch = pi < 0 ? null : u[1] === '%' ? v[li] - v[pi] : v[pi] > 0 && v[li] > 0 ? (v[li] / v[pi] - 1) * 100 : null;
       tone(td(isN(ch) ? SG(ch, 1) + (u[1] === '%' ? ' pp' : '%') : '—', 'r'), ch);
@@ -278,10 +287,10 @@
   });
   function openSeries(g, code) {
     g = g.replace(/^bie_/, ''); const row = G45.find((r) => r[0] === 'bie_' + g); if (!row) return;
-    const fn = screenOf(row[1]);
-    const br = document.querySelector('#fin .fsub[data-fn="' + fn + '"] [data-draw="f-br"]');
+    const fn = screenOf(row[1]), pg = pageOf(row[1]);
+    const br = document.querySelector('#' + pg + ' .fsub[data-fn="' + fn + '"] [data-draw="f-br"]');
     if (br) br.__st = Object.assign(br.__st || {}, { g, s: code ? code.replace(/^TP\./, '') : null, s2: '' });
-    if (window.TTshow) window.TTshow('fin', fn);
+    if (window.TTshow) window.TTshow(pg, fn);
     if (br) setTimeout(() => br.scrollIntoView({ behavior: 'smooth', block: 'start' }), 80);
   }
   window.F45.open = openSeries;
@@ -294,8 +303,8 @@
   function index() {
     if (IDX) return Promise.resolve(IDX);
     if (!idxP) idxP = fetch('data45/series.tsv?v=' + encodeURIComponent(VER)).then((r) => { if (!r.ok) throw new Error('HTTP ' + r.status); return r.text(); }).then((t) => {
-      const title = Object.fromEntries(G45.map((r) => [r[0], r[2]]));
-      IDX = t.split('\n').filter(Boolean).map((l) => { const c = l.split('\t'); return { g: c[0], c: c[1], n: c[2], f: c[3], t: title[c[0]] || '', k: fold(c[1] + ' ' + c[2] + ' ' + (title[c[0]] || '')) }; }).filter((r) => title[r.g]);
+      const title = Object.fromEntries(G45.map((r) => [r[0], r[2]])), catOf = Object.fromEntries(G45.map((r) => [r[0], String(r[1]).slice(0, 2)]));
+      IDX = t.split('\n').filter(Boolean).map((l) => { const c = l.split('\t'); return { g: c[0], c: c[1], n: c[2], f: c[3], t: title[c[0]] || '', p: catOf[c[0]], k: fold(c[1] + ' ' + c[2] + ' ' + (title[c[0]] || '')) }; }).filter((r) => title[r.g]);
       return IDX;
     }).catch((e) => { idxP = null; throw e; });
     return idxP;
@@ -303,7 +312,8 @@
   dash.draw('f-search', {
     mount(el) {
       const box = elm('div', 'br-c');
-      const inp = elm('input', 'srch'); inp.type = 'search'; inp.placeholder = 'Search all ' + N(7772, 0) + ' series and ' + G45.length + ' groups (Turkish names, e.g. "konut", "kıymetli maden", "DIBS", "KKM")'; inp.setAttribute('aria-label', 'Search series');
+      const pre = el.dataset.cat || '45', ng = G45.filter((r) => String(r[1]).startsWith(pre)).length;
+      const inp = elm('input', 'srch'); inp.type = 'search'; inp.placeholder = 'Search every series of the ' + ng + ' groups on this page (Turkish names, e.g. ' + (el.dataset.eg || '"konut", "kıymetli maden", "DIBS", "KKM"') + ')'; inp.setAttribute('aria-label', 'Search series');
       const info = elm('span', 'mu');
       box.append(inp, info);
       const out = elm('div', 'srch-r');
@@ -315,7 +325,7 @@
         info.textContent = 'searching…';
         index().then((ix) => {
           const toks = q.split(/\s+/);
-          const hits = ix.filter((r) => toks.every((w) => r.k.includes(w)));
+          const hits = ix.filter((r) => r.p === pre && toks.every((w) => r.k.includes(w)));
           info.textContent = N(hits.length, 0) + ' match' + (hits.length === 1 ? '' : 'es') + (hits.length > 60 ? ' · first 60 shown' : '');
           hits.slice(0, 60).forEach((r) => {
             const a = elm('button', 'srch-i'); a.type = 'button';
