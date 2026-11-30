@@ -9,7 +9,8 @@ import pathlib
 import sys
 
 ROOT = pathlib.Path(__file__).resolve().parent
-IDS = ['cb_ab', 'cb_res', 'cb_irfcl', 'cb_liqd', 'mc_gdp', 'mc_sec', 'mc_lab', 'mc_fis', 'bp_ca', 'bp_fin', 'bp_trd', 'bp_px', 'bp_ext', 'bp_iip', 'bp_st']
+IDS = ['cb_ab', 'cb_res', 'cb_irfcl', 'cb_liqd', 'mc_gdp', 'mc_sec', 'mc_lab', 'mc_fis', 'bp_ca', 'bp_fin', 'bp_trd', 'bp_px', 'bp_ext', 'bp_iip', 'bp_st',
+       'bp_srv', 'bp_inc', 'bp_isx', 'bp_ism', 'bp_gold', 'bp_und', 'tr_tou', 'tr_touq', 'fdi_in', 'fdi_out', 'fdi_stk', 'fdi_ult', 'prt', 'prt_eb', 'ed_cur', 'ed_ins', 'ed_crt', 'ed_crk', 'ed_cro', 'ed_crc', 'ed_poz', 'ed_stm', 'ed_rm', 'ed_ds', 'ed_wk', 'rs_lr']
 
 
 def read(p):
@@ -22,7 +23,8 @@ def main():
         f = ROOT / 'data' / f'{i}.txt'
         raw[i] = f.read_text(encoding='utf-8') if f.exists() else ''
     # sanity checks so a bad fetch never replaces a good page
-    for i, n in (('cb_ab', 50), ('cb_res', 50), ('cb_liqd', 50), ('cb_irfcl', 12), ('mc_gdp', 20), ('mc_sec', 20), ('mc_lab', 24), ('mc_fis', 24), ('bp_ca', 24), ('bp_fin', 24), ('bp_trd', 24), ('bp_px', 24), ('bp_ext', 12), ('bp_iip', 12), ('bp_st', 24)):
+    for i, n in (('cb_ab', 50), ('cb_res', 50), ('cb_liqd', 50), ('cb_irfcl', 12), ('mc_gdp', 20), ('mc_sec', 20), ('mc_lab', 24), ('mc_fis', 24), ('bp_ca', 24), ('bp_fin', 24), ('bp_trd', 24), ('bp_px', 24), ('bp_ext', 12), ('bp_iip', 12), ('bp_st', 24),
+                 ('bp_srv', 24), ('bp_inc', 24), ('bp_isx', 24), ('bp_ism', 24), ('bp_gold', 24), ('bp_und', 24), ('tr_tou', 24), ('tr_touq', 12), ('fdi_in', 24), ('fdi_out', 24), ('fdi_stk', 8), ('fdi_ult', 4), ('prt', 12), ('prt_eb', 24), ('ed_cur', 12), ('ed_ins', 12), ('ed_crt', 12), ('ed_crk', 8), ('ed_cro', 8), ('ed_crc', 8), ('ed_poz', 12), ('ed_stm', 24), ('ed_rm', 8), ('ed_ds', 24), ('ed_wk', 40), ('rs_lr', 60)):
         if raw[i].count('\n|') < n:
             sys.exit(f'{i}.txt looks empty or malformed; not building')
     asof = read('data/asof.txt').strip()
@@ -55,6 +57,7 @@ def main():
 <script>{read('src/cbrt.js')}</script>
 <script>{read('src/macro.js')}</script>
 <script>{read('src/bop.js')}</script>
+<script>{read('src/bop2.js')}</script>
 <script>{read('src/nav.js')}</script>
 </body>
 </html>
