@@ -1,25 +1,15 @@
 #!/usr/bin/env python3
-"""Builds index.html (a single self-contained page) from src/, vendor/ and data/.
+"""Builds index.html (a single self-contained page: the TCMB terminal) from src/, vendor/ and data/.
 
-data/ holds the raw connector answers, written verbatim:
-  rates.txt     EVDS get_series_data  TP.BISTTLREF.ORAN-TP.APIFON4-TP.AOFOBAP (markdown table)
-  bills.txt     EVDS get_series_data  <data/bills_codes.txt>, frequency 2       (markdown table)
-  fx.txt        Borsa get_quote       USD, EUR, gram-altin, BRENT (fx)          (```tsv block)
-  usd.txt       Borsa get_historical_data USD fx 3mo                            (```tsv block)
-  bist.txt      Borsa get_index_data  XU100 bist                                ("## index" key: value lines)
-  cal_this.txt  Borsa get_economic_calendar TR this_week                        (```tsv block, may be empty)
-  cal_next.txt  Borsa get_economic_calendar TR next_week                        (```tsv block, may be empty)
-  cb_ab.txt     EVDS get_series_data  TP.AB.A02-TP.AB.A05-TP.AB.A06-TP.AB.A061-TP.AB.A07-TP.AB.A08-TP.AB.A10-TP.AB.A11-TP.AB.A14-TP.AB.A17-TP.AB.A19-TP.AB.A20-TP.AB.A21-TP.AB.A22-TP.AB.A24-TP.AB.A25-TP.DK.USD.A.YTL, frequency 3, from 2025-01-01
-  cb_res.txt    EVDS get_series_data  TP.AB.TOPLAM-TP.AB.C1-TP.AB.C2-TP.SWAPTEKTAR.TOTALSTOKALIMYONLU-TP.SWAPTEKTAR.TOTALSTOKSATIMYONLU, frequency 3, from 2025-01-01
-  cb_irfcl.txt  EVDS get_series_data  TP.REZVARPD.K3-TP.REZVARPD.K4-TP.REZVARPD.K8-TP.REZVARPD.K9-TP.REZVARPD.K10-TP.DOVVARNC.K14 (monthly), from 2024-01-01
-  asof.txt      update time shown in the header, e.g. 26.11.2026 14:30
+data/ holds raw EVDS answers (markdown tables). They are kept current by scripts/update.py,
+which merges small recent-window fetches into them; see that file for the series codes.
 """
 import json
 import pathlib
 import sys
 
 ROOT = pathlib.Path(__file__).resolve().parent
-IDS = ['rates', 'bills', 'pka', 'reserves', 'fx', 'crypto', 'usd', 'gold_hist', 'xu100_hist', 'bist', 'bist_quotes', 'bist_hist', 'us_quotes', 'inflation', 'cal_this', 'cal_next', 'cal_global', 'tech', 'xu100_daily', 'gainers', 'losers', 'bonds', 'coupons1', 'coupons2', 'polrates1', 'polrates2', 'nonres', 'funding', 'frn', 'frn_coupons', 'gcpi', 'gca', 'ggdp1', 'ggdp2', 'gq1', 'gq2', 'gq3', 'us_yh', 'etf_h', 'etf_h2', 'wgb', 'cds', 'ratings', 'tr_ratings', 'news', 'futs1', 'futs2', 'struct', 'debt', 'ibs', 'mm_daily', 'mm_weekly', 'usmm', 'fxq1', 'fxq2', 'fxh1', 'fxh2', 'fxh3', 'reer', 'fxops', 'cmq1', 'cmq2', 'cmh1', 'cmh2', 'cmc_cl', 'cmc_bz', 'cmc_ng', 'fq1', 'fq2', 'fq3', 'fmm', 'fdebt', 'fd1', 'fd2', 'fd3', 'fd4', 'fd5', 'fd6', 'etq1', 'etq2', 'etq3', 'etq4', 'etr1_1w', 'etr1_1m', 'etr1_3m', 'etr1_ytd', 'etr1_1y', 'etr2_1w', 'etr2_1m', 'etr2_3m', 'etr2_ytd', 'etr2_1y', 'etr3_1w', 'etr3_1m', 'etr3_3m', 'etr3_ytd', 'etr3_1y', 'etr4_1w', 'etr4_1m', 'etr4_3m', 'etr4_ytd', 'etr4_1y', 'wiq1', 'wiq2', 'wiq3', 'b30q1', 'b30q2', 'b30q3', 'bsq1', 'bsq2', 'wir1_1w', 'wir1_1m', 'wir1_ytd', 'wir1_1y', 'wir2_1w', 'wir2_1m', 'wir2_ytd', 'wir2_1y', 'wir3_1w', 'wir3_1m', 'wir3_ytd', 'wir3_1y', 'b30r1_1w', 'b30r1_1m', 'b30r1_ytd', 'b30r2_1w', 'b30r2_1m', 'b30r2_ytd', 'b30r3_1w', 'b30r3_1m', 'b30r3_ytd', 'bsa1_1w', 'bsa1_1m', 'bsa1_ytd', 'bsa2_1w', 'bsa2_1m', 'bsa2_ytd', 'eco_cpi', 'eco_act', 'eco_gdp', 'eco_ext', 'volq1', 'volq2', 'volh', 'spxd', 'futq', 'futs_spot', 'cr_rates', 'cr_loans', 'pmq1', 'pmq2', 'pmq3', 'pmqt', 'pmr1_1m', 'pmr1_ytd', 'pmr1_1y', 'pmr2_1m', 'pmr2_ytd', 'pmr2_1y', 'pmr3_1m', 'pmr3_ytd', 'pmr3_1y', 'pmrt_1m', 'pmrt_ytd', 'pm_house', 'bills_hist', 'rates_hist', 'kq', 'kh1y', 'kh1m', 'cb_ab', 'cb_res', 'cb_irfcl']
+IDS = ['cb_ab', 'cb_res', 'cb_irfcl', 'cb_liqd']
 
 
 def read(p):
@@ -32,10 +22,9 @@ def main():
         f = ROOT / 'data' / f'{i}.txt'
         raw[i] = f.read_text(encoding='utf-8') if f.exists() else ''
     # sanity checks so a bad fetch never replaces a good page
-    if raw['rates'].count('\n|') < 20:
-        sys.exit('rates.txt looks empty or malformed; not building')
-    if raw['bills'].count('\n|') < 5:
-        sys.exit('bills.txt looks empty or malformed; not building')
+    for i, n in (('cb_ab', 50), ('cb_res', 50), ('cb_liqd', 50), ('cb_irfcl', 12)):
+        if raw[i].count('\n|') < n:
+            sys.exit(f'{i}.txt looks empty or malformed; not building')
     asof = read('data/asof.txt').strip()
 
     part = read('src/template.html').replace('__ASOF__', asof)
@@ -50,7 +39,7 @@ def main():
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta http-equiv="refresh" content="1800">
-<title>Ağababa Terminal</title>
+<title>Ağababa Terminal · TCMB</title>
 {style}
 <script>{read('vendor/d3.min.js')}</script>
 <script>{safe(data_js)}</script>
@@ -62,21 +51,8 @@ def main():
 </div>
 <script>{read('src/charts.js')}</script>
 <script>{read('src/logic.js')}</script>
-<script>{read('src/draw.js')}</script>
-<script>{read('src/fi.js')}</script>
-<script>{read('src/fi2.js')}</script>
-<script>{read('src/mm.js')}</script>
-<script>{read('src/fx.js')}</script>
-<script>{read('src/cmdty.js')}</script>
-<script>{read('src/funds.js')}</script>
-<script>{read('src/eqeco.js')}</script>
-<script>{read('src/dercr.js')}</script>
-<script>{read('src/ois.js')}</script>
+<script>{read('src/clock.js')}</script>
 <script>{read('src/cbrt.js')}</script>
-<script>{read('src/private.js')}</script>
-<script>{read('src/overview.js')}</script>
-<script>{read('src/kaan.js')}</script>
-<script>{read('src/pulse.js')}</script>
 <script>{read('src/nav.js')}</script>
 </body>
 </html>

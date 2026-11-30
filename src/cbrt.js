@@ -10,6 +10,9 @@
   dash.loader('cb_ab', { description: '', fn: P.md(null) });
   dash.loader('cb_res', { description: '', fn: P.md(null) });
   dash.loader('cb_irfcl', { description: '', fn: P.md(null) });
+  dash.loader('cb_liqd', { description: '', fn: P.md(null) });
+  // daily CBRT net funding, bn TRY (+ = CBRT lending = deficit)
+  dash.calc('fi_liq', { inputs: ['cb_liqd'], title: 'fi_liq', fn: (d) => (d || []).filter((r) => typeof r.APIFON3 === 'number').sort((a, b) => a.tarih < b.tarih ? -1 : 1).map((r) => ({ date: r.tarih, net_bn: r.APIFON3 / 1000 })) });
   const isN = (v) => typeof v === 'number' && !isNaN(v);
   const tn = (v) => v / 1e9; // thousand TRY -> trillion TRY
 

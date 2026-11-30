@@ -1,0 +1,111 @@
+#!/usr/bin/env python3
+"""Token-friendly data refresh for the TCMB page.
+
+    python3 scripts/update.py plan    # prints the few EVDS calls to make (recent window only)
+    python3 scripts/update.py merge   # merges data/delta/<id>.txt into data/<id>.txt, writes asof.txt
+
+The scheduled task fetches only the last few weeks of each series, saves each EVDS answer
+verbatim to data/delta/<id>.txt, then runs `merge`. Rows are matched on the date column;
+a non-empty new value replaces the stored one, an empty new value never erases a stored one.
+"""
+import datetime as dt
+import pathlib
+import sys
+import zoneinfo
+
+ROOT = pathlib.Path(__file__).resolve().parent.parent
+DATA = ROOT / 'data'
+DELTA = DATA / 'delta'
+TZ = zoneinfo.ZoneInfo('Europe/Istanbul')
+
+# id -> (series codes joined with '-', frequency, look-back days)
+FEEDS = {
+    'cb_ab': ('TP.AB.A02-TP.AB.A05-TP.AB.A06-TP.AB.A061-TP.AB.A07-TP.AB.A08-TP.AB.A10-TP.AB.A11-TP.AB.A14-TP.AB.A17-TP.AB.A19-TP.AB.A20-TP.AB.A21-TP.AB.A22-TP.AB.A24-TP.AB.A25-TP.DK.USD.A.YTL', '3', 35),
+    'cb_res': ('TP.AB.TOPLAM-TP.AB.C1-TP.AB.C2-TP.SWAPTEKTAR.TOTALSTOKALIMYONLU-TP.SWAPTEKTAR.TOTALSTOKSATIMYONLU', '3', 35),
+    'cb_liqd': ('TP.APIFON3', '', 14),
+    'cb_irfcl': ('TP.REZVARPD.K3-TP.REZVARPD.K4-TP.REZVARPD.K8-TP.REZVARPD.K9-TP.REZVARPD.K10-TP.DOVVARNC.K14', '', 120),
+}
+
+
+def plan():
+    today = dt.datetime.now(TZ).date()
+    last_fri = today - dt.timedelta(days=(today.weekday() - 4) % 7)
+    print('Call mcp__EVDS__get_series_data once per line (full_data=true), save each answer verbatim to data/delta/<id>.txt:')
+    for i, (codes, freq, back) in FEEDS.items():
+        end = last_fri if freq == '3' else today
+        start = end - dt.timedelta(days=back)
+        args = f'series_code={codes} start_date={start} end_date={end} full_data=true'
+        if freq:
+            args += f' frequency={freq}'
+        print(f'{i}: {args}')
+
+
+def parse(text):
+    """-> (prefix lines, header cells, {key: cells}, key order)"""
+    lines = text.splitlines()
+    tab = [i for i, l in enumerate(lines) if l.strip().startswith('|')]
+    if len(tab) < 2:
+        raise ValueError('no table')
+    head = [c.strip() for c in lines[tab[0]].strip().strip('|').split('|')]
+    rows, order = {}, []
+    for i in tab[2:]:
+        cells = [c.strip() for c in lines[i].strip().strip('|').split('|')]
+        if len(cells) != len(head):
+            continue
+        rows[cells[0]] = cells
+        order.append(cells[0])
+    return lines[:tab[0]], head, rows, order
+
+
+def key_sort(k):
+    p = k.split('-')
+    if len(p) == 3:      # DD-MM-YYYY
+        return (int(p[2]), int(p[1]), int(p[0]))
+    if len(p) == 2:      # YYYY-M (monthly)
+        return (int(p[0]), int(p[1]), 0)
+    return (0, 0, 0)
+
+
+def merge():
+    if not DELTA.exists():
+        sys.exit('no data/delta directory: nothing to merge')
+    changed = 0
+    for f in sorted(DELTA.glob('*.txt')):
+        i = f.stem
+        target = DATA / f'{i}.txt'
+        if i not in FEEDS or not target.exists():
+            sys.exit(f'{f.name}: unknown feed or missing data/{i}.txt')
+        pre, head, rows, _ = parse(target.read_text(encoding='utf-8'))
+        _, dhead, drows, dorder = parse(f.read_text(encoding='utf-8'))
+        if dhead != head:
+            sys.exit(f'{f.name}: columns {dhead} do not match stored {head}; not merging')
+        n_new = n_upd = 0
+        for k in dorder:
+            new = drows[k]
+            if all(c == '' for c in new[2 if head[1] == 'YEARWEEK' else 1:]):
+                continue
+            if k not in rows:
+                rows[k] = new
+                n_new += 1
+                continue
+            old = rows[k]
+            merged = [n if n != '' else o for n, o in zip(new, old)]
+            if merged != old:
+                rows[k] = merged
+                n_upd += 1
+        keys = sorted(rows, key=key_sort)
+        today = dt.datetime.now(TZ).strftime('%d-%m-%Y')
+        out = [f'Bugünün tarihi: {today}', '', '| ' + ' | '.join(head) + ' |', '| ' + ' | '.join(['---'] * len(head)) + ' |']
+        out += ['| ' + ' | '.join(rows[k]) + ' |' for k in keys]
+        out += ['', f'({len(keys)} satır.)', '']
+        target.write_text('\n'.join(out), encoding='utf-8')
+        print(f'{i}: {n_new} new rows, {n_upd} updated rows, {len(keys)} total')
+        changed += n_new + n_upd
+        f.unlink()
+    asof = dt.datetime.now(TZ).strftime('%d.%m.%Y %H:%M')
+    (DATA / 'asof.txt').write_text(asof + '\n', encoding='utf-8')
+    print('changed rows:', changed, '· asof', asof)
+
+
+if __name__ == '__main__':
+    {'plan': plan, 'merge': merge}.get(sys.argv[1] if len(sys.argv) > 1 else '', lambda: sys.exit(__doc__))()

@@ -1,11 +1,20 @@
-# Ağababa Terminal
+# Ağababa Terminal · TCMB
 
-TLREF, TCMB fonlama maliyeti, BIST repo, hazine bonolarından yaklaşık TLREF OIS eğrisi, döviz/altın/Brent/XU100 ve Türkiye ekonomik takvimi tek sayfada.
+A single self-contained page about the Central Bank of the Republic of Türkiye:
 
-Canlı sayfa: https://fatiheldes.github.io/tl-terminal/
+- **CBLQ** – where banks' TRY liquidity surplus/deficit comes from, item by item from the analytical balance sheet
+- **CBBS** – analytical balance sheet: reserve money, NFA vs NDA, FX liabilities, Treasury deposits
+- **CBRS** – reserves: gross (gold/FX), net, net excluding CBRT swaps, swap stocks, IRFCL composition
 
-- `index.html` otomatik üretilir; elle düzenleme. `python3 build.py` ile yeniden oluşturulur.
-- `data/` bağlantılardan (TCMB EVDS, Borsa) gelen ham cevapları tutar; zamanlanmış görev hafta içi günde birkaç kez günceller.
-- `data/bills_codes.txt` eğride kullanılan, vadesi dolmamış hazine bonolarının EVDS seri kodlarıdır.
-- Yaklaşık OIS değerleri gerçek swap kotasyonu değildir; bono fiyatlarından türetilir.
-- `vendor/d3.min.js`: D3 v7 (ISC lisansı, `vendor/d3-LICENSE`).
+Live: https://efeust96-star.github.io/tl-terminal/
+
+## How it is updated
+
+`data/` holds raw EVDS answers. A scheduled task runs every weekday:
+
+1. `python3 scripts/update.py plan` prints four small EVDS calls (only the last few weeks of each series).
+2. Each answer is saved verbatim to `data/delta/<id>.txt`.
+3. `python3 scripts/update.py merge` merges them into `data/<id>.txt` by date.
+4. `python3 build.py` rebuilds `index.html`; the result is committed and pushed.
+
+Only the recent window passes through the model, so a refresh costs a few thousand tokens.
