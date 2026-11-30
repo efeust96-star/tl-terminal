@@ -240,11 +240,26 @@ def meta():
         if not line.startswith('cat:'):
             dgs.append(line)
             continue
+        if line == 'cat:all':   # category tree for reference
+            try:
+                r = urllib.request.Request(API + 'categories/type=json', headers={'key': key, 'User-Agent': 'tl-terminal'})
+                with urllib.request.urlopen(r, timeout=60) as f:
+                    cats = json.loads(f.read().decode('utf-8'))
+                (ROOT / 'meta' / 'categories.tsv').write_text('\n'.join('\t'.join(str(c.get(k, '')) for k in ('CATEGORY_ID', 'TOPIC_TITLE_TR')) for c in cats) + '\n', encoding='utf-8')
+            except Exception as e:  # noqa: BLE001
+                (ROOT / 'meta' / 'categories.tsv').write_text(f'ERROR {e}\n', encoding='utf-8')
+            line, mode = 'cat:', 0
+        else:
+            mode = 2
         try:   # whole category: list its datagroups first
-            r = urllib.request.Request(API + f'datagroups/mode=2&code={line[4:]}&type=json', headers={'key': key, 'User-Agent': 'tl-terminal'})
+            q = f'datagroups/mode={mode}&code={line[4:]}&type=json' if mode else 'datagroups/mode=0&type=json'
+            r = urllib.request.Request(API + q, headers={'key': key, 'User-Agent': 'tl-terminal'})
             with urllib.request.urlopen(r, timeout=60) as f:
-                for it in json.loads(f.read().decode('utf-8')):
-                    dgs.append(it.get('DATAGROUP_CODE'))
+                got = json.loads(f.read().decode('utf-8'))
+                groups.append(f'# {line} mode={mode}: {type(got).__name__} {len(got)}')
+                for it in got:
+                    if mode:
+                        dgs.append(it.get('DATAGROUP_CODE'))
                     groups.append('\t'.join(str(it.get(k, '')) for k in ('CATEGORY_ID', 'DATAGROUP_CODE', 'DATAGROUP_NAME', 'FREQUENCY_STR', 'START_DATE', 'END_DATE')))
         except Exception as e:  # noqa: BLE001
             groups.append(f'{line}\tERROR\t{type(e).__name__}: {e}')
