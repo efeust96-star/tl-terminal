@@ -1,0 +1,706 @@
+bie_cli2	TP.CLI2.A01	MBONCU_SUE (Trend Kapsayan)	AYLIK	01-12-1987	01-10-2026
+bie_cli2	TP.CLI2.A02	MBONCU_SUE (Devreler)	AYLIK	01-12-1987	01-10-2026
+bie_cli2	TP.CLI2.A03	MBONCU_SUE (12 Aylık Yüzde Değişim)	AYLIK	01-12-1988	01-10-2026
+bie_kbgen	TP.KB.GEN01	1.GENEL BÜTÇE GELİRLERİ	AYLIK	01-01-2006	01-10-2026
+bie_kbgen	TP.KB.GEN02	1.1.Vergi Gelirleri	AYLIK	01-01-2006	01-10-2026
+bie_kbgen	TP.KB.GEN03	1.1.1.Dolaysız Vergiler	AYLIK	01-01-2006	01-10-2026
+bie_kbgen	TP.KB.GEN04	1.1.2.Dolaylı Vergiler	AYLIK	01-01-2006	01-10-2026
+bie_kbgen	TP.KB.GEN05	1.2.Diğer	AYLIK	01-01-2006	01-10-2026
+bie_kbgen	TP.KB.GEN06	1.2.1.Vergi Dışı Gelirleri	AYLIK	01-01-2006	01-12-2015
+bie_kbgen	TP.KB.GEN07	1.2.2.Teşebbüs ve Mülkiyet Gelirleri	AYLIK	01-01-2006	01-10-2026
+bie_kbgen	TP.KB.GEN08	1.2.3.Alınan Bağışlar ve Yardımlar	AYLIK	01-01-2006	01-10-2026
+bie_kbgen	TP.KB.GEN09	1.2.4.Faizler, Paylar ve Cezalar	AYLIK	01-01-2006	01-10-2026
+bie_kbgen	TP.KB.GEN10	1.2.5.Sermaye Gelirleri	AYLIK	01-01-2006	01-10-2026
+bie_kbgen	TP.KB.GEN11	1.2.6.Alacaklardan Tahsilat	AYLIK	01-01-2006	01-10-2026
+bie_kbgen	TP.KB.GEN12	2.GENEL BÜTÇE HARCAMALARI	AYLIK	01-01-2006	01-10-2026
+bie_kbgen	TP.KB.GEN13	3.GENEL BÜTÇE FAİZ DIŞI HARCAMALARI	AYLIK	01-01-2006	01-10-2026
+bie_kbgen	TP.KB.GEN14	3.1.Personel Giderleri	AYLIK	01-01-2006	01-10-2026
+bie_kbgen	TP.KB.GEN15	3.2.Sosyal Güvenlik Kurumları Devlet Primi	AYLIK	01-01-2006	01-10-2026
+bie_kbgen	TP.KB.GEN16	3.3.Mal ve Hizmet Alımları	AYLIK	01-01-2006	01-10-2026
+bie_kbgen	TP.KB.GEN17	3.4.Faiz Harcamaları	AYLIK	01-01-2006	01-10-2026
+bie_kbgen	TP.KB.GEN18	3.4.1.İç Borç Faizi	AYLIK	01-01-2006	01-10-2026
+bie_kbgen	TP.KB.GEN19	3.4.2.Dış Borç Faizi	AYLIK	01-01-2006	01-10-2026
+bie_kbgen	TP.KB.GEN20	3.4.3.İskonto ve Kısa Vadeli İşlemlere Ait Faiz	AYLIK	01-01-2006	01-10-2026
+bie_kbgen	TP.KB.GEN21	3.5.Cari Transferler	AYLIK	01-01-2006	01-10-2026
+bie_kbgen	TP.KB.GEN22	3.5.1.Görev Zararları	AYLIK	01-01-2006	01-10-2026
+bie_kbgen	TP.KB.GEN23	3.5.2.Hazine Yardımları	AYLIK	01-01-2006	01-10-2026
+bie_kbgen	TP.KB.GEN24	3.5.3.Kâr Amacı Gütmeyen Kuruluşlara Transferler	AYLIK	01-01-2006	01-10-2026
+bie_kbgen	TP.KB.GEN25	3.5.4.Hane Halkına Yapılan Transferler	AYLIK	01-01-2006	01-10-2026
+bie_kbgen	TP.KB.GEN26	3.5.5Tarımsal Destekleme	AYLIK	01-01-2006	01-10-2026
+bie_kbgen	TP.KB.GEN261	3.5.6.Hane Halkına Yapılan Diğer Transferler	AYLIK	01-01-2006	01-10-2026
+bie_kbgen	TP.KB.GEN27	3.5.7.Sosyal Amaçlı Transferler	AYLIK	01-01-2006	01-10-2026
+bie_kbgen	TP.KB.GEN28	3.5.8.Yurt Dışına Yapılan Transferler	AYLIK	01-01-2006	01-10-2026
+bie_kbgen	TP.KB.GEN29	3.5.9.Gelirlerden Ayrılan Paylar	AYLIK	01-01-2006	01-10-2026
+bie_kbgen	TP.KB.GEN30	3.6.Sermaye Giderleri	AYLIK	01-01-2006	01-10-2026
+bie_kbgen	TP.KB.GEN31	3.7.Sermaye Transferleri	AYLIK	01-01-2006	01-10-2026
+bie_kbgen	TP.KB.GEN32	3.8.Borç Verme	AYLIK	01-01-2006	01-10-2026
+bie_kbgen	TP.KB.GEN33	3.9.Yedek Ödenekler	AYLIK	01-01-2006	01-11-2025
+bie_kbgen	TP.KB.GEN34	4.GENEL BÜTÇE FAİZ DIŞI DENGESİ	AYLIK	01-01-2006	01-10-2026
+bie_kbgen	TP.KB.GEN35	5.GENEL BÜTÇE DENGESİ	AYLIK	01-01-2006	01-10-2026
+bie_kbgen	TP.KB.GEN36	5.1.Bütçe Emanetleri	AYLIK	01-01-2006	01-10-2026
+bie_kbgen	TP.KB.GEN37	5.2.Diğer Emanetler	AYLIK	01-01-2006	01-11-2025
+bie_kbgen	TP.KB.GEN38	5.3.Avanslar	AYLIK	01-01-2006	01-10-2026
+bie_kbgen	TP.KB.GEN39	6.GENEL BÜTÇE NAKİT DENGESİ	AYLIK	01-01-2006	01-10-2026
+bie_kbgen	TP.KB.GEN40	7.GENEL BÜTÇE FINANSMANI	AYLIK	01-01-2006	01-10-2026
+bie_kbgen	TP.KB.GEN41	8.BORÇLANMA (NET)	AYLIK	01-01-2006	01-10-2026
+bie_kbgen	TP.KB.GEN42	8.1.Dış Borçlanma (Net)	AYLIK	01-01-2006	01-10-2026
+bie_kbgen	TP.KB.GEN43	8.1.1.Kullanım	AYLIK	01-01-2006	01-10-2026
+bie_kbgen	TP.KB.GEN44	8.1.2.Ödeme	AYLIK	01-01-2006	01-10-2026
+bie_kbgen	TP.KB.GEN45	8.2.İç Borçlanma (Net)	AYLIK	01-01-2006	01-10-2026
+bie_kbgen	TP.KB.GEN46	8.2.1.TL Cinsinden Hazine Bonosu	AYLIK	01-01-2006	01-10-2026
+bie_kbgen	TP.KB.GEN47	8.2.1.1.Satış	AYLIK	01-01-2006	01-10-2026
+bie_kbgen	TP.KB.GEN48	8.2.1.2.Ödeme	AYLIK	01-01-2006	01-10-2026
+bie_kbgen	TP.KB.GEN62	8.2.2.Döviz Cinsinden Hazine Bonosu	AYLIK	01-01-2019	01-10-2026
+bie_kbgen	TP.KB.GEN63	8.2.2.1.Satış	AYLIK	01-01-2019	01-10-2026
+bie_kbgen	TP.KB.GEN64	8.2.2.2.Ödeme	AYLIK	01-01-2019	01-10-2026
+bie_kbgen	TP.KB.GEN49	8.2.3.TL Cinsinden Devlet Tahvili	AYLIK	01-01-2006	01-10-2026
+bie_kbgen	TP.KB.GEN50	8.2.3.1.Satış	AYLIK	01-01-2006	01-10-2026
+bie_kbgen	TP.KB.GEN51	8.2.3.2.Ödeme	AYLIK	01-01-2006	01-10-2026
+bie_kbgen	TP.KB.GEN52	8.2.4.Döviz Cinsinden Devlet Tahvili	AYLIK	01-01-2006	01-10-2026
+bie_kbgen	TP.KB.GEN53	8.2.4.1.Satış	AYLIK	01-01-2006	01-10-2026
+bie_kbgen	TP.KB.GEN54	8.2.4.2.Ödeme	AYLIK	01-01-2006	01-10-2026
+bie_kbgen	TP.KB.GEN55	9.NET BORÇ VERME (-)	AYLIK	01-01-2006	01-10-2026
+bie_kbgen	TP.KB.GEN56	10.BORÇ VERME	AYLIK	01-01-2006	01-10-2026
+bie_kbgen	TP.KB.GEN57	11.GERİ ÖDEME (-)	AYLIK	01-01-2006	01-10-2026
+bie_kbgen	TP.KB.GEN58	12.ÖZELLEŞTİRME GELİRİ	AYLIK	01-01-2006	01-10-2026
+bie_kbgen	TP.KB.GEN59	13.TMSF GELİR FAZLALARI	AYLIK	01-01-2006	01-10-2026
+bie_kbgen	TP.KB.GEN60	14.KASA/BANKA VE DİĞER İŞLEMLER	AYLIK	01-01-2006	01-10-2026
+bie_kbmgel	TP.KB.GEL001	1.Merkezi Yönetim Gelirleri	AYLIK	01-01-2006	01-10-2026
+bie_kbmgel	TP.KB.GEL002	1.1. Genel Bütçe Gelirleri	AYLIK	01-01-2006	01-10-2026
+bie_kbmgel	TP.KB.GEL003	1.1.1.Vergi Gelirleri	AYLIK	01-01-2006	01-10-2026
+bie_kbmgel	TP.KB.GEL004	1.1.1.1. Gelir ve Kazanç Üzerinden Alınan Vergiler	AYLIK	01-01-2006	01-10-2026
+bie_kbmgel	TP.KB.GEL005	a) Gelir Vergisi	AYLIK	01-01-2006	01-10-2026
+bie_kbmgel	TP.KB.GEL006	Beyana Dayanan Gelir Vergisi	AYLIK	01-01-2006	01-10-2026
+bie_kbmgel	TP.KB.GEL007	Basit Usulde Gelir Vergisi	AYLIK	01-01-2006	01-10-2026
+bie_kbmgel	TP.KB.GEL008	Gelir Vergisi Tevkifatı	AYLIK	01-01-2006	01-10-2026
+bie_kbmgel	TP.KB.GEL009	Gelir Geçici Vergisi	AYLIK	01-01-2006	01-10-2026
+bie_kbmgel	TP.KB.GEL010	b) Kurumlar Vergisi	AYLIK	01-01-2006	01-10-2026
+bie_kbmgel	TP.KB.GEL011	Beyana Dayanan Kurumlar Vergisi	AYLIK	01-01-2006	01-10-2026
+bie_kbmgel	TP.KB.GEL012	Kurumlar Vergisi Tevkifatı	AYLIK	01-01-2006	01-10-2026
+bie_kbmgel	TP.KB.GEL013	Kurumlar Geçici Vergisi	AYLIK	01-01-2006	01-10-2026
+bie_kbmgel	TP.KB.GEL0131	Yerel Asgari Tamamlayıcı Kurumlar Vergisi	AYLIK	01-12-2020	01-10-2026
+bie_kbmgel	TP.KB.GEL0132	Küresel Asgari Tamamlayıcı Kurumlar Vergisi	AYLIK	None	None
+bie_kbmgel	TP.KB.GEL107	7440 SK10Md27Fıkrası UyTahsil Edilen Ek Kurumlar Vergisi	AYLIK	01-12-2020	01-10-2026
+bie_kbmgel	TP.KB.GEL014	1.1.1.2. Mülkiyet Üzerinden Alınan Vergiler	AYLIK	01-01-2006	01-10-2026
+bie_kbmgel	TP.KB.GEL015	a) Veraset ve İntikal Vergisi	AYLIK	01-01-2006	01-10-2026
+bie_kbmgel	TP.KB.GEL016	b) Motorlu Taşıtlar Vergisi	AYLIK	01-01-2006	01-10-2026
+bie_kbmgel	TP.KB.GEL109	c) 7456 Sayılı Kanun Kapsamında Alınan Ek Motorlu Taşıtlar Vergisi	AYLIK	01-12-2020	01-10-2026
+bie_kbmgel	TP.KB.GEL104	d) Değerli Konut Vergisi	AYLIK	01-12-2020	01-10-2026
+bie_kbmgel	TP.KB.GEL017	1.1.1.3. Dahilde Alınan Mal ve Hizmet Vergileri	AYLIK	01-01-2006	01-10-2026
+bie_kbmgel	TP.KB.GEL018	a) Dahilde Alınan Katma Değer Vergisi	AYLIK	01-01-2006	01-10-2026
+bie_kbmgel	TP.KB.GEL019	Beyana Dayanan KDV	AYLIK	01-01-2006	01-10-2026
+bie_kbmgel	TP.KB.GEL020	Tevkif Suretiyle Kesilen KDV	AYLIK	01-01-2006	01-10-2026
+bie_kbmgel	TP.KB.GEL021	b) Özel Tüketim Vergisi	AYLIK	01-01-2006	01-10-2026
+bie_kbmgel	TP.KB.GEL022	Petrol ve Doğalgaz Ürünleri (I)	AYLIK	01-01-2006	01-10-2026
+bie_kbmgel	TP.KB.GEL023	Motorlu Taşıtlar (II)	AYLIK	01-01-2006	01-10-2026
+bie_kbmgel	TP.KB.GEL024	Alkollü İçkiler (III_a)	AYLIK	01-01-2006	01-10-2026
+bie_kbmgel	TP.KB.GEL025	Tütün Mamülleri (III_b)	AYLIK	01-01-2006	01-10-2026
+bie_kbmgel	TP.KB.GEL026	Kolalı Gazozlar (III_c)	AYLIK	01-01-2006	01-10-2026
+bie_kbmgel	TP.KB.GEL027	Dayanıklı Tüketim ve Diğer Mallar (IV)	AYLIK	01-01-2006	01-10-2026
+bie_kbmgel	TP.KB.GEL0271	6111 SK Kapsamında Tahsil Olunan Özel Tüketim Vergileri	AYLIK	01-04-2011	01-10-2026
+bie_kbmgel	TP.KB.GEL0272	6736 SK Kapsamında Tahsil Olunan Özel Tüketim Vergileri	AYLIK	01-01-2016	01-10-2026
+bie_kbmgel	TP.KB.GEL102	7143 SK Kapsamında Tahsil Olunan Özel Tüketim Vergileri	AYLIK	01-01-2018	01-10-2026
+bie_kbmgel	TP.KB.GEL105	7332 Sayılı Kanun Kapsamında Tahsil Olunan Özel Tüketim Vergileri	AYLIK	01-12-2020	01-10-2026
+bie_kbmgel	TP.KB.GEL108	7440 Sayılı Kanun Kapsamında Tahsil Olunan Özel Tüketim Vergileri	AYLIK	None	None
+bie_kbmgel	TP.KB.GEL028	c) Banka ve Sigorta Muameleleri Vergisi	AYLIK	01-01-2006	01-10-2026
+bie_kbmgel	TP.KB.GEL029	d) Şans Oyunları Vergisi	AYLIK	01-01-2006	01-10-2026
+bie_kbmgel	TP.KB.GEL030	e) Özel İletişim Vergisi	AYLIK	01-01-2006	01-10-2026
+bie_kbmgel	TP.KB.GEL0300	f) Dijital Hizmet Vergisi	AYLIK	01-01-2020	01-10-2026
+bie_kbmgel	TP.KB.GEL0302	g) Konaklama Vergisi	AYLIK	None	None
+bie_kbmgel	TP.KB.GEL0301	h) Dahilde Alınan Diğer Mal ve Hizmet Vergileri	AYLIK	01-01-2012	01-10-2026
+bie_kbmgel	TP.KB.GEL031	1.1.1.4. Uluslararası Ticaret ve Muamelelerden Alınan Vergiler	AYLIK	01-01-2006	01-10-2026
+bie_kbmgel	TP.KB.GEL032	a) Gümrük Vergileri	AYLIK	01-01-2006	01-10-2026
+bie_kbmgel	TP.KB.GEL033	b) İthalde Alınan Katma Değer Vergisi	AYLIK	01-01-2006	01-10-2026
+bie_kbmgel	TP.KB.GEL034	c) Diğer Dış Ticaret Gelirleri	AYLIK	01-01-2006	01-10-2026
+bie_kbmgel	TP.KB.GEL035	1.1.1.5.Damga Vergisi	AYLIK	01-01-2006	01-10-2026
+bie_kbmgel	TP.KB.GEL036	1.1.1.6. Harçlar	AYLIK	01-01-2006	01-10-2026
+bie_kbmgel	TP.KB.GEL037	1.1.1.7. Başka Yerde Sınıflandırılmayan Diğer Vergiler	AYLIK	01-01-2006	01-10-2026
+bie_kbmgel	TP.KB.GEL038	1.1.2. Teşebbüs ve Mülkiyet Gelirleri	AYLIK	01-01-2006	01-10-2026
+bie_kbmgel	TP.KB.GEL039	1.1.2.1. Mal ve Hizmet Satış Gelirleri	AYLIK	01-01-2006	01-10-2026
+bie_kbmgel	TP.KB.GEL040	a) Mal Satış Gelirleri	AYLIK	01-01-2006	01-10-2026
+bie_kbmgel	TP.KB.GEL041	Banka Çekleri Değerli Kağıt Bedelleri	AYLIK	01-01-2006	01-10-2026
+bie_kbmgel	TP.KB.GEL042	Diğer Mal Satış Gelirleri	AYLIK	01-01-2006	01-10-2026
+bie_kbmgel	TP.KB.GEL043	b) Hizmet Gelirleri	AYLIK	01-01-2006	01-10-2026
+bie_kbmgel	TP.KB.GEL044	Yol Köprü ve Tünel Ücret Gelirleri	AYLIK	01-01-2006	01-10-2026
+bie_kbmgel	TP.KB.GEL045	Diğer Hizmet Gelirleri	AYLIK	01-01-2006	01-10-2026
+bie_kbmgel	TP.KB.GEL046	1.1.2.2. KİT ve Kamu Bankaları Gelirleri	AYLIK	01-01-2006	01-10-2026
+bie_kbmgel	TP.KB.GEL047	a) Hazine Portföyü ve İştirak Gelirleri	AYLIK	01-01-2006	01-10-2026
+bie_kbmgel	TP.KB.GEL048	b) KİT ve İDT'lerden Sağlanan Gelirler	AYLIK	01-01-2006	01-10-2026
+bie_kbmgel	TP.KB.GEL049	1.1.2.3. Kurumlar Karları	AYLIK	01-01-2006	01-10-2026
+bie_kbmgel	TP.KB.GEL050	a) Döner Sermayeler	AYLIK	01-01-2006	01-10-2026
+bie_kbmgel	TP.KB.GEL051	b) Diğer Kurumlar Karları	AYLIK	01-01-2006	01-10-2026
+bie_kbmgel	TP.KB.GEL052	1.1.2.4. Kira Gelirleri	AYLIK	01-01-2006	01-10-2026
+bie_kbmgel	TP.KB.GEL053	a) Taşınmaz Kiraları	AYLIK	01-01-2006	01-10-2026
+bie_kbmgel	TP.KB.GEL054	b) Taşınır Kiraları ve Ön İzin,İrtifak Hakkı ve Kul İzni Gel	AYLIK	01-01-2006	01-10-2026
+bie_kbmgel	TP.KB.GEL055	1.1.2.5. Diğer Teşebbüs ve Mülkiyet Gelirleri	AYLIK	01-01-2006	01-10-2026
+bie_kbmgel	TP.KB.GEL056	1.1.3. Alınan Bağışlar ve Yardımlar ile Özel Gelirler	AYLIK	01-01-2006	01-10-2026
+bie_kbmgel	TP.KB.GEL057	1.1.3.1.Yurt Dışından Alınan Bağış ve Yardımlar	AYLIK	01-01-2006	01-10-2026
+bie_kbmgel	TP.KB.GEL058	1.1.3.2.Özel Gelirler	AYLIK	01-01-2006	01-10-2026
+bie_kbmgel	TP.KB.GEL059	Çıraklık, Mesleki ve Teknik Eğitim Gelirleri	AYLIK	01-01-2006	01-10-2026
+bie_kbmgel	TP.KB.GEL060	Diğer Özel Gelirler	AYLIK	01-01-2006	01-10-2026
+bie_kbmgel	TP.KB.GEL110	1.1.3.3.Hizmet Sunumu Karşılığı Alınan Gelirler	AYLIK	01-12-2020	01-10-2026
+bie_kbmgel	TP.KB.GEL061	1.1.4. Faizler, Paylar ve Cezalar	AYLIK	01-01-2006	01-10-2026
+bie_kbmgel	TP.KB.GEL062	1.1.4.1. Faiz Gelirleri	AYLIK	01-01-2006	01-10-2026
+bie_kbmgel	TP.KB.GEL063	a) Borç Verme İşlemlerinden Kaynaklanan Faizler	AYLIK	01-01-2006	01-10-2026
+bie_kbmgel	TP.KB.GEL0631	Menkul Kıymetler ve Gecikmiş Ödemeler Faizleri	AYLIK	01-01-2006	01-12-2006
+bie_kbmgel	TP.KB.GEL064	b) Borçlanma Senedi Geçmiş Gün Faiz ve Pirimli Sat Gel	AYLIK	01-01-2006	01-10-2026
+bie_kbmgel	TP.KB.GEL065	c) Vergi, Resim ve Harç Gecikme Faizleri	AYLIK	01-01-2006	01-10-2026
+bie_kbmgel	TP.KB.GEL066	d) Diğer Faizler	AYLIK	01-01-2006	01-10-2026
+bie_kbmgel	TP.KB.GEL067	1.1.4.2. Kişi ve Kurumlardan Alınan Paylar	AYLIK	01-01-2006	01-10-2026
+bie_kbmgel	TP.KB.GEL068	a) Devlet Payları	AYLIK	01-01-2006	01-10-2026
+bie_kbmgel	TP.KB.GEL069	b) Genel Bütçeli İdarelere Ait Paylar	AYLIK	01-01-2006	01-10-2026
+bie_kbmgel	TP.KB.GEL0691	Özel Bütçeli İdarelerden Alınan Paylar	AYLIK	01-01-2012	01-10-2026
+bie_kbmgel	TP.KB.GEL070	Düzenleyici ve Denetleyici Kurumlardan Alınan Paylar	AYLIK	01-01-2006	01-10-2026
+bie_kbmgel	TP.KB.GEL071	Eğitim Özel Geliri (4306 SK)	AYLIK	01-01-2006	01-10-2026
+bie_kbmgel	TP.KB.GEL072	Tasfiye Edilen Fon Gelirleri	AYLIK	01-01-2006	01-10-2026
+bie_kbmgel	TP.KB.GEL073	RTÜK'den Elde Edilen Eğitime Katkı Payı	AYLIK	01-01-2007	01-10-2026
+bie_kbmgel	TP.KB.GEL074	GSM İşletmelerinden Alınan Hazine Payları	AYLIK	01-01-2006	01-10-2026
+bie_kbmgel	TP.KB.GEL075	Bilgi Teknolojileri ve İletişim Kurumundan Alınan Evrensel Hizmet Gelirleri	AYLIK	01-01-2006	01-10-2026
+bie_kbmgel	TP.KB.GEL076	İthalatta Kaynak Kullanımı Destekleme Fonu Kesintisi	AYLIK	01-01-2006	01-10-2026
+bie_kbmgel	TP.KB.GEL077	Kaynak Kullanımı Destekleme Fonu Kesintisi	AYLIK	01-01-2006	01-10-2026
+bie_kbmgel	TP.KB.GEL078	Trafik Sigorta Payları	AYLIK	01-01-2007	01-10-2026
+bie_kbmgel	TP.KB.GEL079	Borsa İstanbul AŞ'den Alınan Paylar	AYLIK	01-01-2007	01-10-2026
+bie_kbmgel	TP.KB.GEL0791	Elektronik Haberleşme Sekt İliş ARGE ve Eğit Faal Payı	AYLIK	01-05-2011	01-10-2026
+bie_kbmgel	TP.KB.GEL080	Diğerlerinden Alınan Paylar	AYLIK	01-01-2006	01-10-2026
+bie_kbmgel	TP.KB.GEL081	1.1.4.3. Para Cezaları	AYLIK	01-01-2006	01-10-2026
+bie_kbmgel	TP.KB.GEL082	a) Yargı Para Cezaları	AYLIK	01-01-2006	01-10-2026
+bie_kbmgel	TP.KB.GEL083	b) İdari Para Cezaları	AYLIK	01-01-2006	01-10-2026
+bie_kbmgel	TP.KB.GEL084	c) Vergi Cezaları	AYLIK	01-01-2006	01-10-2026
+bie_kbmgel	TP.KB.GEL085	d) Diğer Para Cezaları	AYLIK	01-01-2006	01-10-2026
+bie_kbmgel	TP.KB.GEL086	1.1.4.4. Diğer Çeşitli Gelirler	AYLIK	01-01-2006	01-10-2026
+bie_kbmgel	TP.KB.GEL087	1.1.5. Sermaye Gelirleri	AYLIK	01-01-2006	01-10-2026
+bie_kbmgel	TP.KB.GEL088	1.1.5.1. Taşınmaz Satış Gelirleri	AYLIK	01-01-2006	01-10-2026
+bie_kbmgel	TP.KB.GEL089	1.1.5.2. Taşınır Satış Gelirleri	AYLIK	01-01-2006	01-10-2026
+bie_kbmgel	TP.KB.GEL090	1.1.5.3. Diğer Sermaye Satış Gelirleri	AYLIK	01-01-2006	01-10-2026
+bie_kbmgel	TP.KB.GEL091	Telekom Hisse Satış Geliri	AYLIK	01-01-2006	01-12-2013
+bie_kbmgel	TP.KB.GEL092	Diğer Çeşitli Sermaye Satış Gelirleri	AYLIK	01-01-2006	01-12-2013
+bie_kbmgel	TP.KB.GEL093	1.1.6. Alacaklardan Tahsilat	AYLIK	01-01-2007	01-10-2026
+bie_kbmgel	TP.KB.GEL094	Özel Bütçeli İdarelerin Gelirleri	AYLIK	01-01-2006	01-10-2026
+bie_kbmgel	TP.KB.GEL095	Düzenleyici ve Denetleyici Kurumların Gelirleri	AYLIK	01-01-2006	01-10-2026
+bie_kbmgid	TP.KB.GID001	Merkezi Yönetim Bütçe Giderleri (A+B)	AYLIK	01-01-2006	01-10-2026
+bie_kbmgid	TP.KB.GID002	A) Faiz Hariç Bütçe Giderleri	AYLIK	01-01-2006	01-10-2026
+bie_kbmgid	TP.KB.GID003	1. Personel Giderleri	AYLIK	01-01-2006	01-10-2026
+bie_kbmgid	TP.KB.GID004	Memurlar	AYLIK	01-01-2006	01-10-2026
+bie_kbmgid	TP.KB.GID005	İşçiler	AYLIK	01-01-2006	01-10-2026
+bie_kbmgid	TP.KB.GID006	Sözleşmeli Personel	AYLIK	01-01-2006	01-10-2026
+bie_kbmgid	TP.KB.GID007	Geçici ve Diğer Personel	AYLIK	01-01-2006	01-10-2026
+bie_kbmgid	TP.KB.GID008	2. Sosyal Güvenlik Kurumlarına Devlet Primi Giderleri	AYLIK	01-01-2006	01-10-2026
+bie_kbmgid	TP.KB.GID009	Memurlar_1	AYLIK	01-01-2006	01-10-2026
+bie_kbmgid	TP.KB.GID010	İşçiler_1	AYLIK	01-01-2006	01-10-2026
+bie_kbmgid	TP.KB.GID011	Sözleşmeli Personel_1	AYLIK	01-01-2006	01-10-2026
+bie_kbmgid	TP.KB.GID012	Geçici ve Diğer Personel_1	AYLIK	01-01-2006	01-10-2026
+bie_kbmgid	TP.KB.GID013	Prim Farkı Ödemeleri	AYLIK	01-01-2007	01-11-2023
+bie_kbmgid	TP.KB.GID014	3. Mal ve Hizmet Alım Giderleri	AYLIK	01-01-2006	01-10-2026
+bie_kbmgid	TP.KB.GID015	a) Savunma_Güvenlik	AYLIK	01-01-2006	01-10-2026
+bie_kbmgid	TP.KB.GID016	Milli Savunma Bakanlığı	AYLIK	01-01-2006	01-10-2026
+bie_kbmgid	TP.KB.GID017	Jandarma Genel Komutanlığı	AYLIK	01-01-2006	01-10-2026
+bie_kbmgid	TP.KB.GID018	Emniyet Genel Müdürlüğü	AYLIK	01-01-2006	01-10-2026
+bie_kbmgid	TP.KB.GID019	b) Sağlık Giderleri	AYLIK	01-01-2006	01-10-2026
+bie_kbmgid	TP.KB.GID020	Kamu Personeli Sağlık Giderleri	AYLIK	01-01-2006	01-10-2026
+bie_kbmgid	TP.KB.GID021	Tedavi ve Sağlık Malzemesi Giderleri	AYLIK	01-01-2006	01-10-2026
+bie_kbmgid	TP.KB.GID022	Tedavi ve Sağlık Malzemesi Giderleri_1	AYLIK	01-01-2006	01-11-2023
+bie_kbmgid	TP.KB.GID023	Yeşil Kartlıların İlaç Giderleri	AYLIK	01-01-2007	01-11-2023
+bie_kbmgid	TP.KB.GID024	c) Borçlanma Genel Giderleri	AYLIK	01-01-2006	01-10-2026
+bie_kbmgid	TP.KB.GID025	d) Diğer Mal ve Hizmet Alım Giderleri	AYLIK	01-01-2006	01-10-2026
+bie_kbmgid	TP.KB.GID026	4. Cari Transferler	AYLIK	01-01-2006	01-10-2026
+bie_kbmgid	TP.KB.GID027	a) Görevlendirme Giderleri	AYLIK	01-01-2006	01-10-2026
+bie_kbmgid	TP.KB.GID028	KİT Görevlendirme Giderleri	AYLIK	01-01-2006	01-10-2026
+bie_kbmgid	TP.KB.GID029	Sosyal Güvenlik Kurumları Görev Zararları (Emekli Sandığı)	AYLIK	01-01-2006	01-11-2023
+bie_kbmgid	TP.KB.GID030	Halk Bankası_Esnaf ve Sanatkârlara Kredi Faiz Desteği	AYLIK	01-02-2006	01-10-2026
+bie_kbmgid	TP.KB.GID031	Ziraat Bankası_Tarımsal Üreticilere Kredi Faiz Desteği	AYLIK	01-02-2006	01-10-2026
+bie_kbmgid	TP.KB.GID168	Aciz Vesikası Giderleri	AYLIK	01-01-2024	01-10-2026
+bie_kbmgid	TP.KB.GID169	_Tarım Kredi Kooperatifleri	AYLIK	01-01-2024	01-10-2026
+bie_kbmgid	TP.KB.GID170	_Ziraat Bankası	AYLIK	01-01-2024	01-10-2026
+bie_kbmgid	TP.KB.GID032	Diğer Görevlendirme Giderleri	AYLIK	01-01-2006	01-10-2026
+bie_kbmgid	TP.KB.GID033	b) Hazine Yardımları	AYLIK	01-01-2006	01-10-2026
+bie_kbmgid	TP.KB.GID034	Sosyal Güvenlik Kuruluşlarına Hazine Yardımları	AYLIK	01-01-2006	01-10-2026
+bie_kbmgid	TP.KB.GID035	_Emekli Sandığı	AYLIK	01-01-2006	01-11-2023
+bie_kbmgid	TP.KB.GID036	_ Kur	AYLIK	01-01-2006	01-11-2023
+bie_kbmgid	TP.KB.GID037	_SSK	AYLIK	01-01-2006	01-11-2023
+bie_kbmgid	TP.KB.GID038	_İşsizlik Sigorta Fonu	AYLIK	01-02-2006	01-10-2026
+bie_kbmgid	TP.KB.GID039	_Sandıklara 5 Puan Prim Desteği	AYLIK	01-01-2010	01-11-2023
+bie_kbmgid	TP.KB.GID040	Sağlık, Emeklilik ve Sosyal Yardım Giderleri	AYLIK	01-01-2007	01-10-2026
+bie_kbmgid	TP.KB.GID041	_Devlet Sosyal Güvenlik Katkısı	AYLIK	01-01-2007	01-10-2026
+bie_kbmgid	TP.KB.GID042	_Faturalı Ödemeler (Görev Zararı)	AYLIK	01-01-2007	01-10-2026
+bie_kbmgid	TP.KB.GID043	_Ek Karşılıklar (Görev Zararı)	AYLIK	01-01-2008	01-10-2026
+bie_kbmgid	TP.KB.GID044	_Emeklilere Ek Ödemeler (Görev Zararı)	AYLIK	01-01-2007	01-10-2026
+bie_kbmgid	TP.KB.GID045	_SSK 5 Puan İndirimi	AYLIK	01-01-2009	01-10-2026
+bie_kbmgid	TP.KB.GID0451	_Ar-Ge Prim Teşviği (Görevlendirme Gideri)	AYLIK	01-12-2024	01-10-2026
+bie_kbmgid	TP.KB.GID046	_Sosyal Güvenlik Açık Finansmanı (Hazine Yardımı)	AYLIK	01-01-2007	01-10-2026
+bie_kbmgid	TP.KB.GID047	_Sosyal Güvenliği Omayanların Sağlık Primi	AYLIK	01-01-2011	01-10-2026
+bie_kbmgid	TP.KB.GID048	Mahalli İdarelere Hazine Yardımları	AYLIK	01-01-2006	01-10-2026
+bie_kbmgid	TP.KB.GID049	_Belediyelere Yardım (Denkleştirme Ödeneği)	AYLIK	01-02-2006	01-10-2026
+bie_kbmgid	TP.KB.GID050	_İl Özel İdareleri (Köy Hiz. Personeli ve Diğer)	AYLIK	01-01-2006	01-10-2026
+bie_kbmgid	TP.KB.GID051	_Sokak ve Caddelerin Aydınlatılması Hizmetleri	AYLIK	01-01-2011	01-11-2023
+bie_kbmgid	TP.KB.GID052	_Diğer_1	AYLIK	01-01-2007	01-11-2023
+bie_kbmgid	TP.KB.GID053	Diğer Hazine Yardımları	AYLIK	01-01-2006	01-10-2026
+bie_kbmgid	TP.KB.GID054	_DFİF	AYLIK	01-02-2006	01-10-2026
+bie_kbmgid	TP.KB.GID055	_Terör Tazminatı	AYLIK	01-01-2008	01-11-2023
+bie_kbmgid	TP.KB.GID056	_Diğer_2	AYLIK	01-01-2006	01-10-2026
+bie_kbmgid	TP.KB.GID057	c) Kar Amacı Gütmeyen Kuruluşlara Yapılan Transferler	AYLIK	01-01-2006	01-10-2026
+bie_kbmgid	TP.KB.GID058	Siyasi Partilere Yardım	AYLIK	01-01-2006	01-10-2026
+bie_kbmgid	TP.KB.GID059	Kültür Başkentine Transfer	AYLIK	01-01-2009	01-11-2023
+bie_kbmgid	TP.KB.GID060	Diğer_3	AYLIK	01-01-2006	01-10-2026
+bie_kbmgid	TP.KB.GID061	d) Hane Halkına Yapılan Transferler	AYLIK	01-01-2006	01-10-2026
+bie_kbmgid	TP.KB.GID062	Burslar ve Harçlıklar	AYLIK	01-01-2006	01-10-2026
+bie_kbmgid	TP.KB.GID063	Eğitim Amaçlı Diğer Transferler	AYLIK	01-01-2006	01-10-2026
+bie_kbmgid	TP.KB.GID064	Sağlık Amaçlı Transferler	AYLIK	01-01-2006	01-10-2026
+bie_kbmgid	TP.KB.GID065	Yiyecek Amaçlı Transferler	AYLIK	01-01-2006	01-10-2026
+bie_kbmgid	TP.KB.GID066	Barınma Amaçlı Transferler	AYLIK	01-01-2006	01-10-2026
+bie_kbmgid	TP.KB.GID067	e) Tarımsal Destekleme Ödemeleri	AYLIK	01-01-2006	01-10-2026
+bie_kbmgid	TP.KB.GID068	Doğrudan Gelir Desteği Ödemeleri	AYLIK	01-01-2006	01-11-2023
+bie_kbmgid	TP.KB.GID069	Ürün Destekleme Ödemeleri	AYLIK	01-01-2006	01-11-2023
+bie_kbmgid	TP.KB.GID070	Desteklemesine İlişkin Hizmetler	AYLIK	01-02-2006	01-11-2023
+bie_kbmgid	TP.KB.GID071	Alan Bazlı Tarımsal Destekleme Hizmetleri	AYLIK	01-01-2009	01-10-2026
+bie_kbmgid	TP.KB.GID072	Fark Ödemesi Destekleme Hizmetleri	AYLIK	01-01-2008	01-10-2026
+bie_kbmgid	TP.KB.GID073	Hayvancılık Destekleme Hizmetleri	AYLIK	01-01-2006	01-10-2026
+bie_kbmgid	TP.KB.GID074	Tarım Reformu Uygulama Projesi Hizmetleri	AYLIK	01-02-2006	01-11-2023
+bie_kbmgid	TP.KB.GID075	Kırsal Kalkınma Amaçlı Tarımsal Destekleme Hizmetleri	AYLIK	01-01-2008	01-10-2026
+bie_kbmgid	TP.KB.GID0751	Bitkisel Üretim Destekleri	AYLIK	01-12-2024	01-10-2026
+bie_kbmgid	TP.KB.GID076	Tarım Sigortası Destekleme Hizmetleri	AYLIK	01-02-2006	01-10-2026
+bie_kbmgid	TP.KB.GID077	Telafi Edici Ödemeler Kaps. Tarımsal Destek. Hiz.	AYLIK	01-01-2008	01-10-2026
+bie_kbmgid	TP.KB.GID078	Kuraklık Desteği	AYLIK	01-11-2008	01-11-2023
+bie_kbmgid	TP.KB.GID079	Diğer Tarımsal Amaçlı Destekleme Hizmetleri	AYLIK	01-01-2007	01-10-2026
+bie_kbmgid	TP.KB.GID080	f) Hane Halkına Yapılan Diğer Transferler	AYLIK	01-01-2006	01-10-2026
+bie_kbmgid	TP.KB.GID081	Ekonomi Bakanlığı Teşvik Ödemeleri	AYLIK	01-01-2008	01-11-2023
+bie_kbmgid	TP.KB.GID082	Turizm Enerji Teşvik Ödemeleri	AYLIK	01-01-2011	01-11-2023
+bie_kbmgid	TP.KB.GID083	KOSGEB (Kobi Desteği)	AYLIK	01-01-2008	01-10-2026
+bie_kbmgid	TP.KB.GID084	Tabii Afetten Zarar Gören Çiftçilere Yardım	AYLIK	01-01-2008	01-10-2026
+bie_kbmgid	TP.KB.GID085	Bireysel Emeklilik Devlet Katkısı	AYLIK	01-01-2013	01-10-2026
+bie_kbmgid	TP.KB.GID086	Diğer_5	AYLIK	01-01-2008	01-10-2026
+bie_kbmgid	TP.KB.GID087	g) Sosyal Amaçlı Transferler	AYLIK	01-01-2006	01-10-2026
+bie_kbmgid	TP.KB.GID088	Emeklilere Vergi İadesi	AYLIK	01-02-2006	01-11-2023
+bie_kbmgid	TP.KB.GID089	SHÇEK Yardımları	AYLIK	01-01-2008	01-10-2026
+bie_kbmgid	TP.KB.GID090	2022 Kanun Aylık Ödemeleri	AYLIK	01-01-2013	01-10-2026
+bie_kbmgid	TP.KB.GID091	Diğer Sosyal Amaçlı Transferler	AYLIK	01-01-2006	01-10-2026
+bie_kbmgid	TP.KB.GID092	h) Yurt Dışına Yapılan Transferler	AYLIK	01-01-2006	01-10-2026
+bie_kbmgid	TP.KB.GID093	Kuzey Kıbrıs Türk Cumhuriyeti	AYLIK	01-02-2006	01-10-2026
+bie_kbmgid	TP.KB.GID094	Uluslararası Kuruluşlara Katılım Payı	AYLIK	01-01-2006	01-10-2026
+bie_kbmgid	TP.KB.GID095	Diğer_7	AYLIK	01-01-2006	01-10-2026
+bie_kbmgid	TP.KB.GID096	i) Gelirden Ayrılan Paylar	AYLIK	01-01-2006	01-10-2026
+bie_kbmgid	TP.KB.GID097	Mahalli İdare Payları	AYLIK	01-01-2006	01-10-2026
+bie_kbmgid	TP.KB.GID098	_İl Özel İdarelerine	AYLIK	01-02-2006	01-10-2026
+bie_kbmgid	TP.KB.GID099	_Büyükşehir Belediyelerine	AYLIK	01-02-2006	01-10-2026
+bie_kbmgid	TP.KB.GID100	_Büyükşehir İlçe Belediyelerine	AYLIK	01-01-2008	01-10-2026
+bie_kbmgid	TP.KB.GID101	_Diğer Belediyelere	AYLIK	01-02-2006	01-10-2026
+bie_kbmgid	TP.KB.GID102	Fon Payları	AYLIK	01-01-2006	01-10-2026
+bie_kbmgid	TP.KB.GID103	_SSDF	AYLIK	01-02-2006	01-10-2026
+bie_kbmgid	TP.KB.GID104	_Sosyal Yardımlaşma ve Dayanışma Teşvik Fonu	AYLIK	01-02-2006	01-10-2026
+bie_kbmgid	TP.KB.GID105	Diğer Paylar	AYLIK	01-02-2006	01-10-2026
+bie_kbmgid	TP.KB.GID106	_Gelirden Ayrılan Diğer Paylar	AYLIK	01-01-2006	01-11-2023
+bie_kbmgid	TP.KB.GID107	_Eğitime Katkı Payı	AYLIK	01-02-2006	01-11-2023
+bie_kbmgid	TP.KB.GID108	_Toplu Konut İdaresine	AYLIK	01-02-2006	01-10-2026
+bie_kbmgid	TP.KB.GID109	_Diğer_8	AYLIK	01-01-2006	01-10-2026
+bie_kbmgid	TP.KB.GID110	5. Sermaye Giderleri	AYLIK	01-01-2006	01-10-2026
+bie_kbmgid	TP.KB.GID111	Mamul Mal Alımları	AYLIK	01-01-2006	01-10-2026
+bie_kbmgid	TP.KB.GID112	Gayrimenkul Alımları ve Kamulaştırması	AYLIK	01-01-2006	01-10-2026
+bie_kbmgid	TP.KB.GID113	Gayrimenkul Sermaye Üretim Giderleri	AYLIK	01-01-2006	01-10-2026
+bie_kbmgid	TP.KB.GID114	Gayrimenkul Büyük Onarım Giderleri	AYLIK	01-02-2006	01-10-2026
+bie_kbmgid	TP.KB.GID115	Diğer Sermaye Giderleri	AYLIK	01-01-2006	01-10-2026
+bie_kbmgid	TP.KB.GID116	6. Sermaye Transferleri	AYLIK	01-01-2006	01-10-2026
+bie_kbmgid	TP.KB.GID117	a) Yurt İçi Sermaye Transferleri	AYLIK	01-01-2006	01-10-2026
+bie_kbmgid	TP.KB.GID118	Köy Hizmetleri	AYLIK	01-02-2006	01-11-2023
+bie_kbmgid	TP.KB.GID119	KÖY_DES Projesi	AYLIK	01-02-2006	01-10-2026
+bie_kbmgid	TP.KB.GID120	BELDES (SUKAP)	AYLIK	01-01-2007	01-10-2026
+bie_kbmgid	TP.KB.GID121	TÜBİTAK AR_GE Ödeneği	AYLIK	01-01-2007	01-10-2026
+bie_kbmgid	TP.KB.GID122	Kalkınma Ajansları	AYLIK	01-01-2007	01-10-2026
+bie_kbmgid	TP.KB.GID123	SOGEP	AYLIK	01-01-2011	01-10-2026
+bie_kbmgid	TP.KB.GID1231	Cazibe Merkezleri Destekleri	AYLIK	01-01-2017	01-10-2026
+bie_kbmgid	TP.KB.GID124	Demiryolu Yatırımlarını Destekleme Programı	AYLIK	01-01-2018	01-11-2023
+bie_kbmgid	TP.KB.GID125	İller Bankası	AYLIK	01-01-2007	01-11-2023
+bie_kbmgid	TP.KB.GID126	Evrensel Hizmetler	AYLIK	01-01-2007	01-11-2023
+bie_kbmgid	TP.KB.GID127	Diğer_10	AYLIK	01-02-2006	01-10-2026
+bie_kbmgid	TP.KB.GID128	b) Yurt Dışı Sermaye Transferleri	AYLIK	01-01-2006	01-10-2026
+bie_kbmgid	TP.KB.GID129	Kuzey Kıbrıs Türk Cumhuriyeti_1	AYLIK	01-02-2006	01-10-2026
+bie_kbmgid	TP.KB.GID130	Diğer_11	AYLIK	01-02-2006	01-10-2026
+bie_kbmgid	TP.KB.GID131	7. Borç Verme	AYLIK	01-01-2006	01-10-2026
+bie_kbmgid	TP.KB.GID132	a) Yurt İçi Borç Verme	AYLIK	01-01-2006	01-10-2026
+bie_kbmgid	TP.KB.GID133	KİT Sermaye	AYLIK	01-01-2006	01-10-2026
+bie_kbmgid	TP.KB.GID134	Risk Hesabı	AYLIK	01-01-2006	01-10-2026
+bie_kbmgid	TP.KB.GID135	Öğrenim ve Harç Kredisi	AYLIK	01-01-2007	01-10-2026
+bie_kbmgid	TP.KB.GID136	Kredi Garanti Kurumlarına	AYLIK	01-01-2011	01-10-2026
+bie_kbmgid	TP.KB.GID137	Diğer_12	AYLIK	01-01-2006	01-10-2026
+bie_kbmgid	TP.KB.GID138	b) Yurt Dışı Borç Verme	AYLIK	01-01-2006	01-10-2026
+bie_kbmgid	TP.KB.GID139	Kuzey Kıbrıs Türk Cumhuriyeti (Kredi)	AYLIK	01-02-2006	01-10-2026
+bie_kbmgid	TP.KB.GID140	Kuzey Kıbrıs Türk Cumhuriyeti (Teşvik)	AYLIK	01-02-2006	01-10-2026
+bie_kbmgid	TP.KB.GID141	Diğer_13	AYLIK	01-01-2011	01-10-2026
+bie_kbmgid	TP.KB.GID142	8. Yedek Ödenekler	AYLIK	01-01-2006	01-10-2026
+bie_kbmgid	TP.KB.GID143	Personel Giderlerini Karşılama Ödeneği	AYLIK	01-02-2006	01-10-2026
+bie_kbmgid	TP.KB.GID144	Yedek Ödenek	AYLIK	01-02-2006	01-10-2026
+bie_kbmgid	TP.KB.GID145	Doğal Afet Giderlerini Karşılama Ödeneği	AYLIK	01-02-2006	01-10-2026
+bie_kbmgid	TP.KB.GID146	Yatırımları Hızlandırma Ödeneği	AYLIK	01-02-2006	01-10-2026
+bie_kbmgid	TP.KB.GID147	İlama Bağlı Borçları Karşılama Ödeneği	AYLIK	01-02-2006	01-10-2026
+bie_kbmgid	TP.KB.GID148	Özellikli Giderleri Karşılama Ödeneği	AYLIK	01-02-2006	01-10-2026
+bie_kbmgid	TP.KB.GID149	Yeni Kurulacak Dairelerin Giderlerini Karşılama Ödeneği	AYLIK	01-01-2007	01-10-2026
+bie_kbmgid	TP.KB.GID150	Sağlık Yedeği	AYLIK	01-01-2007	01-12-2010
+bie_kbmgid	TP.KB.GID151	Diğer Yedek Ödenek	AYLIK	01-02-2006	01-12-2009
+bie_kbmgid	TP.KB.GID152	B. Faiz Giderleri	AYLIK	01-01-2006	01-10-2026
+bie_kbmgid	TP.KB.GID153	a) İç Borç Faiz Ödemeleri	AYLIK	01-01-2006	01-10-2026
+bie_kbmgid	TP.KB.GID154	Kamu Kesimi	AYLIK	01-01-2009	01-10-2026
+bie_kbmgid	TP.KB.GID155	_Tahvil Faizi	AYLIK	01-01-2009	01-10-2026
+bie_kbmgid	TP.KB.GID156	_Bono Faizi	AYLIK	01-01-2009	01-12-2012
+bie_kbmgid	TP.KB.GID157	Diğer İç Borç Faiz Ödemeleri	AYLIK	01-01-2009	01-10-2026
+bie_kbmgid	TP.KB.GID158	_Tahvil Faizi_1	AYLIK	01-01-2009	01-10-2026
+bie_kbmgid	TP.KB.GID159	_Bono Faizi_1	AYLIK	01-01-2009	01-10-2026
+bie_kbmgid	TP.KB.GID160	b) Dış Borç Faiz Ödemeleri	AYLIK	01-01-2006	01-10-2026
+bie_kbmgid	TP.KB.GID161	c) İskonto ve Kısa Vadeli Nakit İşlemlere Ait Faiz Gid.	AYLIK	01-02-2006	01-10-2026
+bie_kbmgid	TP.KB.GID162	d) Türev Ürün Giderleri	AYLIK	01-01-2008	01-10-2026
+bie_kbmgid	TP.KB.GID163	e) Kira Sertifikası Giderleri	AYLIK	01-01-2013	01-10-2026
+bie_kbmgid	TP.KB.GID166	_Diğer_15	AYLIK	01-01-2020	01-12-2020
+bie_kbmgid	TP.KB.GID165	Sanayi ve Teknoloji B. Teşvik Ödemeleri	AYLIK	01-01-2019	01-10-2026
+bie_kbmgid	TP.KB.GID167	_Diğerleri_16	AYLIK	01-01-2021	01-10-2026
+bie_kbicborc	TP.KB.A01	1.Tahvil	AYLIK	01-12-1979	01-10-2026
+bie_kbicborc	TP.KB.A02	1.1.Tahvil Nakit	AYLIK	01-12-1979	01-10-2026
+bie_kbicborc	TP.KB.A03	1.2.Tahvil Nakit Dışı	AYLIK	01-12-1979	01-10-2026
+bie_kbicborc	TP.KB.A04	2.Konsolide Borçlar ve Kur Farkları	AYLIK	01-12-1979	01-10-2026
+bie_kbicborc	TP.KB.A05	3.Bonolar	AYLIK	01-12-1979	01-10-2026
+bie_kbicborc	TP.KB.A06	3.1.Bonolar Nakit	AYLIK	01-12-1979	01-10-2026
+bie_kbicborc	TP.KB.A07	3.2.Bonolar Nakit Dışı	AYLIK	01-12-1979	01-10-2026
+bie_kbicborc	TP.KB.A08	4.Avans	AYLIK	01-12-1979	01-10-2026
+bie_kbicborc	TP.KB.A09	5.Toplam	AYLIK	01-12-1979	01-10-2026
+bie_yisgucu2	TP.TOPLAM.TIG01	Nüfus - Toplam (Bin kişi)	AYLIK	01-01-2005	01-10-2026
+bie_yisgucu2	TP.TOPLAM.TIG02	İşgücü - Toplam (Bin kişi)	AYLIK	01-01-2005	01-10-2026
+bie_yisgucu2	TP.TOPLAM.TIG03	İstihdam edilenler - Toplam (Bin kişi)	AYLIK	01-01-2005	01-10-2026
+bie_yisgucu2	TP.TOPLAM.TIG04	İşsiz - Toplam (Bin kişi)	AYLIK	01-01-2005	01-10-2026
+bie_yisgucu2	TP.TOPLAM.TIG05	İşgücüne dahil olmayan nüfus - Toplam (Bin kişi)	AYLIK	01-01-2005	01-10-2026
+bie_yisgucu2	TP.TOPLAM.TIG06	İşgücüne katılma oranı - Toplam (%)	AYLIK	01-01-2005	01-10-2026
+bie_yisgucu2	TP.TOPLAM.TIG07	İstihdam oranı - Toplam (%)	AYLIK	01-01-2005	01-10-2026
+bie_yisgucu2	TP.TOPLAM.TIG08	İşsizlik oranı - Toplam (%)	AYLIK	01-01-2005	01-10-2026
+bie_yisgucu2	TP.KADIN.TIG01	Nüfus - Kadın (Bin kişi)	AYLIK	01-01-2005	01-10-2026
+bie_yisgucu2	TP.KADIN.TIG02	İşgücü - Kadın (Bin kişi)	AYLIK	01-01-2005	01-10-2026
+bie_yisgucu2	TP.KADIN.TIG03	İstihdam edilenler - Kadın (Bin kişi)	AYLIK	01-01-2005	01-10-2026
+bie_yisgucu2	TP.KADIN.TIG04	İşsiz - Kadın (Bin kişi)	AYLIK	01-01-2005	01-10-2026
+bie_yisgucu2	TP.KADIN.TIG05	İşgücüne dahil olmayan nüfus - Kadın (Bin kişi)	AYLIK	01-01-2005	01-10-2026
+bie_yisgucu2	TP.KADIN.TIG06	İşgücüne katılma oranı - Kadın (%)	AYLIK	01-01-2005	01-10-2026
+bie_yisgucu2	TP.KADIN.TIG07	İstihdam oranı - Kadın (%)	AYLIK	01-01-2005	01-10-2026
+bie_yisgucu2	TP.KADIN.TIG08	İşsizlik oranı - Kadın (%)	AYLIK	01-01-2005	01-10-2026
+bie_yisgucu2	TP.ERKEK.TIG01	Nüfus - Erkek (Bin kişi)	AYLIK	01-01-2005	01-10-2026
+bie_yisgucu2	TP.ERKEK.TIG02	İşgücü - Erkek (Bin kişi)	AYLIK	01-01-2005	01-10-2026
+bie_yisgucu2	TP.ERKEK.TIG03	İstihdam edilenler - Erkek (Bin kişi)	AYLIK	01-01-2005	01-10-2026
+bie_yisgucu2	TP.ERKEK.TIG04	İşsiz - Erkek (Bin kişi)	AYLIK	01-01-2005	01-10-2026
+bie_yisgucu2	TP.ERKEK.TIG05	İşgücüne dahil olmayan nüfus - Erkek (Bin kişi)	AYLIK	01-01-2005	01-10-2026
+bie_yisgucu2	TP.ERKEK.TIG06	İşgücüne katılma oranı - Erkek (%)	AYLIK	01-01-2005	01-10-2026
+bie_yisgucu2	TP.ERKEK.TIG07	İstihdam oranı - Erkek (%)	AYLIK	01-01-2005	01-10-2026
+bie_yisgucu2	TP.ERKEK.TIG08	İşsizlik oranı - Erkek (%)	AYLIK	01-01-2005	01-10-2026
+bie_tisguc	TP.MEA.TOPLAM.TIG01	Nüfus - Toplam (Bin kişi, MA)	AYLIK	01-01-2005	01-10-2026
+bie_tisguc	TP.MEA.TOPLAM.TIG02	İşgücü - Toplam (Bin kişi, MA)	AYLIK	01-01-2005	01-10-2026
+bie_tisguc	TP.MEA.TOPLAM.TIG03	İstihdam edilenler - Toplam (Bin kişi, MA)	AYLIK	01-01-2005	01-10-2026
+bie_tisguc	TP.MEA.TOPLAM.TIG04	İşsiz - Toplam (Bin kişi, MA)	AYLIK	01-01-2005	01-10-2026
+bie_tisguc	TP.MEA.TOPLAM.TIG05	İşgücüne dahil olmayan nüfus - Toplam (Bin kişi, MA)	AYLIK	01-01-2005	01-10-2026
+bie_tisguc	TP.MEA.TOPLAM.TIG06	İşgücüne katılma oranı - Toplam (%, MA)	AYLIK	01-01-2005	01-10-2026
+bie_tisguc	TP.MEA.TOPLAM.TIG07	İstihdam oranı - Toplam (%, MA)	AYLIK	01-01-2005	01-10-2026
+bie_tisguc	TP.MEA.TOPLAM.TIG08	İşsizlik oranı - Toplam (%, MA)	AYLIK	01-01-2005	01-10-2026
+bie_tisguc	TP.MEA.KADIN.TIG01	Nüfus - Kadın (Bin kişi, MA)	AYLIK	01-01-2005	01-10-2026
+bie_tisguc	TP.MEA.KADIN.TIG02	İşgücü - Kadın (Bin kişi, MA)	AYLIK	01-01-2005	01-10-2026
+bie_tisguc	TP.MEA.KADIN.TIG03	İstihdam edilenler - Kadın (Bin kişi, MA)	AYLIK	01-01-2005	01-10-2026
+bie_tisguc	TP.MEA.KADIN.TIG04	İşsiz - Kadın (Bin kişi, MA)	AYLIK	01-01-2005	01-10-2026
+bie_tisguc	TP.MEA.KADIN.TIG05	İşgücüne dahil olmayan nüfus - Kadın (Bin kişi, MA)	AYLIK	01-01-2005	01-10-2026
+bie_tisguc	TP.MEA.KADIN.TIG06	İşgücüne katılma oranı - Kadın (%, MA)	AYLIK	01-01-2005	01-10-2026
+bie_tisguc	TP.MEA.KADIN.TIG07	İstihdam oranı - Kadın (%, MA)	AYLIK	01-01-2005	01-10-2026
+bie_tisguc	TP.MEA.KADIN.TIG08	İşsizlik oranı - Kadın (%, MA)	AYLIK	01-01-2005	01-10-2026
+bie_tisguc	TP.MEA.ERKEK.TIG01	Nüfus - Erkek (Bin kişi, MA)	AYLIK	01-01-2005	01-10-2026
+bie_tisguc	TP.MEA.ERKEK.TIG02	İşgücü - Erkek (Bin kişi, MA)	AYLIK	01-01-2005	01-10-2026
+bie_tisguc	TP.MEA.ERKEK.TIG03	İstihdam edilenler - Erkek (Bin kişi, MA)	AYLIK	01-01-2005	01-10-2026
+bie_tisguc	TP.MEA.ERKEK.TIG04	İşsiz - Erkek (Bin kişi, MA)	AYLIK	01-01-2005	01-10-2026
+bie_tisguc	TP.MEA.ERKEK.TIG05	İşgücüne dahil olmayan nüfus - Erkek (Bin kişi, MA)	AYLIK	01-01-2005	01-10-2026
+bie_tisguc	TP.MEA.ERKEK.TIG06	İşgücüne katılma oranı - Erkek (%, MA)	AYLIK	01-01-2005	01-10-2026
+bie_tisguc	TP.MEA.ERKEK.TIG07	İstihdam oranı - Erkek (%, MA)	AYLIK	01-01-2005	01-10-2026
+bie_tisguc	TP.MEA.ERKEK.TIG08	İşsizlik oranı - Erkek (%, MA)	AYLIK	01-01-2005	01-10-2026
+bie_tisguc1524	TP.MEA.TOPLAM.01	Nüfus - Toplam (Bin kişi, 15_24 Yaş, MA)	AYLIK	01-01-2005	01-10-2026
+bie_tisguc1524	TP.MEA.TOPLAM.02	İşgücü - Toplam (Bin kişi, 15_24 Yaş, MA)	AYLIK	01-01-2005	01-10-2026
+bie_tisguc1524	TP.MEA.TOPLAM.03	İstihdam edilenler - Toplam (Bin kişi, 15_24 Yaş, MA)	AYLIK	01-01-2005	01-10-2026
+bie_tisguc1524	TP.MEA.TOPLAM.04	İşsiz - Toplam (Bin kişi, 15_24 Yaş, MA)	AYLIK	01-01-2005	01-10-2026
+bie_tisguc1524	TP.MEA.TOPLAM.05	İşgücüne dahil olmayan nüfus - Toplam (Bin kişi, 15_24 Yaş, MA)	AYLIK	01-01-2005	01-10-2026
+bie_tisguc1524	TP.MEA.TOPLAM.06	İşgücüne katılma oranı - Toplam (%, 15_24 Yaş, MA)	AYLIK	01-01-2005	01-10-2026
+bie_tisguc1524	TP.MEA.TOPLAM.07	İstihdam oranı - Toplam (%, 15_24 Yaş, MA)	AYLIK	01-01-2005	01-10-2026
+bie_tisguc1524	TP.MEA.TOPLAM.08	İşsizlik oranı - Toplam (%, 15_24 Yaş, MA)	AYLIK	01-01-2005	01-10-2026
+bie_tisguc1524	TP.MEA.KADIN.01	Nüfus - Kadın (Bin kişi, 15_24 Yaş, MA)	AYLIK	01-01-2014	01-10-2026
+bie_tisguc1524	TP.MEA.KADIN.02	İşgücü - Kadın (Bin kişi, 15_24 Yaş, MA)	AYLIK	01-01-2014	01-10-2026
+bie_tisguc1524	TP.MEA.KADIN.03	İstihdam edilenler - Kadın (Bin kişi, 15_24 Yaş, MA)	AYLIK	01-01-2014	01-10-2026
+bie_tisguc1524	TP.MEA.KADIN.04	İşsiz - Kadın (Bin kişi, 15_24 Yaş, MA)	AYLIK	01-01-2014	01-10-2026
+bie_tisguc1524	TP.MEA.KADIN.05	İşgücüne dahil olmayan nüfus - Kadın (Bin kişi, 15_24 Yaş, MA)	AYLIK	01-01-2014	01-10-2026
+bie_tisguc1524	TP.MEA.KADIN.06	İşgücüne katılma oranı - Kadın (%, 15_24 Yaş, MA)	AYLIK	01-01-2014	01-10-2026
+bie_tisguc1524	TP.MEA.KADIN.07	İstihdam oranı - Kadın (%, 15_24 Yaş, MA)	AYLIK	01-01-2014	01-10-2026
+bie_tisguc1524	TP.MEA.KADIN.08	İşsizlik oranı - Kadın (%, 15_24 Yaş, MA)	AYLIK	01-01-2014	01-10-2026
+bie_tisguc1524	TP.MEA.ERKEK.01	Nüfus - Erkek (Bin kişi, 15_24 Yaş, MA)	AYLIK	01-01-2014	01-10-2026
+bie_tisguc1524	TP.MEA.ERKEK.02	İşgücü - Erkek (Bin kişi, 15_24 Yaş, MA)	AYLIK	01-01-2014	01-10-2026
+bie_tisguc1524	TP.MEA.ERKEK.03	İstihdam edilenler - Erkek (Bin kişi, 15_24 Yaş, MA)	AYLIK	01-01-2014	01-10-2026
+bie_tisguc1524	TP.MEA.ERKEK.04	İşsiz - Erkek (Bin kişi, 15_24 Yaş, MA)	AYLIK	01-01-2014	01-10-2026
+bie_tisguc1524	TP.MEA.ERKEK.05	İşgücüne dahil olmayan nüfus - Erkek (Bin kişi, 15_24 Yaş, MA)	AYLIK	01-01-2014	01-10-2026
+bie_tisguc1524	TP.MEA.ERKEK.06	İşgücüne katılma oranı - Erkek (%, 15_24 Yaş, MA)	AYLIK	01-01-2014	01-10-2026
+bie_tisguc1524	TP.MEA.ERKEK.07	İstihdam oranı - Erkek (%, 15_24 Yaş, MA)	AYLIK	01-01-2014	01-10-2026
+bie_tisguc1524	TP.MEA.ERKEK.08	İşsizlik oranı - Erkek (%, 15_24 Yaş, MA)	AYLIK	01-01-2014	01-10-2026
+bie_yisgucu1524	TP.TOPLAM.01	Nüfus - Toplam (Bin kişi, 15_24 Yaş)	AYLIK	01-01-2005	01-10-2026
+bie_yisgucu1524	TP.TOPLAM.02	İşgücü - Toplam (Bin kişi, 15_24 Yaş)	AYLIK	01-01-2005	01-10-2026
+bie_yisgucu1524	TP.TOPLAM.03	İstihdam edilenler - Toplam (Bin kişi, 15_24 Yaş)	AYLIK	01-01-2005	01-10-2026
+bie_yisgucu1524	TP.TOPLAM.04	İşsiz - Toplam (Bin kişi, 15_24 Yaş)	AYLIK	01-01-2005	01-10-2026
+bie_yisgucu1524	TP.TOPLAM.05	İşgücüne dahil olmayan nüfus - Toplam (Bin kişi, 15_24 Yaş)	AYLIK	01-01-2005	01-10-2026
+bie_yisgucu1524	TP.TOPLAM.06	İşgücüne katılma oranı - Toplam (%, 15_24 Yaş)	AYLIK	01-01-2005	01-10-2026
+bie_yisgucu1524	TP.TOPLAM.07	İstihdam oranı - Toplam (%, 15_24 Yaş)	AYLIK	01-01-2005	01-10-2026
+bie_yisgucu1524	TP.TOPLAM.08	İşsizlik oranı - Toplam (%, 15_24 Yaş)	AYLIK	01-01-2005	01-10-2026
+bie_yisgucu1524	TP.KADIN.01	Nüfus - Kadın (Bin kişi, 15_24 Yaş)	AYLIK	01-01-2014	01-10-2026
+bie_yisgucu1524	TP.KADIN.02	İşgücü - Kadın (Bin kişi, 15_24 Yaş)	AYLIK	01-01-2014	01-10-2026
+bie_yisgucu1524	TP.KADIN.03	İstihdam edilenler - Kadın (Bin kişi, 15_24 Yaş)	AYLIK	01-01-2014	01-10-2026
+bie_yisgucu1524	TP.KADIN.04	İşsiz - Kadın (Bin kişi, 15_24 Yaş)	AYLIK	01-01-2014	01-10-2026
+bie_yisgucu1524	TP.KADIN.05	İşgücüne dahil olmayan nüfus - Kadın (Bin kişi, 15_24 Yaş)	AYLIK	01-01-2014	01-10-2026
+bie_yisgucu1524	TP.KADIN.06	İşgücüne katılma oranı - Kadın (%, 15_24 Yaş)	AYLIK	01-01-2014	01-10-2026
+bie_yisgucu1524	TP.KADIN.07	İstihdam oranı - Kadın (%, 15_24 Yaş)	AYLIK	01-01-2014	01-10-2026
+bie_yisgucu1524	TP.KADIN.08	İşsizlik oranı - Kadın (%, 15_24 Yaş)	AYLIK	01-01-2014	01-10-2026
+bie_yisgucu1524	TP.ERKEK.01	Nüfus - Erkek (Bin kişi, 15_24 Yaş)	AYLIK	01-01-2014	01-10-2026
+bie_yisgucu1524	TP.ERKEK.02	İşgücü - Erkek (Bin kişi, 15_24 Yaş)	AYLIK	01-01-2014	01-10-2026
+bie_yisgucu1524	TP.ERKEK.03	İstihdam edilenler - Erkek (Bin kişi, 15_24 Yaş)	AYLIK	01-01-2014	01-10-2026
+bie_yisgucu1524	TP.ERKEK.04	İşsiz - Erkek (Bin kişi, 15_24 Yaş)	AYLIK	01-01-2014	01-10-2026
+bie_yisgucu1524	TP.ERKEK.05	İşgücüne dahil olmayan nüfus - Erkek (Bin kişi, 15_24 Yaş)	AYLIK	01-01-2014	01-10-2026
+bie_yisgucu1524	TP.ERKEK.06	İşgücüne katılma oranı - Erkek (%, 15_24 Yaş)	AYLIK	01-01-2014	01-10-2026
+bie_yisgucu1524	TP.ERKEK.07	İstihdam oranı - Erkek (%, 15_24 Yaş)	AYLIK	01-01-2014	01-10-2026
+bie_yisgucu1524	TP.ERKEK.08	İşsizlik oranı - Erkek (%, 15_24 Yaş)	AYLIK	01-01-2014	01-10-2026
+bie_gsyhmevset	TP.GSYIH60.HY.B1GQ	Gayrisafi Yurt İçi Hasıla (Harcama Yöntemiyle, Mevsim Etkisinden Arındırılmış  Zincirlenmiş Hacim Endeksi)	ÜÇ AYLIK	01-01-1995	01-04-2026
+bie_gsyhmevset	TP.GSYIH60.HY.P311	Yerleşik Hanehalklarının Tüketimi (Harcama Yöntemiyle, Mevsim Etkisinden Arındırılmış  Zincirlenmiş Hacim Endeksi)	ÜÇ AYLIK	01-01-1995	01-04-2026
+bie_gsyhmevset	TP.GSYIH60.HY.P312	Hanehalklarına Hizmet Veren Kar Amacı Olmayan Kurumların Nihai Tüketimi (Harcama Yöntemiyle, Mevsim Etkisinden Arındırılmış  Zincirlenmiş Hacim Endeksi)	ÜÇ AYLIK	01-01-1995	01-04-2026
+bie_gsyhmevset	TP.GSYIH60.HY.P32	Devletin Nihai Tüketim Harcamaları (Harcama Yöntemiyle, Mevsim Etkisinden Arındırılmış  Zincirlenmiş Hacim Endeksi)	ÜÇ AYLIK	01-01-1995	01-04-2026
+bie_gsyhmevset	TP.GSYIH60.HY.P51G	Gayrisafi Sabit Sermaye Oluşumu (Harcama Yöntemiyle, Mevsim Etkisinden Arındırılmış  Zincirlenmiş Hacim Endeksi)	ÜÇ AYLIK	01-01-1995	01-04-2026
+bie_gsyhmevset	TP.GSYIH60.HY.P52	Stoktaki Değişiklikler (Harcama Yöntemiyle, Mevsim Etkisinden Arındırılmış  Zincirlenmiş Hacim Endeksi)	ÜÇ AYLIK	None	None
+bie_gsyhmevset	TP.GSYIH60.HY.P6	Mal ve Hizmet İhracatı (Harcama Yöntemiyle, Mevsim Etkisinden Arındırılmış  Zincirlenmiş Hacim Endeksi)	ÜÇ AYLIK	01-01-1995	01-04-2026
+bie_gsyhmevset	TP.GSYIH60.HY.P7	(Eksi) Mal ve Hizmet İthalatı (Harcama Yöntemiyle, Mevsim Etkisinden Arındırılmış  Zincirlenmiş Hacim Endeksi)	ÜÇ AYLIK	01-01-1995	01-04-2026
+bie_gsyhgelrcar	TP.GSYIH30.AY.B1GQ	Gayrisafi Yurt İçi Hasıla (Gelir Yöntemiyle,  Cari Fiyatlarla)	ÜÇ AYLIK	01-01-1995	01-04-2026
+bie_gsyhgelrcar	TP.GSYIH30.AY.A	A - Tarım, Ormancılık ve Balıkçılık (Gelir Yöntemiyle,  Cari Fiyatlarla)	ÜÇ AYLIK	01-01-1995	01-04-2026
+bie_gsyhgelrcar	TP.GSYIH30.AY.BTE	BCDE - Sanayi (Gelir Yöntemiyle,  Cari Fiyatlarla)	ÜÇ AYLIK	01-01-1995	01-04-2026
+bie_gsyhgelrcar	TP.GSYIH30.AY.C	C - İmalat Sanayi (Gelir Yöntemiyle,  Cari Fiyatlarla)	ÜÇ AYLIK	01-01-1995	01-04-2026
+bie_gsyhgelrcar	TP.GSYIH30.AY.F	F - İnşaat (Gelir Yöntemiyle,  Cari Fiyatlarla)	ÜÇ AYLIK	01-01-1995	01-04-2026
+bie_gsyhgelrcar	TP.GSYIH30.AY.GTI	GHI - Hizmetler (Gelir Yöntemiyle,  Cari Fiyatlarla)	ÜÇ AYLIK	01-01-1995	01-04-2026
+bie_gsyhgelrcar	TP.GSYIH30.AY.J	J - Bilgi ve İletişim (Gelir Yöntemiyle,  Cari Fiyatlarla)	ÜÇ AYLIK	01-01-1995	01-04-2026
+bie_gsyhgelrcar	TP.GSYIH30.AY.K	K - Finans ve Sigorta Faaliyetleri (Gelir Yöntemiyle,  Cari Fiyatlarla)	ÜÇ AYLIK	01-01-1995	01-04-2026
+bie_gsyhgelrcar	TP.GSYIH30.AY.L	L - Gayrimenkul Faaliyetleri (Gelir Yöntemiyle,  Cari Fiyatlarla)	ÜÇ AYLIK	01-01-1995	01-04-2026
+bie_gsyhgelrcar	TP.GSYIH30.AY.MN	MN - Mesleki, İdari ve Destek Hizmet Faaliyetleri (Gelir Yöntemiyle,  Cari Fiyatlarla)	ÜÇ AYLIK	01-01-1995	01-04-2026
+bie_gsyhgelrcar	TP.GSYIH30.AY.OTQ	OPQ - Kamu Yönetimi, Eğitim, İnsan Sağlığı ve Sosyal Hizmet Faaliyetleri (Gelir Yöntemiyle,  Cari Fiyatlarla)	ÜÇ AYLIK	01-01-1995	01-04-2026
+bie_gsyhgelrcar	TP.GSYIH30.AY.RTU	RST - Diğer Hizmet Faaliyetleri (Gelir Yöntemiyle,  Cari Fiyatlarla)	ÜÇ AYLIK	01-01-1995	01-04-2026
+bie_gsyhgelrcar	TP.GSYIH30.AY.D1	Toplam İşgücü Ödemeleri (Gelir Yöntemiyle,  Cari Fiyatlarla)	ÜÇ AYLIK	01-01-1995	01-04-2026
+bie_gsyhgelrcar	TP.GSYIH30.AY.D29X39	Üretim Üzerindeki Net Vergiler (Gelir Yöntemiyle,  Cari Fiyatlarla)	ÜÇ AYLIK	01-01-1995	01-04-2026
+bie_gsyhgelrcar	TP.GSYIH30.AY.B2A3G	Brüt İşletme Artığı/Karma Gelir (Gelir Yöntemiyle,  Cari Fiyatlarla)	ÜÇ AYLIK	01-01-1995	01-04-2026
+bie_gsyhgelrcar	TP.GSYIH30.AY.P51C	Sabit Sermaye Tüketimi (Gelir Yöntemiyle,  Cari Fiyatlarla)	ÜÇ AYLIK	01-01-1995	01-04-2026
+bie_gsyhgelrcar	TP.GSYIH30.AY.B2N3N	Net İşletme Artığı/Karma Gelir (Gelir Yöntemiyle,  Cari Fiyatlarla)	ÜÇ AYLIK	01-01-1995	01-04-2026
+bie_gsyhgelrcar	TP.GSYIH30.AY.D21X31	Ürün Üzerindeki Vergiler Eksi Sübvansiyonlar (Gelir Yöntemiyle,  Cari Fiyatlarla)	ÜÇ AYLIK	01-01-1995	01-04-2026
+bie_gelirmea	TP.GSYIH70.HY.B1GQ	Gayrisafi Yurt İçi Hasıla (Gelir Yöntemiyle, Mevsim Etkisinden Arındırılmış, Cari Fiyatlarla)	ÜÇ AYLIK	01-01-1995	01-04-2026
+bie_gelirmea	TP.GSYIH70.HY.A	A - Tarım, Ormancılık ve Balıkçılık (Gelir Yöntemiyle, Mevsim Etkisinden Arındırılmış, Cari Fiyatlarla)	ÜÇ AYLIK	01-01-1995	01-04-2026
+bie_gelirmea	TP.GSYIH70.HY.BTE	BCDE - Sanayi (Gelir Yöntemiyle, Mevsim Etkisinden Arındırılmış, Cari Fiyatlarla)	ÜÇ AYLIK	01-01-1995	01-04-2026
+bie_gelirmea	TP.GSYIH70.HY.C	C - İmalat Sanayi (Gelir Yöntemiyle, Mevsim Etkisinden Arındırılmış, Cari Fiyatlarla)	ÜÇ AYLIK	01-01-1995	01-04-2026
+bie_gelirmea	TP.GSYIH70.HY.F	F - İnşaat (Gelir Yöntemiyle, Mevsim Etkisinden Arındırılmış, Cari Fiyatlarla)	ÜÇ AYLIK	01-01-1995	01-04-2026
+bie_gelirmea	TP.GSYIH70.HY.GTI	GHI - Hizmetler (Gelir Yöntemiyle, Mevsim Etkisinden Arındırılmış, Cari Fiyatlarla)	ÜÇ AYLIK	01-01-1995	01-04-2026
+bie_gelirmea	TP.GSYIH70.HY.J	J - Bilgi ve İletişim (Gelir Yöntemiyle, Mevsim Etkisinden Arındırılmış, Cari Fiyatlarla)	ÜÇ AYLIK	01-01-1995	01-04-2026
+bie_gelirmea	TP.GSYIH70.HY.K	K - Finans ve Sigorta Faaliyetleri (Gelir Yöntemiyle, Mevsim Etkisinden Arındırılmış, Cari Fiyatlarla)	ÜÇ AYLIK	01-01-1995	01-04-2026
+bie_gelirmea	TP.GSYIH70.HY.L	L - Gayrimenkul Faaliyetleri (Gelir Yöntemiyle, Mevsim Etkisinden Arındırılmış, Cari Fiyatlarla)	ÜÇ AYLIK	01-01-1995	01-04-2026
+bie_gelirmea	TP.GSYIH70.HY.MN	MN - Mesleki, İdari ve Destek Hizmet Faaliyetleri (Gelir Yöntemiyle, Mevsim Etkisinden Arındırılmış, Cari Fiyatlarla)	ÜÇ AYLIK	01-01-1995	01-04-2026
+bie_gelirmea	TP.GSYIH70.HY.OTQ	OPQ - Kamu Yönetimi, Eğitim, İnsan Sağlığı ve Sosyal Hizmet Faaliyetleri (Gelir Yöntemiyle, Mevsim Etkisinden Arındırılmış, Cari Fiyatlarla)	ÜÇ AYLIK	01-01-1995	01-04-2026
+bie_gelirmea	TP.GSYIH70.HY.RTU	RST - Diğer Hizmet Faaliyetleri (Gelir Yöntemiyle, Mevsim Etkisinden Arındırılmış, Cari Fiyatlarla)	ÜÇ AYLIK	01-01-1995	01-04-2026
+bie_gelirmea	TP.GSYIH70.HY.D1	Toplam İşgücü Ödemeleri (Gelir Yöntemiyle, Mevsim Etkisinden Arındırılmış, Cari Fiyatlarla)	ÜÇ AYLIK	01-01-1995	01-04-2026
+bie_gelirmea	TP.GSYIH70.HY.D29X39	Üretim Üzerindeki Net Vergiler (Gelir Yöntemiyle, Mevsim Etkisinden Arındırılmış, Cari Fiyatlarla)	ÜÇ AYLIK	01-01-1995	01-04-2026
+bie_gelirmea	TP.GSYIH70.HY.B2A3G	Brüt İşletme Artığı/Karma Gelir (Gelir Yöntemiyle, Mevsim Etkisinden Arındırılmış, Cari Fiyatlarla)	ÜÇ AYLIK	01-01-1995	01-04-2026
+bie_gelirmea	TP.GSYIH70.HY.P51C	Sabit Sermaye Tüketimi (Gelir Yöntemiyle, Mevsim Etkisinden Arındırılmış, Cari Fiyatlarla)	ÜÇ AYLIK	01-01-1995	01-04-2026
+bie_gelirmea	TP.GSYIH70.HY.B2N3N	Net İşletme Artığı/Karma Gelir (Gelir Yöntemiyle, Mevsim Etkisinden Arındırılmış, Cari Fiyatlarla)	ÜÇ AYLIK	01-01-1995	01-04-2026
+bie_gelirmea	TP.GSYIH70.HY.D21X31	Ürün Üzerindeki Vergiler Eksi Sübvansiyonlar (Gelir Yöntemiyle, Mevsim Etkisinden Arındırılmış, Cari Fiyatlarla)	ÜÇ AYLIK	01-01-1995	01-04-2026
+bie_gsyzhtaken	TP.GSYIH40.HY.B1GQ	Gayrisafi Yurt İçi Hasıla (Harcama Yöntemiyle, Takvim Etkisinden Arındırılmış  Zincirlenmiş Hacim Endeksi)	ÜÇ AYLIK	01-01-1995	01-04-2026
+bie_gsyzhtaken	TP.GSYIH40.HY.P311	Yerleşik Hanehalklarının Tüketimi (Harcama Yöntemiyle, Takvim Etkisinden Arındırılmış  Zincirlenmiş Hacim Endeksi)	ÜÇ AYLIK	01-01-1995	01-04-2026
+bie_gsyzhtaken	TP.GSYIH40.HY.P312	Hanehalklarına Hizmet Veren Kar Amacı Olmayan Kurumların Nihai Tüketimi (Harcama Yöntemiyle, Takvim Etkisinden Arındırılmış  Zincirlenmiş Hacim Endeksi)	ÜÇ AYLIK	01-01-1995	01-04-2026
+bie_gsyzhtaken	TP.GSYIH40.HY.P32	Devletin Nihai Tüketim Harcamaları (Harcama Yöntemiyle, Takvim Etkisinden Arındırılmış  Zincirlenmiş Hacim Endeksi)	ÜÇ AYLIK	01-01-1995	01-04-2026
+bie_gsyzhtaken	TP.GSYIH40.HY.P51G	Gayrisafi Sabit Sermaye Oluşumu (Harcama Yöntemiyle, Takvim Etkisinden Arındırılmış  Zincirlenmiş Hacim Endeksi)	ÜÇ AYLIK	01-01-1995	01-04-2026
+bie_gsyzhtaken	TP.GSYIH40.HY.P6	Mal ve Hizmet İhracatı (Harcama Yöntemiyle, Takvim Etkisinden Arındırılmış  Zincirlenmiş Hacim Endeksi)	ÜÇ AYLIK	01-01-1995	01-04-2026
+bie_gsyzhtaken	TP.GSYIH40.HY.P7	(Eksi) Mal ve Hizmet İthalatı (Harcama Yöntemiyle, Takvim Etkisinden Arındırılmış  Zincirlenmiş Hacim Endeksi)	ÜÇ AYLIK	01-01-1995	01-04-2026
+bie_gsyzhtaken	TP.GSYIH40.HY.P52	Stoktaki Değişiklikler (Harcama Yöntemiyle, Takvim Etkisinden Arındırılmış  Zincirlenmiş Hacim Endeksi)	ÜÇ AYLIK	None	None
+bie_gsyhuretzinc	TP.GSYIH40.IFC.B1GQ	Gayrisafi Yurt İçi Hasıla (Üretim Yöntemiyle, İktisadi Faaliyet Kollarına (A10) Göre, Zincirlenmiş Hacim)	ÜÇ AYLIK	01-01-1995	01-04-2026
+bie_gsyhuretzinc	TP.GSYIH40.IFC.A	A - Tarım, Ormancılık ve Balıkçılık (Üretim Yöntemiyle, İktisadi Faaliyet Kollarına (A10) Göre, Zincirlenmiş Hacim)	ÜÇ AYLIK	01-01-1995	01-04-2026
+bie_gsyhuretzinc	TP.GSYIH40.IFC.BTE	BCDE - Sanayi (Üretim Yöntemiyle, İktisadi Faaliyet Kollarına (A10) Göre, Zincirlenmiş Hacim)	ÜÇ AYLIK	01-01-1995	01-04-2026
+bie_gsyhuretzinc	TP.GSYIH40.IFC.C	C - İmalat Sanayi (Üretim Yöntemiyle, İktisadi Faaliyet Kollarına (A10) Göre, Zincirlenmiş Hacim)	ÜÇ AYLIK	01-01-1995	01-04-2026
+bie_gsyhuretzinc	TP.GSYIH40.IFC.F	F - İnşaat (Üretim Yöntemiyle, İktisadi Faaliyet Kollarına (A10) Göre, Zincirlenmiş Hacim)	ÜÇ AYLIK	01-01-1995	01-04-2026
+bie_gsyhuretzinc	TP.GSYIH40.IFC.GTI	GHI - Hizmetler (Üretim Yöntemiyle, İktisadi Faaliyet Kollarına (A10) Göre, Zincirlenmiş Hacim)	ÜÇ AYLIK	01-01-1995	01-04-2026
+bie_gsyhuretzinc	TP.GSYIH40.IFC.J	J - Bilgi ve İletişim (Üretim Yöntemiyle, İktisadi Faaliyet Kollarına (A10) Göre, Zincirlenmiş Hacim)	ÜÇ AYLIK	01-01-1995	01-04-2026
+bie_gsyhuretzinc	TP.GSYIH40.IFC.K	K - Finans ve Sigorta Faaliyetleri (Üretim Yöntemiyle, İktisadi Faaliyet Kollarına (A10) Göre, Zincirlenmiş Hacim)	ÜÇ AYLIK	01-01-1995	01-04-2026
+bie_gsyhuretzinc	TP.GSYIH40.IFC.L	L - Gayrimenkul Faaliyetleri (Üretim Yöntemiyle, İktisadi Faaliyet Kollarına (A10) Göre, Zincirlenmiş Hacim)	ÜÇ AYLIK	01-01-1995	01-04-2026
+bie_gsyhuretzinc	TP.GSYIH40.IFC.MN	MN - Mesleki, İdari ve Destek Hizmet Faaliyetleri (Üretim Yöntemiyle, İktisadi Faaliyet Kollarına (A10) Göre, Zincirlenmiş Hacim)	ÜÇ AYLIK	01-01-1995	01-04-2026
+bie_gsyhuretzinc	TP.GSYIH40.IFC.OTQ	OPQ - Kamu Yönetimi, Eğitim, İnsan Sağlığı ve Sosyal Hizmet Faaliyetleri (Üretim Yöntemiyle, İktisadi Faaliyet Kollarına (A10) Göre, Zincirlenmiş Hacim)	ÜÇ AYLIK	01-01-1995	01-04-2026
+bie_gsyhuretzinc	TP.GSYIH40.IFC.RTU	RST - Diğer Hizmet Faaliyetleri (Üretim Yöntemiyle, İktisadi Faaliyet Kollarına (A10) Göre, Zincirlenmiş Hacim)	ÜÇ AYLIK	01-01-1995	01-04-2026
+bie_gsyhuretzinc	TP.GSYIH40.IFC.B1G	Sektörler Toplamı (Üretim Yöntemiyle, İktisadi Faaliyet Kollarına (A10) Göre, Zincirlenmiş Hacim)	ÜÇ AYLIK	01-01-1995	01-04-2026
+bie_gsyhuretzinc	TP.GSYIH40.IFC.D21X31	Ürün Üzerindeki Vergiler Eksi Sübvansiyonlar (Üretim Yöntemiyle, İktisadi Faaliyet Kollarına (A10) Göre, Zincirlenmiş Hacim)	ÜÇ AYLIK	01-01-1995	01-04-2026
+bie_gsyhuretcar	TP.GSYIH040.IFK.B1GQ	Gayrisafi Yurt İçi Hasıla (Üretim Yöntemiyle, İktisadi Faaliyet Kollarına (A10) Göre, Cari Fiyatlarla)	ÜÇ AYLIK	01-01-1995	01-04-2026
+bie_gsyhuretcar	TP.GSYIH040.IFK.A	A - Tarım, Ormancılık ve Balıkçılık (Üretim Yöntemiyle, İktisadi Faaliyet Kollarına (A10) Göre, Cari Fiyatlarla)	ÜÇ AYLIK	01-01-1995	01-04-2026
+bie_gsyhuretcar	TP.GSYIH040.IFK.BTE	BCDE - Sanayi (Üretim Yöntemiyle, İktisadi Faaliyet Kollarına (A10) Göre, Cari Fiyatlarla)	ÜÇ AYLIK	01-01-1995	01-04-2026
+bie_gsyhuretcar	TP.GSYIH040.IFK.C	C - İmalat Sanayi (Üretim Yöntemiyle, İktisadi Faaliyet Kollarına (A10) Göre, Cari Fiyatlarla)	ÜÇ AYLIK	01-01-1995	01-04-2026
+bie_gsyhuretcar	TP.GSYIH040.IFK.F	F - İnşaat (Üretim Yöntemiyle, İktisadi Faaliyet Kollarına (A10) Göre, Cari Fiyatlarla)	ÜÇ AYLIK	01-01-1995	01-04-2026
+bie_gsyhuretcar	TP.GSYIH040.IFK.GTI	GHI - Hizmetler (Üretim Yöntemiyle, İktisadi Faaliyet Kollarına (A10) Göre, Cari Fiyatlarla)	ÜÇ AYLIK	01-01-1995	01-04-2026
+bie_gsyhuretcar	TP.GSYIH040.IFK.J	J - Bilgi ve İletişim (Üretim Yöntemiyle, İktisadi Faaliyet Kollarına (A10) Göre, Cari Fiyatlarla)	ÜÇ AYLIK	01-01-1995	01-04-2026
+bie_gsyhuretcar	TP.GSYIH040.IFK.K	K - Finans ve Sigorta Faaliyetleri (Üretim Yöntemiyle, İktisadi Faaliyet Kollarına (A10) Göre, Cari Fiyatlarla)	ÜÇ AYLIK	01-01-1995	01-04-2026
+bie_gsyhuretcar	TP.GSYIH040.IFK.L	L - Gayrimenkul Faaliyetleri (Üretim Yöntemiyle, İktisadi Faaliyet Kollarına (A10) Göre, Cari Fiyatlarla)	ÜÇ AYLIK	01-01-1995	01-04-2026
+bie_gsyhuretcar	TP.GSYIH040.IFK.MN	MN - Mesleki, İdari ve Destek Hizmet Faaliyetleri (Üretim Yöntemiyle, İktisadi Faaliyet Kollarına (A10) Göre, Cari Fiyatlarla)	ÜÇ AYLIK	01-01-1995	01-04-2026
+bie_gsyhuretcar	TP.GSYIH040.IFK.OTQ	OPQ - Kamu Yönetimi, Eğitim, İnsan Sağlığı ve Sosyal Hizmet Faaliyetleri (Üretim Yöntemiyle, İktisadi Faaliyet Kollarına (A10) Göre, Cari Fiyatlarla)	ÜÇ AYLIK	01-01-1995	01-04-2026
+bie_gsyhuretcar	TP.GSYIH040.IFK.RTU	RST - Diğer Hizmet Faaliyetleri (Üretim Yöntemiyle, İktisadi Faaliyet Kollarına (A10) Göre, Cari Fiyatlarla)	ÜÇ AYLIK	01-01-1995	01-04-2026
+bie_gsyhuretcar	TP.GSYIH040.IFK.B1G	Sektörler Toplamı (Üretim Yöntemiyle, İktisadi Faaliyet Kollarına (A10) Göre, Cari Fiyatlarla)	ÜÇ AYLIK	01-01-1995	01-04-2026
+bie_gsyhuretcar	TP.GSYIH040.IFK.D21X31	Ürün Üzerindeki Vergiler Eksi Sübvansiyonlar (Üretim Yöntemiyle, İktisadi Faaliyet Kollarına (A10) Göre, Cari Fiyatlarla)	ÜÇ AYLIK	01-01-1995	01-04-2026
+bie_gsyhhrccar	TP.GSYIH20.BY.B1GQ	Gayrisafi Yurt İçi Hasıla (Harcama Yöntemiyle, Cari Fiyatlarla)	ÜÇ AYLIK	01-01-1995	01-04-2026
+bie_gsyhhrccar	TP.GSYIH20.BY.P311	Yerleşik Hanehalklarının Tüketimi (Harcama Yöntemiyle, Cari Fiyatlarla)	ÜÇ AYLIK	01-01-1995	01-04-2026
+bie_gsyhhrccar	TP.GSYIH20.BY.P312	Hanehalkına Hizmet Eden Kar Amacı Olmayan Kuruluşların Tüketimi (Harcama Yöntemiyle, Cari Fiyatlarla)	ÜÇ AYLIK	01-01-1995	01-04-2026
+bie_gsyhhrccar	TP.GSYIH20.BY.P32	Devletin Nihai Tüketim Harcamaları (Harcama Yöntemiyle, Cari Fiyatlarla)	ÜÇ AYLIK	01-01-1995	01-04-2026
+bie_gsyhhrccar	TP.GSYIH20.BY.P51G	Gayrisafi Sabit Sermaye Oluşumu (Harcama Yöntemiyle, Cari Fiyatlarla)	ÜÇ AYLIK	01-01-1995	01-04-2026
+bie_gsyhhrccar	TP.GSYIH20.BY.P52	Stoktaki Değişiklikler (Harcama Yöntemiyle, Cari Fiyatlarla)	ÜÇ AYLIK	01-01-1995	01-04-2026
+bie_gsyhhrccar	TP.GSYIH20.BY.P6	Mal ve Hizmet İhracatı (Harcama Yöntemiyle, Cari Fiyatlarla)	ÜÇ AYLIK	01-01-1995	01-04-2026
+bie_gsyhhrccar	TP.GSYIH20.BY.P7	(Eksi) Mal ve Hizmet İthalatı (Harcama Yöntemiyle, Cari Fiyatlarla)	ÜÇ AYLIK	01-01-1995	01-04-2026
+bie_gaysafserzinc	TP.GSYIH90.HY.P51G	Üretilmiş Mali Olmayan Aktifler (Gayrisafi Sabit Sermaye Oluşumu, Zincirlenmiş Hacim Endeksi)	ÜÇ AYLIK	01-01-1995	01-04-2026
+bie_gaysafserzinc	TP.GSYIH90.HY.P51G1	İnşaat (Gayrisafi Sabit Sermaye Oluşumu, Zincirlenmiş Hacim Endeksi)	ÜÇ AYLIK	01-01-2009	01-04-2026
+bie_gaysafserzinc	TP.GSYIH90.HY.P51G2	Makine ve Teçhizat (Gayrisafi Sabit Sermaye Oluşumu, Zincirlenmiş Hacim Endeksi)	ÜÇ AYLIK	01-01-2009	01-04-2026
+bie_gaysafserzinc	TP.GSYIH90.HY.P51G3	Diğer Aktifler (Gayrisafi Sabit Sermaye Oluşumu, Zincirlenmiş Hacim Endeksi)	ÜÇ AYLIK	01-01-2009	01-04-2026
+bie_uretmtazincr	TP.GSYIH40.IFTA.B1GQ	Gayrisafi Yurt İçi Hasıla (Üretim Yöntemiyle, Mevsim ve Takvim Etkisinden Arındırılmış Zincirlenmiş Hacim Endeksi)	ÜÇ AYLIK	01-01-1995	01-04-2026
+bie_uretmtazincr	TP.GSYIH40.IFTA.A	A - Tarım, Ormancılık ve Balıkçılık (Üretim Yöntemiyle, Mevsim ve Takvim Etkisinden Arındırılmış Zincirlenmiş Hacim Endeksi)	ÜÇ AYLIK	01-01-1995	01-04-2026
+bie_uretmtazincr	TP.GSYIH40.IFTA.BTE	BCDE - Sanayi (Üretim Yöntemiyle, Mevsim ve Takvim Etkisinden Arındırılmış Zincirlenmiş Hacim Endeksi)	ÜÇ AYLIK	01-01-1995	01-04-2026
+bie_uretmtazincr	TP.GSYIH40.IFTA.C	C - İmalat Sanayi (Üretim Yöntemiyle, Mevsim ve Takvim Etkisinden Arındırılmış Zincirlenmiş Hacim Endeksi)	ÜÇ AYLIK	01-01-1995	01-04-2026
+bie_uretmtazincr	TP.GSYIH40.IFTA.F	F - İnşaat (Üretim Yöntemiyle, Mevsim ve Takvim Etkisinden Arındırılmış Zincirlenmiş Hacim Endeksi)	ÜÇ AYLIK	01-01-1995	01-04-2026
+bie_uretmtazincr	TP.GSYIH40.IFTA.GTI	GHI - Ticaret, Ulaştırma, Konaklama ve Yiyecek Hizmetleri  (Üretim Yöntemiyle, Mevsim ve Takvim Etkisinden Arındırılmış Zincirlenmiş Hacim Endeksi)	ÜÇ AYLIK	01-01-1995	01-04-2026
+bie_uretmtazincr	TP.GSYIH40.IFTA.J	J - Bilgi ve İletişim (Üretim Yöntemiyle, Mevsim ve Takvim Etkisinden Arındırılmış Zincirlenmiş Hacim Endeksi)	ÜÇ AYLIK	01-01-1995	01-04-2026
+bie_uretmtazincr	TP.GSYIH40.IFTA.K	K - Finans ve Sigorta Faaliyetleri (Üretim Yöntemiyle, Mevsim ve Takvim Etkisinden Arındırılmış Zincirlenmiş Hacim Endeksi)	ÜÇ AYLIK	01-01-1995	01-04-2026
+bie_uretmtazincr	TP.GSYIH40.IFTA.L	L - Gayrimenkul Faaliyetleri (Üretim Yöntemiyle, Mevsim ve Takvim Etkisinden Arındırılmış Zincirlenmiş Hacim Endeksi)	ÜÇ AYLIK	01-01-1995	01-04-2026
+bie_uretmtazincr	TP.GSYIH40.IFTA.MN	MN - Mesleki, İdari ve Destek Hizmet Faaliyetleri (Üretim Yöntemiyle, Mevsim ve Takvim Etkisinden Arındırılmış Zincirlenmiş Hacim Endeksi)	ÜÇ AYLIK	01-01-1995	01-04-2026
+bie_uretmtazincr	TP.GSYIH40.IFTA.OTQ	OPQ - Kamu Yönetimi, Eğitim, İnsan Sağlığı ve Sosyal Hizmet Faaliyetleri (Üretim Yöntemiyle, Mevsim ve Takvim Etkisinden Arındırılmış Zincirlenmiş Hacim Endeksi)	ÜÇ AYLIK	01-01-1995	01-04-2026
+bie_uretmtazincr	TP.GSYIH40.IFTA.RTU	RST - Diğer Hizmet Faaliyetleri (Üretim Yöntemiyle, Mevsim ve Takvim Etkisinden Arındırılmış Zincirlenmiş Hacim Endeksi)	ÜÇ AYLIK	01-01-1995	01-04-2026
+bie_uretmtazincr	TP.GSYIH40.IFTA.B1G	Sektörler Toplamı (Üretim Yöntemiyle, Mevsim ve Takvim Etkisinden Arındırılmış Zincirlenmiş Hacim Endeksi)	ÜÇ AYLIK	01-01-1995	01-04-2026
+bie_uretmtazincr	TP.GSYIH40.IFTA.D21X31	Ürün Üzerindeki Vergiler Eksi Sübvansiyonlar (Üretim Yöntemiyle, Mevsim ve Takvim Etkisinden Arındırılmış Zincirlenmiş Hacim Endeksi)	ÜÇ AYLIK	01-01-1995	01-04-2026
+bie_gsyzhend	TP.GSYIH30.HY.B1GQ	Gayrisafi Yurt İçi Hasıla (Harcama Yöntemiyle, Mevsim ve Takvim Etkisinden Arındırılmış Zincirlenmiş Hacim Endeksi)	ÜÇ AYLIK	01-01-1995	01-04-2026
+bie_gsyzhend	TP.GSYIH30.HY.P311	Yerleşik Hanehalklarının Tüketimi (Harcama Yöntemiyle, Mevsim ve Takvim Etkisinden Arındırılmış Zincirlenmiş Hacim Endeksi)	ÜÇ AYLIK	01-01-1995	01-04-2026
+bie_gsyzhend	TP.GSYIH30.HY.P312	Hanehalklarına Hizmet Veren Kar Amacı Olmayan Kurumların Nihai Tüketimi (Harcama Yöntemiyle Mevsim ve Takvim Etkisinden Arındırılmış, Zincirlenmiş Hacim Endeksi)	ÜÇ AYLIK	01-01-1995	01-04-2026
+bie_gsyzhend	TP.GSYIH30.HY.P32	Devletin Nihai Tüketim Harcamaları (Harcama Yöntemiyle, Mevsim ve Takvim Etkisinden Arındırılmış Zincirlenmiş Hacim Endeksi)	ÜÇ AYLIK	01-01-1995	01-04-2026
+bie_gsyzhend	TP.GSYIH30.HY.P51G	Gayrisafi Sabit Sermaye Oluşumu (Harcama Yöntemiyle, Mevsim ve Takvim Etkisinden Arındırılmış Zincirlenmiş Hacim Endeksi)	ÜÇ AYLIK	01-01-1995	01-04-2026
+bie_gsyzhend	TP.GSYIH30.HY.P6	Mal ve Hizmet İhracatı (Harcama Yöntemiyle, Mevsim ve Takvim Etkisinden Arındırılmış Zincirlenmiş Hacim Endeksi)	ÜÇ AYLIK	01-01-1995	01-04-2026
+bie_gsyzhend	TP.GSYIH30.HY.P7	(Eksi) Mal ve Hizmet İthalatı (Harcama Yöntemiyle, Mevsim ve Takvim Etkisinden Arındırılmış Zincirlenmiş Hacim Endeksi)	ÜÇ AYLIK	01-01-1995	01-04-2026
+bie_gsyzhend	TP.GSYIH30.HY.P52	Stoktaki Değişiklikler (Harcama Yöntemiyle, Mevsim ve Takvim Etkisinden Arındırılmış Zincirlenmiş Hacim Endeksi)	ÜÇ AYLIK	None	None
+bie_gsyhcrarnd	TP.GSYIH20.HY.B1GQ	Gayrisafi Yurt İçi Hasıla (Harcama Yöntemiyle, Mevsim Etkisinden Arındırılmış, Cari Fiyatlarla)	ÜÇ AYLIK	01-01-1995	01-04-2026
+bie_gsyhcrarnd	TP.GSYIH20.HY.P311	Yerleşik Hanehalklarının Tüketimi (Harcama Yöntemiyle, Mevsim Etkisinden Arındırılmış, Cari Fiyatlarla)	ÜÇ AYLIK	01-01-1995	01-04-2026
+bie_gsyhcrarnd	TP.GSYIH20.HY.P312	Hanehalklarına Hizmet Veren Kar Amacı Olmayan Kurumların Nihai Tüketimi (Harcama Yöntemiyle, Mevsim Etkisinden Arındırılmış, Cari Fiyatlarla)	ÜÇ AYLIK	01-01-1995	01-04-2026
+bie_gsyhcrarnd	TP.GSYIH20.HY.P32	Devletin Nihai Tüketim Harcamaları (Harcama Yöntemiyle, Mevsim Etkisinden Arındırılmış, Cari Fiyatlarla)	ÜÇ AYLIK	01-01-1995	01-04-2026
+bie_gsyhcrarnd	TP.GSYIH20.HY.P51G	Gayrisafi Sabit Sermaye Oluşumu (Harcama Yöntemiyle, Mevsim Etkisinden Arındırılmış, Cari Fiyatlarla)	ÜÇ AYLIK	01-01-1995	01-04-2026
+bie_gsyhcrarnd	TP.GSYIH20.HY.P52	Stoktaki Değişiklikler (Harcama Yöntemiyle, Mevsim Etkisinden Arındırılmış, Cari Fiyatlarla)	ÜÇ AYLIK	01-01-1995	01-04-2026
+bie_gsyhcrarnd	TP.GSYIH20.HY.P6	Mal ve Hizmet İhracatı (Harcama Yöntemiyle, Mevsim Etkisinden Arındırılmış, Cari Fiyatlarla)	ÜÇ AYLIK	01-01-1995	01-04-2026
+bie_gsyhcrarnd	TP.GSYIH20.HY.P7	(Eksi) Mal ve Hizmet İthalatı (Harcama Yöntemiyle, Mevsim Etkisinden Arındırılmış, Cari Fiyatlarla)	ÜÇ AYLIK	01-01-1995	01-04-2026
+bie_gsyhendex	TP.GSYIH50.HY.B1GQ	Gayrisafi Yurt İçi Hasıla (Harcama Yöntemiyle, Zincirlenmiş Endeks)	ÜÇ AYLIK	01-01-1995	01-04-2026
+bie_gsyhendex	TP.GSYIH50.HY.P311	Yerleşik Hanehalklarının Tüketimi (Harcama Yöntemiyle, Zincirlenmiş Endeks)	ÜÇ AYLIK	01-01-1995	01-04-2026
+bie_gsyhendex	TP.GSYIH50.HY.P312	Hanehalklarına Hizmet Veren Kar Amacı Olmayan Kurumların Nihai Tüketimi (Harcama Yöntemiyle, Zincirlenmiş Endeks)	ÜÇ AYLIK	01-01-1995	01-04-2026
+bie_gsyhendex	TP.GSYIH50.HY.P32	Devletin Nihai Tüketim Harcamaları (Harcama Yöntemiyle, Zincirlenmiş Endeks)	ÜÇ AYLIK	01-01-1995	01-04-2026
+bie_gsyhendex	TP.GSYIH50.HY.P51G	Gayrisafi Sabit Sermaye Oluşumu (Harcama Yöntemiyle, Zincirlenmiş Endeks)	ÜÇ AYLIK	01-01-1995	01-04-2026
+bie_gsyhendex	TP.GSYIH50.HY.P52	Stoktaki Değişiklikler (Harcama Yöntemiyle, Zincirlenmiş Endeks)	ÜÇ AYLIK	None	None
+bie_gsyhendex	TP.GSYIH50.HY.P6	Mal ve Hizmet İhracatı (Harcama Yöntemiyle, Zincirlenmiş Endeks)	ÜÇ AYLIK	01-01-1995	01-04-2026
+bie_gsyhendex	TP.GSYIH50.HY.P7	(Eksi) Mal ve Hizmet İthalatı (Harcama Yöntemiyle, Zincirlenmiş Endeks)	ÜÇ AYLIK	01-01-1995	01-04-2026
+bie_nihaitukh	TP.GSYIH100.HY.P31HNT	Yerleşik ve Yerleşik Olmayan Hanehalkı Yurtiçi Tüketimi (Hanehalkı Nihai Tüketim Harcamaları, Dayanıklılık Türüne Göre, Cari Fiyatlarla)	ÜÇ AYLIK	01-01-2009	01-04-2026
+bie_nihaitukh	TP.GSYIH100.HY.P311	Dayanıklı Mallar (Hanehalkı Nihai Tüketim Harcamaları, Dayanıklılık Türüne Göre, Cari Fiyatlarla)	ÜÇ AYLIK	01-01-2009	01-04-2026
+bie_nihaitukh	TP.GSYIH100.HY.P312	Yarı Dayanıklı Mallar (Hanehalkı Nihai Tüketim Harcamaları, Dayanıklılık Türüne Göre, Cari Fiyatlarla)	ÜÇ AYLIK	01-01-2009	01-04-2026
+bie_nihaitukh	TP.GSYIH100.HY.P313	Dayanıksız Mallar (Hanehalkı Nihai Tüketim Harcamaları, Dayanıklılık Türüne Göre, Cari Fiyatlarla)	ÜÇ AYLIK	01-01-2009	01-04-2026
+bie_nihaitukh	TP.GSYIH100.HY.P314	Hizmetler (Hanehalkı Nihai Tüketim Harcamaları, Dayanıklılık Türüne Göre, Cari Fiyatlarla)	ÜÇ AYLIK	01-01-2009	01-04-2026
+bie_gsyhhrczinc	TP.GSYIH20.CY.B1GQ	Gayrisafi Yurt İçi Hasıla (Harcama Yöntemiyle, Zincirlenmiş Hacim)	ÜÇ AYLIK	01-01-1995	01-04-2026
+bie_gsyhhrczinc	TP.GSYIH20.CY.P311	Yerleşik Hanehalklarının Tüketimi (Harcama Yöntemiyle, Zincirlenmiş Hacim)	ÜÇ AYLIK	01-01-1995	01-04-2026
+bie_gsyhhrczinc	TP.GSYIH20.CY.P312	Hanehalkına Hizmet Eden Kar Amacı Olmayan Kuruluşların Tüketimi (Harcama Yöntemiyle, Zincirlenmiş Hacim)	ÜÇ AYLIK	01-01-1995	01-04-2026
+bie_gsyhhrczinc	TP.GSYIH20.CY.P32	Devletin Nihai Tüketim Harcamaları (Harcama Yöntemiyle, Zincirlenmiş Hacim)	ÜÇ AYLIK	01-01-1995	01-04-2026
+bie_gsyhhrczinc	TP.GSYIH20.CY.P51G	Gayrisafi Sabit Sermaye Oluşumu (Harcama Yöntemiyle, Zincirlenmiş Hacim)	ÜÇ AYLIK	01-01-1995	01-04-2026
+bie_gsyhhrczinc	TP.GSYIH20.CY.P6	Mal ve Hizmet İhracatı (Harcama Yöntemiyle, Zincirlenmiş Hacim)	ÜÇ AYLIK	01-01-1995	01-04-2026
+bie_gsyhhrczinc	TP.GSYIH20.CY.P7	(Eksi) Mal ve Hizmet İthalatı (Harcama Yöntemiyle, Zincirlenmiş Hacim)	ÜÇ AYLIK	01-01-1995	01-04-2026
+bie_uretmeacari	TP.GSYIH40.IFT.B1GQ	Gayrisafi Yurt İçi Hasıla (Üretim Yöntemiyle, Mevsim Etkisinden Arındırılmış, Cari Fiyatlarla)	ÜÇ AYLIK	01-01-1995	01-04-2026
+bie_uretmeacari	TP.GSYIH40.IFT.A	A - Tarım, Ormancılık ve Balıkçılık (Üretim Yöntemiyle, Mevsim Etkisinden Arındırılmış, Cari Fiyatlarla)	ÜÇ AYLIK	01-01-1995	01-04-2026
+bie_uretmeacari	TP.GSYIH40.IFT.BTE	BCDE - Sanayi (Üretim Yöntemiyle, Mevsim Etkisinden Arındırılmış, Cari Fiyatlarla)	ÜÇ AYLIK	01-01-1995	01-04-2026
+bie_uretmeacari	TP.GSYIH40.IFT.C	C - İmalat Sanayi (Üretim Yöntemiyle, Mevsim Etkisinden Arındırılmış, Cari Fiyatlarla)	ÜÇ AYLIK	01-01-1995	01-04-2026
+bie_uretmeacari	TP.GSYIH40.IFT.F	F - İnşaat (Üretim Yöntemiyle, Mevsim Etkisinden Arındırılmış, Cari Fiyatlarla)	ÜÇ AYLIK	01-01-1995	01-04-2026
+bie_uretmeacari	TP.GSYIH40.IFT.GTI	GHI - Ticaret, Ulaştırma, Konaklama ve Yiyecek Hizmetleri  (Üretim Yöntemiyle, Mevsim Etkisinden Arındırılmış, Cari Fiyatlarla)	ÜÇ AYLIK	01-01-1995	01-04-2026
+bie_uretmeacari	TP.GSYIH40.IFT.J	J - Bilgi ve İletişim (Üretim Yöntemiyle, Mevsim Etkisinden Arındırılmış, Cari Fiyatlarla)	ÜÇ AYLIK	01-01-1995	01-04-2026
+bie_uretmeacari	TP.GSYIH40.IFT.K	K - Finans ve Sigorta Faaliyetleri (Üretim Yöntemiyle, Mevsim Etkisinden Arındırılmış, Cari Fiyatlarla)	ÜÇ AYLIK	01-01-1995	01-04-2026
+bie_uretmeacari	TP.GSYIH40.IFT.L	L - Gayrimenkul Faaliyetleri (Üretim Yöntemiyle, Mevsim Etkisinden Arındırılmış, Cari Fiyatlarla)	ÜÇ AYLIK	01-01-1995	01-04-2026
+bie_uretmeacari	TP.GSYIH40.IFT.MN	MN - Mesleki, İdari ve Destek Hizmet Faaliyetleri (Üretim Yöntemiyle, Mevsim Etkisinden Arındırılmış, Cari Fiyatlarla)	ÜÇ AYLIK	01-01-1995	01-04-2026
+bie_uretmeacari	TP.GSYIH40.IFT.OTQ	OPQ - Kamu Yönetimi, Eğitim, İnsan Sağlığı ve Sosyal Hizmet Faaliyetleri (Üretim Yöntemiyle, Mevsim Etkisinden Arındırılmış, Cari Fiyatlarla)	ÜÇ AYLIK	01-01-1995	01-04-2026
+bie_uretmeacari	TP.GSYIH40.IFT.RTU	RST - Diğer Hizmet Faaliyetleri (Üretim Yöntemiyle, Mevsim Etkisinden Arındırılmış, Cari Fiyatlarla)	ÜÇ AYLIK	01-01-1995	01-04-2026
+bie_uretmeacari	TP.GSYIH40.IFT.B1G	Sektörler Toplamı (Üretim Yöntemiyle, Mevsim Etkisinden Arındırılmış, Cari Fiyatlarla)	ÜÇ AYLIK	01-01-1995	01-04-2026
+bie_uretmeacari	TP.GSYIH40.IFT.D21X31	Ürün Üzerindeki Vergiler Eksi Sübvansiyonlar (Üretim Yöntemiyle, Mevsim Etkisinden Arındırılmış, Cari Fiyatlarla)	ÜÇ AYLIK	01-01-1995	01-04-2026
+bie_gayrfsermol	TP.GSYIH80.HY.P51G	Üretilmiş Mali Olmayan Aktifler (Gayrisafi Sabit Sermaye Oluşumu, Cari Fiyatlarla)	ÜÇ AYLIK	01-01-1995	01-04-2026
+bie_gayrfsermol	TP.GSYIH80.HY.P51G1	İnşaat (Gayrisafi Sabit Sermaye Oluşumu, Cari Fiyatlarla)	ÜÇ AYLIK	01-01-2009	01-04-2026
+bie_gayrfsermol	TP.GSYIH80.HY.P51G2	Makine ve Teçhizat (Gayrisafi Sabit Sermaye Oluşumu, Cari Fiyatlarla)	ÜÇ AYLIK	01-01-2009	01-04-2026
+bie_gayrfsermol	TP.GSYIH80.HY.P51G3	Diğer Aktifler (Gayrisafi Sabit Sermaye Oluşumu, Cari Fiyatlarla)	ÜÇ AYLIK	01-01-2009	01-04-2026
+bie_gsyhnihayil	TP.GSYHNIH.ZCE.01	Gıda ve Alkolsüz İçecekler (Harcama Yöntemine Göre, Hanehalkı Nihai Tüketim Harcamaları, Zincirlenmiş Hacim Endeksi, Yıllık)	YILLIK	01-01-2009	01-01-2025
+bie_gsyhnihayil	TP.GSYHNIH.ZCE.02	Alkollü İçecekler ve Tütün (Harcama Yöntemine Göre, Hanehalkı Nihai Tüketim Harcamaları, Zincirlenmiş Hacim Endeksi, Yıllık)	YILLIK	01-01-2009	01-01-2025
+bie_gsyhnihayil	TP.GSYHNIH.ZCE.03	Giyim ve Ayakkabı (Harcama Yöntemine Göre, Hanehalkı Nihai Tüketim Harcamaları, Zincirlenmiş Hacim Endeksi, Yıllık)	YILLIK	01-01-2009	01-01-2025
+bie_gsyhnihayil	TP.GSYHNIH.ZCE.04	Konut, Su, Elektrik, Gaz ve Diğer Yakıtlar (Harcama Yöntemine Göre, Hanehalkı Nihai Tüketim Harcamaları, Zincirlenmiş Hacim Endeksi, Yıllık)	YILLIK	01-01-2009	01-01-2025
+bie_gsyhnihayil	TP.GSYHNIH.ZCE.05	Mobilyalar, Evde Kullanılan Ekipmanlar İle Rutin Ev Bakım ve Onarımı (Harcama Yöntemine Göre, Hanehalkı Nihai Tüketim Harcamaları, Zincirlenmiş Hacim Endeksi, Yıllık)	YILLIK	01-01-2009	01-01-2025
+bie_gsyhnihayil	TP.GSYHNIH.ZCE.06	Sağlık (Harcama Yöntemine Göre, Hanehalkı Nihai Tüketim Harcamaları, Zincirlenmiş Hacim Endeksi, Yıllık)	YILLIK	01-01-2009	01-01-2025
+bie_gsyhnihayil	TP.GSYHNIH.ZCE.07	Ulaştırma (Harcama Yöntemine Göre, Hanehalkı Nihai Tüketim Harcamaları, Zincirlenmiş Hacim Endeksi, Yıllık)	YILLIK	01-01-2009	01-01-2025
+bie_gsyhnihayil	TP.GSYHNIH.ZCE.08	Bilgi ve İletişim (Harcama Yöntemine Göre, Hanehalkı Nihai Tüketim Harcamaları, Zincirlenmiş Hacim Endeksi, Yıllık)	YILLIK	01-01-2009	01-01-2025
+bie_gsyhnihayil	TP.GSYHNIH.ZCE.09	Eğlence, Spor ve Kültür (Harcama Yöntemine Göre, Hanehalkı Nihai Tüketim Harcamaları, Zincirlenmiş Hacim Endeksi, Yıllık)	YILLIK	01-01-2009	01-01-2025
+bie_gsyhnihayil	TP.GSYHNIH.ZCE.10	Eğitim (Harcama Yöntemine Göre, Hanehalkı Nihai Tüketim Harcamaları, Zincirlenmiş Hacim Endeksi, Yıllık)	YILLIK	01-01-2009	01-01-2025
+bie_gsyhnihayil	TP.GSYHNIH.ZCE.11	Lokantalar ve Konaklama Hizmetleri (Harcama Yöntemine Göre, Hanehalkı Nihai Tüketim Harcamaları, Zincirlenmiş Hacim Endeksi, Yıllık)	YILLIK	01-01-2009	01-01-2025
+bie_gsyhnihayil	TP.GSYHNIH.ZCE.12	Sigorta ve Finansal Hizmetler (Harcama Yöntemine Göre, Hanehalkı Nihai Tüketim Harcamaları, Zincirlenmiş Hacim Endeksi, Yıllık)	YILLIK	01-01-2009	01-01-2025
+bie_gsyhnihayil	TP.GSYHNIH.ZCE.13	Kişisel Bakım, Sosyal Koruma ve Çeşitli Mal ve Hizmetler (Harcama Yöntemine Göre, Hanehalkı Nihai Tüketim Harcamaları, Zincirlenmiş Hacim Endeksi, Yıllık)	YILLIK	01-01-2009	01-01-2025
+bie_gsyhnihayil	TP.GSYHNIH.ZCE.ZHE	Özel Nihai Tüketim Harcamaları (Harcama Yöntemine Göre, Hanehalkı Nihai Tüketim Harcamaları, Zincirlenmiş Hacim Endeksi, Yıllık)	YILLIK	01-01-2009	01-01-2025
+bie_uretmkb	TP.GSYHKB.CF.TL	TL Cinsinden Kişi Başı Hasıla, Cari Fiyatlarla (Yıllık)	YILLIK	01-01-1995	01-01-2025
+bie_uretmkb	TP.GSYHKB.CF.USD	ABD Doları Cinsinden Kişi Başı Hasıla, Cari Fiyatlarla (Yıllık)	YILLIK	01-01-1995	01-01-2025
+bie_gsyhnihayilcr	TP.GSYHNIH.CF.01	Gıda ve Alkolsüz İçecekler (Harcama Yöntemine Göre, Hanehalkı Nihai Tüketim Harcamaları, Cari Fiyatlarla, Yıllık)	YILLIK	01-01-2009	01-01-2025
+bie_gsyhnihayilcr	TP.GSYHNIH.CF.02	Alkollü İçecekler ve Tütün (Harcama Yöntemine Göre, Hanehalkı Nihai Tüketim Harcamaları, Cari Fiyatlarla, Yıllık)	YILLIK	01-01-2009	01-01-2025
+bie_gsyhnihayilcr	TP.GSYHNIH.CF.03	Giyim ve Ayakkabı (Harcama Yöntemine Göre, Hanehalkı Nihai Tüketim Harcamaları, Cari Fiyatlarla, Yıllık)	YILLIK	01-01-2009	01-01-2025
+bie_gsyhnihayilcr	TP.GSYHNIH.CF.04	Konut, Su, Elektrik, Gaz ve Diğer Yakıtlar (Harcama Yöntemine Göre, Hanehalkı Nihai Tüketim Harcamaları, Cari Fiyatlarla, Yıllık)	YILLIK	01-01-2009	01-01-2025
+bie_gsyhnihayilcr	TP.GSYHNIH.CF.05	Mobilyalar, Evde Kullanılan Ekipmanlar İle Rutin Ev Bakım ve Onarımı (Harcama Yöntemine Göre, Hanehalkı Nihai Tüketim Harcamaları, Cari Fiyatlarla, Yıllık)	YILLIK	01-01-2009	01-01-2025
+bie_gsyhnihayilcr	TP.GSYHNIH.CF.06	Sağlık (Harcama Yöntemine Göre, Hanehalkı Nihai Tüketim Harcamaları, Cari Fiyatlarla, Yıllık)	YILLIK	01-01-2009	01-01-2025
+bie_gsyhnihayilcr	TP.GSYHNIH.CF.07	Ulaştırma (Harcama Yöntemine Göre, Hanehalkı Nihai Tüketim Harcamaları, Cari Fiyatlarla, Yıllık)	YILLIK	01-01-2009	01-01-2025
+bie_gsyhnihayilcr	TP.GSYHNIH.CF.08	Bilgi ve İletişim (Harcama Yöntemine Göre, Hanehalkı Nihai Tüketim Harcamaları, Cari Fiyatlarla, Yıllık)	YILLIK	01-01-2009	01-01-2025
+bie_gsyhnihayilcr	TP.GSYHNIH.CF.09	Eğlence, Spor ve Kültür (Harcama Yöntemine Göre, Hanehalkı Nihai Tüketim Harcamaları, Cari Fiyatlarla, Yıllık)	YILLIK	01-01-2009	01-01-2025
+bie_gsyhnihayilcr	TP.GSYHNIH.CF.10	Eğitim (Harcama Yöntemine Göre, Hanehalkı Nihai Tüketim Harcamaları, Cari Fiyatlarla, Yıllık)	YILLIK	01-01-2009	01-01-2025
+bie_gsyhnihayilcr	TP.GSYHNIH.CF.11	Lokantalar ve Konaklama Hizmetleri (Harcama Yöntemine Göre, Hanehalkı Nihai Tüketim Harcamaları, Cari Fiyatlarla, Yıllık)	YILLIK	01-01-2009	01-01-2025
+bie_gsyhnihayilcr	TP.GSYHNIH.CF.12	Sigorta ve Finansal Hizmetler (Harcama Yöntemine Göre, Hanehalkı Nihai Tüketim Harcamaları, Cari Fiyatlarla, Yıllık)	YILLIK	01-01-2009	01-01-2025
+bie_gsyhnihayilcr	TP.GSYHNIH.CF.13	Kişisel Bakım, Sosyal Koruma ve Çeşitli Mal ve Hizmetler (Harcama Yöntemine Göre, Hanehalkı Nihai Tüketim Harcamaları, Cari Fiyatlarla, Yıllık)	YILLIK	01-01-2009	01-01-2025
+bie_gsyhnihayilcr	TP.GSYHNIH.CF.CF	Özel Nihai Tüketim Harcamaları (Harcama Yöntemine Göre, Hanehalkı Nihai Tüketim Harcamaları, Cari Fiyatlarla, Yıllık)	YILLIK	01-01-2009	01-01-2025
+bie_uretzincyil	TP.GSYHFAL.ZC.A	Tarım, Ormancılık ve Balıkçılık (Üretim Yöntemiyle, İktisadi Faaliyet Kollarına Göre A21 Düzeyinde, Zincirlenmiş Hacim, Yıllık)	YILLIK	01-01-1995	01-01-2025
+bie_uretzincyil	TP.GSYHFAL.ZC.B	Madencilik ve Taşocakçılığı (Üretim Yöntemiyle, İktisadi Faaliyet Kollarına Göre A21 Düzeyinde, Zincirlenmiş Hacim, Yıllık)	YILLIK	01-01-1995	01-01-2025
+bie_uretzincyil	TP.GSYHFAL.ZC.C	İmalat Sanayi (Üretim Yöntemiyle, İktisadi Faaliyet Kollarına Göre A21 Düzeyinde, Zincirlenmiş Hacim, Yıllık)	YILLIK	01-01-1995	01-01-2025
+bie_uretzincyil	TP.GSYHFAL.ZC.D	Elektrik, Gaz, Buhar ve İklimlendirme Üretimi ve Dağıtımı (Üretim Yöntemiyle, İktisadi Faaliyet Kollarına Göre A21 Düzeyinde, Zincirlenmiş Hacim, Yıllık)	YILLIK	01-01-1995	01-01-2025
+bie_uretzincyil	TP.GSYHFAL.ZC.E	Su Temini, Kanalizasyon, Atık Yönetimi ve İyileştirme  Faaliyetleri (Üretim Yöntemiyle, İktisadi Faaliyet Kollarına Göre A21 Düzeyinde, Zincirlenmiş Hacim, Yıllık)	YILLIK	01-01-1995	01-01-2025
+bie_uretzincyil	TP.GSYHFAL.ZC.F	İnşaat (Üretim Yöntemiyle, İktisadi Faaliyet Kollarına Göre A21 Düzeyinde, Zincirlenmiş Hacim, Yıllık)	YILLIK	01-01-1995	01-01-2025
+bie_uretzincyil	TP.GSYHFAL.ZC.G	Toptan ve Perakende Ticaret, Motorlu Kara Taşıtlarının ve Motosikletlerin Onarımı (Üretim Yöntemiyle, İktisadi Faaliyet Kollarına Göre A21 Düzeyinde, Zincirlenmiş Hacim, Yıllık)	YILLIK	01-01-1995	01-01-2025
+bie_uretzincyil	TP.GSYHFAL.ZC.H	Ulaştırma ve Depolama (Üretim Yöntemiyle, İktisadi Faaliyet Kollarına Göre A21 Düzeyinde, Zincirlenmiş Hacim, Yıllık)	YILLIK	01-01-1995	01-01-2025
+bie_uretzincyil	TP.GSYHFAL.ZC.I	Konaklama ve Yiyecek Hizmeti Faaliyetleri (Üretim Yöntemiyle, İktisadi Faaliyet Kollarına Göre A21 Düzeyinde, Zincirlenmiş Hacim, Yıllık)	YILLIK	01-01-1995	01-01-2025
+bie_uretzincyil	TP.GSYHFAL.ZC.J	Bilgi ve İletişim (Üretim Yöntemiyle, İktisadi Faaliyet Kollarına Göre A21 Düzeyinde, Zincirlenmiş Hacim, Yıllık)	YILLIK	01-01-1995	01-01-2025
+bie_uretzincyil	TP.GSYHFAL.ZC.K	Finans ve Sigorta Faaliyetleri (Üretim Yöntemiyle, İktisadi Faaliyet Kollarına Göre A21 Düzeyinde, Zincirlenmiş Hacim, Yıllık)	YILLIK	01-01-1995	01-01-2025
+bie_uretzincyil	TP.GSYHFAL.ZC.L	Gayrimenkul Faaliyetleri (Üretim Yöntemiyle, İktisadi Faaliyet Kollarına Göre A21 Düzeyinde, Zincirlenmiş Hacim, Yıllık)	YILLIK	01-01-1995	01-01-2025
+bie_uretzincyil	TP.GSYHFAL.ZC.M	Mesleki, Bilimsel ve Teknik Faaliyetler (Üretim Yöntemiyle, İktisadi Faaliyet Kollarına Göre A21 Düzeyinde, Zincirlenmiş Hacim, Yıllık)	YILLIK	01-01-1995	01-01-2025
+bie_uretzincyil	TP.GSYHFAL.ZC.N	İdari ve Destek Hizmet Faaliyetleri (Üretim Yöntemiyle, İktisadi Faaliyet Kollarına Göre A21 Düzeyinde, Zincirlenmiş Hacim, Yıllık)	YILLIK	01-01-1995	01-01-2025
+bie_uretzincyil	TP.GSYHFAL.ZC.O	Kamu Yönetimi ve Savunma, Zorunlu Sosyal Güvenlik (Üretim Yöntemiyle, İktisadi Faaliyet Kollarına Göre A21 Düzeyinde, Zincirlenmiş Hacim, Yıllık)	YILLIK	01-01-1995	01-01-2025
+bie_uretzincyil	TP.GSYHFAL.ZC.P	Eğitim (Üretim Yöntemiyle, İktisadi Faaliyet Kollarına Göre A21 Düzeyinde, Zincirlenmiş Hacim, Yıllık)	YILLIK	01-01-1995	01-01-2025
+bie_uretzincyil	TP.GSYHFAL.ZC.Q	İnsan Sağlığı ve Sosyal Hizmet Faaliyetleri (Üretim Yöntemiyle, İktisadi Faaliyet Kollarına Göre A21 Düzeyinde, Zincirlenmiş Hacim, Yıllık)	YILLIK	01-01-1995	01-01-2025
+bie_uretzincyil	TP.GSYHFAL.ZC.R	Kültür, Sanat, Eğlence, Dinlence ve Spor (Üretim Yöntemiyle, İktisadi Faaliyet Kollarına Göre A21 Düzeyinde, Zincirlenmiş Hacim, Yıllık)	YILLIK	01-01-1995	01-01-2025
+bie_uretzincyil	TP.GSYHFAL.ZC.S	Diğer Hizmet Faaliyetleri (Üretim Yöntemiyle, İktisadi Faaliyet Kollarına Göre A21 Düzeyinde, Zincirlenmiş Hacim, Yıllık)	YILLIK	01-01-1995	01-01-2025
+bie_uretzincyil	TP.GSYHFAL.ZC.T	Hanehalklarının İşverenler Olarak  Faaliyetleri (Üretim Yöntemiyle, İktisadi Faaliyet Kollarına Göre A21 Düzeyinde, Zincirlenmiş Hacim, Yıllık)	YILLIK	01-01-1995	01-01-2025
+bie_uretzincyil	TP.GSYHFAL.ZC.GSKD	Sektörler Toplamı (Üretim Yöntemiyle, İktisadi Faaliyet Kollarına Göre A21 Düzeyinde, Zincirlenmiş Hacim, Yıllık)	YILLIK	01-01-1995	01-01-2025
+bie_uretzincyil	TP.GSYHFAL.ZC.NETVERGI	Vergi-Sübvansiyon (Üretim Yöntemiyle, İktisadi Faaliyet Kollarına Göre A21 Düzeyinde, Zincirlenmiş Hacim, Yıllık)	YILLIK	01-01-1995	01-01-2025
+bie_uretzincyil	TP.GSYHFAL.ZC.GSYH	Gayrisafi Yurt İçi Hasıla (Üretim Yöntemiyle, İktisadi Faaliyet Kollarına Göre A21 Düzeyinde, Zincirlenmiş Hacim, Yıllık)	YILLIK	01-01-1995	01-01-2025
+bie_uretcryil	TP.GSYHFAL.CR.A	Tarım, Ormancılık ve Balıkçılık  (Üretim Yöntemiyle, İktisadi Faaliyet Kollarına Göre A21 Düzeyinde, Cari Fiyatlarla, Yıllık)	YILLIK	01-01-1995	01-01-2025
+bie_uretcryil	TP.GSYHFAL.CR.B	Madencilik ve Taşocakçılığı (Üretim Yöntemiyle, İktisadi Faaliyet Kollarına Göre A21 Düzeyinde, Cari Fiyatlarla, Yıllık)	YILLIK	01-01-1995	01-01-2025
+bie_uretcryil	TP.GSYHFAL.CR.C	İmalat Sanayi (Üretim Yöntemiyle, İktisadi Faaliyet Kollarına Göre A21 Düzeyinde, Cari Fiyatlarla, Yıllık)	YILLIK	01-01-1995	01-01-2025
+bie_uretcryil	TP.GSYHFAL.CR.D	Elektrik, Gaz, Buhar ve İklimlendirme Üretimi ve Dağıtımı (Üretim Yöntemiyle, İktisadi Faaliyet Kollarına Göre A21 Düzeyinde, Cari Fiyatlarla, Yıllık)	YILLIK	01-01-1995	01-01-2025
+bie_uretcryil	TP.GSYHFAL.CR.E	Su Temini, Kanalizasyon, Atık Yönetimi ve İyileştirme  Faaliyetleri (Üretim Yöntemiyle, İktisadi Faaliyet Kollarına Göre A21 Düzeyinde, Cari Fiyatlarla, Yıllık)	YILLIK	01-01-1995	01-01-2025
+bie_uretcryil	TP.GSYHFAL.CR.F	İnşaat (Üretim Yöntemiyle, İktisadi Faaliyet Kollarına Göre A21 Düzeyinde, Cari Fiyatlarla, Yıllık)	YILLIK	01-01-1995	01-01-2025
+bie_uretcryil	TP.GSYHFAL.CR.G	Toptan ve Perakende Ticaret, Motorlu Kara Taşıtlarının ve Motosikletlerin Onarımı (Üretim Yöntemiyle, İktisadi Faaliyet Kollarına Göre A21 Düzeyinde, Cari Fiyatlarla, Yıllık)	YILLIK	01-01-1995	01-01-2025
+bie_uretcryil	TP.GSYHFAL.CR.H	Ulaştırma ve Depolama (Üretim Yöntemiyle, İktisadi Faaliyet Kollarına Göre A21 Düzeyinde, Cari Fiyatlarla, Yıllık)	YILLIK	01-01-1995	01-01-2025
+bie_uretcryil	TP.GSYHFAL.CR.I	Konaklama ve Yiyecek Hizmeti Faaliyetleri (Üretim Yöntemiyle, İktisadi Faaliyet Kollarına Göre A21 Düzeyinde, Cari Fiyatlarla, Yıllık)	YILLIK	01-01-1995	01-01-2025
+bie_uretcryil	TP.GSYHFAL.CR.J	Bilgi ve İletişim (Üretim Yöntemiyle, İktisadi Faaliyet Kollarına Göre A21 Düzeyinde, Cari Fiyatlarla, Yıllık)	YILLIK	01-01-1995	01-01-2025
+bie_uretcryil	TP.GSYHFAL.CR.K	Finans ve Sigorta Faaliyetleri (Üretim Yöntemiyle, İktisadi Faaliyet Kollarına Göre A21 Düzeyinde, Cari Fiyatlarla, Yıllık)	YILLIK	01-01-1995	01-01-2025
+bie_uretcryil	TP.GSYHFAL.CR.L	Gayrimenkul Faaliyetleri (Üretim Yöntemiyle, İktisadi Faaliyet Kollarına Göre A21 Düzeyinde, Cari Fiyatlarla, Yıllık)	YILLIK	01-01-1995	01-01-2025
+bie_uretcryil	TP.GSYHFAL.CR.M	Mesleki, Bilimsel ve Teknik Faaliyetler (Üretim Yöntemiyle, İktisadi Faaliyet Kollarına Göre A21 Düzeyinde, Cari Fiyatlarla, Yıllık)	YILLIK	01-01-1995	01-01-2025
+bie_uretcryil	TP.GSYHFAL.CR.N	İdari ve Destek Hizmet Faaliyetleri (Üretim Yöntemiyle, İktisadi Faaliyet Kollarına Göre A21 Düzeyinde, Cari Fiyatlarla, Yıllık)	YILLIK	01-01-1995	01-01-2025
+bie_uretcryil	TP.GSYHFAL.CR.O	Kamu Yönetimi ve Savunma, Zorunlu Sosyal Güvenlik (Üretim Yöntemiyle, İktisadi Faaliyet Kollarına Göre A21 Düzeyinde, Cari Fiyatlarla, Yıllık)	YILLIK	01-01-1995	01-01-2025
+bie_uretcryil	TP.GSYHFAL.CR.P	Eğitim (Üretim Yöntemiyle, İktisadi Faaliyet Kollarına Göre A21 Düzeyinde, Cari Fiyatlarla, Yıllık)	YILLIK	01-01-1995	01-01-2025
+bie_uretcryil	TP.GSYHFAL.CR.Q	İnsan Sağlığı ve Sosyal Hizmet Faaliyetleri (Üretim Yöntemiyle, İktisadi Faaliyet Kollarına Göre A21 Düzeyinde, Cari Fiyatlarla, Yıllık)	YILLIK	01-01-1995	01-01-2025
+bie_uretcryil	TP.GSYHFAL.CR.R	Kültür, Sanat, Eğlence, Dinlence ve Spor (Üretim Yöntemiyle, İktisadi Faaliyet Kollarına Göre A21 Düzeyinde, Cari Fiyatlarla, Yıllık)	YILLIK	01-01-1995	01-01-2025
+bie_uretcryil	TP.GSYHFAL.CR.S	Diğer Hizmet Faaliyetleri (Üretim Yöntemiyle, İktisadi Faaliyet Kollarına Göre A21 Düzeyinde, Cari Fiyatlarla, Yıllık)	YILLIK	01-01-1995	01-01-2025
+bie_uretcryil	TP.GSYHFAL.CR.T	Hanehalklarının İşverenler Olarak  Faaliyetleri (Üretim Yöntemiyle, İktisadi Faaliyet Kollarına Göre A21 Düzeyinde, Cari Fiyatlarla, Yıllık)	YILLIK	01-01-1995	01-01-2025
+bie_uretcryil	TP.GSYHFAL.CR.GSKD	Sektörler Toplamı (Üretim Yöntemiyle, İktisadi Faaliyet Kollarına Göre A21 Düzeyinde, Cari Fiyatlarla, Yıllık)	YILLIK	01-01-1995	01-01-2025
+bie_uretcryil	TP.GSYHFAL.CR.NETVERGI	Vergi-Sübvansiyon (Üretim Yöntemiyle, İktisadi Faaliyet Kollarına Göre A21 Düzeyinde, Cari Fiyatlarla, Yıllık)	YILLIK	01-01-1995	01-01-2025
+bie_uretcryil	TP.GSYHFAL.CR.GSYH	Gayrisafi Yurt İçi Hasıla (Üretim Yöntemiyle, İktisadi Faaliyet Kollarına Göre A21 Düzeyinde, Cari Fiyatlarla, Yıllık)	YILLIK	01-01-1995	01-01-2025
+bie_kbozgel	TP.KB.O01.TRL	1. Blok Hisse Satışı (TL)	YILLIK	01-01-1986	01-01-2022
+bie_kbozgel	TP.KB.O01.USD	2. Blok Hisse Satışı (ABD Doları)	YILLIK	01-01-1986	01-01-2022
+bie_kbozgel	TP.KB.O02.TRL	3. İşletme/Tesis Satışı (TL)	YILLIK	01-01-1986	01-01-2025
+bie_kbozgel	TP.KB.O02.USD	4. İşletme/Tesis Satışı (ABD Doları)	YILLIK	01-01-1986	01-01-2025
+bie_kbozgel	TP.KB.O03.TRL	5. Halka Arz (TL)	YILLIK	01-01-1986	01-01-2017
+bie_kbozgel	TP.KB.O03.USD	6. Halka Arz (US Dolar)	YILLIK	01-01-1986	01-01-2017
+bie_kbozgel	TP.KB.O05.TRL	7. BORSA'da hisse satışı (TL)	YILLIK	01-01-1986	01-01-2019
+bie_kbozgel	TP.KB.O05.USD	8. BORSA'da hisse satışı (ABD Doları)	YILLIK	01-01-1986	01-01-2019
+bie_kbozgel	TP.KB.O06.TRL	9. Varlık Satışı (TL)	YILLIK	01-01-1986	01-01-2025
+bie_kbozgel	TP.KB.O06.USD	10. Varlık Satışı (ABD DolarI)	YILLIK	01-01-1986	01-01-2025
+bie_kbozgel	TP.KB.O07.TRL	11. Bedelli Devir (TL)	YILLIK	01-01-1986	01-01-2025
+bie_kbozgel	TP.KB.O07.USD	12. Bedelli Devir (ABD Doları)	YILLIK	01-01-1986	01-01-2025
+bie_kbozgel	TP.KB.O08.TRL	13. Toplam (TL)	YILLIK	01-01-1986	01-01-2025
+bie_kbozgel	TP.KB.O08.USD	14. Toplam (ABD Doları)	YILLIK	01-01-1986	01-01-2025
