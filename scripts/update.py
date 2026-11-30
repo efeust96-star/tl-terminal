@@ -2,15 +2,23 @@
 """Token-friendly data refresh for the TCMB page.
 
     python3 scripts/update.py plan    # prints the few EVDS calls to make (recent window only)
+    python3 scripts/update.py fetch   # calls the EVDS web API directly (needs EVDS_API_KEY) and writes data/delta/
     python3 scripts/update.py merge   # merges data/delta/<id>.txt into data/<id>.txt, writes asof.txt
+
+`fetch` is what the GitHub Actions workflow runs every weekday morning: no model in the loop, no tokens.
 
 The scheduled task fetches only the last few weeks of each series, saves each EVDS answer
 verbatim to data/delta/<id>.txt, then runs `merge`. Rows are matched on the date column;
 a non-empty new value replaces the stored one, an empty new value never erases a stored one.
 """
 import datetime as dt
+import json
+import os
 import pathlib
+import re
 import sys
+import time
+import urllib.request
 import zoneinfo
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
@@ -78,6 +86,98 @@ def plan():
         if freq:
             args += f' frequency={freq}'
         print(f'{i}: {args}')
+
+
+API = os.environ.get('EVDS_API_URL', 'https://evds3.tcmb.gov.tr/igmevdsms-dis/')
+
+
+def windows():
+    today = dt.datetime.now(TZ).date()
+    last_fri = today - dt.timedelta(days=(today.weekday() - 4) % 7)
+    for i, (codes, freq, back) in FEEDS.items():
+        end = last_fri if freq == '3' else today
+        yield i, codes, freq, end - dt.timedelta(days=back), end
+
+
+def norm_date(v, like):
+    """API date string -> the format already used in data/<id>.txt (like = a stored key)."""
+    v = str(v).strip()
+    if re.fullmatch(r'\d{1,2}-\d{1,2}-\d{4}', v):                      # DD-MM-YYYY (daily/weekly)
+        d, m, y = v.split('-')
+        return f'{int(d):02d}-{int(m):02d}-{y}'
+    m = re.fullmatch(r'(\d{4})-Q(\d)', v)
+    if m:
+        return v
+    m = re.fullmatch(r'(\d{4})-(\d{1,2})', v) or re.fullmatch(r'(\d{1,2})-(\d{4})', v)
+    if m:
+        a, b = m.groups()
+        y, mo = (a, int(b)) if len(a) == 4 else (b, int(a))
+        if like and '-Q' in like:                                       # quarterly stored as YYYY-Qn
+            return f'{y}-Q{mo}' if mo <= 3 else f'{y}-Q{(mo - 1) // 3 + 1}'   # quarter number or quarter's first month
+        return f'{y}-{mo}'
+    return v
+
+
+def cell(v):
+    if v is None or v == '' or str(v).lower() in ('null', 'nan', 'none'):
+        return ''
+    try:
+        return repr(float(str(v).replace(',', '')))
+    except ValueError:
+        return ''
+
+
+def fetch():
+    key = os.environ.get('EVDS_API_KEY', '').strip()
+    if not key:
+        sys.exit('EVDS_API_KEY is not set')
+    DELTA.mkdir(exist_ok=True)
+    ok = bad = 0
+    log = []
+    for i, codes, freq, start, end in windows():
+        target = DATA / f'{i}.txt'
+        _, head, rows, order = parse(target.read_text(encoding='utf-8'))
+        like = order[-1] if order else ''
+        q = f'series={codes}&startDate={start:%d-%m-%Y}&endDate={end:%d-%m-%Y}&type=json'
+        if freq:
+            q += f'&frequency={freq}'
+        items = None
+        for attempt in range(3):
+            try:
+                req = urllib.request.Request(API + q, headers={'key': key, 'User-Agent': 'tl-terminal'})
+                with urllib.request.urlopen(req, timeout=60) as r:
+                    items = json.loads(r.read().decode('utf-8'))['items']
+                break
+            except Exception as e:  # noqa: BLE001
+                err = f'{type(e).__name__}: {e}'
+                time.sleep(3 * (attempt + 1))
+        if items is None:
+            bad += 1
+            log.append(f'{i}: FAILED {err}')
+            continue
+        out = ['| ' + ' | '.join(head) + ' |', '| ' + ' | '.join(['---'] * len(head)) + ' |']
+        n = 0
+        for it in items:
+            if not it.get('Tarih'):
+                continue
+            cells = []
+            for h in head:
+                if h == 'Tarih':
+                    cells.append(norm_date(it['Tarih'], like))
+                elif h == 'YEARWEEK':
+                    cells.append(str(it.get('YEARWEEK', '') or ''))
+                else:
+                    cells.append(cell(it.get(h)))
+            out.append('| ' + ' | '.join(cells) + ' |')
+            n += 1
+        (DELTA / f'{i}.txt').write_text('API\n\n' + '\n'.join(out) + '\n', encoding='utf-8')
+        ok += 1
+        log.append(f'{i}: {n} rows')
+    print('\n'.join(log))
+    print(f'fetched {ok} feeds, {bad} failed')
+    (DATA / 'fetchlog.txt').write_text(dt.datetime.now(TZ).strftime('%d.%m.%Y %H:%M') + '\n' + '\n'.join(log) + '\n', encoding='utf-8')
+    if ok == 0:
+        sys.exit('every EVDS call failed')
 
 
 def parse(text):
@@ -152,4 +252,4 @@ def merge():
 
 
 if __name__ == '__main__':
-    {'plan': plan, 'merge': merge}.get(sys.argv[1] if len(sys.argv) > 1 else '', lambda: sys.exit(__doc__))()
+    {'plan': plan, 'fetch': fetch, 'merge': merge}.get(sys.argv[1] if len(sys.argv) > 1 else '', lambda: sys.exit(__doc__))()
