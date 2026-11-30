@@ -235,8 +235,22 @@ def meta():
         print('meta: no request')
         return
     key = os.environ.get('EVDS_API_KEY', '').strip()
-    out = []
-    for dg in [l.strip() for l in req.read_text(encoding='utf-8').splitlines() if l.strip()]:
+    out, groups, dgs = [], [], []
+    for line in [l.strip() for l in req.read_text(encoding='utf-8').splitlines() if l.strip()]:
+        if not line.startswith('cat:'):
+            dgs.append(line)
+            continue
+        try:   # whole category: list its datagroups first
+            r = urllib.request.Request(API + f'datagroups/mode=2&code={line[4:]}&type=json', headers={'key': key, 'User-Agent': 'tl-terminal'})
+            with urllib.request.urlopen(r, timeout=60) as f:
+                for it in json.loads(f.read().decode('utf-8')):
+                    dgs.append(it.get('DATAGROUP_CODE'))
+                    groups.append('\t'.join(str(it.get(k, '')) for k in ('CATEGORY_ID', 'DATAGROUP_CODE', 'DATAGROUP_NAME', 'FREQUENCY_STR', 'START_DATE', 'END_DATE')))
+        except Exception as e:  # noqa: BLE001
+            groups.append(f'{line}\tERROR\t{type(e).__name__}: {e}')
+    if groups:
+        (ROOT / 'meta' / 'datagroups.tsv').write_text('\n'.join(groups) + '\n', encoding='utf-8')
+    for dg in dgs:
         try:
             r = urllib.request.Request(API + f'serieList/code={dg}&type=json', headers={'key': key, 'User-Agent': 'tl-terminal'})
             with urllib.request.urlopen(r, timeout=60) as f:
