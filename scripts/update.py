@@ -316,10 +316,29 @@ def groups():
     if not key:
         sys.exit('EVDS_API_KEY is not set')
     names = {}
-    for line in (DATA45 / 'series.tsv').read_text(encoding='utf-8').splitlines():
+    sfile = DATA45 / 'series.tsv'
+    for line in sfile.read_text(encoding='utf-8').splitlines():
         f = line.split('\t')
         if len(f) >= 3:
             names.setdefault(f[0], []).append((f[1], f[2]))
+    # series lists for groups added to groups.tsv since the last run
+    extra = []
+    for line in (DATA45 / 'groups.tsv').read_text(encoding='utf-8').splitlines():
+        dg = line.split('\t')[0]
+        if not dg or dg in names:
+            continue
+        try:
+            r = urllib.request.Request(API + f'serieList/code={dg}&type=json', headers={'key': key, 'User-Agent': 'tl-terminal'})
+            with urllib.request.urlopen(r, timeout=60) as f:
+                for it in json.loads(f.read().decode('utf-8')):
+                    row = [dg, str(it.get('SERIE_CODE', '')), str(it.get('SERIE_NAME', '')), str(it.get('FREQUENCY_STR', '')), str(it.get('START_DATE', '')), str(it.get('END_DATE', ''))]
+                    extra.append('\t'.join(x.replace('\t', ' ').replace('\n', ' ') for x in row))
+                    names.setdefault(dg, []).append((row[1], row[2]))
+        except Exception as e:  # noqa: BLE001
+            print(f'serieList {dg}: {type(e).__name__}: {e}')
+    if extra:
+        with sfile.open('a', encoding='utf-8') as fh:
+            fh.write('\n'.join(extra) + '\n')
     today = dt.datetime.now(TZ).date()
     log = []
     for line in (DATA45 / 'groups.tsv').read_text(encoding='utf-8').splitlines():
@@ -330,7 +349,7 @@ def groups():
             back = {'G': 40, 'H': 70, 'A': 430}.get(freq[:1], 800)
             start = today - dt.timedelta(days=back)
         else:
-            dflt = '2021-01-01' if any(h in dg for h in HEAVY) else '2016-01-01' if freq[:1] in 'GH' else '2010-01-01'
+            dflt = '2021-01-01' if any(h in dg for h in HEAVY) else '2016-01-01' if freq[:1] in 'GH' else '2000-01-01' if freq[:1] == 'Y' else '2005-01-01' if cat.startswith('50') else '2010-01-01'
             try:
                 f0 = dt.datetime.strptime(first, '%d-%m-%Y').date()
             except ValueError:

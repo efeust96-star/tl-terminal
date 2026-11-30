@@ -152,3 +152,113 @@ bie_finhestnks6102	450704	S.2 Dünyanın Geri Kalanı (Konsolide Akım)	ÜÇ AYL
 bie_kartmetre	4508	BKM - Kartlı Ödeme Endeksi (Nisan 2015=100) 	AYLIK	01-04-2015
 bie_kkhartut	4508	Banka Kartı ve Kredi Kartı Harcama Tutarı (Akım)	HAFTALIK(CUMA)	07-03-2014
 bie_kkislade	4508	Banka Kartı ve Kredi Kartı İşlem Adedi (Akım)	HAFTALIK(CUMA)	07-03-2014
+bie_kko2	5001	İmalat Sanayi Kapasite Kullanım Oranı	AYLIK	01-01-2007
+bie_kkoisma	5001	İmalat Sanayi Kapasite Kullanım Oranı - Mevsimsellikten Arındırılmış	AYLIK	01-01-2007
+bie_akonutsat1	5002	Konut ve İş Yeri Satış İstatistikleri-Toplam Satışlar	AYLIK	01-01-2013
+bie_akonutsat2	5002	Konut ve İş Yeri Satış İstatistikleri-İpotekli Satışlar	AYLIK	01-01-2013
+bie_akonutsat3	5002	Konut ve İş Yeri Satış İstatistikleri-İlk El Satışlar	AYLIK	01-01-2013
+bie_akonutsat4	5002	Konut ve İş Yeri Satış İstatistikleri-İkinci El Satışlar	AYLIK	01-01-2013
+bie_inypkl2	5002	İnşaat İstatistikleri-Yapı Kullanma İzin Belgelerine Göre	AYLIK	01-01-2010
+bie_inyprh2	5002	İnşaat İstatistikleri-Yapı Ruhsatına Göre	AYLIK	01-01-2010
+bie_ackap2	5003	Kurulan Kapanan Şirket İstatistikleri (TOBB)	AYLIK	01-01-2010
+bie_elektuketim	5003	Türkiye Elektrik Enerjisi (Üretim, Tüketim, İhracat, İthalat) (TEİAŞ)	GÜNLÜK	01-01-2016
+bie_tsanay2021	5003	Sanayi Üretim Endeksi (TÜİK)	AYLIK	01-01-1986
+bie_tsanaymt2021	5003	Sanayi Üretim Endeksi - Mevsim ve Takvim Etkisinden Arındırılmış (TÜİK)	AYLIK	01-01-1986
+bie_tsanaytkvm2021	5003	Sanayi Üretim Endeksi - Takvim Etkisinden Arındırılmış (TÜİK)	AYLIK	01-01-1986
+bie_uroto	5003	Otomotiv Sanayii Üretimi (OSD)	AYLIK	01-01-1974
+bie_ciroend	500302	Ciro Endeksi (TÜİK)	AYLIK	01-01-2005
+bie_ciroendmtea	500302	Ciro Endeksi - Mevsim ve Takvim Etkisinden Arındırılmış (TÜİK)	AYLIK	01-01-2005
+bie_ciroendtea	500302	Ciro Endeksi - Takvim Etkisinden Arındırılmış (TÜİK)	AYLIK	01-01-2005
+bie_hue	500303	Hizmet Üretim Endeksi (TÜİK)	AYLIK	01-01-2017
+bie_huemevtkvm	500303	Hizmet Üretim Endeksi - Mevsim ve Takvim Etkisinden Arındırılmış (TÜİK)	AYLIK	01-01-2017
+bie_huetakvm	500303	Hizmet Üretim Endeksi - Takvim Etkisinden Arındırılmış (TÜİK)	AYLIK	01-01-2017
+bie_insaatur	500305	İnşaat Üretim Endeksi (TÜİK)	AYLIK	01-01-2017
+bie_insaaturmevtk	500305	İnşaat Üretim Endeksi - Mevsim ve Takvim Etkisinden Arındırılmış (TÜİK)	AYLIK	01-01-2017
+bie_insaaturtkvm	500305	İnşaat Üretim Endeksi - Takvim Etkisinden Arındırılmış (TÜİK)	AYLIK	01-01-2017
+bie_ticsatend	500306	Ticaret Satış Hacim Endeksi (TÜİK)	AYLIK	
+bie_ticsatendmtea	500306	Ticaret Satış Hacim Endeksi - Mevsim ve Takvim Etkisinden Arındırılmış (TÜİK)	AYLIK	
+bie_ticsatendtea	500306	Ticaret Satış Hacim Endeksi - Takvim Etkisinden Arındırılmış (TÜİK)	AYLIK	
+bie_sekbila1001	500401	Bilanço - Dönen Varlıklar	YILLIK	01-01-2023
+bie_sekbila1057	500401	Bilanço - Duran Varlıklar	YILLIK	01-01-2023
+bie_sekbila1122	500401	Bilanço - Aktif (Varlıklar)	YILLIK	01-01-2023
+bie_sekbila3001	500401	Bilanço - Kısa Vadeli Yabancı Kaynaklar	YILLIK	01-01-2023
+bie_sekbila3051	500401	Bilanço - Uzun Vadeli Yabancı Kaynaklar	YILLIK	01-01-2023
+bie_sekbila3086	500401	Bilanço - Öz Kaynaklar	YILLIK	01-01-2023
+bie_sekbila3111	500401	Bilanço - Pasif (Kaynaklar)	YILLIK	01-01-2023
+bie_sekbila5001	500402	Gelir Tablosu - Brüt Satışlar	YILLIK	01-01-2023
+bie_sekbila5009	500402	Gelir Tablosu - Net Satışlar	YILLIK	01-01-2023
+bie_sekbila5010	500402	Gelir Tablosu - Satışların Maliyeti	YILLIK	01-01-2023
+bie_sekbila5015	500402	Gelir Tablosu - Brüt Satış Karı Veya Zararı	YILLIK	01-01-2023
+bie_sekbila5016	500402	Gelir Tablosu - Faaliyet Giderleri	YILLIK	01-01-2023
+bie_sekbila5020	500402	Gelir Tablosu - Faaliyet Karı Veya Zararı	YILLIK	01-01-2023
+bie_sekbila5039	500402	Gelir Tablosu - Finansman Giderleri	YILLIK	01-01-2023
+bie_sekbila5050	500402	Gelir Tablosu - Dönem Kar Veya Zararı	YILLIK	01-01-2023
+bie_sekbila5051	500402	Gelir Tablosu - Dönem Karı, Vergi ve Diğer Yasal Yükümlülük Karşılıkları	YILLIK	01-01-2023
+bie_sekbilaa01a	500403	Likidite Oranları - Cari Oran	YILLIK	01-01-2023
+bie_sekbilaa02a	500403	Likidite Oranları - Likidite (Asit Test) Oranı	YILLIK	01-01-2023
+bie_sekbilaa03a	500403	Likidite Oranları - Nakit Oranı	YILLIK	01-01-2023
+bie_sekbilab01a	500403	Finansal Yapı Oranları - Yabancı Kaynaklar Toplamı / Aktif Topl. Oranı	YILLIK	01-01-2023
+bie_sekbilab02a	500403	Finansal Yapı Oranları - Öz Kaynaklar / Aktif Toplamı Oranı	YILLIK	01-01-2023
+bie_sekbilab13a	500403	Finansal Yapı Oranları - Kısa Vad. Banka Kredileri /Kısa Vad. Yabancı Kaynakl.Oranı	YILLIK	01-01-2023
+bie_sekbilab14a	500403	Finansal Yapı Oranları - Banka Kredileri / Yabancı Kaynaklar Toplamı Oranı	YILLIK	01-01-2023
+bie_sekbilab15a	500403	Finansal Yapı Oranları - Dönen Varlıklar / Aktif Toplamı Oranı	YILLIK	01-01-2023
+bie_sekbilab16a	500403	Finansal Yapı Oranları - Maddi Duran Varlıklar (Net) / Aktif Toplamı Oranı	YILLIK	01-01-2023
+bie_sekbilac02a	500403	Devir Hızları - Alacak Devir Hızı	YILLIK	01-01-2024
+bie_sekbilac03a	500403	Devir Hızları - Dönen Varlıklar Devir Hızı	YILLIK	01-01-2024
+bie_sekbilad01d	500403	Karlılık Oranları - Net Kar (Zarar) / Aktif Toplamı Oranı	YILLIK	01-01-2023
+bie_sekbilad02a	500403	Karlılık Oranları - Faaliyet Karı (Zararı) / Net Satışlar Oranı	YILLIK	01-01-2023
+bie_sekbilad02b	500403	Karlılık Oranları - Brüt Satış Karı (Zararı) / Net Satışlar Oranı	YILLIK	01-01-2023
+bie_sekbilad02c	500403	Karlılık Oranları - Net Kar (Zarar) / Net Satışlar Oranı	YILLIK	01-01-2023
+bie_sekbilad02e	500403	Karlılık Oranları - Faaliyet Giderleri / Net Satışlar Oranı	YILLIK	01-01-2023
+bie_sekbilad02f	500403	Karlılık Oranları - Finansman Giderleri / Net Satışlar Oranı	YILLIK	01-01-2023
+bie_sekbilay01a	500403	Devir Hızları - Borç Devir Hızı	YILLIK	01-01-2024
+bie_sekbilatga	500404	Sektör Riski - Tasfiye Olunacak Kredi	YILLIK	01-01-2023
+bie_sekbilatpgn	500404	Sektör Riski - Gayri Nakdi (TL)	YILLIK	01-01-2023
+bie_sekbilatpn	500404	Sektör Riski - Nakdi (TL)	YILLIK	01-01-2023
+bie_sekbilaypgn	500404	Sektör Riski - Gayri Nakdi (YP)	YILLIK	01-01-2023
+bie_sekbilaypn	500404	Sektör Riski - Nakdi (YP)	YILLIK	01-01-2023
+bie_fdvy	5005	Finansal Kesim Dışındaki Firmaların Döviz Varlık ve Yükümlülükleri	AYLIK	01-12-2002
+bie_sekbil1001	500601	Bilanço - Dönen Varlıklar.	YILLIK	01-01-2009
+bie_sekbil1057	500601	Bilanço - Duran Varlıklar.	YILLIK	01-01-2009
+bie_sekbil1122	500601	Bilanço - Aktif (Varlıklar).	YILLIK	01-01-2009
+bie_sekbil3001	500601	Bilanço - Kısa Vadeli Yabancı Kaynaklar.	YILLIK	01-01-2009
+bie_sekbil3051	500601	Bilanço - Uzun Vadeli Yabancı Kaynaklar.	YILLIK	01-01-2009
+bie_sekbil3086	500601	Bilanço - Öz Kaynaklar.	YILLIK	01-01-2009
+bie_sekbil3111	500601	Bilanço - Pasif (Kaynaklar).	YILLIK	01-01-2009
+bie_sekbil5001	500602	Gelir Tablosu - Brüt Satışlar.	YILLIK	01-01-2009
+bie_sekbil5009	500602	Gelir Tablosu - Net Satışlar.	YILLIK	01-01-2009
+bie_sekbil5010	500602	Gelir Tablosu - Satışların Maliyeti.	YILLIK	01-01-2009
+bie_sekbil5015	500602	Gelir Tablosu - Brüt Satış Karı Veya Zararı.	YILLIK	01-01-2009
+bie_sekbil5016	500602	Gelir Tablosu - Faaliyet Giderleri.	YILLIK	01-01-2009
+bie_sekbil5020	500602	Gelir Tablosu - Faaliyet Karı Veya Zararı.	YILLIK	01-01-2009
+bie_sekbil5039	500602	Gelir Tablosu - Finansman Giderleri.	YILLIK	01-01-2009
+bie_sekbil5050	500602	Gelir Tablosu - Dönem Kar Veya Zararı.	YILLIK	01-01-2009
+bie_sekbil5051	500602	Gelir Tablosu - Dönem Karı, Vergi ve Diğer Yasal Yükümlülük Karşılıkları.	YILLIK	01-01-2009
+bie_sekbila01a	500603	Likidite Oranları - Cari Oran.	YILLIK	01-01-2009
+bie_sekbila02a	500603	Likidite Oranları - Likidite (Asit Test) Oranı.	YILLIK	01-01-2009
+bie_sekbila03a	500603	Likidite Oranları - Nakit Oranı.	YILLIK	01-01-2009
+bie_sekbilb01a	500603	Finansal Yapı Oranları - Yabancı Kaynaklar Toplamı / Aktif Topl. Oranı.	YILLIK	01-01-2009
+bie_sekbilb02a	500603	Finansal Yapı Oranları - Öz Kaynaklar / Aktif Toplamı Oranı.	YILLIK	01-01-2009
+bie_sekbilb13a	500603	Finansal Yapı Oranları - Kısa Vad. Banka Kredileri /Kısa Vad. Yabancı Kaynakl.Oranı.	YILLIK	01-01-2009
+bie_sekbilb14a	500603	Finansal Yapı Oranları - Banka Kredileri / Yabancı Kaynaklar Toplamı Oranı.	YILLIK	01-01-2009
+bie_sekbilb15a	500603	Finansal Yapı Oranları - Dönen Varlıklar / Aktif Toplamı Oranı.	YILLIK	01-01-2009
+bie_sekbilb16a	500603	Finansal Yapı Oranları - Maddi Duran Varlıklar (Net) / Aktif Toplamı Oranı.	YILLIK	01-01-2009
+bie_sekbilc02a	500603	Devir Hızları - Alacak Devir Hızı.	YILLIK	01-01-2009
+bie_sekbilc03a	500603	Devir Hızları - Çalışma Sermayesi Devir Hızı.	YILLIK	01-01-2009
+bie_sekbild01d	500603	Karlılık Oranları - Net Kar (Zarar) / Aktif Toplamı Oranı.	YILLIK	01-01-2009
+bie_sekbild02a	500603	Karlılık Oranları - Faaliyet Karı (Zararı) / Net Satışlar Oranı.	YILLIK	01-01-2009
+bie_sekbild02b	500603	Karlılık Oranları - Brüt Satış Karı (Zararı) / Net Satışlar Oranı.	YILLIK	01-01-2009
+bie_sekbild02c	500603	Karlılık Oranları - Net Kar (Zarar) / Net Satışlar Oranı.	YILLIK	01-01-2009
+bie_sekbild02e	500603	Karlılık Oranları - Faaliyet Giderleri / Net Satışlar Oranı.	YILLIK	01-01-2009
+bie_sekbild02f	500603	Karlılık Oranları - Faiz Giderleri / Net Satışlar Oranı.	YILLIK	01-01-2009
+bie_sekbily01a	500603	Devir Hızları - Borç Devir Hızı.	YILLIK	
+bie_sekbiltga	500604	Sektör Riski - Tasfiye Olunacak Kredi.	YILLIK	01-01-2009
+bie_sekbiltpgn	500604	Sektör Riski - Gayri Nakdi (TL).	YILLIK	01-01-2009
+bie_sekbiltpn	500604	Sektör Riski - Nakdi (TL).	YILLIK	01-01-2009
+bie_sekbilypgn	500604	Sektör Riski - Gayri Nakdi (YP).	YILLIK	01-01-2009
+bie_sekbilypn	500604	Sektör Riski - Nakdi (YP).	YILLIK	01-01-2009
+bie_urkisi21	5007	Üretim Endeksi - Çalışan Kişi Başına	ÜÇ AYLIK	01-01-2009
+bie_ursaat21	5007	Üretim Endeksi - Çalışılan Saat Başına	ÜÇ AYLIK	01-01-2009
+bie_isgucgrd	500701	İşgücü Girdi Endeksi (TÜİK)	ÜÇ AYLIK	01-01-2009
+bie_isgucgrdmtea	500701	İşgücü Girdi Endeksi - Mevsim ve Takvim Etkisinden Arındırılmış (TÜİK)	ÜÇ AYLIK	01-01-2009
+bie_isgucgrdtea	500701	İşgücü Girdi Endeksi - Takvim Etkisinden Arındırılmış (TÜİK)	ÜÇ AYLIK	01-01-2009
