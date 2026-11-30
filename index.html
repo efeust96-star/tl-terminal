@@ -3071,7 +3071,7 @@ window.TT_G45 = [["bie_pbpanal1", "450101", "Parasal Durum", "AYLIK", "01-01-198
 
   // ================= RATE · interest and profit-share rates =================
   const R0 = '2021-01-01';
-  D('f-r-land', ['kt100h', 'mt100h', 'reesavans'], (el) => LN(el, [ln('Personal loans', C.pk, S('kt100h', 'KTF10', { from: R0 })), ln('Consumer (personal+auto+housing)', C.am, S('kt100h', 'KTFTUK', { from: R0 }), { width: 2.5 }), ln('Auto', C.te, S('kt100h', 'KTF11', { from: R0 })), ln('Housing', C.gr, S('kt100h', 'KTF12', { from: R0 })), ln('Commercial TL', C.cy, S('kt100h', 'KTF17', { from: R0 }), { width: 2.5 }), ln('TL deposits', C.yl, S('mt100h', 'TRY.MT06', { from: R0 }), { width: 2.5 }), ln('CBRT rediscount rate', C.wh, S('reesavans', 'REESAVANS.RIO'), { dash: true, step: true })], { yFmt: P, tipFmt: P2, height: 320 }));
+  D('f-r-land', ['kt100h', 'mt100h', 'reesavans'], (el) => LN(el, [ln('Personal loans', C.pk, S('kt100h', 'KTF10', { from: R0 })), ln('Consumer (personal+auto+housing)', C.am, S('kt100h', 'KTFTUK', { from: R0 }), { width: 2.5 }), ln('Auto', C.te, S('kt100h', 'KTF11', { from: R0 })), ln('Housing', C.gr, S('kt100h', 'KTF12', { from: R0 })), ln('Commercial TL', C.cy, S('kt100h', 'KTF17', { from: R0 }), { width: 2.5 }), ln('TL deposits', C.yl, S('mt100h', 'TRY.MT06', { from: R0 }), { width: 2.5 }), ln('CBRT rediscount rate', C.wh, S('reesavans', 'REESAVANS.RIO', { from: R0 }), { dash: true, step: true })], { yFmt: P, tipFmt: P2, height: 320 }));
   D('f-r-curve', ['mt100h'], (el) => {
     const MT = [['MT01', 1 / 12], ['MT02', 0.25], ['MT03', 0.5], ['MT04', 1], ['MT05', 1.5]];
     const s0 = S('mt100h', 'TRY.MT06'), p = lastN(s0); if (!p) return msg(el, 'No data.');
