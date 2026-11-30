@@ -38,12 +38,13 @@
     return roll(rows, XI.map((k) => 'x' + k).concat(MI.map((k) => 'm' + k), ['xom', 'xnm', 'xt', 'mA', 'mB', 'mom', 'mo', 'mt']));
   });
 
-  // gold ($ thousand → $ bn) and road freight crossings (number of trucks)
+  // gold ($ thousand → $ bn) and road freight crossings (thousand trucks). EVDS labels in the Ro-Ro group are swapped:
+  // TIT* are Turkish trucks' import trips and YIH* foreign trucks' export trips (they match the per-country UND groups).
   calc('x_gold', ['bp_gold'], (g) => roll(mk(g, (r, z) => ({ gx: r.METALIHR_G971 / 1e6, gm: r.METALITH_G971 / 1e6, cx: r.METALIHR_G71 / 1e6, cm: r.METALITH_G71 / 1e6, gn: (r.METALITH_G971 - r.METALIHR_G971) / 1e6,
     xCH: z(r.AUIHRULKE_ISVI) / 1e6, xAE: z(r.AUIHRULKE_BIRL) / 1e6, xIQ: z(r.AUIHRULKE_IRAK) / 1e6, xGB: z(r.AUIHRULKE_INGI) / 1e6, mCH: z(r.AUITHULKE_ISVI) / 1e6, mAE: z(r.AUITHULKE_BIRL) / 1e6, mRU: z(r.AUITHULKE_RUSY) / 1e6, mZA: z(r.AUITHULKE_GAFR) / 1e6 })),
   ['gx', 'gm', 'cx', 'cm', 'gn', 'xCH', 'xAE', 'xIQ', 'xGB', 'mCH', 'mAE', 'mRU', 'mZA']));
-  calc('x_und', ['bp_und'], (u) => roll(mk(u, (r) => { const o = { xtl: r.UNDNAKLIYERORO_TIHKARA / 1e3, xtr: r.UNDNAKLIYERORO_TIHRORO / 1e3, xfl: r.UNDNAKLIYERORO_TITKARA / 1e3, xfr: r.UNDNAKLIYERORO_TITRORO / 1e3,
-    mtl: r.UNDNAKLIYERORO_YIHKARA / 1e3, mtr: r.UNDNAKLIYERORO_YIHRORO / 1e3, mfl: r.UNDNAKLIYERORO_YITKARA / 1e3, mfr: r.UNDNAKLIYERORO_YITRORO / 1e3 }; o.xall = o.xtl + o.xtr + o.xfl + o.xfr; o.mall = o.mtl + o.mtr + o.mfl + o.mfr; o.fsh = (o.xfl + o.xfr) / o.xall * 100; return o; }),
+  calc('x_und', ['bp_und'], (u) => roll(mk(u, (r) => { const o = { xtl: r.UNDNAKLIYERORO_TIHKARA / 1e3, xtr: r.UNDNAKLIYERORO_TIHRORO / 1e3, xfl: r.UNDNAKLIYERORO_YIHKARA / 1e3, xfr: r.UNDNAKLIYERORO_YIHRORO / 1e3,
+    mtl: r.UNDNAKLIYERORO_TITKARA / 1e3, mtr: r.UNDNAKLIYERORO_TITRORO / 1e3, mfl: r.UNDNAKLIYERORO_YITKARA / 1e3, mfr: r.UNDNAKLIYERORO_YITRORO / 1e3 }; o.xall = o.xtl + o.xtr + o.xfl + o.xfr; o.mall = o.mtl + o.mtr + o.mfl + o.mfr; o.fsh = (o.xfl + o.xfr) / o.xall * 100; return o; }),
   ['xall', 'mall']).map((o, i, a) => { const p = a[i - 12]; if (p && p.xall12) o.xall_y = (o.xall12 / p.xall12 - 1) * 100; return o; }));
 
   // tourism by nationality (persons → mn) and by country of residence (quarterly, incl. citizens resident abroad)
@@ -97,7 +98,7 @@
   calc('x_ds', ['ed_ds'], (d) => roll(mk(d, (r, z) => ({ pgg: z(r.TODEAPARA_A12) / 1e3, pbk: z(r.TODEAPARA_A13) / 1e3, pot: z(r.TODEAPARA_A14) / 1e3, int: (z(r.TODEDFAIZ_A11) + z(r.TODEDFAIZ_A12)) / 1e3,
     dgg: z(r.TEVDSUV_A2) / 1e3, dbk: z(r.TEVDSUV_A3) / 1e3, dot: z(r.TEVDSUV_A4) / 1e3 })), ['pgg', 'pbk', 'pot', 'int', 'dgg', 'dbk', 'dot']).map((o) => { if (isN(o.pgg12)) { o.prin12 = o.pgg12 + o.pbk12 + o.pot12; o.draw12 = o.dgg12 + o.dbk12 + o.dot12; } return o; }));
   calc('x_wk', ['ed_wk'], (w) => mk(w, (r) => ({ tot: r.D1TOP, tr: r.D2HAZ, oth: r.D3DIG, cb: r.D4TCMB, imf: r.D5IMF })));
-  calc('x_res', ['rs_lr'], (s) => mk(s, (r) => ({ fx: r.AB_B2 / 1e3, gold: r.AB_B1 / 1e3, bank: r.AB_B3 / 1e3, tot: r.AB_B6 / 1e3, off: r.AB_B4 / 1e3, rdk: r.RKDRK01 })));
+  calc('x_res', ['rs_lr'], (s) => mk(s, (r) => typeof r.AB_B6 !== 'number' ? { rdk: r.RKDRK01 } : ({ fx: r.AB_B2 / 1e3, gold: r.AB_B1 / 1e3, bank: r.AB_B3 / 1e3, tot: r.AB_B6 / 1e3, off: r.AB_B4 / 1e3, rdk: r.RKDRK01 })));
 })();
 
 (function () {
