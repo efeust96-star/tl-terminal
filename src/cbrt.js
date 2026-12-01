@@ -43,7 +43,12 @@
       // FX liabilities and net reserves in $ bn (thousand TRY / USDTRY / 1e6)
       const D = (v) => isN(usd) && isN(v) ? v / usd / 1e6 : null;
       o.fa_usd = D(r.AB_A02); o.fxl_ext = D(r.AB_A11); o.fxl_bank = D(r.AB_A14); o.fxl_pub = D(r.AB_A10 - r.AB_A11 - r.AB_A14);
-      o.nir = D(r.AB_A02 - r.AB_A10);
+      // Net reserves as the CBRT itself defines them (stand-by/programme balance sheet, item 2A "net international
+      // reserves" = gross FX reserves − banks' FX deposits − IMF/SDR allocation − other FX liabilities); this is the figure
+      // quoted in the press. The analytical-balance-sheet measure (foreign assets − all FX liabilities, i.e. also netting
+      // the Treasury's and other public FX deposits) is stricter and kept as nir_ab.
+      o.nir_ab = D(r.AB_A02 - r.AB_A10);
+      o.nir = isN(r.AB_N06) ? D(r.AB_N06) : o.nir_ab;
       const s = rs[r.tarih];
       if (s) {
         o.gross = isN(s.AB_TOPLAM) ? s.AB_TOPLAM / 1000 : null; o.gold = isN(s.AB_C1) ? s.AB_C1 / 1000 : null; o.fx = isN(s.AB_C2) ? s.AB_C2 / 1000 : null;
@@ -62,6 +67,17 @@
   dash.calc('cb_irf', { inputs: ['cb_irfcl'], title: 'cb_irf', fn: (m) => (m || []).filter((r) => isN(r.REZVARPD_K3)).sort((a, b) => a.tarih < b.tarih ? -1 : 1).map((r) => ({
     date: r.tarih, sec: r.REZVARPD_K3 / 1000, dep: r.REZVARPD_K4 / 1000, imf: ((r.REZVARPD_K8 || 0) + (r.REZVARPD_K9 || 0)) / 1000, gold: r.REZVARPD_K10 / 1000, fwd: isN(r.DOVVARNC_K14) ? r.DOVVARNC_K14 / 1000 : null
   })) });
+
+  // Month-end net reserves (last business day, at that day's USD/TRY) and net of every FX forward/swap
+  // position in the IRFCL (2.2 net short positions: CBRT market swaps, swap lines with other central banks, forwards)
+  dash.loader('cb_m', { description: '', fn: P.md(null) });
+  dash.calc('cb_mend', { inputs: ['cb_m', 'cb_irf'], title: 'cb_mend', fn: (m, irf) => {
+    const f = {}; (irf || []).forEach((r) => { f[r.date.slice(0, 7)] = r.fwd; });
+    return (m || []).filter((r) => isN(r.AB_A02) && isN(r.AB_A10) && isN(r.DK_USD_A_YTL)).sort((a, b) => a.tarih < b.tarih ? -1 : 1).map((r) => {
+      const nir = (isN(r.AB_N06) ? r.AB_N06 : r.AB_A02 - r.AB_A10) / r.DK_USD_A_YTL / 1e6, fw = f[r.tarih.slice(0, 7)];
+      return { date: r.tarih, nir, fwd: isN(fw) ? fw : null, nir_all: isN(fw) ? nir + fw : null };
+    });
+  } });
 
   // Change table: contribution of each item to the change in the liquidity position
   dash.calc('cb_chg', { inputs: ['cb_w'], title: 'cb_chg', fn: (w) => {
@@ -171,8 +187,9 @@
   dash.draw('cb-liq-flow', (el) => {
     const w = W(); if (w.length < 2) return fail(el, 'No data.');
     const ks = keysOf(); const n = Math.min(w.length - 1, Number(el.dataset.weeks || 26));
-    const d = w.slice(-n - 1).slice(1).map((r, i) => { const p = w[w.length - n - 1 + i]; return { x: PD(r.date), v: Object.fromEntries(ks.map((k) => [k.key, r[k.key] - p[k.key]])), line: r.liq - p.liq }; });
-    stack(el, d, ks, { height: 300, yFmt: (v) => N(v, 1), tipFmt: (v) => S(v, 2) + ' tn', lineLabel: 'Change in net liquidity', lineColor: '#ffa028', tipDate: (x) => 'week to ' + TT.dt(x) });
+    // sign flipped (× −1): bars above zero drain TRY liquidity, i.e. raise the CBRT's net funding; the line is the change in net funding
+    const d = w.slice(-n - 1).slice(1).map((r, i) => { const p = w[w.length - n - 1 + i]; return { x: PD(r.date), v: Object.fromEntries(ks.map((k) => [k.key, -(r[k.key] - p[k.key])])), line: -(r.liq - p.liq) }; });
+    stack(el, d, ks, { height: 300, yFmt: (v) => N(v, 1), tipFmt: (v) => S(v, 2) + ' tn', lineLabel: 'Change in CBRT net funding (− change in net liquidity)', lineColor: '#ffa028', tipDate: (x) => 'week to ' + TT.dt(x) });
   });
   dash.draw('cb-liq-table', (tb) => {
     tb.replaceChildren();
@@ -263,7 +280,9 @@
     TT.chart(el, [
       { name: 'Gross reserves', color: '#e8e8e8', values: g.map((r) => ({ x: PD(r.date), y: r.gross })) },
       { name: 'Net reserves', color: '#2ee66b', width: 2.4, values: w.map((r) => ({ x: PD(r.date), y: r.nir })) },
-      { name: 'Net reserves excl. CBRT swaps', color: '#ff6b9a', values: w.map((r) => ({ x: PD(r.date), y: r.nir_xs })) }
+      { name: 'Net reserves, analytical balance sheet (also nets public FX deposits)', color: '#2ee66b', dash: true, values: w.map((r) => ({ x: PD(r.date), y: r.nir_ab })) },
+      { name: 'Net reserves excl. CBRT market swaps', color: '#ff6b9a', values: w.map((r) => ({ x: PD(r.date), y: r.nir_xs })) },
+      { name: 'Net reserves excl. all swaps & forwards (month-end, IRFCL)', color: '#ff4545', dash: true, dots: true, values: rows('cb_mend').filter((r) => r.nir_all != null && r.date >= w[0].date.slice(0, 7)).map((r) => { const d = PD(r.date); return { x: new Date(Date.UTC(d.getUTCFullYear(), d.getUTCMonth() + 1, 0)), y: r.nir_all }; }) }
     ], { height: 280, yFmt: (v) => '$' + N(v, 0), tipFmt: (v) => '$' + N(v, 1) + ' bn', refs: [{ y: 0, label: '' }] });
   });
   dash.draw('cb-rs-chg', (el) => {
@@ -285,12 +304,15 @@
     const w = W().filter((r) => r.nir != null), g = rows('cb_gross'); if (!w.length || !g.length) return;
     const back = (s, n) => s[Math.max(0, s.length - 1 - n)];
     const ye = (s) => s.filter((r) => r.date < s[s.length - 1].date.slice(0, 4) + '-01-01').pop() || s[0];
-    [['Gross reserves', g, 'gross'], ['  Gold', g, 'gold'], ['  FX', g, 'fx'], ['Net reserves', w, 'nir'], ['Net CBRT swap stock', w, 'sw_net'], ['Net reserves excl. swaps', w, 'nir_xs'], ['Banks’ FX deposits at CBRT', w, 'fxl_bank']].forEach(([lbl, s, k]) => {
+    const me = rows('cb_mend').filter((r) => r.nir_all != null);
+    [['Gross reserves', g, 'gross'], ['  Gold', g, 'gold'], ['  FX', g, 'fx'], ['Net reserves', w, 'nir'], ['  Analytical balance sheet measure', w, 'nir_ab'], ['Net CBRT market swap stock', w, 'sw_net'], ['Net reserves excl. CBRT market swaps', w, 'nir_xs'], ['Net reserves excl. all swaps & forwards (month-end)', me, 'nir_all'], ['Banks’ FX deposits at CBRT', w, 'fxl_bank']].forEach(([lbl, s, k]) => {
+      if (!s.length) return;
       const L = s[s.length - 1]; const tr = tb.insertRow();
       cell(tr, lbl, lbl.startsWith('  ') ? 'mu' : 'hi'); cell(tr, '$' + N(L[k], 1), 'r yl');
-      [1, 4].forEach((n) => tone(cell(tr, S(L[k] - back(s, n)[k], 1), 'r'), L[k] - back(s, n)[k]));
+      const mon = k === 'nir_all';
+      [1, 4].forEach((n) => mon ? cell(tr, '—', 'r mu') : tone(cell(tr, S(L[k] - back(s, n)[k], 1), 'r'), L[k] - back(s, n)[k]));
       tone(cell(tr, S(L[k] - ye(s)[k], 1), 'r'), L[k] - ye(s)[k]);
-      cell(tr, TT.dShort(PD(L.date)), 'r mu');
+      cell(tr, mon ? TT.mShort(PD(L.date)) + ' end' : TT.dShort(PD(L.date)), 'r mu');
     });
   });
 })();

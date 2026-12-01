@@ -27,13 +27,15 @@ DELTA = DATA / 'delta'
 TZ = zoneinfo.ZoneInfo('Europe/Istanbul')
 
 # feeds whose weekly values must be end-of-week (balance sheet dated Friday, converted at Friday's USD/TRY)
-LAST = {'cb_ab'}
+LAST = {'cb_ab', 'cb_m'}
 # id -> (series codes joined with '-', frequency, look-back days)
 FEEDS = {
-    'cb_ab': ('TP.AB.A02-TP.AB.A05-TP.AB.A06-TP.AB.A061-TP.AB.A07-TP.AB.A08-TP.AB.A10-TP.AB.A11-TP.AB.A14-TP.AB.A17-TP.AB.A19-TP.AB.A20-TP.AB.A21-TP.AB.A22-TP.AB.A24-TP.AB.A25-TP.DK.USD.A.YTL', '3', 35, '2025-01-01'),
+    'cb_ab': ('TP.AB.A02-TP.AB.A05-TP.AB.A06-TP.AB.A061-TP.AB.A07-TP.AB.A08-TP.AB.A10-TP.AB.A11-TP.AB.A14-TP.AB.A17-TP.AB.A19-TP.AB.A20-TP.AB.A21-TP.AB.A22-TP.AB.A24-TP.AB.A25-TP.DK.USD.A.YTL-TP.AB.N06-TP.AB.N07-TP.AB.N08', '3', 35, '2025-01-01'),
     'cb_res': ('TP.AB.TOPLAM-TP.AB.C1-TP.AB.C2-TP.SWAPTEKTAR.TOTALSTOKALIMYONLU-TP.SWAPTEKTAR.TOTALSTOKSATIMYONLU', '3', 35),
     'cb_liqd': ('TP.APIFON3', '', 14),
     'cb_irfcl': ('TP.REZVARPD.K3-TP.REZVARPD.K4-TP.REZVARPD.K8-TP.REZVARPD.K9-TP.REZVARPD.K10-TP.DOVVARNC.K14', '', 120),
+    # month-end analytical balance sheet items and USD/TRY (last business day), to pair net reserves with IRFCL month-end data
+    'cb_m': ('TP.AB.A02-TP.AB.A10-TP.DK.USD.A.YTL-TP.AB.N06', '5', 70, '2023-01-01'),
     # growth, employment, public finance (released monthly/quarterly; a short window catches revisions)
     'mc_gdp': ('TP.GSYIH20.CY.B1GQ-TP.GSYIH20.CY.P311-TP.GSYIH20.CY.P312-TP.GSYIH20.CY.P32-TP.GSYIH20.CY.P51G-TP.GSYIH20.CY.P6-TP.GSYIH20.CY.P7-TP.GSYIH30.HY.B1GQ-TP.GSYIH20.BY.B1GQ', '', 400),
     'mc_sec': ('TP.GSYIH40.IFC.B1GQ-TP.GSYIH40.IFC.A-TP.GSYIH40.IFC.BTE-TP.GSYIH40.IFC.C-TP.GSYIH40.IFC.F-TP.GSYIH40.IFC.GTI-TP.GSYIH40.IFC.J-TP.GSYIH40.IFC.K-TP.GSYIH40.IFC.L-TP.GSYIH40.IFC.MN-TP.GSYIH40.IFC.OTQ-TP.GSYIH40.IFC.RTU-TP.GSYIH40.IFC.D21X31', '', 400),
@@ -372,7 +374,10 @@ def groups():
             w1 = min(today, w0 + dt.timedelta(days=900 if f1 == 'G' else 100000))
             wins.append((w0, w1)); w0 = w1 + dt.timedelta(days=1)
         items, err = [], ''
-        for a, b in wins:
+        # a window the server rejects (HTTP 500 on large requests) is retried in smaller pieces
+        k = 0
+        while k < len(wins):
+            a, b = wins[k]; k += 1
             q = f'datagroup={dg}&startDate={a:%d-%m-%Y}&endDate={b:%d-%m-%Y}&type=json'
             got = None
             for attempt in range(3):
@@ -384,6 +389,13 @@ def groups():
                 except Exception as e:  # noqa: BLE001
                     err = f'{type(e).__name__}: {e}'
                     time.sleep(3 * (attempt + 1))
+            if got is None and (b - a).days > 60:
+                step = max(30, (b - a).days // 4)
+                parts, c0 = [], a
+                while c0 <= b:
+                    c1 = min(b, c0 + dt.timedelta(days=step)); parts.append((c0, c1)); c0 = c1 + dt.timedelta(days=1)
+                wins[k:k] = parts
+                continue
             if got is None:
                 items = None
                 break
