@@ -16,7 +16,7 @@ from html.parser import HTMLParser
 ROOT = pathlib.Path('bddk'); ROOT.mkdir(exist_ok=True)
 B = 'https://www.bddk.org.tr'
 BUDGET = float(os.environ.get('BDDK_BUDGET', '2400')); T0 = time.time()
-WORKERS = int(os.environ.get('BDDK_WORKERS', '8'))
+WORKERS = int(os.environ.get('BDDK_WORKERS', '12'))
 ONLY = set(filter(None, os.environ.get('BDDK_ONLY', '').split(',')))
 UA = {'User-Agent': 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/120 Safari/537.36', 'Accept-Language': 'tr-TR,tr;q=0.9'}
 LOCK = threading.RLock(); LOG = []; STATS = {'req': 0, 'err': 0}
