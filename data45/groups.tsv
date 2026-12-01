@@ -258,3 +258,21 @@ bie_ursaat21	5007	Üretim Endeksi - Çalışılan Saat Başına	ÜÇ AYLIK	01-01
 bie_isgucgrd	500701	İşgücü Girdi Endeksi (TÜİK)	ÜÇ AYLIK	01-01-2009
 bie_isgucgrdmtea	500701	İşgücü Girdi Endeksi - Mevsim ve Takvim Etkisinden Arındırılmış (TÜİK)	ÜÇ AYLIK	01-01-2009
 bie_isgucgrdtea	500701	İşgücü Girdi Endeksi - Takvim Etkisinden Arındırılmış (TÜİK)	ÜÇ AYLIK	01-01-2009
+bie_abanlbil	3001	Merkez Bankası Analitik Bilanço	İŞ GÜNÜ	26-12-1980
+bie_apifon	3002	TCMB Net Fonlaması ve TCMB Ağırlıklı Ortalama Fonlama Maliyeti	İŞ GÜNÜ	03-01-2011
+bie_bisttlref	3002	Türk Lirası Gecelik Referans Faiz Oranı (BIST-TLREF)	İŞ GÜNÜ	28-12-2018
+bie_fxswap	3002	Türk Lirası Depoları Karşılığı Döviz Depoları İhaleleri	İŞ GÜNÜ	18-01-2017
+bie_mkbrgn	3002	Borsa İstanbul Endeksi ve Günlük İşlem Hacmi	İŞ GÜNÜ	01-02-1986
+bie_onrepofbap	3002	Borsa İstanbul Gecelik Repo Faiz Oranları	İŞ GÜNÜ	27-12-2018
+bie_ppibsm	3002	Bankalar Serbest Mevduatı ve Gün Başı Toplam Likidite	İŞ GÜNÜ	04-01-2007
+bie_pydibs	3002	Devlet İç Borçlanma Senetlerinin Gösterge Niteliğindeki Değerleri	GÜNLÜK	26-09-2012
+bie_pydovef	3002	Döviz ve Efektif Piyasası İşlemleri	İŞ GÜNÜ	25-09-1990
+bie_pyintbnk	3002	Bankalararası Para Piyasası İşlem Özetleri	İŞ GÜNÜ	02-01-1990
+bie_pyrepo	3002	Açık Piyasa Repo ve Ters Repo İşlemleri	AYLIK	01-03-1987
+bie_rtrnr	3002	Repo ve Ters Repo İşlemleri	İŞ GÜNÜ	05-10-1999
+bie_swaptektarf	3002	TCMB Taraflı Swap İşlemleri	İŞ GÜNÜ	04-01-2021
+bie_tldov	3002	Bankaların Türk Lirası Karşılığı Döviz İşlem Hacimleri	İŞ GÜNÜ	14-10-2002
+bie_tluzvdov	3002	Türk Lirası Uzlaşmalı Vadeli Döviz İşlemleri	İŞ GÜNÜ	04-01-2021
+bie_mbblnca	3003	Merkez Bankası Bilançosu (Yeni)	AYLIK	01-01-2013
+bie_abstc2	3004	Merkez Bankası Bilançosu - Stand By (Cari)	HAFTALIK(CUMA)	04-01-2002
+bie_mbblnch	3004	Merkez Bankası Haftalık Vaziyeti (Yeni)	HAFTALIK(CUMA)	11-11-2011

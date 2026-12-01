@@ -26,9 +26,11 @@ DATA = ROOT / 'data'
 DELTA = DATA / 'delta'
 TZ = zoneinfo.ZoneInfo('Europe/Istanbul')
 
+# feeds whose weekly values must be end-of-week (balance sheet dated Friday, converted at Friday's USD/TRY)
+LAST = {'cb_ab'}
 # id -> (series codes joined with '-', frequency, look-back days)
 FEEDS = {
-    'cb_ab': ('TP.AB.A02-TP.AB.A05-TP.AB.A06-TP.AB.A061-TP.AB.A07-TP.AB.A08-TP.AB.A10-TP.AB.A11-TP.AB.A14-TP.AB.A17-TP.AB.A19-TP.AB.A20-TP.AB.A21-TP.AB.A22-TP.AB.A24-TP.AB.A25-TP.DK.USD.A.YTL', '3', 35),
+    'cb_ab': ('TP.AB.A02-TP.AB.A05-TP.AB.A06-TP.AB.A061-TP.AB.A07-TP.AB.A08-TP.AB.A10-TP.AB.A11-TP.AB.A14-TP.AB.A17-TP.AB.A19-TP.AB.A20-TP.AB.A21-TP.AB.A22-TP.AB.A24-TP.AB.A25-TP.DK.USD.A.YTL', '3', 35, '2025-01-01'),
     'cb_res': ('TP.AB.TOPLAM-TP.AB.C1-TP.AB.C2-TP.SWAPTEKTAR.TOTALSTOKALIMYONLU-TP.SWAPTEKTAR.TOTALSTOKSATIMYONLU', '3', 35),
     'cb_liqd': ('TP.APIFON3', '', 14),
     'cb_irfcl': ('TP.REZVARPD.K3-TP.REZVARPD.K4-TP.REZVARPD.K8-TP.REZVARPD.K9-TP.REZVARPD.K10-TP.DOVVARNC.K14', '', 120),
@@ -182,6 +184,8 @@ def fetch():
         q = f'series={codes}&startDate={start:%d-%m-%Y}&endDate={end:%d-%m-%Y}&type=json'
         if freq:
             q += f'&frequency={freq}'
+            if i in LAST:   # end-of-period values (EVDS averages exchange rates by default)
+                q += '&aggregationTypes=' + '-'.join(['last'] * len(codes.split('-')))
         items = None
         for attempt in range(3):
             try:
@@ -345,11 +349,12 @@ def groups():
         dg, cat, title, freq, first = (line.split('\t') + [''] * 5)[:5]
         path = DATA45 / f'{dg}.json'
         old = json.loads(path.read_text(encoding='utf-8')) if path.exists() else None
+        f1 = 'G' if freq[:1] in 'Gİ' else freq[:1]   # İŞ GÜNÜ (business days) behaves like daily
         if old:
-            back = {'G': 40, 'H': 70, 'A': 430}.get(freq[:1], 800)
+            back = {'G': 40, 'H': 70, 'A': 430}.get(f1, 800)
             start = today - dt.timedelta(days=back)
         else:
-            dflt = '2021-01-01' if any(h in dg for h in HEAVY) else '2016-01-01' if freq[:1] in 'GH' else '2000-01-01' if freq[:1] == 'Y' else '2005-01-01' if cat.startswith('50') else '2010-01-01'
+            dflt = '2021-01-01' if any(h in dg for h in HEAVY) else '2016-01-01' if f1 in 'GH' else '2000-01-01' if freq[:1] == 'Y' else '2005-01-01' if cat.startswith('50') else '2010-01-01'
             try:
                 f0 = dt.datetime.strptime(first, '%d-%m-%Y').date()
             except ValueError:
@@ -360,11 +365,11 @@ def groups():
             f0 = dt.datetime.strptime(first, '%d-%m-%Y').date()
         except ValueError:
             f0 = None
-        if freq[:1] == 'G' and old and f0 and old['d'] and dt.date.fromisoformat(old['d'][0]) > f0 + dt.timedelta(days=60):
+        if f1 == 'G' and old and f0 and old['d'] and dt.date.fromisoformat(old['d'][0]) > f0 + dt.timedelta(days=60):
             start = max(f0, dt.date(2016, 1, 1))
         wins, w0 = [], start
         while w0 <= today:
-            w1 = min(today, w0 + dt.timedelta(days=900 if freq[:1] == 'G' else 100000))
+            w1 = min(today, w0 + dt.timedelta(days=900 if f1 == 'G' else 100000))
             wins.append((w0, w1)); w0 = w1 + dt.timedelta(days=1)
         items, err = [], ''
         for a, b in wins:
