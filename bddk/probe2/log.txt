@@ -1,0 +1,226 @@
+200    211436   3.6s https://www.bddk.org.tr/BultenHaftalik/tr/ 
+200       439   1.5s https://www.bddk.org.tr/BultenHaftalik/tr/Home/KiyaslamaJsonGetir {'dil': 'tr', 'tarih': '20.11.2026', 'id': '1.0.1', 'parabirimi': 'TRY', 'sutun': 1, 'tarafKodu': '10001', 'gun': 90}
+   -> w gun=90: 'Toplam Krediler (2+10) (TRY) [TP] [Sektör]' n=13 first=['28.08.2026', '4.09.2026'] last=['13.11.2026', '20.11.2026'] y=[17841891.56867, 17897205.74768]..[18770097.13443, 18762834.2024]
+200       439   1.5s https://www.bddk.org.tr/BultenHaftalik/tr/Home/KiyaslamaJsonGetir {'dil': 'tr', 'tarih': '20.11.2026', 'id': '1.0.1', 'parabirimi': 'TRY', 'sutun': 1, 'tarafKodu': '10001', 'gun': 400}
+   -> w gun=400: 'Toplam Krediler (2+10) (TRY) [TP] [Sektör]' n=13 first=['28.08.2026', '4.09.2026'] last=['13.11.2026', '20.11.2026'] y=[17841891.56867, 17897205.74768]..[18770097.13443, 18762834.2024]
+200       439   1.4s https://www.bddk.org.tr/BultenHaftalik/tr/Home/KiyaslamaJsonGetir {'dil': 'tr', 'tarih': '20.11.2026', 'id': '1.0.1', 'parabirimi': 'TRY', 'sutun': 1, 'tarafKodu': '10001', 'gun': 5000}
+   -> w gun=5000: 'Toplam Krediler (2+10) (TRY) [TP] [Sektör]' n=13 first=['28.08.2026', '4.09.2026'] last=['13.11.2026', '20.11.2026'] y=[17841891.56867, 17897205.74768]..[18770097.13443, 18762834.2024]
+200       439   1.3s https://www.bddk.org.tr/BultenHaftalik/tr/Home/KiyaslamaJsonGetir {'dil': 'tr', 'tarih': '20.11.2026', 'id': '1.0.1', 'parabirimi': 'TRY', 'sutun': 1, 'tarafKodu': '10001', 'gun': 100000}
+   -> w gun=100000: 'Toplam Krediler (2+10) (TRY) [TP] [Sektör]' n=13 first=['28.08.2026', '4.09.2026'] last=['13.11.2026', '20.11.2026'] y=[17841891.56867, 17897205.74768]..[18770097.13443, 18762834.2024]
+200       417   1.4s https://www.bddk.org.tr/BultenHaftalik/tr/Home/KiyaslamaJsonGetir {'dil': 'tr', 'tarih': '20.11.2026', 'id': '1.0.1', 'parabirimi': 'USD', 'sutun': 3, 'tarafKodu': '10006', 'gun': 5000}
+   -> w USD: 'Toplam Krediler (2+10) (USD) [Toplam] [Yabancı]' n=13 first=['28.08.2026', '4.09.2026'] last=['13.11.2026', '20.11.2026'] y=[144214.14413, 143800.6897]..[144162.73445, 144250.28631]
+200       431   1.5s https://www.bddk.org.tr/BultenHaftalik/tr/Home/KiyaslamaJsonGetir {'dil': 'tr', 'tarih': '01.01.2016', 'id': '1.0.1', 'parabirimi': 'TRY', 'sutun': 3, 'tarafKodu': '10001', 'gun': 5000}
+   -> w old date: 'Toplam Krediler (2+10) (TRY) [Toplam] [Sektör]' n=13 first=['9.10.2015', '16.10.2015'] last=['25.12.2015', '31.12.2015'] y=[1457917.81089, 1457876.95416]..[1477777.91739, 1484376.69784]
+200    211286   3.7s https://www.bddk.org.tr/BultenHaftalik/ {'__RequestVerificationToken': '4CRXRnC1GTKNDSdhDBUs582cpPvZLOPNkomR7ZXTlkYYSRp3hRkkgPqM6rjgp2ZfJcXnWaOh-8IrpAvcZemwaUHZXJjliFmtXQnGzMn6X5c1', 'tabloId': 289}
+200    195213   3.4s https://www.bddk.org.tr/BultenHaftalik/ {'__RequestVerificationToken': '3QtSLWQtXW9ZT44PuxwNEFCCwUmaymYtbc4-30KzN9SyFKDDYniMzjun8LEdHuNriyqGgnlcpjmCL9hFGcVJDTdaBkDkV1Jiklknn1tPeUY1', 'tabloId': 290}
+200    198292   3.3s https://www.bddk.org.tr/BultenHaftalik/ {'__RequestVerificationToken': 'Q4Lcrzjt5xClI9izanVtDqWP9n246_vqKsuG01uEZ8ASmt-6T-ufANXS-ghOyU6PPjmZu0z81yyaq_FajMMNlOxHvXm_ZD1u2t_TwuQ9tgs1', 'tabloId': 291}
+200    194371   3.3s https://www.bddk.org.tr/BultenHaftalik/ {'__RequestVerificationToken': 'pm8yjOM3EQ2ZqlEolaeeSfP927uqgwnrYvxUJJzMBvBW5nzrx4pmHM5lLZYt60Ydp5Y68BVB1h4QpBovuC2RivP2YCMmmirRTMMVtVFH7Ck1', 'tabloId': 292}
+200    201100   3.1s https://www.bddk.org.tr/BultenHaftalik/ {'__RequestVerificationToken': 'EZjD28f-mr2zEyrtQs-Z2k0yWeZsBcaL9u31ySWJBvxXyZDpW6WB7hvtmh7eaGZxEuVCOxM_dPN161CLOX_MNk0f7RJGLpiX8kM3My5GZ881', 'tabloId': 293}
+200    184001   3.5s https://www.bddk.org.tr/BultenHaftalik/ {'__RequestVerificationToken': 'K24XZfLZRGBH9GJkfTs89qmkWQ8DXsvbSClEnZtHt3gruycIDqVqWtWxRKupJSVbb0h_Swmg-ppm2fmsqvgHHudMPTC30cj9fVql_Qv0tb01', 'tabloId': 294}
+200    247779   4.0s https://www.bddk.org.tr/BultenHaftalik/ {'__RequestVerificationToken': 'tFzc3qcqCblE2b0CpYvwoNKtS6XEqtmIOTz5Uzm_LxXiQvfeVgawThC2SltDFfVHVeSCk1S8xZi5YetUAZ90S5OpOOsiI_4BYczm5SBuXrU1', 'tabloId': 295}
+200    247968   3.7s https://www.bddk.org.tr/BultenHaftalik/ {'__RequestVerificationToken': '2iCeb7RZ8WqlG3Q0RsRhBQHEXZGLJwcuqF-DdKgyOzTwBhlNsdeEZQxztHaVXoZNd_OgoujA0sYKM4bumAGzjh5QKY7oCLPQp9Tn_Fmt9TM1', 'tabloId': 296}
+200    187453   3.3s https://www.bddk.org.tr/BultenHaftalik/ {'__RequestVerificationToken': 'FpEk7DSWKznfLMd8I6M2nKalBtD1A7RpI565UG_RMnS44VscQtcEPWDGtcvkekD5vFEGiB24kfBGT_49yAWe079PZB20bfnpIwj66Gzb7741', 'tabloId': 297}
+200    187401   4.5s https://www.bddk.org.tr/BultenHaftalik/tr/Home/TarafSec {'__RequestVerificationToken': '-8cRAx05MvHx1UYIxFQwdEovI5Q-ILOl3OtllTaLbRSO7uI3cQwsnuKP-aELmjl2FmsHQmNSK_PE8TSDj8n8CyZoUJIG2LlMl7k0baG3qmE1', 'tarafKodu': '100
+   weekly periods: 673 first=[('673', '2026', 'Kasım/20 (47. Hafta)'), ('672', '2026', 'Kasım/13 (46. Hafta)')] last=[('22', '2014', 'Ocak/10 (2. Hafta)'), ('21', '2014', 'Ocak/03 (1. Hafta)')]
+200    187228   4.5s https://www.bddk.org.tr/BultenHaftalik/tr/Home/DonemDegistir {'__RequestVerificationToken': '10t3X-WRwfkPxQNLjMzEi7zoEQ3SzV-pmV-1PfFq58feL9Uf_qF2H4x6xsap7D8KBxajs5RDWL35DGSsP-fC7-9hSID_zpHRpsaGSooG-E81', 'yil': '2014', 'd
+200     73303   2.3s https://www.bddk.org.tr/BultenGunluk/tr/ 
+200       238   1.3s https://www.bddk.org.tr/BultenGunluk/tr/Home/KiyaslamaJsonGetir {'__RequestVerificationToken': 'DSwaInJYXEIDpzE97Yz9cahwl3m38UkpHuHM6In5ssF7x4IChPsdRjvGNGBZXRn0Xgd7JGFclLsl2TG5v-P-NanPo8NrRZrEZlhempqbo8Q1', 'id': '1.1.0', 'p
+   -> g sutun=1: 'Nakit Değerler (TRY) [TP]' n=7 first=['18.11.2026', '19.11.2026'] last=['25.11.2026', '26.11.2026'] y=[59559.41689, 58786.40716]..[62363.30518, 59025.14578]
+200       249   1.4s https://www.bddk.org.tr/BultenGunluk/tr/Home/KiyaslamaJsonGetir {'__RequestVerificationToken': 'DSwaInJYXEIDpzE97Yz9cahwl3m38UkpHuHM6In5ssF7x4IChPsdRjvGNGBZXRn0Xgd7JGFclLsl2TG5v-P-NanPo8NrRZrEZlhempqbo8Q1', 'id': '1.1.0', 'p
+   -> g sutun=3: 'Nakit Değerler (TRY) [Toplam]' n=7 first=['18.11.2026', '19.11.2026'] last=['25.11.2026', '26.11.2026'] y=[452986.48588, 444747.99963]..[439057.06298, 437676.47553]
+200       263   1.3s https://www.bddk.org.tr/BultenGunluk/tr/Home/KiyaslamaJsonGetir {'__RequestVerificationToken': 'DSwaInJYXEIDpzE97Yz9cahwl3m38UkpHuHM6In5ssF7x4IChPsdRjvGNGBZXRn0Xgd7JGFclLsl2TG5v-P-NanPo8NrRZrEZlhempqbo8Q1', 'id': '2.1.0', 'p
+   -> g dep: 'Mevduat (Katılım Fonu) (**) (USD) [Toplam]' n=7 first=['18.11.2026', '19.11.2026'] last=['25.11.2026', '26.11.2026'] y=[666676.76029, 663060.17493]..[650767.22506, 653182.91644]
+200     73303   2.2s https://www.bddk.org.tr/BultenGunluk/tr/Home/Index?tarih=20.11.2026 
+ERR HTTPError: HTTP Error 404: Not Found https://www.bddk.org.tr/BultenGunluk/tr/Home/TarihDegistir 
+200     73303   2.3s https://www.bddk.org.tr/BultenGunluk/tr/?tarih=20.11.2026 
+200     31457   2.4s https://www.bddk.org.tr/BultenFinturk/tr/ 
+200     14331   1.7s https://www.bddk.org.tr/BultenFinturk/tr/Home/VeriGetir {'tabloNo': '1', 'donem': '2026-9', 'tarafList[0]': '10001', 'tarafList[1]': '10006', 'sehirList[0]': 'HEPSİ'}
+ERR HTTPError: HTTP Error 500: Internal Server Error https://www.bddk.org.tr/BultenFinturk/tr/Home/VeriGetir {'tabloNo': '2', 'donem': '2026-9', 'tarafList[0]': '10001', 'sehirList[0]': 'ANKARA', 'sehirList[1]': 'İSTANBUL', 'sehirList[2]': 'ADANA', 'sehirList[3]': 'ADI
+200      7435   1.4s https://www.bddk.org.tr/BultenFinturk/tr/Home/VeriGetir {'tabloNo': '1', 'donem': '2007-12', 'tarafList[0]': '10001', 'sehirList[0]': 'HEPSİ'}
+200      9919   1.7s https://www.bddk.org.tr/BultenFinturk/tr/Home/VeriGetir {'tabloNo': '2', 'donem': '2007-12', 'tarafList[0]': '10001', 'sehirList[0]': 'HEPSİ'}
+200      9683   0.8s https://www.bddk.org.tr/BultenFinturk/tr/Home/VeriGetir {'tabloNo': '3', 'donem': '2007-12', 'tarafList[0]': '10001', 'sehirList[0]': 'HEPSİ'}
+200     23257   1.8s https://www.bddk.org.tr/BultenFinturk/tr/Home/VeriGetir {'tabloNo': '4', 'donem': '2007-12', 'tarafList[0]': '10001', 'sehirList[0]': 'HEPSİ'}
+200     20669   1.7s https://www.bddk.org.tr/BultenFinturk/tr/Home/VeriGetir {'tabloNo': '5', 'donem': '2007-12', 'tarafList[0]': '10001', 'sehirList[0]': 'HEPSİ'}
+200     10088   1.8s https://www.bddk.org.tr/BultenFinturk/tr/Home/VeriGetir {'tabloNo': '6', 'donem': '2007-12', 'tarafList[0]': '10001', 'sehirList[0]': 'HEPSİ'}
+ERR HTTPError: HTTP Error 500: Internal Server Error https://www.bddk.org.tr/BultenFinturk/tr/Home/VeriGetir {'tabloNo': '7', 'donem': '2007-12', 'tarafList[0]': '10001', 'sehirList[0]': 'HEPSİ'}
+200     26152   1.8s https://www.bddk.org.tr/BultenAylik/tr/ 
+200     11829   1.9s https://www.bddk.org.tr/BultenAylik/tr/Home/BasitRaporGetir {'tabloNo': '3', 'yil': 2026, 'ay': 9, 'paraBirimi': 'TL', 'taraf': ['10001', '10002', '10003', '10008']}
+200      5833   1.6s https://www.bddk.org.tr/BultenAylik/tr/Home/BasitRaporGetir {'tabloNo': '1', 'yil': 2002, 'ay': 12, 'paraBirimi': 'TL', 'taraf': '10001'}
+200     97824   2.4s https://www.bddk.org.tr/BultenAylik/tr/Home/BasitRaporGetir {'tabloNo': '1', 'yil': 2026, 'ay': 9, 'paraBirimi': 'USD', 'taraf': ['10001', '10002', '10003', '10004', '10005', '10006', '10007', '10008', '10009', '10010', 
+200      7820   1.4s https://www.bddk.org.tr/BultenAylik/tr/Home/BasitRaporGetir {'tabloNo': '1', 'yil': 2026, 'ay': 9, 'paraBirimi': 'TL', 'taraf': '10001'}
+200      6571   1.3s https://www.bddk.org.tr/BultenAylik/tr/Home/BasitRaporGetir {'tabloNo': '2', 'yil': 2026, 'ay': 9, 'paraBirimi': 'TL', 'taraf': '10001'}
+200      4838   1.6s https://www.bddk.org.tr/BultenAylik/tr/Home/BasitRaporGetir {'tabloNo': '3', 'yil': 2026, 'ay': 9, 'paraBirimi': 'TL', 'taraf': '10001'}
+200      5634   1.4s https://www.bddk.org.tr/BultenAylik/tr/Home/BasitRaporGetir {'tabloNo': '4', 'yil': 2026, 'ay': 9, 'paraBirimi': 'TL', 'taraf': '10001'}
+200     11253   1.7s https://www.bddk.org.tr/BultenAylik/tr/Home/BasitRaporGetir {'tabloNo': '5', 'yil': 2026, 'ay': 9, 'paraBirimi': 'TL', 'taraf': '10001'}
+200      4436   1.5s https://www.bddk.org.tr/BultenAylik/tr/Home/BasitRaporGetir {'tabloNo': '6', 'yil': 2026, 'ay': 9, 'paraBirimi': 'TL', 'taraf': '10001'}
+200      1387   2.0s https://www.bddk.org.tr/BultenAylik/tr/Home/BasitRaporGetir {'tabloNo': '7', 'yil': 2026, 'ay': 9, 'paraBirimi': 'TL', 'taraf': '10001'}
+200      4007   1.6s https://www.bddk.org.tr/BultenAylik/tr/Home/BasitRaporGetir {'tabloNo': '8', 'yil': 2026, 'ay': 9, 'paraBirimi': 'TL', 'taraf': '10001'}
+200      5572   0.7s https://www.bddk.org.tr/BultenAylik/tr/Home/BasitRaporGetir {'tabloNo': '9', 'yil': 2026, 'ay': 9, 'paraBirimi': 'TL', 'taraf': '10001'}
+200      4794   1.4s https://www.bddk.org.tr/BultenAylik/tr/Home/BasitRaporGetir {'tabloNo': '10', 'yil': 2026, 'ay': 9, 'paraBirimi': 'TL', 'taraf': '10001'}
+200      6541   1.2s https://www.bddk.org.tr/BultenAylik/tr/Home/BasitRaporGetir {'tabloNo': '11', 'yil': 2026, 'ay': 9, 'paraBirimi': 'TL', 'taraf': '10001'}
+200      3746   1.3s https://www.bddk.org.tr/BultenAylik/tr/Home/BasitRaporGetir {'tabloNo': '12', 'yil': 2026, 'ay': 9, 'paraBirimi': 'TL', 'taraf': '10001'}
+200      1638   1.3s https://www.bddk.org.tr/BultenAylik/tr/Home/BasitRaporGetir {'tabloNo': '13', 'yil': 2026, 'ay': 9, 'paraBirimi': 'TL', 'taraf': '10001'}
+200      6255   1.3s https://www.bddk.org.tr/BultenAylik/tr/Home/BasitRaporGetir {'tabloNo': '14', 'yil': 2026, 'ay': 9, 'paraBirimi': 'TL', 'taraf': '10001'}
+200      4285   0.7s https://www.bddk.org.tr/BultenAylik/tr/Home/BasitRaporGetir {'tabloNo': '15', 'yil': 2026, 'ay': 9, 'paraBirimi': 'TL', 'taraf': '10001'}
+200      1657   1.2s https://www.bddk.org.tr/BultenAylik/tr/Home/BasitRaporGetir {'tabloNo': '16', 'yil': 2026, 'ay': 9, 'paraBirimi': 'TL', 'taraf': '10001'}
+200      1024   1.3s https://www.bddk.org.tr/BultenAylik/tr/Home/BasitRaporGetir {'tabloNo': '17', 'yil': 2026, 'ay': 9, 'paraBirimi': 'TL', 'taraf': '10001'}
+200      7817   0.9s https://www.bddk.org.tr/BultenAylik/tr/Home/BasitRaporGetir {'tabloNo': '1', 'yil': 2026, 'ay': 10, 'paraBirimi': 'TL', 'taraf': '10001'}
+200     14832   2.0s https://www.bddk.org.tr/BultenKrediKartiBilgileri 
+   ref kart: /BultenKrediKartiBilgileri/
+   ref kart: /BultenKrediKartiBilgileri/ContentBddk/bs/css/bootstrap.min.css
+   ref kart: /BultenKrediKartiBilgileri/ContentBddk/css/duyuru.css
+   ref kart: /BultenKrediKartiBilgileri/ContentBddk/css/icons.css
+   ref kart: /BultenKrediKartiBilgileri/ContentBddk/css/icsayfa.css
+   ref kart: /BultenKrediKartiBilgileri/ContentBddk/css/menu_bs.css
+   ref kart: /BultenKrediKartiBilgileri/ContentBddk/css/responsive.css
+   ref kart: /BultenKrediKartiBilgileri/ContentBddk/css/style.css
+   ref kart: /BultenKrediKartiBilgileri/ContentBddk/css/themify-icons.css
+   ref kart: /BultenKrediKartiBilgileri/ContentBddk/css/yanmenu.css
+   ref kart: /BultenKrediKartiBilgileri/ContentBddk/files/aciklama.pdf
+   ref kart: /BultenKrediKartiBilgileri/ContentBddk/fontawesome/css/font-awesome.min.css
+   ref kart: /BultenKrediKartiBilgileri/Home/BankaDegisti
+   ref kart: /BultenKrediKartiBilgileri/Home/DonemDegisti
+   ref kart: /BultenKrediKartiBilgileri/Home/SonucGetir
+   ref kart: https://www.bddk.gov.tr
+   ref kart: https://www.bddk.gov.tr/BultenAylikBdmk
+   ref kart: https://www.bddk.gov.tr/BultenGunluk
+   ref kart: https://www.bddk.gov.tr/BultenKrediKartiBilgileri 
+   ref kart: https://www.bddk.gov.tr/Sss/Liste/110
+   ref kart: https://www.bddk.gov.tr/bultenaylik
+   ref kart: https://www.bddk.gov.tr/bultenfinturk
+   ref kart: https://www.bddk.gov.tr/bultenhaftalik
+200      7266   2.5s https://www.bddk.org.tr/BultenKrediKartiBilgileri/tr/ 
+   ref kart_tr: /BultenKrediKartiBilgileri/
+   ref kart_tr: /BultenKrediKartiBilgileri/ContentBddk/bs/css/bootstrap.min.css
+   ref kart_tr: /BultenKrediKartiBilgileri/ContentBddk/css/duyuru.css
+   ref kart_tr: /BultenKrediKartiBilgileri/ContentBddk/css/icons.css
+   ref kart_tr: /BultenKrediKartiBilgileri/ContentBddk/css/icsayfa.css
+   ref kart_tr: /BultenKrediKartiBilgileri/ContentBddk/css/menu_bs.css
+   ref kart_tr: /BultenKrediKartiBilgileri/ContentBddk/css/responsive.css
+   ref kart_tr: /BultenKrediKartiBilgileri/ContentBddk/css/style.css
+   ref kart_tr: /BultenKrediKartiBilgileri/ContentBddk/css/themify-icons.css
+   ref kart_tr: /BultenKrediKartiBilgileri/ContentBddk/css/yanmenu.css
+   ref kart_tr: /BultenKrediKartiBilgileri/ContentBddk/files/aciklama.pdf
+   ref kart_tr: /BultenKrediKartiBilgileri/ContentBddk/fontawesome/css/font-awesome.min.css
+   ref kart_tr: https://www.bddk.gov.tr
+   ref kart_tr: https://www.bddk.gov.tr/BultenAylikBdmk
+   ref kart_tr: https://www.bddk.gov.tr/BultenGunluk
+   ref kart_tr: https://www.bddk.gov.tr/BultenKrediKartiBilgileri 
+   ref kart_tr: https://www.bddk.gov.tr/Sss/Liste/110
+   ref kart_tr: https://www.bddk.gov.tr/bultenaylik
+   ref kart_tr: https://www.bddk.gov.tr/bultenfinturk
+   ref kart_tr: https://www.bddk.gov.tr/bultenhaftalik
+200     90189   2.5s https://www.bddk.org.tr/BultenAylikBdmk 
+200      1777   1.3s https://www.bddk.org.tr/BultenAylikBdmk/ContentBddk/js/yanmenu.js 
+   ref bdmk: /BultenAylikBdmk/
+   ref bdmk: /BultenAylikBdmk/Content/chosen/chosen.css
+   ref bdmk: /BultenAylikBdmk/Content/jqGrid/ui.jqgrid.css
+   ref bdmk: /BultenAylikBdmk/Content/themes/redmond/jquery-ui-1.10.0.custom.min.css
+   ref bdmk: /BultenAylikBdmk/ContentBddk/bs/css/bootstrap.min.css
+   ref bdmk: /BultenAylikBdmk/ContentBddk/css/duyuru.css
+   ref bdmk: /BultenAylikBdmk/ContentBddk/css/icons.css
+   ref bdmk: /BultenAylikBdmk/ContentBddk/css/icsayfa.css
+   ref bdmk: /BultenAylikBdmk/ContentBddk/css/menu_bs.css
+   ref bdmk: /BultenAylikBdmk/ContentBddk/css/responsive.css
+   ref bdmk: /BultenAylikBdmk/ContentBddk/css/style.css
+   ref bdmk: /BultenAylikBdmk/ContentBddk/css/themify-icons.css
+   ref bdmk: /BultenAylikBdmk/ContentBddk/css/yanmenu.css
+   ref bdmk: /BultenAylikBdmk/ContentBddk/fancybox/jquery.fancybox.min.css
+   ref bdmk: /BultenAylikBdmk/ContentBddk/fontawesome/css/font-awesome.min.css
+   ref bdmk: /BultenAylikBdmk/en/Gosterim/DilDegistir
+   ref bdmk: /BultenAylikBdmk/tr/Gosterim/Aciklama
+   ref bdmk: /BultenAylikBdmk/tr/Gosterim/Faktoring
+   ref bdmk: /BultenAylikBdmk/tr/Gosterim/FinansalKiralamaBasitRaporGetir
+   ref bdmk: /BultenAylikBdmk/tr/Gosterim/FinansmanSirketleri
+   ref bdmk: /BultenAylikBdmk/tr/Gosterim/HaberBulteni
+   ref bdmk: /BultenAylikBdmk/tr/Gosterim/VYS
+   ref bdmk: https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i,900,900i
+   ref bdmk: https://www.bddk.gov.tr/
+   ref bdmk: https://www.bddk.gov.tr/BultenGunluk
+   ref bdmk: https://www.bddk.gov.tr/BultenKrediKartiBilgileri 
+   ref bdmk: https://www.bddk.gov.tr/Sss/Liste/110
+   ref bdmk: https://www.bddk.gov.tr/bultenaylik
+   ref bdmk: https://www.bddk.gov.tr/bultenfinturk
+   ref bdmk: https://www.bddk.gov.tr/bultenhaftalik
+   ref bdmk: https://www.bddk.org.tr/BultenGunluk
+   ref bdmk: https://www.bddk.org.tr/BultenKrediKartiBilgileri 
+   ref bdmk: https://www.bddk.org.tr/Sss/Liste/110
+   ref bdmk: https://www.bddk.org.tr/bultenaylik
+   ref bdmk: https://www.bddk.org.tr/bultenfinturk
+   ref bdmk: https://www.bddk.org.tr/bultenhaftalik
+200     90189   2.3s https://www.bddk.org.tr/BultenAylikBdmk/tr/ 
+200      1777   1.2s https://www.bddk.org.tr/BultenAylikBdmk/ContentBddk/js/yanmenu.js 
+   ref bdmk_tr: /BultenAylikBdmk/
+   ref bdmk_tr: /BultenAylikBdmk/Content/chosen/chosen.css
+   ref bdmk_tr: /BultenAylikBdmk/Content/jqGrid/ui.jqgrid.css
+   ref bdmk_tr: /BultenAylikBdmk/Content/themes/redmond/jquery-ui-1.10.0.custom.min.css
+   ref bdmk_tr: /BultenAylikBdmk/ContentBddk/bs/css/bootstrap.min.css
+   ref bdmk_tr: /BultenAylikBdmk/ContentBddk/css/duyuru.css
+   ref bdmk_tr: /BultenAylikBdmk/ContentBddk/css/icons.css
+   ref bdmk_tr: /BultenAylikBdmk/ContentBddk/css/icsayfa.css
+   ref bdmk_tr: /BultenAylikBdmk/ContentBddk/css/menu_bs.css
+   ref bdmk_tr: /BultenAylikBdmk/ContentBddk/css/responsive.css
+   ref bdmk_tr: /BultenAylikBdmk/ContentBddk/css/style.css
+   ref bdmk_tr: /BultenAylikBdmk/ContentBddk/css/themify-icons.css
+   ref bdmk_tr: /BultenAylikBdmk/ContentBddk/css/yanmenu.css
+   ref bdmk_tr: /BultenAylikBdmk/ContentBddk/fancybox/jquery.fancybox.min.css
+   ref bdmk_tr: /BultenAylikBdmk/ContentBddk/fontawesome/css/font-awesome.min.css
+   ref bdmk_tr: /BultenAylikBdmk/en/Gosterim/DilDegistir
+   ref bdmk_tr: /BultenAylikBdmk/tr/Gosterim/Aciklama
+   ref bdmk_tr: /BultenAylikBdmk/tr/Gosterim/Faktoring
+   ref bdmk_tr: /BultenAylikBdmk/tr/Gosterim/FinansalKiralamaBasitRaporGetir
+   ref bdmk_tr: /BultenAylikBdmk/tr/Gosterim/FinansmanSirketleri
+   ref bdmk_tr: /BultenAylikBdmk/tr/Gosterim/HaberBulteni
+   ref bdmk_tr: /BultenAylikBdmk/tr/Gosterim/VYS
+   ref bdmk_tr: https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i,900,900i
+   ref bdmk_tr: https://www.bddk.gov.tr/
+   ref bdmk_tr: https://www.bddk.gov.tr/BultenGunluk
+   ref bdmk_tr: https://www.bddk.gov.tr/BultenKrediKartiBilgileri 
+   ref bdmk_tr: https://www.bddk.gov.tr/Sss/Liste/110
+   ref bdmk_tr: https://www.bddk.gov.tr/bultenaylik
+   ref bdmk_tr: https://www.bddk.gov.tr/bultenfinturk
+   ref bdmk_tr: https://www.bddk.gov.tr/bultenhaftalik
+   ref bdmk_tr: https://www.bddk.org.tr/BultenGunluk
+   ref bdmk_tr: https://www.bddk.org.tr/BultenKrediKartiBilgileri 
+   ref bdmk_tr: https://www.bddk.org.tr/Sss/Liste/110
+   ref bdmk_tr: https://www.bddk.org.tr/bultenaylik
+   ref bdmk_tr: https://www.bddk.org.tr/bultenfinturk
+   ref bdmk_tr: https://www.bddk.org.tr/bultenhaftalik
+200    109060   2.6s https://www.bddk.org.tr/BultenAylik/tr/Home/Gelismis 
+ERR URLError: <urlopen error _ssl.c:1063: The handshake operation timed out> https://www.bddk.org.tr/BultenAylik/Content/ContentBddk/js/yanmenu.js 
+   ref gelismis: /BultenAylik/
+   ref gelismis: /BultenAylik/Content/ContentBddk/bs/css/bootstrap.min.css
+   ref gelismis: /BultenAylik/Content/ContentBddk/css/duyuru.css
+   ref gelismis: /BultenAylik/Content/ContentBddk/css/icons.css
+   ref gelismis: /BultenAylik/Content/ContentBddk/css/icsayfa.css
+   ref gelismis: /BultenAylik/Content/ContentBddk/css/menu_bs.css
+   ref gelismis: /BultenAylik/Content/ContentBddk/css/responsive.css
+   ref gelismis: /BultenAylik/Content/ContentBddk/css/style.css
+   ref gelismis: /BultenAylik/Content/ContentBddk/css/themify-icons.css
+   ref gelismis: /BultenAylik/Content/ContentBddk/css/yanmenu.css
+   ref gelismis: /BultenAylik/Content/ContentBddk/fancybox/jquery.fancybox.min.css
+   ref gelismis: /BultenAylik/Content/ContentBddk/fontawesome/css/font-awesome.min.css
+   ref gelismis: /BultenAylik/Content/button/button.css
+   ref gelismis: /BultenAylik/Content/chosen/chosen.css
+   ref gelismis: /BultenAylik/Content/jqGrid/ui.jqgrid.css
+   ref gelismis: /BultenAylik/Content/kendoWeb/kendo.blueopal.min.css
+   ref gelismis: /BultenAylik/Content/kendoWeb/kendo.common.min.css
+   ref gelismis: /BultenAylik/Content/ozel/Gelismis.css
+   ref gelismis: /BultenAylik/Content/themes/redmond/jquery-ui-1.10.0.custom.css
+   ref gelismis: /BultenAylik/en/Home/DilDegistir
+   ref gelismis: /BultenAylik/tr/Home/Aciklama
+   ref gelismis: /BultenAylik/tr/Home/Gelismis
+   ref gelismis: /BultenAylik/tr/Home/GelismisRaporGetir
+   ref gelismis: /BultenAylik/tr/Home/HaberBulteni
+   ref gelismis: http://www.bddk.org.tr/
+   ref gelismis: https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i,900,900i
+   ref gelismis: https://www.bddk.org.tr/BultenAylikBdmk
+   ref gelismis: https://www.bddk.org.tr/BultenGunluk
+   ref gelismis: https://www.bddk.org.tr/BultenKrediKartiBilgileri 
+   ref gelismis: https://www.bddk.org.tr/BultenaylikBdmk
+   ref gelismis: https://www.bddk.org.tr/Sss/Liste/110
+   ref gelismis: https://www.bddk.org.tr/bultenaylik
+   ref gelismis: https://www.bddk.org.tr/bultenfinturk
+   ref gelismis: https://www.bddk.org.tr/bultenhaftalik
+   ref gelismis: javascript:FormuGizle()
+   ref gelismis: javascript:FormuGoster()

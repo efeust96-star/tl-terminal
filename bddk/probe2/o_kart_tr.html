@@ -1,0 +1,200 @@
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kredi Kartı Bilgileri Uygulaması</title>
+    <meta name="description" content="" />
+    <meta name="keywords" content="" />
+    <link href="/BultenKrediKartiBilgileri/ContentBddk/bs/css/bootstrap.min.css" rel="stylesheet" type="text/css" />
+    <link href="/BultenKrediKartiBilgileri/ContentBddk/css/style.css" rel="stylesheet" type="text/css" />
+    <link href="/BultenKrediKartiBilgileri/ContentBddk/fontawesome/css/font-awesome.min.css" rel="stylesheet" type="text/css" />
+
+    <link href="/BultenKrediKartiBilgileri/ContentBddk/css/menu_bs.css" rel="stylesheet" />
+    <link href="/BultenKrediKartiBilgileri/ContentBddk/css/icons.css" rel="stylesheet" />
+    <link href="/BultenKrediKartiBilgileri/ContentBddk/css/duyuru.css" rel="stylesheet" />
+    <link href="/BultenKrediKartiBilgileri/ContentBddk/css/responsive.css" rel="stylesheet" />
+    <link href="/BultenKrediKartiBilgileri/ContentBddk/css/themify-icons.css" rel="stylesheet" />
+    <link href="/BultenKrediKartiBilgileri/ContentBddk/css/icsayfa.css" rel="stylesheet" />
+    <link href="/BultenKrediKartiBilgileri/ContentBddk/css/yanmenu.css" rel="stylesheet" />
+
+    <script src="/BultenKrediKartiBilgileri/ContentBddk/js/jquery.min.js"></script>
+    <script src="/BultenKrediKartiBilgileri/ContentBddk/bs/js/popper.min.js"></script>
+    <script src="/BultenKrediKartiBilgileri/ContentBddk/bs/js/bootstrap.min.js"></script>
+
+
+    <style>
+        #overlay {
+            position: fixed; /* Sit on top of the page content */
+            display: none; /* Hidden by default */
+            width: 100%; /* Full width (cover the whole page) */
+            height: 100%; /* Full height (cover the whole page) */
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background-color: rgba(0,0,0,0.5); /* Black background with opacity */
+            z-index: 2; /* Specify a stack order in case you're using a different order for other elements */
+            cursor: pointer; /* Add a pointer on hover */
+        }
+
+        #textInOverlay {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            font-size: 50px;
+            color: white;
+            transform: translate(-50%,-50%);
+            -ms-transform: translate(-50%,-50%);
+        }
+
+        .activatedItem {
+            background-color: #6EA7D1;
+            color: white;
+        }
+
+        #scrollUp {
+            display: none;
+            position: fixed;
+            bottom: 20px;
+            right: 30px;
+            z-index: 99;
+            font-size: 18px;
+            border: none;
+            outline: none;
+            background-color: #104c84;
+            color: white;
+            cursor: pointer;
+            padding: 15px;
+            border-radius: 4px;
+        }
+
+            #scrollUp:hover {
+                background-color: #104c84;
+            }
+    </style>
+
+
+    <script>
+
+        function overlayOn() {
+            document.getElementById("overlay").style.display = "block";
+        }
+
+        function overlayOff() {
+            document.getElementById("overlay").style.display = "none";
+        }
+        function showSubList(menu) {
+            $(".UstEleman-" + menu).toggle("slow");
+        }
+        window.onscroll = function () { scrollFunction() };
+
+        function scrollFunction() {
+            if (document.body.scrollTop > 20 || document.documentElement.scrollTop > 20) {
+                document.getElementById("scrollUp").style.display = "block";
+            } else {
+                document.getElementById("scrollUp").style.display = "none";
+            }
+        }
+
+        function topFunction() {
+
+            $("html,body").animate({ scrollTop: "0" }, "1000"); return false
+        }
+
+    </script>
+</head>
+
+
+<body>
+
+    <div class="ust hidden-md hidden-sm hidden-xs">
+        <div class="container">
+            <div class="col-xs-9 ustSolMenu">
+
+                <a href="https://www.bddk.gov.tr/bultenaylik" target="_blank">Aylık Bülten</a>
+                <a href="https://www.bddk.gov.tr/bultenhaftalik" target="_blank">Haftalık Bülten</a>
+                <a href="https://www.bddk.gov.tr/BultenGunluk" target="_blank">Günlük Bülten</a>
+                <a href="https://www.bddk.gov.tr/BultenAylikBdmk" target="_blank">BDMK Bülteni</a>
+                <a href="https://www.bddk.gov.tr/BultenKrediKartiBilgileri " target="_blank">Kredi Kartı Bilgileri</a>
+                <a href="https://www.bddk.gov.tr/bultenfinturk" target="_blank">FinTürk</a>
+                <a href="https://www.bddk.gov.tr/Sss/Liste/110" target="_blank">SSS</a>
+
+            </div>
+
+
+        </div>
+    </div>
+    <div class="banner hidden-md hidden-sm hidden-xs">
+        <a href="https://www.bddk.gov.tr">
+            <div class="container logo">
+
+            </div>
+        </a>
+    </div>
+
+
+    <div id="menu">
+        <nav class="navbar navbar-default">
+            <div class="navbar-header">
+                <button class="navbar-toggle" type="button" data-toggle="collapse" data-target=".js-navbar-collapse">
+                    <i class="fa fa-bars"></i>
+                </button>
+                <a href="https://www.bddk.gov.tr" class="navbar-brand lnkHomeMenu">
+                    <i class="ti-home hidden-md hidden-sm hidden-xs"></i>
+                    <img id="menutekilLogo" class="hidden-lg" src="/BultenKrediKartiBilgileri/ContentBddk/menu/tekilLogo.jpg" />
+                </a>
+
+
+            </div>
+            <div class="collapse navbar-collapse js-navbar-collapse">
+                <ul class="nav navbar-nav">
+                    <li>
+
+                        <a href="/BultenKrediKartiBilgileri/">Anasayfa</a>
+
+                    </li>
+
+                    <li>
+
+                        
+                        
+                        <a href="/BultenKrediKartiBilgileri/ContentBddk/files/aciklama.pdf" target="_blank">Açıklama</a>
+
+
+                    </li>
+                </ul>
+            </div>
+
+            <div class="collapse navbar-collapse js-navbar-collapse">
+                <ul class="nav navbar-nav"></ul>
+            </div>
+        </nav>
+    </div>
+    
+
+
+
+
+<div class="container content">
+    <div class="orta beyaz_golgeli PositionRelative">
+        <div class="row">
+            <div class="col-lg-12">
+                <div class="baslik"> Hata
+                </div>
+                 <p> Bir hata oluştu.</p>
+            </div>
+        </div>       
+    </div>
+</div>
+    <div id="overlay">
+        <div id="textInOverlay">
+            <i class="fa fa-spinner fa-spin fa-2x"></i>
+        </div>
+    </div>
+    <button onclick="topFunction()" id="scrollUp" title="Yukarı Kaydır"><i class="fa fa-chevron-up"></i></button>
+
+    
+</body>
+</html>

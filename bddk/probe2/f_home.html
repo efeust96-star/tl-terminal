@@ -1,0 +1,616 @@
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FinT&#252;rk</title>
+    <meta name="description" content="" />
+    <meta name="keywords" content="" />
+    <link href="/BultenFinturk/ContentBddk/bs/css/bootstrap.min.css" rel="stylesheet" type="text/css" />
+    <link href="/BultenFinturk/ContentBddk/css/style.css" rel="stylesheet" type="text/css" />
+    <link href="/BultenFinturk/ContentBddk/fontawesome/css/font-awesome.min.css" rel="stylesheet" type="text/css" />
+
+    <link href="/BultenFinturk/ContentBddk/css/menu_bs.css" rel="stylesheet" />
+    <link href="/BultenFinturk/ContentBddk/css/icons.css" rel="stylesheet" />
+    <link href="/BultenFinturk/ContentBddk/css/duyuru.css" rel="stylesheet" />
+    <link href="/BultenFinturk/ContentBddk/css/responsive.css" rel="stylesheet" />
+    <link href="/BultenFinturk/ContentBddk/css/themify-icons.css" rel="stylesheet" />
+    <link href="/BultenFinturk/ContentBddk/css/icsayfa.css" rel="stylesheet" />
+    <link href="/BultenFinturk/ContentBddk/css/yanmenu.css" rel="stylesheet" />
+
+    <script src="/BultenFinturk/ContentBddk/js/jquery.min.js"></script>
+    <script src="/BultenFinturk/ContentBddk/bs/js/popper.min.js"></script>
+    <script src="/BultenFinturk/ContentBddk/bs/js/bootstrap.min.js"></script>
+
+    <style>
+        #overlay {
+            position: fixed; /* Sit on top of the page content */
+            display: none; /* Hidden by default */
+            width: 100%; /* Full width (cover the whole page) */
+            height: 100%; /* Full height (cover the whole page) */
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background-color: rgba(0,0,0,0.5); /* Black background with opacity */
+            z-index: 2; /* Specify a stack order in case you're using a different order for other elements */
+            cursor: pointer; /* Add a pointer on hover */
+        }
+
+        #textInOverlay {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            font-size: 50px;
+            color: white;
+            transform: translate(-50%,-50%);
+            -ms-transform: translate(-50%,-50%);
+        }
+
+        .activatedItem {
+            background-color: #6EA7D1;
+            color: white;
+        }
+    </style>
+
+
+    <script>
+
+        function overlayOn() {
+            document.getElementById("overlay").style.display = "block";
+        }
+
+        function overlayOff() {
+            document.getElementById("overlay").style.display = "none";
+        }
+        function showSubList(menu) {
+            $(".UstEleman-" + menu).toggle("slow");
+        }
+
+    </script>
+</head>
+
+
+<body>
+
+    <div class="ust hidden-md hidden-sm hidden-xs">
+        <div class="container">
+            <div class="col-xs-9 ustSolMenu">
+
+                <a href="https://www.bddk.gov.tr/bultenaylik" target="_blank">Aylık Bülten</a>
+                <a href="https://www.bddk.gov.tr/bultenhaftalik" target="_blank">Haftalık Bülten</a>
+                <a href="https://www.bddk.gov.tr/BultenGunluk" target="_blank">Günlük Bülten</a>
+                <a href="https://www.bddk.gov.tr/BultenBdmk" target="_blank">BDMK Bülteni</a>
+                <a href="https://www.bddk.gov.tr/BultenKrediKartiBilgileri " target="_blank">Kredi Kartı Bilgileri</a>
+                                          
+                <a href="https://www.bddk.gov.tr/bultenfinturk" target="_blank">FinTürk</a>
+                <a href="https://www.bddk.gov.tr/Sss/Liste/110" target="_blank">SSS</a>
+
+            </div>
+
+
+        </div>
+    </div>
+    <div class="banner hidden-md hidden-sm hidden-xs">
+        <a href="https://www.bddk.gov.tr/">
+            <div class="container logo">
+
+            </div>
+        </a>
+    </div>
+
+
+    <div id="menu">
+        <nav class="navbar navbar-default">
+            <div class="navbar-header">
+                <button class="navbar-toggle" type="button" data-toggle="collapse" data-target=".js-navbar-collapse">
+                    <i class="fa fa-bars"></i>
+                </button>
+                <a href="https://www.bddk.gov.tr/" class="navbar-brand lnkHomeMenu">
+                    <i class="ti-home hidden-md hidden-sm hidden-xs"></i>
+                    <img id="menutekilLogo" class="hidden-lg" src="/BultenFinturk/ContentBddk/menu/tekilLogo.jpg" />
+                </a>
+
+
+            </div>
+
+            <div class="collapse navbar-collapse js-navbar-collapse">
+                <ul class="nav navbar-nav">
+                    <li>
+
+
+                        <a href="/BultenFinturk/">FinTürk</a>
+
+
+
+
+                    </li>
+                    <li>
+
+
+                        <a href="/BultenFinturk/tr/Home/HaberBulteni">Haber Bülteni</a>
+
+
+
+
+                    </li>
+                    <li>
+
+                        <a href="/BultenFinturk/tr/Home/Aciklama">Açıklama</a>
+
+
+                    </li>
+                </ul>
+                
+            </div>
+        </nav>
+    </div>
+    
+
+
+<div class="container content">
+    <div class="orta beyaz_golgeli PositionRelative">
+        <div class="row">
+            <div class="col-lg-12">
+                <div class="baslik">FinTürk-Coğrafi Dağılımı </div>
+
+            </div>
+        </div>
+        <div class="row">
+            <div class="col-md-8">
+
+
+
+                <table class="table table-bordered">
+
+                    <tr>
+                        <td style="width:20%;">
+                            Bilgi
+                        </td>
+                        <td style="width:30%;">
+
+                            <select id="ddlTablo" class="form-control">
+                                    <option value="1">Krediler (Bin TL)</option>
+                                    <option value="2">Mevduat (Bin TL)</option>
+                                    <option value="3">Bireysel Bankacılık (Bin TL)</option>
+                                    <option value="4">Se&#231;ilmiş Sekt&#246;rel Krediler (Bin TL)</option>
+                                    <option value="5">Oranlar (%)</option>
+                                    <option value="6">Şubeler (Adet) ve N&#252;fusa G&#246;re Dağılım (TL)</option>
+                                    <option value="7">Altın Kredileri ve Altın Mevduatı (Bin TL)</option>
+                            </select>
+
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            D&#246;nem
+                        </td>
+                        <td>
+
+
+                            <select id="ddlDonem" class="form-control">
+                                    <option value="2026-9">2026-9</option>
+                                    <option value="2026-6">2026-6</option>
+                                    <option value="2026-3">2026-3</option>
+                                    <option value="2025-12">2025-12</option>
+                                    <option value="2025-9">2025-9</option>
+                                    <option value="2025-6">2025-6</option>
+                                    <option value="2025-3">2025-3</option>
+                                    <option value="2024-12">2024-12</option>
+                                    <option value="2024-9">2024-9</option>
+                                    <option value="2024-6">2024-6</option>
+                                    <option value="2024-3">2024-3</option>
+                                    <option value="2023-12">2023-12</option>
+                                    <option value="2023-9">2023-9</option>
+                                    <option value="2023-6">2023-6</option>
+                                    <option value="2023-3">2023-3</option>
+                                    <option value="2022-12">2022-12</option>
+                                    <option value="2022-9">2022-9</option>
+                                    <option value="2022-6">2022-6</option>
+                                    <option value="2022-3">2022-3</option>
+                                    <option value="2021-12">2021-12</option>
+                                    <option value="2021-9">2021-9</option>
+                                    <option value="2021-6">2021-6</option>
+                                    <option value="2021-3">2021-3</option>
+                                    <option value="2020-12">2020-12</option>
+                                    <option value="2020-9">2020-9</option>
+                                    <option value="2020-6">2020-6</option>
+                                    <option value="2020-3">2020-3</option>
+                                    <option value="2019-12">2019-12</option>
+                                    <option value="2019-9">2019-9</option>
+                                    <option value="2019-6">2019-6</option>
+                                    <option value="2019-3">2019-3</option>
+                                    <option value="2018-12">2018-12</option>
+                                    <option value="2018-9">2018-9</option>
+                                    <option value="2018-6">2018-6</option>
+                                    <option value="2018-3">2018-3</option>
+                                    <option value="2017-12">2017-12</option>
+                                    <option value="2017-9">2017-9</option>
+                                    <option value="2017-6">2017-6</option>
+                                    <option value="2017-3">2017-3</option>
+                                    <option value="2016-12">2016-12</option>
+                                    <option value="2016-9">2016-9</option>
+                                    <option value="2016-6">2016-6</option>
+                                    <option value="2016-3">2016-3</option>
+                                    <option value="2015-12">2015-12</option>
+                                    <option value="2015-9">2015-9</option>
+                                    <option value="2015-6">2015-6</option>
+                                    <option value="2015-3">2015-3</option>
+                                    <option value="2014-12">2014-12</option>
+                                    <option value="2014-9">2014-9</option>
+                                    <option value="2014-6">2014-6</option>
+                                    <option value="2014-3">2014-3</option>
+                                    <option value="2013-12">2013-12</option>
+                                    <option value="2013-9">2013-9</option>
+                                    <option value="2013-6">2013-6</option>
+                                    <option value="2013-3">2013-3</option>
+                                    <option value="2012-12">2012-12</option>
+                                    <option value="2012-9">2012-9</option>
+                                    <option value="2012-6">2012-6</option>
+                                    <option value="2012-3">2012-3</option>
+                                    <option value="2011-12">2011-12</option>
+                                    <option value="2011-9">2011-9</option>
+                                    <option value="2011-6">2011-6</option>
+                                    <option value="2011-3">2011-3</option>
+                                    <option value="2010-12">2010-12</option>
+                                    <option value="2010-9">2010-9</option>
+                                    <option value="2010-6">2010-6</option>
+                                    <option value="2010-3">2010-3</option>
+                                    <option value="2009-12">2009-12</option>
+                                    <option value="2009-9">2009-9</option>
+                                    <option value="2009-6">2009-6</option>
+                                    <option value="2009-3">2009-3</option>
+                                    <option value="2008-12">2008-12</option>
+                                    <option value="2008-9">2008-9</option>
+                                    <option value="2008-6">2008-6</option>
+                                    <option value="2008-3">2008-3</option>
+                                    <option value="2007-12">2007-12</option>
+                            </select>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>Grup</td>
+                        <td>
+
+
+                            <select id="ddlTaraf" style="width:100%" multiple>
+                                    <option value="10001">SEKT&#214;R</option>
+                                    <option value="10002">MEVDUAT</option>
+                                    <option value="10003">KALKINMA VE YATIRIM</option>
+                                    <option value="10004">KATILIM</option>
+                                    <option value="10005">YABANCI</option>
+                                    <option value="10006">KAMU</option>
+                                    <option value="10007">YERLİ &#214;ZEL</option>
+                            </select>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>İl</td>
+                        <td>
+
+
+                            <select id="ddlSehir" style="width:100%" multiple>
+                                    <option value="HEPSİ">HEPSİ</option>
+                                    <option value="ANKARA">ANKARA</option>
+                                    <option value="İSTANBUL">İSTANBUL</option>
+                                    <option value="ADANA">ADANA</option>
+                                    <option value="ADIYAMAN">ADIYAMAN</option>
+                                    <option value="AFYONKARAHİSAR">AFYONKARAHİSAR</option>
+                                    <option value="AĞRI">AĞRI</option>
+                                    <option value="AKSARAY">AKSARAY</option>
+                                    <option value="AMASYA">AMASYA</option>
+                                    <option value="ANTALYA">ANTALYA</option>
+                                    <option value="ARDAHAN">ARDAHAN</option>
+                                    <option value="ARTVİN">ARTVİN</option>
+                                    <option value="AYDIN">AYDIN</option>
+                                    <option value="BALIKESİR">BALIKESİR</option>
+                                    <option value="BARTIN">BARTIN</option>
+                                    <option value="BATMAN">BATMAN</option>
+                                    <option value="BAYBURT">BAYBURT</option>
+                                    <option value="BİLECİK">BİLECİK</option>
+                                    <option value="BİNG&#214;L">BİNG&#214;L</option>
+                                    <option value="BİTLİS">BİTLİS</option>
+                                    <option value="BOLU">BOLU</option>
+                                    <option value="BURDUR">BURDUR</option>
+                                    <option value="BURSA">BURSA</option>
+                                    <option value="&#199;ANAKKALE">&#199;ANAKKALE</option>
+                                    <option value="&#199;ANKIRI">&#199;ANKIRI</option>
+                                    <option value="&#199;ORUM">&#199;ORUM</option>
+                                    <option value="DENİZLİ">DENİZLİ</option>
+                                    <option value="DİYARBAKIR">DİYARBAKIR</option>
+                                    <option value="D&#220;ZCE">D&#220;ZCE</option>
+                                    <option value="EDİRNE">EDİRNE</option>
+                                    <option value="ELAZIĞ">ELAZIĞ</option>
+                                    <option value="ERZİNCAN">ERZİNCAN</option>
+                                    <option value="ERZURUM">ERZURUM</option>
+                                    <option value="ESKİŞEHİR">ESKİŞEHİR</option>
+                                    <option value="GAZİANTEP">GAZİANTEP</option>
+                                    <option value="GİRESUN">GİRESUN</option>
+                                    <option value="G&#220;M&#220;ŞHANE">G&#220;M&#220;ŞHANE</option>
+                                    <option value="HAKKARİ">HAKKARİ</option>
+                                    <option value="HATAY">HATAY</option>
+                                    <option value="IĞDIR">IĞDIR</option>
+                                    <option value="ISPARTA">ISPARTA</option>
+                                    <option value="İZMİR">İZMİR</option>
+                                    <option value="KAHRAMANMARAŞ">KAHRAMANMARAŞ</option>
+                                    <option value="KARAB&#220;K">KARAB&#220;K</option>
+                                    <option value="KARAMAN">KARAMAN</option>
+                                    <option value="KARS">KARS</option>
+                                    <option value="KASTAMONU">KASTAMONU</option>
+                                    <option value="KAYSERİ">KAYSERİ</option>
+                                    <option value="KIRIKKALE">KIRIKKALE</option>
+                                    <option value="KIRKLARELİ">KIRKLARELİ</option>
+                                    <option value="KIRŞEHİR">KIRŞEHİR</option>
+                                    <option value="KİLİS">KİLİS</option>
+                                    <option value="KOCAELİ">KOCAELİ</option>
+                                    <option value="KONYA">KONYA</option>
+                                    <option value="K&#220;TAHYA">K&#220;TAHYA</option>
+                                    <option value="MALATYA">MALATYA</option>
+                                    <option value="MANİSA">MANİSA</option>
+                                    <option value="MARDİN">MARDİN</option>
+                                    <option value="MERSİN">MERSİN</option>
+                                    <option value="MUĞLA">MUĞLA</option>
+                                    <option value="MUŞ">MUŞ</option>
+                                    <option value="NEVŞEHİR">NEVŞEHİR</option>
+                                    <option value="NİĞDE">NİĞDE</option>
+                                    <option value="ORDU">ORDU</option>
+                                    <option value="OSMANİYE">OSMANİYE</option>
+                                    <option value="RİZE">RİZE</option>
+                                    <option value="SAKARYA">SAKARYA</option>
+                                    <option value="SAMSUN">SAMSUN</option>
+                                    <option value="SİİRT">SİİRT</option>
+                                    <option value="SİNOP">SİNOP</option>
+                                    <option value="SİVAS">SİVAS</option>
+                                    <option value="ŞANLIURFA">ŞANLIURFA</option>
+                                    <option value="ŞIRNAK">ŞIRNAK</option>
+                                    <option value="TEKİRDAĞ">TEKİRDAĞ</option>
+                                    <option value="TOKAT">TOKAT</option>
+                                    <option value="TRABZON">TRABZON</option>
+                                    <option value="TUNCELİ">TUNCELİ</option>
+                                    <option value="UŞAK">UŞAK</option>
+                                    <option value="VAN">VAN</option>
+                                    <option value="YALOVA">YALOVA</option>
+                                    <option value="YOZGAT">YOZGAT</option>
+                                    <option value="YURT DIŞI">YURT DIŞI</option>
+                                    <option value="ZONGULDAK">ZONGULDAK</option>
+                            </select>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td></td>
+                        <td><button id="btnVeriGetir" class="btn btn-primary pull-right">Rapor Oluştur</button></td>
+                    </tr>
+                    
+                    <tr>
+                        <td colspan="4">
+
+                            <table id="grdVeri"></table>
+                            <div id="pager" style="text-align: center; width: 100%;">
+                            </div>
+                            <label id="lblUyari" style="font-size: 12px; font-weight: normal; color: #FF0000"></label>
+                        </td>
+                    </tr>
+                </table>
+
+
+
+            </div>
+        </div>
+    </div>
+</div>
+
+
+
+<div class="modal fade" id="modal" role="dialog">
+    <div class="modal-dialog">
+
+        <!-- Modal content-->
+        <div class="modal-content">
+            <div class="modal-header">
+                <button type="button" class="close" data-dismiss="modal">&times;</button>
+                <h4 class="modal-title">Uyarı!</h4>
+            </div>
+            <div class="modal-body">
+                <p></p>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-default" data-dismiss="modal">Kapat</button>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <div id="overlay">
+        <div id="textInOverlay">
+            <i class="fa fa-spinner fa-spin fa-2x"></i>
+        </div>
+    </div>
+
+    
+    
+    <link href="/BultenFinturk/Content/themes/redmond/jquery-ui-1.10.0.custom.css" rel="stylesheet" type="text/css" />
+    <link href="/BultenFinturk/Content/jqGrid/ui.jqgrid.css" rel="stylesheet" type="text/css" />
+    <link href="/BultenFinturk/Content/ozel/Basit.css" rel="stylesheet" type="text/css" />
+    <link href="/BultenFinturk/Content/button/button.css" rel="stylesheet" type="text/css" />
+    <link href="/BultenFinturk/Content/select2/select2.css" rel="stylesheet" type="text/css" />
+
+    <style type="text/css">
+        .ui-jqgrid tr.jqgrow td {
+            line-height: 0.4;
+        }
+    </style>
+
+    <script src="/BultenFinturk/Scripts/jquery-ui-1.10.0.custom.min.js" type="text/javascript"></script>
+    <script src="/BultenFinturk/Scripts/jquery.validate.min.js" type="text/javascript"></script>
+        <script src="/BultenFinturk/Scripts/jqGrid/grid.locale-tr.js" type="text/javascript"></script>
+    <script src="/BultenFinturk/Scripts/jqGrid/jquery.jqGrid.min.js" type="text/javascript"></script>
+    <script src="/BultenFinturk/Scripts/select2/select2.min.js" type="text/javascript"></script>
+    
+    <script type="text/javascript">
+        jQuery(document).ready(function () {
+
+            $('#ddlTaraf').select2({ closeOnSelect: false });
+            //sektör seçili
+            $('#ddlTaraf').select2('val', "10001");
+            $('#ddlSehir').select2({ closeOnSelect: false });
+            //HEPSİ secili
+            $('#ddlSehir').select2('val', "HEPSİ");
+
+            jQuery("#btnVeriGetir").click(function (){
+                VeriGetir();
+            });
+
+        });
+
+        function VeriGetir() {
+            var seciliTabloNo = $("#ddlTablo").val();
+            var seciliDonem = $('#ddlDonem').val();
+            var seciliTaraf = $("#ddlTaraf").val();
+            overlayOn();
+
+            var seciliSehir = $("#ddlSehir").val();
+            if (seciliTaraf != null) {
+                if (seciliSehir != null) {
+                    var tarafNesne = {};
+                    for (var i = 0; i < seciliTaraf.length; i++) {
+                        tarafNesne[i] = seciliTaraf[i];
+                    }
+                    var sehirNesne = {};
+                    for (var i = 0; i < seciliSehir.length; i++) {
+                        sehirNesne[i] = seciliSehir[i];
+                    }
+                    $('#lblUyari').html("");
+                    $('#grdVeri').jqGrid('GridUnload');
+                    $.ajax(
+                        {
+                            type: 'POST',
+                            url: '/BultenFinturk/tr/Home/VeriGetir',
+                            data: { tabloNo: seciliTabloNo, donem: seciliDonem, 'tarafList': tarafNesne, 'sehirList': sehirNesne },
+                            dataType: "json",
+                            success: function (result) {  
+                                    console.log(result);
+                                    var colModels = result.Json.colModels;
+                                    var colNames = result.Json.colNames;
+                                    var data = result.Json.data;
+
+
+                                    var uyari = result.Json.uyari;
+                                    $("#divVeri").show();
+                                    //              jQuery("#grdTest").setGridParam({rowNum:10,datatype:"json" }).trigger('reloadGrid');
+                                    $("#grdVeri").jqGrid({
+                                        datatype: 'jsonstring',
+                                        datastr: data,
+                                        colNames: colNames,
+                                        colModel: colModels,
+                                        jsonReader: {
+                                            root: 'rows',
+                                            //When using JSON data with named values (i.e the repeatitems option is false)
+                                            //basit gosterimde dinamik gelen datatable da object olustururrken column ismi vermiyoruz  bu yuzden repeatitems:true
+                                            repeatitems: true
+                                        },
+                                        grouping: false,
+                                        groupingView: { groupField: ['Grup'], groupColumnShow: false, groupCollapse: false, plusicon: 'ui-icon-circle-plus', minusicon: 'ui-icon-circle-minus' },
+                                        gridview: true,
+                                        pager: $('#pager'),
+                                        rowNum: 250,
+                                        rowList: [50, 100, 250, 500],
+                                        loadComplete: function () {
+                                            $("#btnExcel").find(".ui-icon").css({ "background-image": "Url('/BultenFinturk/Images/excel.png')", "background-position": "0" });
+                                            $("#btnPdf").find(".ui-icon").css({ "background-image": "Url('/BultenFinturk/Images/pdf.png')", "background-position": "right" });
+                                        },
+                                        viewrecords: true,
+                                        autowidth: true,
+
+                                        height: '100%',
+                                        //        rownumbers: true,
+                                        //caption: 'Dönem Verisi',
+                                        //   shrinkToFit: true,
+                                        footerrow: false
+                                    }); //end jqgrid
+                                    $('#lblUyari').html(uyari);
+                                    $('#grdVeri').jqGrid('navGrid', '#pager', { add: false, edit: false, del: false, search: false, refresh: false });
+                                    $('#grdVeri').jqGrid('navButtonAdd', '#pager', {
+                                        caption: '<span class="ui-pg-button-text">Excel</span>',
+                                        id: "btnExcel",
+                                        buttonicon: "ui-icon-bookmark",
+
+                                        onClickButton: function () {
+                                            var tarafNesne = {};
+
+                                            for (var i = 0; i < seciliTaraf.length; i++) {
+                                                tarafNesne[i] = seciliTaraf[i];
+                                            }
+                                            window.location = '/BultenFinturk/tr/Home/ExceleAktar' + '?' +
+                                                $.param({
+                                                    tabloNo: seciliTabloNo, donem: seciliDonem, 'tarafList': tarafNesne, 'sehirList': sehirNesne
+                                                });
+                                        }
+                                    });
+                                    $('#grdVeri').jqGrid('navButtonAdd', '#pager', {
+                                        caption: '<span class="ui-pg-button-text">' + 'Metaveri' + '</span>',
+                                        id: "btnPdf",
+                                        buttonicon: "ui-icon-bookmark",
+                                        onClickButton: function () {
+                                            window.location = '/BultenFinturk/tr/Home/MetaveriPdfIndir' + '?' +
+                                        $.param({
+                                            tabloNo: seciliTabloNo,
+                                            
+                                        });
+                                        }
+                                    });
+                                     $('#grdVeri').trigger('reloadGrid');
+                                
+
+                                overlayOff();
+
+                            },
+                            error: function (xhr, ajaxOptions, thrownError) {
+                                console.log(xhr.responseText);
+                                console.log(thrownError);
+                            }
+
+                                        //error: function(xhr, textStatus, error){
+                                        //  console.log(xhr.statusText);
+                                        //  console.log(textStatus);
+                                        //  console.log(error);
+                                        //error: function(result) {
+                                        //  alert(result.error);
+                                        //}
+
+
+
+                        }); //end ajax
+} else {
+    if ($('#lblSehir').text().indexOf("Şehir") != -1)
+        alert("Şehir seçmediniz!");
+    else
+        alert("You did not choose any group!");
+}
+} else {
+    if ($('#lblTaraf').text().indexOf("Taraf") != -1)
+        alert("Taraf bilgisi seçmediniz!");
+    else
+        alert("You did not choose any group!");
+}
+        }
+    </script>
+    
+
+</body>
+</html>
