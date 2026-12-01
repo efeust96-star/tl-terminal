@@ -13,7 +13,11 @@
   const Mo = { tipDate: ML, xFmt: MY }, Qo = { tipDate: QL, xFmt: QY, pad: 0.2 }, Wo = { tipDate: (d) => 'w/e ' + TT.dt(d) };
   const K = (key, label, color) => ({ key, label, color });
   const td = (tr, t, cls) => { const c = tr.insertCell(); c.textContent = t; if (cls) c.className = cls; if (String(t).length > 40) c.title = t; return c; };
-  const kv = (id, gs, fn) => D(id, gs, (el) => { const r = fn(); el.textContent = r ? r.text : '—'; tone(el, r && r.tone, r && r.inv); });
+  // optional groups: drawn without them, redrawn once they arrive (e.g. the USD tables while the history backfills)
+  const optW = {};
+  const opt = (name, g) => { if (store[g]) return; if (!optW[g]) { optW[g] = new Set(); F.ld(g).then(() => optW[g].forEach((n) => window.TTredraw && window.TTredraw(n))).catch(() => {}); } optW[g].add(name); };
+  const DO = (name, gs, og, fn) => D(name, gs, (el) => { og.forEach((g) => opt(name, g)); return fn(el); });
+  const kv = (id, gs, fn) => D(id, gs.filter((g) => g !== MU), (el) => { if (gs.includes(MU)) opt(id, MU); const r = fn(); el.textContent = r ? r.text : '—'; tone(el, r && r.tone, r && r.inv); });
   const pct = (a, b) => isN(a) && isN(b) && b > 0 && a > 0 ? (a / b - 1) * 100 : null;
   const yy = (sr, p) => { const q = p && near(sr, yago(p.x), 20); return q ? pct(p.y, q.y) : null; };
   const yyW = (sr, p) => { const q = p && near(sr, yago(p.x), 4); return q ? pct(p.y, q.y) : null; };
@@ -52,11 +56,11 @@
 
   // ---- KPIs ----
   kv('b-k-ast', [MT(1)], () => { const p = last(MT(1), IT.ast); return p && { text: TN(p.y) + ' TL' }; });
-  kv('b-k-ast-c', [MT(1), MU], () => { const sr = s(MT(1), IT.ast), p = lastN(sr), u = last(MU, IT.ast), g = yy(sr, p); return p && { text: 'total assets · ' + ML(p.x) + ' · y/y ' + SG(g, 1) + '% · $' + N(u.y / 1e3, 0) + ' bn', tone: g }; });
+  kv('b-k-ast-c', [MT(1), MU], () => { const sr = s(MT(1), IT.ast), p = lastN(sr), u = last(MU, IT.ast), g = yy(sr, p); return p && { text: 'total assets · ' + ML(p.x) + ' · y/y ' + SG(g, 1) + '%' + (u ? ' · $' + N(u.y / 1e3, 0) + ' bn' : ''), tone: g }; });
   kv('b-k-lon', [MT(1)], () => { const p = last(MT(1), IT.loan); return p && { text: TN(p.y) + ' TL' }; });
-  kv('b-k-lon-c', [MT(1), MU], () => { const sr = s(MT(1), IT.loan), p = lastN(sr), f = lastN(fxAdj(IT.loan)); return p && { text: 'cash loans · y/y ' + SG(yy(sr, p), 1) + '% · FX-adjusted ' + SG(f && f.y, 1) + '%' }; });
+  kv('b-k-lon-c', [MT(1), MU], () => { const sr = s(MT(1), IT.loan), p = lastN(sr), f = lastN(fxAdj(IT.loan)); return p && { text: 'cash loans · y/y ' + SG(yy(sr, p), 1) + '%' + (f ? ' · FX-adjusted ' + SG(f.y, 1) + '%' : '') }; });
   kv('b-k-dep', [MT(1)], () => { const p = last(MT(1), IT.dep); return p && { text: TN(p.y) + ' TL' }; });
-  kv('b-k-dep-c', [MT(1), MU], () => { const sr = s(MT(1), IT.dep), p = lastN(sr), f = lastN(fxAdj(IT.dep)); return p && { text: 'deposits · y/y ' + SG(yy(sr, p), 1) + '% · FX-adjusted ' + SG(f && f.y, 1) + '%' }; });
+  kv('b-k-dep-c', [MT(1), MU], () => { const sr = s(MT(1), IT.dep), p = lastN(sr), f = lastN(fxAdj(IT.dep)); return p && { text: 'deposits · y/y ' + SG(yy(sr, p), 1) + '%' + (f ? ' · FX-adjusted ' + SG(f.y, 1) + '%' : '') }; });
   kv('b-k-eq', [MT(1)], () => { const p = last(MT(1), IT.eq); return p && { text: TN(p.y) + ' TL' }; });
   kv('b-k-eq-c', [MT(1)], () => { const e = last(MT(1), IT.eq), a = last(MT(1), IT.ast), sr = s(MT(1), IT.eq); return e && { text: 'equity · ' + N(e.y / a.y * 100, 1) + '% of assets · y/y ' + SG(yy(sr, e), 0) + '%' }; });
   kv('b-k-np', [MT(2)], () => { const p = lastN(p12(null, PL.ni)); return p && { text: N(p.y / 1e3, 0) + ' bn TL' }; });
@@ -70,17 +74,17 @@
   kv('b-k-ld', [MT(15)], () => { const p = last(MT(15), R.ld); return p && { text: N(p.y, 1) + '%' }; });
   kv('b-k-ld-c', [MT(1)], () => { const l = last(MT(1), IT.loan, 'TP'), d = last(MT(1), IT.dep, 'TP'), lf = last(MT(1), IT.loan, 'YP'), df = last(MT(1), IT.dep, 'YP'); return l && { text: 'loans / deposits · TL ' + N(l.y / d.y * 100, 0) + '% · FX ' + N(lf.y / df.y * 100, 0) + '%' }; });
   kv('b-k-dol', [MT(1)], () => { const f = last(MT(1), IT.dep, 'YP'), t = last(MT(1), IT.dep, 'Toplam'); return f && { text: N(f.y / t.y * 100, 1) + '%' }; });
-  kv('b-k-dol-c', [MT(1), MU], () => { const u = last(MU, IT.dep, 'YP'), sr = shareOf(s(MT(1), IT.dep, 'YP'), s(MT(1), IT.dep, 'Toplam')), p = lastN(sr), q = near(sr, yago(p.x), 20); return u && { text: 'FX deposits $' + N(u.y / 1e3, 0) + ' bn · 1y ' + SG(q ? p.y - q.y : null, 1) + 'pp', tone: q ? p.y - q.y : null, inv: true }; });
+  kv('b-k-dol-c', [MT(1), MU], () => { const u = last(MU, IT.dep, 'YP'), sr = shareOf(s(MT(1), IT.dep, 'YP'), s(MT(1), IT.dep, 'Toplam')), p = lastN(sr), q = near(sr, yago(p.x), 20); return p && { text: (u ? 'FX deposits $' + N(u.y / 1e3, 0) + ' bn · ' : 'FX share · ') + '1y ' + SG(q ? p.y - q.y : null, 1) + 'pp', tone: q ? p.y - q.y : null, inv: true }; });
   const nimS = () => perAvg(p12(null, PL.nii), s(MT(1), IT.ast));
   kv('b-k-nim', [MT(1), MT(2)], () => { const p = lastN(nimS()); return p && { text: N(p.y, 2) + '%' }; });
   kv('b-k-nim-c', [MT(1), MT(2)], () => { const r = nimS(), p = lastN(r), q = near(r, yago(p.x), 20); return p && { text: 'net interest income, 12m / avg assets · 1y ' + SG(q ? p.y - q.y : null, 2) + 'pp', tone: q ? p.y - q.y : null }; });
   kv('b-k-nb', [MT(16)], () => { const b = last(MT(16), /^banka sayisi/), br = last(MT(16), /^yurt ici sube sayisi/); return b && { text: N(b.y, 0) + ' · ' + N(br.y / 1e3, 1) + 'k' }; });
   kv('b-k-nb-c', [MT(16)], () => { const a = last(MT(16), /^atm sayisi/), p = last(MT(16), /^yurt ici personel/); return a && { text: 'banks · branches · ' + N(p.y / 1e3, 0) + 'k staff · ' + N(a.y / 1e3, 1) + 'k ATMs' }; });
 
-  D('b-m-story', [MT(1), MT(2), MT(12), MT(15), MU], (el) => {
+  DO('b-m-story', [MT(1), MT(2), MT(12), MT(15)], [MU], (el) => {
     const L = [];
     const a = s(MT(1), IT.ast), pa = lastN(a), l = s(MT(1), IT.loan), pl = lastN(l), d = s(MT(1), IT.dep), pd = lastN(d), fl = lastN(fxAdj(IT.loan));
-    if (pa) L.push(['SIZE', 'At the end of ' + ML(pa.x) + ' Turkish banks held ' + TN(pa.y) + ' TL of assets ($' + N(last(MU, IT.ast).y / 1e3, 0) + ' bn), ' + SG(yy(a, pa), 0) + '% more than a year earlier. Loans grew ' + SG(yy(l, pl), 0) + '% (' + SG(fl && fl.y, 0) + '% at constant exchange rates) and deposits ' + SG(yy(d, pd), 0) + '%.']);
+    if (pa) L.push(['SIZE', 'At the end of ' + ML(pa.x) + ' Turkish banks held ' + TN(pa.y) + ' TL of assets' + (last(MU, IT.ast) ? ' ($' + N(last(MU, IT.ast).y / 1e3, 0) + ' bn)' : '') + ', ' + SG(yy(a, pa), 0) + '% on a year earlier. Loans grew ' + SG(yy(l, pl), 0) + '%' + (fl ? ' (' + SG(fl.y, 0) + '% at constant exchange rates)' : '') + ' and deposits ' + SG(yy(d, pd), 0) + '%.']);
     const n = s(MT(15), R.npl), pn = lastN(n), qn = pn && near(n, yago(pn.x), 20), c = lastN(s(MT(12), CAR));
     if (pn) L.push(['QUALITY', 'Non-performing loans are ' + N(pn.y, 2) + '% of cash loans, ' + (qn ? (pn.y >= qn.y ? 'up ' : 'down ') + N(Math.abs(pn.y - qn.y), 2) + 'pp on a year earlier' : '') + '. Capital adequacy is ' + N(c && c.y, 1) + '% against a legal minimum of 8%.']);
     const r = roeS(), pr = lastN(r), np = lastN(p12(null, PL.ni)), nm = lastN(nimS());
@@ -95,7 +99,7 @@
   asofEl('bm-asof', (ix) => 'Data: BDDK monthly bulletin, ' + firstOf(ix, 'm/') + ' to ' + lastOf(ix, 'm/') + ' · ' + ix.files.filter((x) => x.p.startsWith('m/')).length + ' tables × groups stored · checked ' + ix.asof.replace('T', ' ').replace('Z', ' UTC') + '. History before ' + firstOf(ix, 'm/t15/') + ' is still being downloaded.');
 
   // ---- BSUM ----
-  D('b-m-grw', [MT(1), MU], (el) => LN(el, [ln('Total assets', C.wh, yoy(s(MT(1), IT.ast))), ln('Loans', C.am, yoy(s(MT(1), IT.loan)), { width: 2.5 }), ln('Deposits', C.cy, yoy(s(MT(1), IT.dep))), ln('Loans, FX-adjusted', C.am, fxAdj(IT.loan), { dash: true }), ln('Deposits, FX-adjusted', C.cy, fxAdj(IT.dep), { dash: true })], Object.assign({ yFmt: (v) => N(v, 0) + '%', tipFmt: (v) => SG(v, 1) + '%', refs: [{ y: 0, label: '' }] }, Mo)));
+  DO('b-m-grw', [MT(1)], [MU], (el) => LN(el, [ln('Total assets', C.wh, yoy(s(MT(1), IT.ast))), ln('Loans', C.am, yoy(s(MT(1), IT.loan)), { width: 2.5 }), ln('Deposits', C.cy, yoy(s(MT(1), IT.dep))), ln('Loans, FX-adjusted', C.am, fxAdj(IT.loan), { dash: true }), ln('Deposits, FX-adjusted', C.cy, fxAdj(IT.dep), { dash: true })], Object.assign({ yFmt: (v) => N(v, 0) + '%', tipFmt: (v) => SG(v, 1) + '%', refs: [{ y: 0, label: '' }] }, Mo)));
   D('b-m-key', [MT(1), MT(2), MT(12), MT(15)], (el) => LN(el, [ln('NPL ratio', C.rd, s(MT(15), R.npl), { width: 2.5 }), ln('Capital adequacy', C.cy, s(MT(12), CAR)), ln('Return on equity (12m)', C.gr, roeS()), ln('NPL coverage ÷ 10', C.gy, s(MT(15), R.cov, null, 0.1), { dash: true })], Object.assign({ yFmt: (v) => N(v, 0) + '%', tipFmt: (v) => N(v, 2) + '%' }, Mo)));
   const shareLines = (list) => { const tot = s(MT(1), IT.ast); return list.map(([g, c]) => ln(GRP[g], c, shareOf(s(MT(1, g), IT.ast), tot), { width: 2.5 })); };
   D('b-m-shr', [MT(1), ...OWN.map(([g]) => MT(1, g))], (el) => LN(el, shareLines(OWN), Object.assign({ yFmt: (v) => N(v, 0) + '%', tipFmt: (v) => N(v, 1) + '%' }, Mo)));
@@ -162,7 +166,7 @@
   });
 
   // ---- BLON ----
-  D('b-l-tf', [MT(1), MU], (el) => LN(el, [ln('TL loans', C.am, yoy(s(MT(1), IT.loan, 'TP')), { width: 2.5 }), ln('FX loans, in dollars', C.cy, yoy(s(MU, IT.loan, 'YP')), { width: 2.5 }), ln('TL deposits', C.am, yoy(s(MT(1), IT.dep, 'TP')), { dash: true }), ln('FX deposits, in dollars', C.cy, yoy(s(MU, IT.dep, 'YP')), { dash: true })], Object.assign({ yFmt: (v) => N(v, 0) + '%', tipFmt: (v) => SG(v, 1) + '%', refs: [{ y: 0, label: '' }] }, Mo)));
+  DO('b-l-tf', [MT(1)], [MU], (el) => LN(el, [ln('TL loans', C.am, yoy(s(MT(1), IT.loan, 'TP')), { width: 2.5 }), ln('FX loans, in dollars', C.cy, yoy(s(MU, IT.loan, 'YP')), { width: 2.5 }), ln('TL deposits', C.am, yoy(s(MT(1), IT.dep, 'TP')), { dash: true }), ln('FX deposits, in dollars', C.cy, yoy(s(MU, IT.dep, 'YP')), { dash: true })], Object.assign({ yFmt: (v) => N(v, 0) + '%', tipFmt: (v) => SG(v, 1) + '%', refs: [{ y: 0, label: '' }] }, Mo)));
   D('b-l-typ', [MT(3)], (el) => {
     const g = MT(3), m = (re) => new Map(s(g, re, 'Toplam').map((p) => [p.d, p.y])); const tot = s(g, /^toplam krediler$/, 'Toplam');
     const con = m(/^tuketici kredileri$/), crd = m(/^kredi kartlari$/), fin = m(/^mali kesime/), abr = m(/^yurt disi yerlesiklere/), exp = m(/^ihracat kredileri$/), wc = m(/^isletme kredileri$/), inv = m(/^diger yatirim kredileri$/), ins = m(/^taksitli ticari krediler$/);
@@ -236,7 +240,7 @@
     el.replaceChildren(); const tot = last(MT(1), IT.ast);
     const rows = GL.map((g) => {
       const a = s(MT(1, g), IT.ast), pa = lastN(a); if (!pa) return null; const l = s(MT(1, g), IT.loan), d = s(MT(1, g), IT.dep);
-      return { g, a: pa.y, sh: tot ? pa.y / tot.y * 100 : null, lg: yy(l, lastN(l)), dg: yy(d, lastN(d)), npl: (last(MT(15, g), R.npl) || {}).y, car: (last(MT(15, g), R.car) || {}).y, roe: (lastN(roeS(g)) || {}).y, nim: (lastN(perAvg(p12(MT(2, g), PL.nii), a)) || {}).y, ld: (last(MT(15, g), R.ld) || {}).y };
+      return { g, a: pa.y, sh: tot ? pa.y / tot.y * 100 : null, lg: yy(l, lastN(l)), dg: yy(d, lastN(d)), npl: (last(MT(15, g), R.npl) || {}).y, car: (last(MT(15, g), R.car) || {}).y, roe: (lastN(roeS(g)) || {}).y, nim: (lastN(perAvg(p12(MT(2, g), PL.nii), a)) || {}).y, ld: (last(MT(15, g), R.ld) || {}).y || null };
     }).filter(Boolean);
     const S0 = rows.find((r) => r.g === 'sektor') || {};
     rows.forEach((r) => {
@@ -260,7 +264,7 @@
       ui.m.addEventListener('change', () => { el.__st.m = ui.m.value; paintG(el); });
       return ui;
     },
-    update(el) { if (!el.__ui || hidden(el)) return; if (!el.__ui.t.options.length) Object.entries({ '01': 'Bilanço', '02': 'Kâr-Zarar', '03': 'Krediler', '04': 'Tüketici Kredileri', '05': 'Sektörel Krediler', '06': 'KOBİ', '08': 'Menkul Kıymetler', '09': 'Mevduat (türler)', '10': 'Mevduat (vade)', 11: 'Likidite', 12: 'Sermaye Yeterliliği', 13: 'YP Pozisyonu', 14: 'Bilanço Dışı', 15: 'Rasyolar', 16: 'Diğer Bilgiler' }).forEach(([k, v]) => el.__ui.t.appendChild(new Option('Table ' + (+k) + ' · ' + v, String(k).padStart(2, '0')))); paintG(el); }
+    update(el) { if (!el.__ui || hidden(el)) return; if (!el.__ui.t.options.length) { [['01', 'Bilanço'], ['02', 'Kâr-Zarar'], ['03', 'Krediler'], ['04', 'Tüketici Kredileri'], ['05', 'Sektörel Krediler'], ['06', 'KOBİ'], ['08', 'Menkul Kıymetler'], ['09', 'Mevduat (türler)'], ['10', 'Mevduat (vade)'], ['11', 'Likidite'], ['12', 'Sermaye Yeterliliği'], ['13', 'YP Pozisyonu'], ['14', 'Bilanço Dışı'], ['15', 'Rasyolar'], ['16', 'Diğer Bilgiler']].forEach(([k, v]) => el.__ui.t.appendChild(new Option('Table ' + (+k) + ' · ' + v, k))); el.__ui.t.value = el.__st.t; } paintG(el); }
   });
   function paintG(el) {
     const ui = el.__ui, st = el.__st, gs = MAIN.map((g) => 'b:m/t' + st.t + '/' + g);
@@ -418,11 +422,12 @@
 
   // ======================================================================= FINTÜRK
   let city = null; try { city = localStorage.getItem('tt-city'); } catch (e) { /* */ }
-  const FG = [FT(1), FT(2), FT(5), FT(6)];
+  const FG = [FT(1), FT(2)];
+  const fv = (g, c) => (fsnap(g, null, c) || { v: {} }).v;
   const fsnap = (g, re, c) => { const j = store[g]; if (!j) return null; const L = j.d.length - 1, k = B.colOf(g, c); const out = {}; j.items.forEach((it, i) => { const v = j.v[j.I[i + ':' + k]][L]; if (isN(v)) out[it.n] = v; }); return { d: j.d[L], x: j.X[L], v: out }; };
   const fprev = (g, c, back) => { const j = store[g]; if (!j) return null; const L = j.d.length - 1 - back, k = B.colOf(g, c); if (L < 0) return null; const out = {}; j.items.forEach((it, i) => { const v = j.v[j.I[i + ':' + k]][L]; if (isN(v)) out[it.n] = v; }); return out; };
   const tot = (o) => Object.values(o || {}).reduce((a, b) => a + b, 0);
-  const pop = () => { const j = store[FT(6)]; if (!j) return {}; const br = fsnap(FT(6), null, 'Yurtiçi Şube Sayısı'), pp = fsnap(FT(6), null, 'Şubeye Düşen Nüfus'); const o = {}; Object.keys(br.v).forEach((c) => { o[c] = br.v[c] * (pp.v[c] || 0); }); return o; };
+  const pop = () => { const br = fv(FT(6), 'Yurtiçi Şube Sayısı'), pp = fv(FT(6), 'Şubeye Düşen Nüfus'); const o = {}; Object.keys(br).forEach((c) => { o[c] = br[c] * (pp[c] || 0); }); return o; };
   const cityList = () => { const a = fsnap(FT(1), null, 'Toplam Nakdi Krediler'); return a ? Object.keys(a.v).sort((x, y) => (x === ABR) - (y === ABR) || a.v[y] - a.v[x]) : []; };
   kv('f-k-n', [FT(1)], () => { const a = fsnap(FT(1), null, 'Toplam Nakdi Krediler'); return a && { text: String(Object.keys(a.v).filter((k) => k !== ABR).length) }; });
   kv('f-k-n-c', [FT(1)], () => { const a = fsnap(FT(1), null, 'Toplam Nakdi Krediler'); return a && { text: 'provinces · ' + QL(a.x) + ' · loans ' + TN(tot(a.v) / 1e3) + ' TL (incl. branches abroad ' + N((a.v[ABR] || 0) / tot(a.v) * 100, 1) + '%)' }; });
@@ -448,11 +453,11 @@
   });
   asofEl('bf-asof', (ix) => 'Data: BDDK FinTürk, ' + firstOf(ix, 'f/') + ' to ' + lastOf(ix, 'f/') + ' (quarter ends) · ' + ix.files.filter((x) => x.p.startsWith('f/')).length + ' tables × groups · checked ' + ix.asof.replace('T', ' ').replace('Z', ' UTC') + '.');
   const MEAS = [['l', 'Loans (TL bn)', (c, X) => X.l[c] / 1e6], ['d', 'Deposits (TL bn)', (c, X) => X.d[c] / 1e6], ['ld', 'Loans / deposits (%)', (c, X) => X.d[c] ? X.l[c] / X.d[c] * 100 : null], ['n', 'NPL ratio (%)', (c, X) => X.l[c] ? X.n[c] / X.l[c] * 100 : null], ['lg', 'Loan growth y/y (%)', (c, X) => pct(X.l[c], X.l4[c])], ['dg', 'Deposit growth y/y (%)', (c, X) => pct(X.d[c], X.d4[c])], ['lp', 'Loans per head (TL thousand)', (c, X) => X.p[c] ? X.l[c] / X.p[c] : null], ['dp', 'Deposits per head (TL thousand)', (c, X) => X.p[c] ? X.d[c] / X.p[c] : null], ['br', 'Branches', (c, X) => X.b[c]], ['pb', 'People per branch', (c, X) => X.pb[c]]];
-  const fX = () => ({ l: fsnap(FT(1), null, 'Toplam Nakdi Krediler').v, d: fsnap(FT(2), null, 'Toplam Mevduat').v, n: fsnap(FT(1), null, 'Takipteki Alacaklar').v, l4: fprev(FT(1), 'Toplam Nakdi Krediler', 4) || {}, d4: fprev(FT(2), 'Toplam Mevduat', 4) || {}, p: pop(), b: fsnap(FT(6), null, 'Yurtiçi Şube Sayısı').v, pb: fsnap(FT(6), null, 'Şubeye Düşen Nüfus').v });
+  const fX = () => ({ l: fsnap(FT(1), null, 'Toplam Nakdi Krediler').v, d: fsnap(FT(2), null, 'Toplam Mevduat').v, n: fsnap(FT(1), null, 'Takipteki Alacaklar').v, l4: fprev(FT(1), 'Toplam Nakdi Krediler', 4) || {}, d4: fprev(FT(2), 'Toplam Mevduat', 4) || {}, p: pop(), b: fv(FT(6), 'Yurtiçi Şube Sayısı'), pb: fv(FT(6), 'Şubeye Düşen Nüfus') });
   const goCity = (c) => { city = c; try { localStorage.setItem('tt-city', c); } catch (e) { /* */ } if (window.TTshow) window.TTshow('bf', 'FCITY'); };
   dash.draw('f-m-rank', {
     mount(el) { const sel = document.createElement('select'); MEAS.forEach(([k, t]) => sel.appendChild(new Option(t, k))); const bar = document.createElement('div'); bar.className = 'br-c'; bar.appendChild(sel); const box = document.createElement('div'); el.append(bar, box); el.__ui = { sel, box }; sel.addEventListener('change', () => paintRank(el)); return el.__ui; },
-    update(el) { if (!el.__ui || hidden(el)) return; F.need('f-m-rank', el.__ui.box, FG.map((g) => g), () => paintRank(el)); }
+    update(el) { if (!el.__ui || hidden(el)) return; opt('f-m-rank', FT(6)); F.need('f-m-rank', el.__ui.box, FG.map((g) => g), () => paintRank(el)); }
   });
   function paintRank(el) {
     const ui = el.__ui, m = MEAS.find((x) => x[0] === ui.sel.value) || MEAS[0]; let X; try { X = fX(); } catch (e) { return msg(ui.box, 'Loading…'); }
@@ -464,7 +469,7 @@
     ui.box.replaceChildren(t);
     const note = el.parentElement.querySelector('.note'); if (note) note.textContent = 'Dashed line: Türkiye. Click a province to open its history.';
   }
-  D('f-m-tbl', FG, (el) => {
+  DO('f-m-tbl', FG, [FT(6)], (el) => {
     const X = fX(); el.replaceChildren(); const TL = tot(X.l), TD = tot(X.d), gL = pct(TL, tot(X.l4)), gD = pct(TD, tot(X.d4));
     Object.keys(X.l).sort((a, b) => X.l[b] - X.l[a]).forEach((c) => {
       const tr = el.insertRow(); tr.style.cursor = 'pointer'; tr.addEventListener('click', () => goCity(c));
@@ -473,7 +478,7 @@
       td(tr, N((X.d[c] || 0) / 1e6, 1), 'r'); td(tr, N((X.d[c] || 0) / TD * 100, 2) + '%', 'r');
       const dg = pct(X.d[c], X.d4[c]); const b = td(tr, isN(dg) ? SG(dg, 0) + '%' : '—', 'r'); b.style.background = heatBg(isN(dg) ? dg - gD : null, 20);
       td(tr, X.d[c] ? N(X.l[c] / X.d[c] * 100, 0) + '%' : '—', 'r'); const n = X.n[c] / X.l[c] * 100; const nc = td(tr, N(n, 1) + '%', 'r'); nc.style.background = heatBg(-(n - tot(X.n) / TL * 100), 3);
-      td(tr, N(X.b[c], 0), 'r mu'); td(tr, X.p[c] ? N(X.l[c] / X.p[c], 0) + 'k' : '—', 'r mu');
+      td(tr, isN(X.b[c]) ? N(X.b[c], 0) : '—', 'r mu'); td(tr, X.p[c] ? N(X.l[c] / X.p[c], 0) + 'k' : '—', 'r mu');
     });
   });
   dash.draw('f-c-pick', {

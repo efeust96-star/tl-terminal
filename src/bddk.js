@@ -73,8 +73,10 @@
     return ser.map((p) => { const y = p.x.getUTCFullYear(), m = p.x.getUTCMonth() + 1; if (m === 12) return { x: p.x, d: p.d, y: p.y }; const dec = by.get((y - 1) + '-12'), ly = by.get((y - 1) + '-' + String(m).padStart(2, '0')); return isN(dec) && isN(ly) ? { x: p.x, d: p.d, y: p.y + dec - ly } : null; }).filter(Boolean);
   }
   // units: what one stored number means in a file
-  function unitOf(j, k) {
-    const u = fold(j.meta.unit || ''), c = fold(j.cols[k] || '');
+  function unitOf(j, k, name) {
+    const u = fold(j.meta.unit || ''), c = fold(j.cols[k] || ''), n = fold(name || '');
+    if (/sayisi|\(adet\)|\(kisi\)|\(gun\)/.test(n)) return [1, 'n'];
+    if (/\(%\)|oran|rasyo|\(yuzde\)/.test(n) && !/tutar/.test(n)) return [1, '%'];
     if (/rasyo|yuzde|oran/.test(c) || /yuzde/.test(u)) return [1, '%'];
     if (/adet|sayi/.test(c)) return [1, 'n'];
     const cur = /usd/.test(u) || j.meta.cur === 'USD' ? '$' : 'TL';
@@ -114,7 +116,7 @@
       if (st.i == null || st.i >= j.items.length) st.i = 0;
     }
     ui.it.value = st.i; ui.it2.value = st.i2 == null ? '' : st.i2; ui.col.value = st.k; ui.col.hidden = j.cols.length < 2;
-    const k = +st.k, u = unitOf(j, k), cur = u[1];
+    const k = +st.k, u = unitOf(j, k, j.items[st.i].n), cur = u[1];
     const A = F.S(g, st.i + ':' + k, { k: u[0] }), Bs = st.i2 !== '' && st.i2 != null ? F.S(g, st.i2 + ':' + k, { k: u[0] }) : null;
     let ta = transform(A, st.tr, cur), tb = Bs ? transform(Bs, st.tr, cur) : null;
     const lastX = lastN(A) ? +lastN(A).x : Date.now();
@@ -132,6 +134,7 @@
     const tw = (t, cls, tr) => { const x = tr.insertCell(); x.textContent = t; if (cls) x.className = cls; return x; };
     j.items.forEach((it, i) => {
       const v = j.v[j.I[i + ':' + k]]; let li = v.length - 1; while (li >= 0 && v[li] == null) li--;
+      const u = unitOf(j, k, it.n), cur = u[1];
       const tr = ui.tb.insertRow(); tr.dataset.i = i; if (i === +st.i) tr.className = 'sel';
       tw(it.s != null ? String(it.s) : '', 'mu', tr); const tn = tw((it.f === 'i' ? '  ' : '') + it.n, 'nm' + (it.f === 'b' ? ' am' : ''), tr); tn.title = it.n;
       if (li < 0) { tw('—', 'r', tr); tw('', 'r', tr); tw('', 'r', tr); tw('', 'r', tr); return; }
