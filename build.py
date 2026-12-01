@@ -45,7 +45,7 @@ def main():
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta http-equiv="refresh" content="1800">
-<title>Ağababa Terminal · TCMB · Makro · Dış Sektör · Para ve Finans · Reel Sektör</title>
+<title>Ağababa Terminal · TCMB-EVDS · BDDK</title>
 {style}
 <script>{read('vendor/d3.min.js')}</script>
 <script>{safe(data_js)}</script>
@@ -68,6 +68,9 @@ def main():
 <script>{read('src/fin2.js')}</script>
 <script>{read('src/real.js')}</script>
 <script>{read('src/cbm.js')}</script>
+<script>{read('src/bddk.js')}</script>
+<script>{read('src/bddk2.js')}</script>
+<script>{read('src/home.js')}</script>
 <script>{read('src/nav.js')}</script>
 </body>
 </html>

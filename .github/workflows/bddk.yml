@@ -26,8 +26,8 @@ jobs:
       - name: Fetch
         continue-on-error: true
         env:
-          # a code push is a smoke test: short budget
-          BDDK_BUDGET: ${{ github.event_name == 'push' && '420' || '2520' }}
+          
+          BDDK_BUDGET: '2520'
         run: python3 scripts/bddk.py
       - name: Commit and push
         if: always()

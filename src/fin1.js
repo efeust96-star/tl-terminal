@@ -14,8 +14,11 @@
     j.c.forEach((c, i) => { j.I[c.replace(/^TP\./, '')] = i; });
     return j;
   }
+  const LOADERS = {}; // prefix -> function(g) returning a promise of a prepared group (used by the BDDK pages)
   function ld(g) {
     if (store[g]) return Promise.resolve(store[g]);
+    const lp = Object.keys(LOADERS).find((p) => g.startsWith(p));
+    if (lp && !pend[g]) pend[g] = LOADERS[lp](g).then((j) => (store[g] = j)).catch((e) => { delete pend[g]; throw e; });
     if (!pend[g]) {
       pend[g] = fetch('data45/bie_' + g + '.json?v=' + encodeURIComponent(VER))
         .then((r) => { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
@@ -168,7 +171,7 @@
     return a >= 0 ? 'rgba(46,230,107,' + (0.06 + 0.5 * a).toFixed(2) + ')' : 'rgba(255,69,69,' + (0.06 + 0.5 * -a).toFixed(2) + ')';
   }
 
-  window.F45 = { store,  ld, need, D, S, F, col, near, last, yago, yoy, roll, ann, from, lastN, usd, usdEnd, N, SG, big, ML, QL, WL, MY, QY, LN, STK, ln, C, PAL, tone, heatBg, isN, ok, z, msg, PD, unitOf, scaler, fmtB, hidden, G45 };
+  window.F45 = { store, LOADERS, ld, need, D, S, F, col, near, last, yago, yoy, roll, ann, from, lastN, usd, usdEnd, N, SG, big, ML, QL, WL, MY, QY, LN, STK, ln, C, PAL, tone, heatBg, isN, ok, z, msg, PD, unitOf, scaler, fmtB, hidden, G45 };
 
   // ---- data browser: every group of a screen, every series, four transforms, CSV ----
   const SCREEN = { 3001: 'ANB', 3002: 'MKT', 3003: 'MBS', 3004: 'WVZ', 4501: 'MNY', 4502: 'WKLY', 4503: 'SEC', 4504: 'NBFI', 4505: 'RATE', 4506: 'RRQ', 4507: 'FINA', 4508: 'CARD', 5001: 'KKO', 5002: 'HOUS', 5003: 'ACT', 5004: 'BS25', 5005: 'FXP', 5006: 'BS09', 5007: 'PRDV' };

@@ -16,7 +16,7 @@ from html.parser import HTMLParser
 ROOT = pathlib.Path('bddk'); ROOT.mkdir(exist_ok=True)
 B = 'https://www.bddk.org.tr'
 BUDGET = float(os.environ.get('BDDK_BUDGET', '2400')); T0 = time.time()
-WORKERS = int(os.environ.get('BDDK_WORKERS', '4'))
+WORKERS = int(os.environ.get('BDDK_WORKERS', '8'))
 ONLY = set(filter(None, os.environ.get('BDDK_ONLY', '').split(',')))
 UA = {'User-Agent': 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/120 Safari/537.36', 'Accept-Language': 'tr-TR,tr;q=0.9'}
 LOCK = threading.RLock(); LOG = []; STATS = {'req': 0, 'err': 0}
@@ -28,6 +28,14 @@ TRMON = {'Ocak': 1, 'Şubat': 2, 'Mart': 3, 'Nisan': 4, 'Mayıs': 5, 'Haziran': 
 def slug(s):
     s = s.lower().translate(str.maketrans('çğıöşüâî', 'cgiosuai'))
     return re.sub(r'[^a-z0-9]+', '-', s).strip('-')
+def norm(n):
+    """Item names drift over time only in footnote stars and row-number formulas: 'TOPLAM AKTİFLER (1+...+23)-(12+13)', 'Krediler*'."""
+    n = re.sub(r'\s+', ' ', n).strip()
+    for _ in range(3):
+        n = re.sub(r'\s*\*+\s*$', '', n)
+        n = re.sub(r"\s*\((?=[^)]*\d)(?:[\d\s+\-.,…]|den|dan|'?[yı]?a|ye|'ya|'ye|ile)+\)\s*$", '', n).strip()
+        n = re.sub(r'\s*-\s*$', '', n).strip()
+    return n
 def clean(s): return re.sub(r'\s+', ' ', H.unescape(re.sub(r'<[^>]+>', ' ', s)).replace('\xa0', ' ')).strip()
 def trnum(s):
     s = H.unescape(re.sub(r'<[^>]+>', '', s)).replace('\xa0', '').replace('%', '').strip()
@@ -83,8 +91,8 @@ class Store:
         self.path = ROOT / path; self.meta = {}; self.rows = {}; self.items = {}; self.dirty = False
         if self.path.exists():
             j = json.loads(self.path.read_text())
-            names = [it['n'] for it in j['items']]
-            for i, it in enumerate(j['items']): it['_o'] = i; self.items[it['n']] = it
+            names = [norm(it['n']) for it in j['items']]
+            for i, it in enumerate(j['items']): it['n'] = norm(it['n']); it['_o'] = i; self.items[it['n']] = it
             for d, vals in j['rows'].items():
                 self.rows[d] = {names[i]: v for i, v in enumerate(vals) if v is not None}
                 for n in self.rows[d]: self.items[n]['_d'] = d
@@ -96,7 +104,7 @@ class Store:
         with LOCK:
             row = {}
             for i, (n, info, vals) in enumerate(items):
-                key = n; k = 2
+                n = norm(n); key = n; k = 2
                 while key in row: key = f'{n} ({k})'; k += 1
                 row[key] = [rnd(v) for v in vals]
                 it = dict(info); it['n'] = key; it['_o'] = i
@@ -163,6 +171,7 @@ def m_parse(j, tab, ym, cur='TL', only=None):
     with LOCK: STATE.setdefault('m_groups', {}).update({slug(g): g for g in by})
     return len(by)
 def monthly_job(tab, cur='TL'):
+    if left() < 120: return
     s = Sess(); na = st('m_na', [])
     ms = months(); key = 'sektor'
     store_p = f'm/t{tab:02d}{"_usd" if cur == "USD" else ""}/{key}.json'
@@ -215,6 +224,7 @@ def w_parse(h):
         rows.append((clean(td[1]), {'s': int(clean(td[0])), 'f': f}, [trnum(x) for x in td[2:]]))
     return party, table, date, cols, rows
 def weekly_job(party, tab):
+    if left() < 120: return
     s = Sess(); per = st('w_per', {})
     h = s.get(W_HOME)
     if not h: log('weekly: home failed'); return
@@ -242,6 +252,7 @@ def weekly_job(party, tab):
 # ---------------------------------------------------------------- daily bulletin
 G_HOME = B + '/BultenGunluk/tr/'
 def daily_job():
+    if left() < 120: return
     s = Sess(); h = s.get(G_HOME)
     if not h: log('daily: home failed'); return
     i = h.find('id="excelExportTl"'); main = h[:i] if i > 0 else h
@@ -275,6 +286,7 @@ F_HOME = B + '/BultenFinturk/tr/'
 F_TABLES = {1: 'Krediler', 2: 'Mevduat', 3: 'Bireysel Bankacılık', 4: 'Seçilmiş Sektörel Krediler', 5: 'Oranlar', 6: 'Şubeler ve Nüfusa Göre Dağılım', 7: 'Altın Kredileri ve Mevduatı'}
 F_PARTY = {'10001': 'Sektör', '10002': 'Mevduat', '10003': 'Kalkınma ve Yatırım', '10004': 'Katılım', '10005': 'Yabancı', '10006': 'Kamu', '10007': 'Yerli Özel'}
 def finturk_job(tab):
+    if left() < 120: return
     s = Sess(); h = s.get(F_HOME)
     if not h: return
     dons = re.findall(r'<option value="(\d{4}-\d{1,2})"', h); na = st('f_na', {})
@@ -337,6 +349,7 @@ def b_parse(h):
     if not cols and items: cols = [f'c{i + 1}' for i in range(len(items[0][2]))]
     return f'{int(per.group(1))}-{int(per.group(2)):02d}', unit, cols, items
 def bdmk_job(sec, tab, tname, y0):
+    if left() < 120: return
     path, form, title = BDMK[sec]
     s = Sess(); page = B + '/BultenAylikBdmk/tr/' + ('Gosterim/' + path if path else '')
     if not s.get(page): return
@@ -380,6 +393,7 @@ def k_parse(h):
             if line: out.append([sec, line])
     return out
 def cards_job(bank, bname):
+    if left() < 120: return
     s = Sess(); h = s.get(K_HOME)
     if not h: return
     pers = s.js(K_HOME + 'Home/BankaDegisti', {'banka': bank}, K_HOME) or []
@@ -394,6 +408,7 @@ def cards_job(bank, bname):
         nm = c['KrediKartiIsmi']
         t = s.get(K_HOME + 'Home/SonucGetir', {'__RequestVerificationToken': s.tok, 'Banka': bank, 'Donem': per['donemKodu'], 'Kart': nm}, ref=K_HOME, timeout=120)
         if t: res[nm] = k_parse(t)
+    if not res: return
     p = ROOT / 'k' / f'{bank}.json'; p.parent.mkdir(parents=True, exist_ok=True)
     p.write_text(json.dumps({'bank': bname, 'period': per['donemTarih'], 'cards': res}, ensure_ascii=False, separators=(',', ':')))
     with LOCK: data[bank] = {'p': per['donemTarih'], 'cards': len(res), 'name': bname}
