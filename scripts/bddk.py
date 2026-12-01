@@ -460,17 +460,18 @@ def main():
     if want('d'): jobs.append((daily_job, ()))
     if want('m'):
         jobs += [(monthly_job, (t,)) for t in M_TABLES]; jobs.append((monthly_job, (1, 'USD')))
+    if want('w'): jobs += [(weekly_job, ('10001', t)) for t in W_TABLES]
     if want('f'): jobs += [(finturk_job, (t,)) for t in F_TABLES]
     if want('b'):
         for sec in BDMK:
             tabs, y0 = bdmk_tables(sec)
             log(f'bdmk {sec}: tables {tabs} from {y0}')
             jobs += [(bdmk_job, (sec, t, n, y0)) for t, n in tabs]
-    if want('w'): jobs += [(weekly_job, (p, t)) for p in W_PARTY for t in W_TABLES]
     if want('k'):
         h = Sess().get(K_HOME) or ''
         sel = h[h.find('id="Banka"'):h.find('</select>', h.find('id="Banka"'))]
         jobs += [(cards_job, (b, clean(n))) for b, n in re.findall(r'<option value="(\d+)">([^<]+)', sel)]
+    if want('w'): jobs += [(weekly_job, (p, t)) for p in W_PARTY if p != '10001' for t in W_TABLES]
     log(f'{len(jobs)} jobs, budget {BUDGET:.0f}s, {WORKERS} workers')
     stop = threading.Event()
     def saver():
