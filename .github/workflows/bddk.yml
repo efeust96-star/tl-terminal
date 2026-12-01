@@ -1,0 +1,34 @@
+# BDDK (banking regulator) bulletins: fetched on GitHub's runners, stored under bddk/.
+name: BDDK data
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/bddk.yml', 'scripts/bddk*.py']
+
+permissions:
+  contents: write
+
+concurrency:
+  group: refresh
+  cancel-in-progress: false
+
+jobs:
+  bddk:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - name: Probe
+        continue-on-error: true
+        run: python3 scripts/bddk_probe.py
+      - name: Commit and push
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A bddk
+          if git diff --cached --quiet; then echo "nothing changed"; exit 0; fi
+          git commit -m "BDDK data $(TZ=Europe/Istanbul date +'%d.%m.%Y %H:%M') [actions]"
+          git pull -q --rebase origin main && git push
