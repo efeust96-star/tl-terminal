@@ -1,6 +1,12 @@
 {
 "b_alias": {},
 "f_na": {},
+"last_run": {
+"at": "2026-12-01T13:43Z",
+"err": 133,
+"req": 3279,
+"secs": 2521
+},
 "m_groups": {
 "kalkinma-ve-yatirim": "Kalkınma ve Yatırım",
 "kalkinma-ve-yatirim-kamu": "Kalkınma ve Yatırım-Kamu",
