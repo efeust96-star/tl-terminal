@@ -4981,6 +4981,11 @@
 "name": "FİBABANKA A.Ş.",
 "p": "2026 - Ekim"
 },
+"364": {
+"cards": 22,
+"name": "ODEA BANK A.Ş.",
+"p": "2026 - Ekim"
+},
 "38": {
 "cards": 13,
 "name": "ICBC TURKEY BANK A.Ş.",
@@ -5046,6 +5051,11 @@
 "name": "DÜNYA KATILIM BANKASI A.Ş.",
 "p": "2026 - Ekim"
 },
+"52": {
+"cards": 70,
+"name": "ANADOLUBANK A.Ş.",
+"p": "2026 - Ekim"
+},
 "526": {
 "cards": 2,
 "name": "ENPARA BANK A.Ş.",
@@ -5088,10 +5098,10 @@
 }
 },
 "last_run": {
-"at": "2026-12-01T17:52Z",
-"err": 119,
-"req": 3769,
-"secs": 2486
+"at": "2026-12-01T20:17Z",
+"err": 3,
+"req": 6950,
+"secs": 2464
 },
 "m_groups": {
 "kalkinma-ve-yatirim": "Kalkınma ve Yatırım",
