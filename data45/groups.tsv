@@ -265,7 +265,6 @@ bie_fxswap	3002	Türk Lirası Depoları Karşılığı Döviz Depoları İhalele
 bie_mkbrgn	3002	Borsa İstanbul Endeksi ve Günlük İşlem Hacmi	İŞ GÜNÜ	01-02-1986
 bie_onrepofbap	3002	Borsa İstanbul Gecelik Repo Faiz Oranları	İŞ GÜNÜ	27-12-2018
 bie_ppibsm	3002	Bankalar Serbest Mevduatı ve Gün Başı Toplam Likidite	İŞ GÜNÜ	04-01-2007
-bie_pydibs	3002	Devlet İç Borçlanma Senetlerinin Gösterge Niteliğindeki Değerleri	GÜNLÜK	26-09-2012
 bie_pydovef	3002	Döviz ve Efektif Piyasası İşlemleri	İŞ GÜNÜ	25-09-1990
 bie_pyintbnk	3002	Bankalararası Para Piyasası İşlem Özetleri	İŞ GÜNÜ	02-01-1990
 bie_pyrepo	3002	Açık Piyasa Repo ve Ters Repo İşlemleri	AYLIK	01-03-1987

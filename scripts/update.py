@@ -375,12 +375,12 @@ def groups():
             wins.append((w0, w1)); w0 = w1 + dt.timedelta(days=1)
         items, err = [], ''
         # a window the server rejects (HTTP 500 on large requests) is retried in smaller pieces
-        k = 0
+        k, split = 0, False
         while k < len(wins):
             a, b = wins[k]; k += 1
             q = f'datagroup={dg}&startDate={a:%d-%m-%Y}&endDate={b:%d-%m-%Y}&type=json'
             got = None
-            for attempt in range(3):
+            for attempt in range(1 if split else 3):
                 try:
                     req = urllib.request.Request(API + q, headers={'key': key, 'User-Agent': 'tl-terminal'})
                     with urllib.request.urlopen(req, timeout=120) as r:
@@ -389,7 +389,8 @@ def groups():
                 except Exception as e:  # noqa: BLE001
                     err = f'{type(e).__name__}: {e}'
                     time.sleep(3 * (attempt + 1))
-            if got is None and (b - a).days > 60:
+            if got is None and not split and (b - a).days > 60:   # one level of splitting, then give up
+                split = True
                 step = max(30, (b - a).days // 4)
                 parts, c0 = [], a
                 while c0 <= b:
