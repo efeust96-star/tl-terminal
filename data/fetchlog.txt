@@ -1,8 +1,9 @@
-01.12.2026 11:45
+01.12.2026 12:11
 cb_ab: NEW, 100 rows of history
 cb_res: 6 rows
 cb_liqd: 10 rows
 cb_irfcl: 3 rows
+cb_m: NEW, 48 rows of history
 mc_gdp: 3 rows
 mc_sec: 3 rows
 mc_lab: 3 rows
