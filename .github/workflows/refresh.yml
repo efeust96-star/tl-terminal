@@ -45,6 +45,13 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           rm -rf data/delta
+          # if code was pushed while this run was fetching, rebase the data onto it and rebuild the page with the new code
+          git fetch -q origin main
+          if [ "$(git rev-parse HEAD)" != "$(git rev-parse origin/main)" ]; then
+            git reset -q origin/main
+            git checkout -- src build.py scripts .github
+            python3 build.py || true
+          fi
           git add -A data index.html meta data45
           if git diff --cached --quiet; then echo "nothing changed"; exit 0; fi
           git commit -m "Data refresh $(TZ=Europe/Istanbul date +'%d.%m.%Y %H:%M') [actions]"
