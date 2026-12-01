@@ -1,4 +1,4 @@
-30.11.2026 23:55
+01.12.2026 12:05
 bie_pbpanal1: 14 rows fetched, 202 stored
 bie_pbpanal2: 14 rows fetched, 202 stored
 bie_pbtablo2: 14 rows fetched, 202 stored
@@ -66,7 +66,7 @@ bie_mt210ags: 13 rows fetched, 201 stored
 bie_kt210aisl: 13 rows fetched, 171 stored
 bie_mt210ak: 13 rows fetched, 201 stored
 bie_mt210as: 13 rows fetched, 178 stored
-bie_reesavans: 3987 rows fetched, 3987 stored
+bie_reesavans: 3988 rows fetched, 3988 stored
 bie_kybkatfon: 8 rows fetched, 568 stored
 bie_tldthvade: 8 rows fetched, 307 stored
 bie_zorundth: 8 rows fetched, 568 stored
@@ -162,7 +162,7 @@ bie_akonutsat4: 14 rows fetched, 166 stored
 bie_inypkl2: 13 rows fetched, 201 stored
 bie_inyprh2: 13 rows fetched, 201 stored
 bie_ackap2: 14 rows fetched, 202 stored
-bie_elektuketim: 3986 rows fetched, 3986 stored
+bie_elektuketim: 39 rows fetched, 3986 stored
 bie_tsanay2021: 13 rows fetched, 261 stored
 bie_tsanaymt2021: 13 rows fetched, 261 stored
 bie_tsanaytkvm2021: 13 rows fetched, 261 stored
@@ -259,3 +259,21 @@ bie_ursaat21: 8 rows fetched, 70 stored
 bie_isgucgrd: 9 rows fetched, 71 stored
 bie_isgucgrdmtea: 9 rows fetched, 71 stored
 bie_isgucgrdtea: 9 rows fetched, 71 stored
+bie_abanlbil: 2846 rows fetched, 2738 stored (NEW)
+bie_apifon: 2847 rows fetched, 2739 stored (NEW)
+bie_bisttlref: 2067 rows fetched, 1962 stored (NEW)
+bie_fxswap: 568 rows fetched, 547 stored (NEW)
+bie_mkbrgn: 2847 rows fetched, 2738 stored (NEW)
+bie_onrepofbap: 2067 rows fetched, 1984 stored (NEW)
+bie_ppibsm: 2848 rows fetched, 2739 stored (NEW)
+bie_pydibs: FAILED HTTPError: HTTP Error 500: Internal Server Error
+bie_pydovef: 2731 rows fetched, 1645 stored (NEW)
+bie_pyintbnk: 2847 rows fetched, 2739 stored (NEW)
+bie_pyrepo: 202 rows fetched, 202 stored (NEW)
+bie_rtrnr: 2841 rows fetched, 2731 stored (NEW)
+bie_swaptektarf: 1541 rows fetched, 1483 stored (NEW)
+bie_tldov: 2842 rows fetched, 2732 stored (NEW)
+bie_tluzvdov: 1541 rows fetched, 1483 stored (NEW)
+bie_mbblnca: 166 rows fetched, 166 stored (NEW)
+bie_abstc2: 569 rows fetched, 569 stored (NEW)
+bie_mbblnch: 569 rows fetched, 569 stored (NEW)
