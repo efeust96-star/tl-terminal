@@ -142,3 +142,52 @@
       td(tr, isN(y) && y > 0 && v > 0 ? SG((v / y - 1) * 100, 0) + '%' : '—', 'r mu'); });
   });
 })();
+
+// ---------- CBRS: daily net FX position (CBRT swaps and all other swaps netted out, gold price effect removed) ----------
+(function () {
+  const { need, S, near, last, lastN, N, SG, LN, STK, ln, C, isN, z, msg, PD, store, hidden } = window.F45;
+  const P = window.TTparse; dash.loader('cb_fx', { description: '', fn: P.md(null) });
+  const rows = (id) => { const d = dash.data(id); return d && d.status === 'ok' && Array.isArray(d.data) ? d.data : []; };
+  const OZ = 31.1034768;
+  const GL = ['BL0891', 'BL128', 'BL137', 'BL0823', 'BL142', 'BL1111']; // gold owed to banks, the Treasury and foreign banks (grams)
+  // one row per business day of the analytical balance sheet, from 2025
+  function daily() {
+    const fx = rows('cb_fx'), w = rows('cb_w'), irf = rows('cb_irf');
+    if (!fx.length || !w.length || !store.abanlbil || !store.swaptektarf || !store.mbblnch) return [];
+    const usd = [], au = [];
+    fx.slice().sort((a, b) => a.tarih < b.tarih ? -1 : 1).forEach((r) => { if (isN(r.DK_USD_A_YTL)) usd.push({ x: PD(r.tarih), y: r.DK_USD_A_YTL }); if (isN(r.ALTINPIYASA_KAP03)) au.push({ x: PD(r.tarih), y: r.ALTINPIYASA_KAP03 }); });
+    const A02 = S('abanlbil', 'AB.A02'), A10 = new Map(S('abanlbil', 'AB.A10').map((p) => [p.d, p.y]));
+    const sb = S('swaptektarf', 'SWAPTEKTAR.TOTALSTOKALIMYONLU'), ss = S('swaptektarf', 'SWAPTEKTAR.TOTALSTOKSATIMYONLU');
+    const swAt = (t) => { const a = last(sb, t), b = last(ss, t); return a ? (a.y - z(b && b.y)) / 1e3 : null; };
+    const j = store.mbblnch; const gi = (k) => j.I[k];
+    const own = j.d.map((d, t) => { const tot = z(j.v[gi('BL0021')][t]) + z(j.v[gi('BL0451')][t]); const owe = GL.reduce((a, k) => a + (gi(k) != null ? z(j.v[gi(k)][t]) : 0), 0); return { x: PD(d), y: j.v[gi('BL0021')][t] == null ? null : (tot - owe) / OZ }; }).filter((p) => p.y != null);
+    const off = w.filter((r) => !r.nir_est && r.nir != null && r.nir_ab != null).map((r) => ({ x: PD(r.date), r }));
+    // swaps outside the CBRT's market book (swap lines with other central banks etc.): IRFCL 2.2 net of the market book at month-end
+    const nd = irf.filter((r) => isN(r.fwd)).map((r) => { const d = PD(r.date); const me = new Date(Date.UTC(d.getUTCFullYear(), d.getUTCMonth() + 1, 0)); const s = swAt(+me); return { x: me, y: isN(s) ? r.fwd + s : null }; }).filter((p) => p.y != null);
+    const out = [];
+    A02.filter((p) => p.d >= '2025-01-01').forEach((p) => {
+      const u = last(usd, +p.x), l = A10.get(p.d); if (!u || !isN(l)) return;
+      const ab = (p.y - l) / u.y / 1e6, f = last(off, +p.x), n = last(nd, +p.x), sw = swAt(+p.x), o = last(own, +p.x), g = last(au, +p.x);
+      out.push({ x: p.x, d: p.d, usd: u.y, ab, sw, nir: f ? f.r.nir + (ab - f.r.nir_ab) : null, nd: n ? n.y : null, oz: o ? o.y : null, au: g ? g.y : null });
+    });
+    out.forEach((r, i) => {
+      r.lvl = isN(r.nir) && isN(r.sw) && isN(r.nd) ? r.nir - r.sw + r.nd : null;
+      const q = out[i - 1]; if (!q) return;
+      r.gold = isN(r.oz) && isN(r.au) && isN(q.au) ? r.oz * (r.au - q.au) / 1e9 : 0;
+      r.dfx = r.ab - q.ab - r.gold; r.dsw = isN(r.sw) && isN(q.sw) ? -(r.sw - q.sw) : 0; r.chg = r.dfx + r.dsw;
+    });
+    return out;
+  }
+  const GS = ['abanlbil', 'swaptektarf', 'mbblnch'];
+  const ready = () => rows('cb_fx').length && rows('cb_w').length;
+  dash.draw('c-r-day', (el) => need('c-r-day', el, GS, () => { if (!ready()) return msg(el, 'No daily FX data yet.'); const r = daily().filter((x) => isN(x.chg)).slice(-30);
+    STK(el, r, [{ key: 'dfx', label: 'Balance-sheet FX flows (net foreign assets − FX liabilities), gold price effect removed', color: C.am }, { key: 'dsw', label: 'Change in CBRT market swaps (more swaps = −)', color: C.cy }], { line: 'chg', lineLabel: 'Change in net FX position excl. swaps', yFmt: (v) => N(v, 0), tipFmt: (v) => SG(v, 2) + ' $ bn', height: 300, pad: 0.2, tipDate: (x) => TT.dt(x), xFmt: (x) => d3.utcFormat('%d.%m')(x) }); }));
+  dash.draw('c-r-lvl', (el) => need('c-r-lvl', el, GS, () => { if (!ready()) return msg(el, 'No daily FX data yet.'); const r = daily();
+    LN(el, [ln('Net FX position excl. all swaps (daily)', C.am, r.filter((x) => isN(x.lvl)).map((x) => ({ x: x.x, y: x.lvl })), { width: 2.5 }), ln('Net international reserves, CBRT definition (daily estimate)', C.gr, r.filter((x) => isN(x.nir)).map((x) => ({ x: x.x, y: x.nir })))], { yFmt: (v) => N(v, 0), tipFmt: (v) => SG(v, 1) + ' $ bn', refs: [{ y: 0, label: '' }], height: 300 }); }));
+  dash.draw('c-r-dtb', (tb) => need('c-r-dtb', tb, GS, () => { if (!ready()) return msg(tb, 'No daily FX data yet.');
+    const r = daily().filter((x) => isN(x.chg)).slice(-15).reverse(); tb.replaceChildren();
+    const td = (tr, t, c) => { const x = tr.insertCell(); x.textContent = t; if (c) x.className = c; return x; };
+    const tone = (c, v) => { c.classList.toggle('up', v > 0.05); c.classList.toggle('dn', v < -0.05); return c; };
+    r.forEach((x) => { const tr = tb.insertRow(); td(tr, TT.dt(x.x), 'mu'); td(tr, N(x.usd, 4), 'r mu'); tone(td(tr, SG(x.dfx + x.gold, 2), 'r'), x.dfx + x.gold); td(tr, SG(x.gold, 2), 'r mu'); tone(td(tr, SG(x.dsw, 2), 'r'), x.dsw); tone(td(tr, SG(x.chg, 2), 'r yl'), x.chg); td(tr, isN(x.lvl) ? SG(x.lvl, 1) : '—', 'r'); });
+    const cap = tb.closest('.bd') && tb.closest('.bd').querySelector('[data-cap]'); const L = r[0]; if (cap && L) cap.textContent = '$ bn. Own gold ≈ ' + N(L.oz * OZ / 1e6, 0) + ' t valued at the Borsa İstanbul close (' + N(L.au, 0) + ' $/oz). Swaps outside the market book are taken from the latest IRFCL month-end and held constant in between.'; }));
+})();
