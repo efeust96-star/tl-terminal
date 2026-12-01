@@ -367,7 +367,8 @@ def groups():
             f0 = dt.datetime.strptime(first, '%d-%m-%Y').date()
         except ValueError:
             f0 = None
-        if f1 == 'G' and old and f0 and old['d'] and dt.date.fromisoformat(old['d'][0]) > f0 + dt.timedelta(days=60):
+        # a daily group stored with a short history (from before windowing) is backfilled once, to 2016
+        if f1 == 'G' and old and f0 and old['d'] and dt.date.fromisoformat(old['d'][0]) > max(f0, dt.date(2016, 1, 1)) + dt.timedelta(days=60):
             start = max(f0, dt.date(2016, 1, 1))
         wins, w0 = [], start
         while w0 <= today:
