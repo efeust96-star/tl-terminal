@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta http-equiv="refresh" content="1800">
-<title>Ağababa Terminal · TCMB · Makro · Dış Sektör · Para ve Finans · Reel Sektör</title>
+<title>Ağababa Terminal · TCMB-EVDS · BDDK</title>
 <style>
 html, body { margin: 0; background: #000; }
 #dash-root { min-height: 100vh; background: #000; }
@@ -23,6 +23,30 @@ html, body { margin: 0; background: #000; }
 @keyframes tape { from { transform: translateX(0); } to { transform: translateX(-50%); } }
 .tape-in .it { display: inline-block; margin: 0 14px; font-size: 11.5px; }
 .tape-in .it b { color: var(--am); font-weight: 600; margin-right: 6px; }
+.secbar { display: flex; flex-wrap: wrap; gap: 3px; align-items: stretch; border-bottom: 1px solid var(--ln); padding-bottom: 4px; }
+.secbar button { font: inherit; font-size: 12.5px; font-weight: 700; letter-spacing: .1em; background: #0b0b0b; color: var(--mu); border: 1px solid var(--ln); padding: 5px 16px 5px 6px; cursor: pointer; }
+.secbar button .k { background: #333; color: #ddd; padding: 0 5px; margin-right: 8px; }
+.secbar button:hover { color: var(--tx); }
+.secbar button[aria-selected="true"] { background: #1d1405; color: var(--am); border-color: var(--am); box-shadow: inset 0 -2px 0 var(--am); }
+.secbar button[aria-selected="true"] .k { background: var(--am); color: #000; }
+.secbar .sechint { margin-left: auto; align-self: center; color: #555; font-size: 10.5px; }
+@media (max-width: 900px) { .secbar .sechint { display: none; } }
+.home-g { display: grid; gap: 4px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 520px), 1fr)); }
+.hs { border: 1px solid var(--ln); background: var(--pn); display: flex; flex-direction: column; }
+.hs > h2 { margin: 0; padding: 6px 9px; background: var(--hd); border-bottom: 2px solid var(--am); color: var(--am); font-size: 13px; letter-spacing: .1em; display: flex; align-items: center; gap: 10px; cursor: pointer; }
+.hs > h2 .k { background: var(--am); color: #000; padding: 0 6px; }
+.hs > h2 .s { margin-left: auto; color: var(--mu); font-size: 10.5px; font-weight: 400; letter-spacing: 0; }
+.hs .pg { display: grid; grid-template-columns: 26px 1fr auto; gap: 2px 8px; padding: 5px 9px; align-items: baseline; border-bottom: 1px dotted #1f1f1f; cursor: pointer; }
+.hs .pg:hover { background: #101008; }
+.hs .pg .k { color: #000; background: var(--yl); text-align: center; font-weight: 700; font-size: 11px; }
+.hs .pg b { color: var(--tx); font-size: 12px; letter-spacing: .04em; }
+.hs .pg i { font-style: normal; color: var(--mu); font-size: 10.5px; grid-column: 2 / 4; }
+.hs .pg em { font-style: normal; font-size: 11px; color: var(--yl); white-space: nowrap; }
+.hs .fns { display: flex; flex-wrap: wrap; gap: 3px; grid-column: 2 / 4; margin-top: 2px; }
+.hs .fns span { font-size: 10px; border: 1px solid #2a2a2a; color: #bbb; padding: 0 4px; cursor: pointer; }
+.hs .fns span:hover { border-color: var(--am); color: var(--am); }
+.soon { color: var(--mu); font-size: 11px; padding: 8px 9px; line-height: 1.5; }
+.soon b { color: var(--yl); font-weight: 600; }
 .tabs { display: flex; flex-wrap: wrap; gap: 3px; }
 .tabs button { font: inherit; font-size: 11.5px; font-weight: 700; letter-spacing: .06em; background: #161616; color: var(--tx); border: 1px solid var(--ln); padding: 4px 12px 4px 6px; cursor: pointer; }
 .tabs button .k { background: var(--yl); color: #000; padding: 0 5px; margin-right: 7px; }
@@ -284,18 +308,43 @@ window.TT_G45 = [["bie_pbpanal1", "450101", "Parasal Durum", "AYLIK", "01-01-198
 <div class="bt">
   <header class="bt-top">
     <h1>AĞABABA TERMINAL</h1>
-    <span class="tag">LIQUIDITY &amp; RESERVES · GROWTH · EMPLOYMENT · PUBLIC FINANCE · BALANCE OF PAYMENTS · MONEY &amp; FINANCE · REAL SECTOR</span>
+    <span class="tag">TCMB-EVDS: LIQUIDITY &amp; RESERVES · MACRO · EXTERNAL · MONEY &amp; FINANCE · REAL SECTOR — BDDK: BANKING BULLETINS · PROVINCES · NON-BANKS · CARDS</span>
     <span class="upd"><span class="blink">●</span> UPDATED: 01.12.2026 13:48</span>
     <span class="clk">ISTANBUL <span data-draw="saat">—</span></span>
   </header>
+  <nav class="secbar" role="tablist" aria-label="Sections">
+    <button role="tab" data-sec="home"><span class="k">0</span>ANA SAYFA</button>
+    <button role="tab" data-sec="evds"><span class="k">E</span>TCMB · EVDS</button>
+    <button role="tab" data-sec="bddk"><span class="k">B</span>BDDK</button>
+    <span class="sechint">0 home · E / B sections · 1–9 pages · [ ] screens · / command</span>
+  </nav>
   <nav class="tabs" role="tablist">
     <button role="tab" data-tab="tcmb"><span class="k">1</span>LİKİDİTE VE REZERV</button>
     <button role="tab" data-tab="macro"><span class="k">2</span>BÜYÜME · İSTİHDAM · MALİYE</button>
     <button role="tab" data-tab="ext"><span class="k">3</span>ÖDEMELER DENGESİ · DIŞ SEKTÖR</button>
     <button role="tab" data-tab="fin"><span class="k">4</span>PARASAL VE FİNANSAL</button>
     <button role="tab" data-tab="real"><span class="k">5</span>REEL SEKTÖR</button>
+    <button role="tab" data-tab="bm" hidden><span class="k">1</span>AYLIK BÜLTEN</button>
+    <button role="tab" data-tab="bw" hidden><span class="k">2</span>HAFTALIK BÜLTEN</button>
+    <button role="tab" data-tab="bd" hidden><span class="k">3</span>GÜNLÜK BÜLTEN</button>
+    <button role="tab" data-tab="bf" hidden><span class="k">4</span>FİNTÜRK · İLLER</button>
+    <button role="tab" data-tab="bn" hidden><span class="k">5</span>BANKA DIŞI FİNANS (BDMK)</button>
+    <button role="tab" data-tab="bk" hidden><span class="k">6</span>KREDİ KARTLARI</button>
   </nav>
   <div class="cmdline"><label for="cmd">&lt;GO&gt;</label><input id="cmd" type="text" autocomplete="off" spellcheck="false" placeholder="Type a function and press Enter: CBLQ, CBBS, CBRS, ANB, MKT, WVZ, MBS, CLI, FIS, DEBT, LAB, GDP, GDPA, PRV, BOP, TRD, FDI, EXD, TOU, IIP, RES, MNY, WKLY, SEC, NBFI, RATE, RRQ, FINA, CARD, FXP, KKO, HOUS, BS09, BS25, ACT, PRDV   ( / to focus · 1–5 pages · [ ] functions )" aria-label="Command line"></div>
+
+  <!-- H HOME -->
+  <section class="page" id="home" hidden>
+<div class="home-g">
+<div class="hs"><h2 data-go="evds"><span class="k">E</span>TCMB · EVDS<span class="s">Central Bank data: liquidity, reserves, macro, external, money, real sector</span></h2><div data-home="evds"></div></div>
+<div class="hs"><h2 data-go="bddk"><span class="k">B</span>BDDK<span class="s">Banking regulator bulletins: monthly, weekly, daily, provinces, non-banks, cards</span></h2><div data-home="bddk"></div></div>
+</div>
+<div class="home-g" style="margin-top:4px">
+<div class="hs"><h2>GÜNLÜK HABERLER<span class="s">daily news</span></h2><div class="soon"><b>Coming next.</b> A daily feed of market and economy headlines will appear here.</div></div>
+<div class="hs"><h2>KAP HABERLERİ<span class="s">Public Disclosure Platform</span></h2><div class="soon"><b>Coming next.</b> Company disclosures from KAP will appear here.</div></div>
+</div>
+<div style="margin-top:4px"><div class="hs"><h2>TEMEL GÖSTERGELER<span class="s">key indicators</span></h2><div class="soon"><b>Coming next.</b> A one-glance board of the main indicators from both sections. Until then, every page opens with its own indicator row.</div></div></div>
+  </section>
 
   <!-- T TCMB -->
   <section class="page" id="tcmb" hidden>
@@ -2589,8 +2638,11 @@ window.TT_G45 = [["bie_pbpanal1", "450101", "Parasal Durum", "AYLIK", "01-01-198
     j.c.forEach((c, i) => { j.I[c.replace(/^TP\./, '')] = i; });
     return j;
   }
+  const LOADERS = {}; // prefix -> function(g) returning a promise of a prepared group (used by the BDDK pages)
   function ld(g) {
     if (store[g]) return Promise.resolve(store[g]);
+    const lp = Object.keys(LOADERS).find((p) => g.startsWith(p));
+    if (lp && !pend[g]) pend[g] = LOADERS[lp](g).then((j) => (store[g] = j)).catch((e) => { delete pend[g]; throw e; });
     if (!pend[g]) {
       pend[g] = fetch('data45/bie_' + g + '.json?v=' + encodeURIComponent(VER))
         .then((r) => { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
@@ -2743,7 +2795,7 @@ window.TT_G45 = [["bie_pbpanal1", "450101", "Parasal Durum", "AYLIK", "01-01-198
     return a >= 0 ? 'rgba(46,230,107,' + (0.06 + 0.5 * a).toFixed(2) + ')' : 'rgba(255,69,69,' + (0.06 + 0.5 * -a).toFixed(2) + ')';
   }
 
-  window.F45 = { store,  ld, need, D, S, F, col, near, last, yago, yoy, roll, ann, from, lastN, usd, usdEnd, N, SG, big, ML, QL, WL, MY, QY, LN, STK, ln, C, PAL, tone, heatBg, isN, ok, z, msg, PD, unitOf, scaler, fmtB, hidden, G45 };
+  window.F45 = { store, LOADERS, ld, need, D, S, F, col, near, last, yago, yoy, roll, ann, from, lastN, usd, usdEnd, N, SG, big, ML, QL, WL, MY, QY, LN, STK, ln, C, PAL, tone, heatBg, isN, ok, z, msg, PD, unitOf, scaler, fmtB, hidden, G45 };
 
   // ---- data browser: every group of a screen, every series, four transforms, CSV ----
   const SCREEN = { 3001: 'ANB', 3002: 'MKT', 3003: 'MBS', 3004: 'WVZ', 4501: 'MNY', 4502: 'WKLY', 4503: 'SEC', 4504: 'NBFI', 4505: 'RATE', 4506: 'RRQ', 4507: 'FINA', 4508: 'CARD', 5001: 'KKO', 5002: 'HOUS', 5003: 'ACT', 5004: 'BS25', 5005: 'FXP', 5006: 'BS09', 5007: 'PRDV' };
@@ -3828,47 +3880,335 @@ window.TT_G45 = [["bie_pbpanal1", "450101", "Parasal Durum", "AYLIK", "01-01-198
     const cap = tb.closest('.bd') && tb.closest('.bd').querySelector('[data-cap]'); const L = r[0]; if (cap && L) cap.textContent = '$ bn. Own gold ≈ ' + N(L.oz * OZ / 1e6, 0) + ' t valued at the Borsa İstanbul close (' + N(L.au, 0) + ' $/oz). Swaps outside the market book are taken from the latest IRFCL month-end and held constant in between.'; }));
 })();
 </script>
-<script>// Navigation: page tabs, function bars, deep links (#page/FUNCTION), command line and keys (1–5 pages, [ ] functions, / command line).
+<script>// BDDK section, part 1: the data layer and the data browser.
+// Files under bddk/ (written by scripts/bddk.py on GitHub's runners) hold one table each: items × columns × periods.
+// They are loaded on demand through F45's loader hook as groups named 'b:<path>' (e.g. 'b:m/t01/sektor'),
+// so every F45 helper (S, F, need, D, yoy …) works on them. Series codes are '<item>:<column>' indices.
 (function () {
-  const PAGES = ['tcmb', 'macro', 'ext', 'fin', 'real'];
-  const KEYS = { '1': 'tcmb', '2': 'macro', '3': 'ext', '4': 'fin', '5': 'real' };
+  const F = window.F45; if (!F) return;
+  const { store, LOADERS, ld, N, SG, ML, QL, tone, isN, msg, PD, scaler, fmtB, hidden, C, ln, yago, near, lastN } = F;
+  const BV = String(Math.floor(Date.now() / 36e5)); // the BDDK files change hourly while the history backfills
+  const fold = (s) => String(s).toLocaleLowerCase('tr').replace(/[ıi̇]/g, 'i').replace(/ş/g, 's').replace(/ğ/g, 'g').replace(/ü/g, 'u').replace(/ö/g, 'o').replace(/ç/g, 'c').replace(/[âà]/g, 'a').replace(/î/g, 'i');
+  const normD = (d) => d.length === 7 ? d + '-01' : d;
+  function prep(raw, g) {
+    const items = raw.items, cols = raw.cols && raw.cols.length ? raw.cols : ['Değer'];
+    const dates = Object.keys(raw.rows).sort();
+    const j = { g, meta: raw, items, cols, d: dates.map(normD), c: [], n: [], v: [], I: {}, f: raw.n && dates.length > 1 ? freqOf(dates) : '' };
+    j.X = j.d.map(PD); j.T = j.X.map(Number);
+    items.forEach((it, i) => cols.forEach((c, k) => {
+      const code = i + ':' + k; j.I[code] = j.c.length; j.c.push(code); j.n.push(it.n + (cols.length > 1 ? ' · ' + c : ''));
+      j.v.push(dates.map((d) => { const r = raw.rows[d][i]; const v = r == null ? null : Array.isArray(r) ? r[k] : (k === 0 ? r : null); return v == null ? null : v; }));
+    }));
+    j.fold = items.map((it) => fold(it.n));
+    return j;
+  }
+  function freqOf(ds) {
+    if (ds[0].length === 10) { const gap = (PD(ds[ds.length - 1]) - PD(ds[0])) / 864e5 / (ds.length - 1); return gap > 4 ? 'weekly' : 'daily'; }
+    const m = ds.slice(-6).map((d) => +d.slice(5, 7)); return m.every((x) => x % 3 === 0) && ds.length > 3 ? 'quarterly' : 'monthly';
+  }
+  LOADERS['b:'] = (g) => fetch('bddk/' + g.slice(2) + '.json?v=' + BV).then((r) => { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); }).then((raw) => prep(raw, g));
+  let IDX = null, idxP = null;
+  function idx() {
+    if (IDX) return Promise.resolve(IDX);
+    if (!idxP) idxP = fetch('bddk/index.json?v=' + BV).then((r) => { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); }).then((j) => (IDX = j)).catch((e) => { idxP = null; throw e; });
+    return idxP;
+  }
+  // ---- access by name ----
+  // item: index, or a regexp / string matched against the folded item names (first match wins; '^…$' for exact)
+  function itemOf(g, item) {
+    const j = store[g]; if (!j) return -1;
+    if (typeof item === 'number') return item;
+    const list = Array.isArray(item) ? item : [item];
+    for (const q of list) {
+      const re = q instanceof RegExp ? new RegExp(q.source, 'i') : new RegExp(fold(q).replace(/[.*+?()[\]{}|\\]/g, (c) => c === '|' ? '|' : '\\' + c), 'i');
+      const i = j.fold.findIndex((n) => re.test(n)); if (i >= 0) return i;
+    }
+    return -1;
+  }
+  function colOf(g, col) {
+    const j = store[g]; if (!j) return -1;
+    if (col == null) return j.cols.length - 1;
+    if (typeof col === 'number') return col < 0 ? j.cols.length + col : col;
+    const k = j.cols.findIndex((c) => fold(c) === fold(col)); return k >= 0 ? k : j.cols.findIndex((c) => fold(c).includes(fold(col)));
+  }
+  // series of one item and column: [{x, d, y}]; o.k scales, o.from filters by date
+  function s(g, item, col, o) {
+    const i = itemOf(g, item), k = colOf(g, col); if (i < 0 || k < 0) return [];
+    return F.S(g, i + ':' + k, o);
+  }
+  // sum of several items (missing ones count as zero only if at least one is present)
+  function sum(g, items, col, o) {
+    const m = new Map();
+    items.forEach((it) => s(g, it, col, o).forEach((p) => { const q = m.get(p.d); if (q) q.y += p.y; else m.set(p.d, { x: p.x, d: p.d, y: p.y }); }));
+    return Array.from(m.values()).sort((a, b) => a.x - b.x);
+  }
+  // pointwise combine series: fn(a, b, …) on matching dates
+  function zip(fn, ...ss) {
+    const maps = ss.map((q) => new Map(q.map((p) => [p.d, p.y])));
+    return ss[0].map((p) => { const v = fn(...maps.map((m) => m.get(p.d))); return isN(v) ? { x: p.x, d: p.d, y: v } : null; }).filter(Boolean);
+  }
+  const ratio = (a, b, k) => zip((x, y) => isN(x) && isN(y) && y ? x / y * (k == null ? 100 : k) : null, a, b);
+  // monthly year-to-date flows (P&L) -> single-month flows and 12-month rolling sums
+  function ytdMonthly(ser) { return ser.map((p, i) => { const m = p.x.getUTCMonth(); const prev = ser[i - 1]; if (m === 0) return { x: p.x, d: p.d, y: p.y }; if (!prev || prev.x.getUTCMonth() !== m - 1) return null; return { x: p.x, d: p.d, y: p.y - prev.y }; }).filter(Boolean); }
+  function ytd12(ser) {
+    const by = new Map(ser.map((p) => [p.d.slice(0, 7), p.y]));
+    return ser.map((p) => { const y = p.x.getUTCFullYear(), m = p.x.getUTCMonth() + 1; if (m === 12) return { x: p.x, d: p.d, y: p.y }; const dec = by.get((y - 1) + '-12'), ly = by.get((y - 1) + '-' + String(m).padStart(2, '0')); return isN(dec) && isN(ly) ? { x: p.x, d: p.d, y: p.y + dec - ly } : null; }).filter(Boolean);
+  }
+  // units: what one stored number means in a file
+  function unitOf(j, k) {
+    const u = fold(j.meta.unit || ''), c = fold(j.cols[k] || '');
+    if (/rasyo|yuzde|oran/.test(c) || /yuzde/.test(u)) return [1, '%'];
+    if (/adet|sayi/.test(c)) return [1, 'n'];
+    const cur = /usd/.test(u) || j.meta.cur === 'USD' ? '$' : 'TL';
+    if (/bin/.test(u)) return [1e3, cur];
+    if (/milyon/.test(u)) return [1e6, cur];
+    return [1, j.meta.cur === 'USD' ? '$' : j.meta.unit ? cur : 'n'];
+  }
+  const B = { idx, prep, fold, itemOf, colOf, s, sum, zip, ratio, ytdMonthly, ytd12, unitOf, normD, BV };
+  window.BDDK = B;
+
+  // ---- data browser: every BDDK file, every item and column, four transforms, CSV ----
+  const elm = (tag, cls, txt) => { const e = document.createElement(tag); if (cls) e.className = cls; if (txt != null) e.textContent = txt; return e; };
+  function seg(items, cur, on) {
+    const sg = elm('span', 'seg');
+    items.forEach(([k, t]) => { const b = elm('button', null, t); b.type = 'button'; b.dataset.k = k; b.setAttribute('aria-pressed', String(k === cur)); b.addEventListener('click', () => { sg.querySelectorAll('button').forEach((q) => q.setAttribute('aria-pressed', String(q === b))); on(k); }); sg.appendChild(b); });
+    return sg;
+  }
+  const TRS = [['lv', 'LEVEL'], ['yy', '% Y/Y'], ['dy', 'Δ Y/Y'], ['pp', '% PERIOD']];
+  const RGS = [['2', '2Y'], ['5', '5Y'], ['10', '10Y'], ['0', 'ALL']];
+  function transform(sr, tr, cur) {
+    if (tr === 'yy') return cur === '%' ? F.yoy(sr, 'd') : F.yoy(sr);
+    if (tr === 'dy') return F.yoy(sr, 'd');
+    if (tr === 'pp') return sr.map((p, i) => i === 0 ? null : { x: p.x, d: p.d, y: cur === '%' ? p.y - sr[i - 1].y : (sr[i - 1].y > 0 && p.y > 0 ? (p.y / sr[i - 1].y - 1) * 100 : null) }).filter((p) => p && isN(p.y));
+    return sr;
+  }
+  const DS = { m: 'Monthly bulletin', w: 'Weekly bulletin', d: 'Daily bulletin', f: 'FinTürk (provinces)', b: 'Non-bank financial institutions' };
+  const fileLabel = (f) => f.p.startsWith('m/') ? (f.title + (f.cur === 'USD' ? ' (USD)' : '')) : f.p.startsWith('b/') ? f.group + ' · ' + f.title : f.title;
+  const dateLbl = (j, i) => j.f === 'monthly' ? ML(j.d[i]) : j.f === 'quarterly' ? QL(j.d[i]) : TT.dt(j.d[i]);
+  function paint(el) {
+    const ui = el.__ui, st = el.__st, g = 'b:' + st.p.replace(/\.json$/, ''), j = store[g];
+    if (!j) return;
+    if (ui.cur !== g) {
+      ui.cur = g; ui.it.replaceChildren(); ui.it2.replaceChildren(); ui.it2.appendChild(new Option('— compare with: none —', ''));
+      j.items.forEach((it, i) => { const t = (it.f === 'i' ? '   ' : '') + it.n; ui.it.appendChild(new Option(t, i)); ui.it2.appendChild(new Option(t, i)); });
+      ui.col.replaceChildren(); j.cols.forEach((c, k) => ui.col.appendChild(new Option(c, k)));
+      if (st.k == null || st.k >= j.cols.length) st.k = j.cols.length - 1;
+      if (st.i == null || st.i >= j.items.length) st.i = 0;
+    }
+    ui.it.value = st.i; ui.it2.value = st.i2 == null ? '' : st.i2; ui.col.value = st.k; ui.col.hidden = j.cols.length < 2;
+    const k = +st.k, u = unitOf(j, k), cur = u[1];
+    const A = F.S(g, st.i + ':' + k, { k: u[0] }), Bs = st.i2 !== '' && st.i2 != null ? F.S(g, st.i2 + ':' + k, { k: u[0] }) : null;
+    let ta = transform(A, st.tr, cur), tb = Bs ? transform(Bs, st.tr, cur) : null;
+    const lastX = lastN(A) ? +lastN(A).x : Date.now();
+    if (st.rg !== '0') { const t0 = yago(lastX, +st.rg); ta = ta.filter((p) => +p.x >= t0); if (tb) tb = tb.filter((p) => +p.x >= t0); }
+    let sc = { k: 1, u: st.tr === 'lv' || st.tr === 'dy' ? '' : (cur === '%' ? 'pp' : '%') };
+    if (st.tr === 'lv' || st.tr === 'dy') { const mx = d3.max(ta.concat(tb || []), (p) => Math.abs(p.y)) || 0; sc = scaler(cur === 'n' ? '' : cur, mx); if (cur === '%') sc = { k: 1, u: st.tr === 'dy' ? 'pp' : '%' }; }
+    const sh = (n) => n.length > 70 ? n.slice(0, 68) + '…' : n;
+    const ser = [ln(sh(j.items[st.i].n) + (sc.u ? ' (' + sc.u + ')' : ''), C.am, ta.map((p) => ({ x: p.x, y: p.y * sc.k })), { width: 2 })];
+    if (tb) ser.push(ln(sh(j.items[st.i2].n), C.cy, tb.map((p) => ({ x: p.x, y: p.y * sc.k }))));
+    const mx = d3.max(ser.flatMap((q) => q.values), (p) => Math.abs(p.y)) || 0, dec = mx < 10 ? 2 : mx < 100 ? 1 : 0;
+    if (!ser[0].values.length) msg(ui.ch, 'No observations in this range.');
+    else TT.chart(ui.ch, ser, { height: 280, yFmt: (v) => N(v, dec), tipFmt: (v) => N(v, 2), refs: st.tr === 'lv' ? [] : [{ y: 0, label: '' }] });
+    ui.note.textContent = (DS[st.p[0]] || '') + ' · ' + (j.meta.title || '') + ' · ' + (j.meta.group || '') + ' · column: ' + j.cols[k] + ' · unit: ' + (j.meta.unit || (cur === '%' ? 'per cent' : '—')) + ' · ' + j.f + ', ' + j.d.length + ' periods from ' + dateLbl(j, 0) + ' · file bddk/' + st.p;
+    ui.tb.replaceChildren();
+    const tw = (t, cls, tr) => { const x = tr.insertCell(); x.textContent = t; if (cls) x.className = cls; return x; };
+    j.items.forEach((it, i) => {
+      const v = j.v[j.I[i + ':' + k]]; let li = v.length - 1; while (li >= 0 && v[li] == null) li--;
+      const tr = ui.tb.insertRow(); tr.dataset.i = i; if (i === +st.i) tr.className = 'sel';
+      tw(it.s != null ? String(it.s) : '', 'mu', tr); const tn = tw((it.f === 'i' ? '  ' : '') + it.n, 'nm' + (it.f === 'b' ? ' am' : ''), tr); tn.title = it.n;
+      if (li < 0) { tw('—', 'r', tr); tw('', 'r', tr); tw('', 'r', tr); tw('', 'r', tr); return; }
+      tw(fmtB(v[li] * u[0], cur === 'n' ? '' : cur), 'r', tr); tw(dateLbl(j, li), 'r mu', tr);
+      let pi = li - 1; while (pi >= 0 && v[pi] == null) pi--;
+      const ch = pi < 0 ? null : cur === '%' ? v[li] - v[pi] : v[pi] > 0 && v[li] > 0 ? (v[li] / v[pi] - 1) * 100 : null;
+      tone(tw(isN(ch) ? SG(ch, 1) + (cur === '%' ? ' pp' : '%') : '—', 'r', tr), ch);
+      const ya = near(F.S(g, i + ':' + k), yago(j.X[li]), j.f === 'weekly' ? 4 : j.f === 'daily' ? 4 : 20);
+      const cy = !ya ? null : cur === '%' ? v[li] - ya.y : ya.y > 0 && v[li] > 0 ? (v[li] / ya.y - 1) * 100 : null;
+      tone(tw(isN(cy) ? SG(cy, 1) + (cur === '%' ? ' pp' : '%') : '—', 'r', tr), cy);
+    });
+  }
+  function load(el) {
+    const st = el.__st, ui = el.__ui; const g = 'b:' + st.p.replace(/\.json$/, '');
+    if (store[g]) return paint(el);
+    if (location.protocol === 'file:') return msg(ui.ch, 'Open the published page: this data is loaded on demand.');
+    msg(ui.ch, 'Loading…');
+    ld(g).then(() => paint(el)).catch((e) => msg(ui.ch, 'Could not load data (' + e.message + ').'));
+  }
+  function csv(p) {
+    const g = 'b:' + p.replace(/\.json$/, ''), j = store[g]; if (!j) return;
+    const q = (x) => /[",\n]/.test(x) ? '"' + x.replace(/"/g, '""') + '"' : x;
+    const lines = ['date,' + j.n.map(q).join(',')];
+    j.d.forEach((d, t) => lines.push(d + ',' + j.v.map((v) => v[t] == null ? '' : v[t]).join(',')));
+    const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob(['﻿' + lines.join('\n')], { type: 'text/csv' })); a.download = 'bddk_' + p.replace(/\.json$/, '').replace(/\//g, '_') + '.csv';
+    document.body.appendChild(a); a.click(); setTimeout(() => { URL.revokeObjectURL(a.href); a.remove(); }, 500);
+  }
+  dash.draw('b-br', {
+    mount(el) {
+      const ui = { files: [] };
+      el.classList.add('br');
+      const bar = elm('div', 'br-c');
+      ui.t = elm('select'); ui.t.setAttribute('aria-label', 'Table');
+      ui.gr = elm('select'); ui.gr.setAttribute('aria-label', 'Bank group');
+      ui.col = elm('select'); ui.col.setAttribute('aria-label', 'Column');
+      ui.it = elm('select'); ui.it.setAttribute('aria-label', 'Item');
+      ui.it2 = elm('select'); ui.it2.setAttribute('aria-label', 'Compare with');
+      ui.cnt = elm('b', null, '…');
+      const st = () => el.__st;
+      const pick = () => { const f = ui.files.find((x) => x.p === ui.gr.value) || ui.files.find((x) => x.dir === ui.t.value); return f; };
+      ui.t.addEventListener('change', () => { const same = ui.files.filter((x) => x.dir === ui.t.value); const keep = same.find((x) => x.p.split('/').pop() === st().p.split('/').pop()); fillGroups(el, ui.t.value); ui.gr.value = (keep || same[0]).p; Object.assign(st(), { p: ui.gr.value, i: 0, i2: '', k: null }); ui.cur = null; load(el); });
+      ui.gr.addEventListener('change', () => { Object.assign(st(), { p: ui.gr.value }); ui.cur = null; load(el); });
+      ui.col.addEventListener('change', () => { st().k = +ui.col.value; load(el); });
+      ui.it.addEventListener('change', () => { st().i = +ui.it.value; load(el); });
+      ui.it2.addEventListener('change', () => { st().i2 = ui.it2.value === '' ? '' : +ui.it2.value; load(el); });
+      const dl = elm('button', 'csv', 'CSV ↓'); dl.type = 'button'; dl.title = 'Download this table (every item and column)'; dl.addEventListener('click', () => csv(st().p));
+      bar.append(ui.cnt, ui.t, ui.gr, ui.col);
+      const bar2 = elm('div', 'br-c');
+      ui.trs = seg(TRS, 'lv', (k) => { st().tr = k; load(el); }); ui.rgs = seg(RGS, '5', (k) => { st().rg = k; load(el); });
+      bar2.append(ui.it, ui.it2, ui.trs, ui.rgs, dl);
+      ui.ch = elm('div', 'tt-chart'); ui.ch.style.minHeight = '300px';
+      ui.note = elm('p', 'note');
+      const tw = elm('div', 'tw br-t'); const tbl = elm('table', 'tb'); const th = tbl.createTHead().insertRow();
+      ['#', 'Item (click to chart)', 'Latest', 'Date', 'Δ prev.', 'Δ y/y'].forEach((h, i) => th.appendChild(elm('th', i > 1 ? 'r' : null, h)));
+      ui.tb = tbl.createTBody(); tw.appendChild(tbl);
+      ui.tb.addEventListener('click', (e) => { const tr = e.target.closest('tr'); if (tr && tr.dataset.i != null) { st().i = +tr.dataset.i; load(el); ui.ch.scrollIntoView({ block: 'nearest', behavior: 'smooth' }); } });
+      el.append(bar, bar2, ui.ch, ui.note, tw);
+      el.__ui = ui;
+      return ui;
+    },
+    update(el) {
+      const ui = el.__ui; if (!ui || hidden(el)) return;
+      if (!ui.files.length) {
+        if (location.protocol === 'file:') return msg(ui.ch, 'Open the published page: this data is loaded on demand.');
+        idx().then((ix) => {
+          const pre = (el.dataset.ds || '').split(',');
+          ui.files = ix.files.filter((f) => pre.some((p) => f.p.startsWith(p))).map((f) => Object.assign({ dir: f.p.split('/').slice(0, -1).join('/') }, f));
+          if (!ui.files.length) return msg(ui.ch, 'This bulletin is still being downloaded; it will appear here within a few hours.');
+          const dirs = []; ui.files.forEach((f) => { if (!dirs.includes(f.dir)) dirs.push(f.dir); });
+          ui.t.replaceChildren(); dirs.forEach((d) => { const f = ui.files.find((x) => x.dir === d); ui.t.appendChild(new Option(fileLabel(f), d)); });
+          ui.cnt.textContent = dirs.length + ' TABLES · ' + ui.files.length + ' FILES';
+          const p0 = el.dataset.p && ui.files.find((f) => f.p === el.dataset.p) ? el.dataset.p : ui.files[0].p;
+          el.__st = Object.assign({ p: p0, i: 0, i2: '', k: null, tr: 'lv', rg: '5' }, el.__st || {});
+          const f0 = ui.files.find((f) => f.p === el.__st.p); ui.t.value = f0.dir; fillGroups(el, f0.dir); ui.gr.value = f0.p;
+          load(el);
+        }).catch((e) => msg(ui.ch, 'Could not load the BDDK index (' + e.message + ').'));
+        return;
+      }
+      load(el);
+    }
+  });
+  function fillGroups(el, dir) {
+    const ui = el.__ui; ui.gr.replaceChildren();
+    ui.files.filter((f) => f.dir === dir).forEach((f) => ui.gr.appendChild(new Option((f.group || f.p.split('/').pop()) + ' · ' + (f.n || 0) + ' periods', f.p)));
+    ui.gr.hidden = ui.gr.options.length < 2;
+  }
+  // open a file / item in the browser of the screen that holds it
+  B.open = function (p, item) {
+    const el = Array.from(document.querySelectorAll('[data-draw="b-br"]')).find((x) => (x.dataset.ds || '').split(',').some((q) => p.startsWith(q)));
+    if (!el) return;
+    const sec = el.closest('section.page'), fs = el.closest('.fsub');
+    if (window.TTshow) window.TTshow(sec.id, fs && fs.dataset.fn);
+    el.__st = Object.assign(el.__st || { tr: 'lv', rg: '5' }, { p, i: 0, i2: '', k: null });
+    const ui = el.__ui; if (ui) ui.cur = null;
+    const go = () => { if (ui && ui.files.length) { const f = ui.files.find((x) => x.p === p); if (f) { ui.t.value = f.dir; fillGroups(el, f.dir); ui.gr.value = p; } } const g = 'b:' + p.replace(/\.json$/, ''); ld(g).then(() => { if (item != null) el.__st.i = Math.max(0, itemOf(g, item)); paint(el); el.scrollIntoView({ block: 'start', behavior: 'smooth' }); }); };
+    setTimeout(go, 60);
+  };
+  document.addEventListener('click', (e) => { const a = e.target.closest('[data-bopen]'); if (!a) return; e.preventDefault(); const [p, it] = a.dataset.bopen.split('|'); B.open(p, it); });
+})();
+</script>
+<script>// BDDK section, part 2: the screens (curated panels).
+</script>
+<script>// Home page: builds the section directories (pages and their screens) from the page markup, so it never goes stale.
+(function () {
+  const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+  const DESC = {
+    tcmb: 'CBRT balance sheet, TRY liquidity, reserves and swaps, market data',
+    macro: 'GDP, leading indicators, labour market, budget and public debt',
+    ext: 'Balance of payments, trade, FDI, tourism, external debt, IIP',
+    fin: 'Money and credit, securities, NBFIs, interest rates, reserve requirements',
+    real: 'Production, capacity use, housing, firms’ balance sheets and FX position',
+    bm: 'Monthly bulletin since 2002: 17 tables × 16 bank groups',
+    bw: 'Weekly bulletin since 2014: loans, NPLs, deposits, securities, FX position',
+    bd: 'Daily bulletin: the main balance-sheet items, day by day',
+    bf: 'FinTürk: loans, deposits and branches in all 81 provinces, quarterly since 2007',
+    bn: 'Leasing, factoring, financing and asset-management companies',
+    bk: 'Fees and rates of every credit card, by bank',
+  };
+  function build() {
+    document.querySelectorAll('[data-home]').forEach((box) => {
+      const sec = box.dataset.home; let html = '';
+      document.querySelectorAll('.tabs button[data-tab]').forEach((b) => {
+        const id = b.dataset.tab, page = document.getElementById(id);
+        const isSec = sec === 'evds' ? ['tcmb', 'macro', 'ext', 'fin', 'real'].includes(id) : ['bm', 'bw', 'bd', 'bf', 'bn', 'bk'].includes(id);
+        if (!isSec || !page) return;
+        const k = b.querySelector('.k') ? b.querySelector('.k').textContent : '';
+        const name = b.textContent.replace(k, '').trim();
+        const fns = Array.from(page.querySelectorAll(':scope > .fnbar button[data-fn]')).map((f) => `<span data-go="${id}/${f.dataset.fn}" title="${esc(f.textContent.replace(f.dataset.fn, '').trim())}">${f.dataset.fn}</span>`).join('');
+        const upd = page.dataset.asof ? `<em>${esc(page.dataset.asof)}</em>` : '<em></em>';
+        html += `<div class="pg" data-go="${id}"><span class="k">${esc(k)}</span><b>${esc(name)}</b>${upd}<i>${esc(DESC[id] || '')}</i><div class="fns">${fns}</div></div>`;
+      });
+      box.innerHTML = html;
+    });
+  }
+  window.TThome = build;
+  document.addEventListener('DOMContentLoaded', build);
+})();
+</script>
+<script>// Navigation. Three layers: section (HOME · TCMB-EVDS · BDDK) → page tab → function bar.
+// Deep links #page/FUNCTION; keys: 0/H home, E/B sections, 1–9 pages of the current section, [ ] functions, / command line.
+(function () {
+  const SECTIONS = { home: ['home'], evds: ['tcmb', 'macro', 'ext', 'fin', 'real'], bddk: ['bm', 'bw', 'bd', 'bf', 'bn', 'bk'] };
+  const PAGES = [].concat(...Object.values(SECTIONS));
+  const secOf = (p) => Object.keys(SECTIONS).find((s) => SECTIONS[s].includes(p)) || 'home';
   const ALIAS = { TCMB: ['tcmb', 'CBLQ'], CBRT: ['tcmb', 'CBLQ'], LIQ: ['tcmb', 'CBLQ'], LIKIT: ['tcmb', 'CBLQ'], ABS: ['tcmb', 'CBBS'], RES: ['tcmb', 'CBRS'], NIR: ['tcmb', 'CBRS'], SWAP: ['tcmb', 'CBRS'],
     MACRO: ['macro', 'GDP'], ECO: ['macro', 'GDP'], GDP: ['macro', 'GDP'], GROWTH: ['macro', 'GDP'], BUYUME: ['macro', 'GDP'], JOBS: ['macro', 'LAB'], ISTIHDAM: ['macro', 'LAB'], UNEMP: ['macro', 'LAB'], BUDGET: ['macro', 'FIS'], BUTCE: ['macro', 'FIS'], GRW: ['macro', 'GDP'], ICBORC: ['macro', 'DEBT'], OZEL: ['macro', 'PRV'], CLI2: ['macro', 'CLI'], ONCU: ['macro', 'CLI'], MALIYE: ['macro', 'FIS'],
-    BOP: ['ext', 'BOP'], CA: ['ext', 'BOP'], CARI: ['ext', 'BOP'], ODEMELER: ['ext', 'BOP'], FINANCE: ['ext', 'BOP'], FINANSMAN: ['ext', 'BOP'], TRADE: ['ext', 'TRD'], TICARET: ['ext', 'TRD'], TURIZM: ['ext', 'TOU'], TOURISM: ['ext', 'TOU'], TOUR: ['ext', 'TOU'], GOLD: ['ext', 'TRD'], ALTIN: ['ext', 'TRD'], YDY: ['ext', 'FDI'], DY: ['ext', 'FDI'], CAB: ['ext', 'BOP'], FIN: ['ext', 'BOP'], PRT: ['ext', 'IIP'], PORTFOLIO: ['ext', 'IIP'], PORTFOY: ['ext', 'IIP'], EUROBOND: ['ext', 'BOP'], RESERVES: ['ext', 'RES'], REZERV: ['ext', 'RES'], EXTDEBT: ['ext', 'EXD'], DISBORC: ['ext', 'EXD'], UYP: ['ext', 'IIP'],
-    MONEY: ['fin', 'MNY'], PARA: ['fin', 'MNY'], M2: ['fin', 'MNY'], M3: ['fin', 'MNY'], BANK: ['fin', 'MNY'], BANKA: ['fin', 'MNY'], KKM: ['fin', 'MNY'], DEPOSIT: ['fin', 'MNY'], MEVDUAT: ['fin', 'MNY'], WEEKLY: ['fin', 'WKLY'], HAFTALIK: ['fin', 'WKLY'], CREDIT: ['fin', 'WKLY'], KREDI: ['fin', 'WKLY'], LOANS: ['fin', 'WKLY'], NPL: ['fin', 'WKLY'], DOLAR: ['fin', 'WKLY'], MENKUL: ['fin', 'SEC'], BONDS: ['fin', 'SEC'], DIBS: ['fin', 'SEC'], HOTMONEY: ['fin', 'SEC'], NBF: ['fin', 'NBFI'], SIGORTA: ['fin', 'NBFI'], RATES: ['fin', 'RATE'], FAIZ: ['fin', 'RATE'], INT: ['fin', 'RATE'], RR: ['fin', 'RRQ'], ZK: ['fin', 'RRQ'], FA: ['fin', 'FINA'], FINHES: ['fin', 'FINA'], KART: ['fin', 'CARD'], CARDS: ['fin', 'CARD'], FIN4: ['fin', 'MNY'],
-    REAL: ['real', 'ACT'], REEL: ['real', 'ACT'], IP: ['real', 'ACT'], SANAYI: ['real', 'ACT'], URETIM: ['real', 'ACT'], ELEKTRIK: ['real', 'ACT'], POWER: ['real', 'ACT'], OTO: ['real', 'ACT'], AUTO: ['real', 'ACT'], CAPU: ['real', 'KKO'], KAPASITE: ['real', 'KKO'], HOUSING: ['real', 'HOUS'], KONUT: ['real', 'HOUS'], INSAAT: ['real', 'HOUS'], RUHSAT: ['real', 'HOUS'], BILANCO: ['real', 'BS25'], SEKTOR: ['real', 'BS25'], FIRMS: ['real', 'BS25'], FXPOS: ['real', 'FXP'], VERIMLILIK: ['real', 'PRDV'], PROD: ['real', 'PRDV'],
-    ANALITIK: ['tcmb', 'ANB'], AB: ['tcmb', 'ANB'], MARKET: ['tcmb', 'MKT'], PIYASA: ['tcmb', 'MKT'], TLREF: ['tcmb', 'MKT'], SWAP: ['tcmb', 'MKT'], BIST: ['tcmb', 'MKT'], REPO: ['tcmb', 'MKT'], VAZIYET: ['tcmb', 'WVZ'], NIR: ['tcmb', 'WVZ'], ALTIN: ['tcmb', 'WVZ'], GOLD: ['tcmb', 'WVZ'], MBBS: ['tcmb', 'MBS'], BILANCOTCMB: ['tcmb', 'MBS'] };
-  let cur = 'tcmb';
-  const fnOf = {}; try { Object.assign(fnOf, JSON.parse(localStorage.getItem('tlft-fns2') || '{}')); } catch (e) { /* storage blocked */ }
+    BOP: ['ext', 'BOP'], CA: ['ext', 'BOP'], CARI: ['ext', 'BOP'], ODEMELER: ['ext', 'BOP'], FINANCE: ['ext', 'BOP'], FINANSMAN: ['ext', 'BOP'], TRADE: ['ext', 'TRD'], TICARET: ['ext', 'TRD'], TURIZM: ['ext', 'TOU'], TOURISM: ['ext', 'TOU'], TOUR: ['ext', 'TOU'], YDY: ['ext', 'FDI'], DY: ['ext', 'FDI'], CAB: ['ext', 'BOP'], FIN: ['ext', 'BOP'], PRT: ['ext', 'IIP'], PORTFOLIO: ['ext', 'IIP'], PORTFOY: ['ext', 'IIP'], EUROBOND: ['ext', 'BOP'], RESERVES: ['ext', 'RES'], REZERV: ['ext', 'RES'], EXTDEBT: ['ext', 'EXD'], DISBORC: ['ext', 'EXD'], UYP: ['ext', 'IIP'],
+    MONEY: ['fin', 'MNY'], PARA: ['fin', 'MNY'], M2: ['fin', 'MNY'], M3: ['fin', 'MNY'], KKM: ['fin', 'MNY'], DEPOSIT: ['fin', 'MNY'], WEEKLY: ['fin', 'WKLY'], HAFTALIK: ['fin', 'WKLY'], CREDIT: ['fin', 'WKLY'], LOANS: ['fin', 'WKLY'], DOLAR: ['fin', 'WKLY'], MENKUL: ['fin', 'SEC'], BONDS: ['fin', 'SEC'], DIBS: ['fin', 'SEC'], HOTMONEY: ['fin', 'SEC'], NBF: ['fin', 'NBFI'], SIGORTA: ['fin', 'NBFI'], RATES: ['fin', 'RATE'], FAIZ: ['fin', 'RATE'], INT: ['fin', 'RATE'], RR: ['fin', 'RRQ'], ZK: ['fin', 'RRQ'], FA: ['fin', 'FINA'], FINHES: ['fin', 'FINA'], CARDS: ['fin', 'CARD'], FIN4: ['fin', 'MNY'],
+    REAL: ['real', 'ACT'], REEL: ['real', 'ACT'], IP: ['real', 'ACT'], SANAYI: ['real', 'ACT'], URETIM: ['real', 'ACT'], ELEKTRIK: ['real', 'ACT'], POWER: ['real', 'ACT'], OTO: ['real', 'ACT'], AUTO: ['real', 'ACT'], CAPU: ['real', 'KKO'], KAPASITE: ['real', 'KKO'], HOUSING: ['real', 'HOUS'], KONUT: ['real', 'HOUS'], INSAAT: ['real', 'HOUS'], RUHSAT: ['real', 'HOUS'], SEKTOR: ['real', 'BS25'], FIRMS: ['real', 'BS25'], FXPOS: ['real', 'FXP'], VERIMLILIK: ['real', 'PRDV'], PROD: ['real', 'PRDV'],
+    ANALITIK: ['tcmb', 'ANB'], AB: ['tcmb', 'ANB'], MARKET: ['tcmb', 'MKT'], PIYASA: ['tcmb', 'MKT'], TLREF: ['tcmb', 'MKT'], BIST: ['tcmb', 'MKT'], REPO: ['tcmb', 'MKT'], VAZIYET: ['tcmb', 'WVZ'], ALTIN: ['tcmb', 'WVZ'], GOLD: ['tcmb', 'WVZ'], MBBS: ['tcmb', 'MBS'], BILANCOTCMB: ['tcmb', 'MBS'],
+    HOME: ['home'], ANA: ['home'], ANASAYFA: ['home'], MAIN: ['home'], EVDS: ['tcmb', 'CBLQ'],
+    BDDK: ['bm', 'BSUM'], BANKA: ['bm', 'BSUM'], BANK: ['bm', 'BSUM'], BANKS: ['bm', 'BSUM'], AYLIK: ['bm', 'BSUM'], BILANCO: ['bm', 'BBAL'], KARZARAR: ['bm', 'BPNL'], KAR: ['bm', 'BPNL'], PROFIT: ['bm', 'BPNL'], KREDI: ['bm', 'BLON'], NPL: ['bm', 'BLON'], MEVDUAT: ['bm', 'BDEP'], SERMAYE: ['bm', 'BCAP'], CAR: ['bm', 'BCAP'], RASYO: ['bm', 'BRAT'], GRUP: ['bm', 'BGRP'],
+    HAFTA: ['bw', 'WSUM'], BWEEK: ['bw', 'WSUM'], GUNLUK: ['bd', 'DSUM'], DAILY: ['bd', 'DSUM'], FINTURK: ['bf', 'FMAP'], IL: ['bf', 'FMAP'], ILLER: ['bf', 'FMAP'], PROVINCE: ['bf', 'FMAP'], BDMK: ['bn', 'NSUM'], LEASING: ['bn', 'NLEA'], KIRALAMA: ['bn', 'NLEA'], FAKTORING: ['bn', 'NFAC'], FACTORING: ['bn', 'NFAC'], VYS: ['bn', 'NVYS'], KART: ['bk', 'KCRD'], KREDIKARTI: ['bk', 'KCRD'] };
+  let cur = 'home';
+  const fnOf = {}; const lastOf = {};
+  try { Object.assign(fnOf, JSON.parse(localStorage.getItem('tlft-fns2') || '{}')); Object.assign(lastOf, JSON.parse(localStorage.getItem('tlft-secs') || '{}')); } catch (e) { /* storage blocked */ }
   const fnsIn = (page) => Array.from(document.querySelectorAll('#' + page + ' > .fnbar button[data-fn]')).map((b) => b.dataset.fn);
-  const save = () => { try { localStorage.setItem('tlft-fns2', JSON.stringify(fnOf)); localStorage.setItem('tlft-page', cur); } catch (e) { /* ignore */ } };
+  const save = () => { try { localStorage.setItem('tlft-fns2', JSON.stringify(fnOf)); localStorage.setItem('tlft-secs', JSON.stringify(lastOf)); localStorage.setItem('tlft-page', cur); } catch (e) { /* ignore */ } };
   function render(root) {
     if (root && TT.motion()) root.querySelectorAll('.pn').forEach((p, i) => { if (p.offsetParent === null) return; p.classList.remove('enter'); void p.offsetWidth; p.style.animationDelay = (i * 50) + 'ms'; p.classList.add('enter'); });
     TT.anim = true; if (window.TTrun) window.TTrun(); TT.anim = false;
   }
   function show(page, fn) {
-    if (!PAGES.includes(page)) page = 'tcmb';
-    cur = page; const fns = fnsIn(page);
-    if (fn && fns.includes(fn)) fnOf[page] = fn; if (!fns.includes(fnOf[page])) fnOf[page] = fns[0];
+    if (!PAGES.includes(page) || !document.getElementById(page)) page = 'home';
+    cur = page; const sec = secOf(page); lastOf[sec] = page;
+    const fns = fnsIn(page);
+    if (fn && fns.includes(fn)) fnOf[page] = fn; if (fns.length && !fns.includes(fnOf[page])) fnOf[page] = fns[0];
     document.querySelectorAll('section.page').forEach((s) => { s.hidden = s.id !== page; });
-    document.querySelectorAll('.tabs button[data-tab]').forEach((b) => b.setAttribute('aria-selected', String(b.dataset.tab === page)));
-    const sec = document.getElementById(page);
-    sec.querySelectorAll(':scope > .fsub').forEach((s) => { s.hidden = s.dataset.fn !== fnOf[page]; });
-    sec.querySelectorAll(':scope > .fnbar button[data-fn]').forEach((b) => b.setAttribute('aria-selected', String(b.dataset.fn === fnOf[page])));
-    try { history.replaceState(null, '', '#' + page + '/' + fnOf[page]); } catch (e) { /* file:// */ }
-    save(); render(sec);
+    document.querySelectorAll('.secbar button[data-sec]').forEach((b) => b.setAttribute('aria-selected', String(b.dataset.sec === sec)));
+    document.querySelectorAll('.tabs button[data-tab]').forEach((b) => { b.hidden = secOf(b.dataset.tab) !== sec; b.setAttribute('aria-selected', String(b.dataset.tab === page)); });
+    const tabs = document.querySelector('.tabs'); if (tabs) tabs.hidden = sec === 'home';
+    const el = document.getElementById(page);
+    el.querySelectorAll(':scope > .fsub').forEach((s) => { s.hidden = s.dataset.fn !== fnOf[page]; });
+    el.querySelectorAll(':scope > .fnbar button[data-fn]').forEach((b) => b.setAttribute('aria-selected', String(b.dataset.fn === fnOf[page])));
+    document.documentElement.dataset.sec = sec;
+    try { history.replaceState(null, '', '#' + page + (fns.length ? '/' + fnOf[page] : '')); } catch (e) { /* file:// */ }
+    save(); render(el); window.scrollTo(0, 0);
   }
+  const showSec = (sec) => show(sec === 'home' ? 'home' : (lastOf[sec] && SECTIONS[sec].includes(lastOf[sec]) ? lastOf[sec] : SECTIONS[sec][0]));
   const setFn = (fn) => { show(cur, fn); return true; };
-  function step(d) { const f = fnsIn(cur); show(cur, f[(f.indexOf(fnOf[cur]) + d + f.length) % f.length]); }
+  function step(d) { const f = fnsIn(cur); if (f.length) show(cur, f[(f.indexOf(fnOf[cur]) + d + f.length) % f.length]); }
   function go(text) {
     const v = String(text || '').trim().toUpperCase().replace(/\s*<?GO>?$/, '');
     let t = ALIAS[v]; if (!t) for (const p of PAGES) if (fnsIn(p).includes(v)) { t = [p, v]; break; }
     if (!t) return false; show(t[0], t[1]); return true;
   }
-  window.FIfn = setFn; window.TTshow = show; window.TTgo = go;
+  window.FIfn = setFn; window.TTshow = show; window.TTgo = go; window.TTsec = showSec;
   document.addEventListener('DOMContentLoaded', () => {
+    document.querySelectorAll('.secbar button[data-sec]').forEach((b) => b.addEventListener('click', () => showSec(b.dataset.sec)));
     document.querySelectorAll('.tabs button[data-tab]').forEach((b) => b.addEventListener('click', () => show(b.dataset.tab)));
     document.querySelectorAll('.fnbar button[data-fn]').forEach((b) => b.addEventListener('click', () => { const pg = b.closest('section.page').id; show(pg, b.dataset.fn); }));
+    document.addEventListener('click', (e) => {
+      const a = e.target.closest('[data-go]'); if (!a) return;
+      e.preventDefault(); const [p, f] = a.dataset.go.split('/'); if (SECTIONS[p]) showSec(p); else show(p, f);
+    });
     const cmd = document.getElementById('cmd');
     if (cmd) cmd.addEventListener('keydown', (e) => {
       if (e.key === 'Escape') { cmd.value = ''; cmd.blur(); return; }
@@ -3878,15 +4218,18 @@ window.TT_G45 = [["bie_pbpanal1", "450101", "Parasal Durum", "AYLIK", "01-01-198
     document.addEventListener('keydown', (e) => {
       if (e.target && /input|textarea|select/i.test(e.target.tagName)) return;
       if (e.metaKey || e.ctrlKey || e.altKey) return;
-      if (KEYS[e.key]) return show(KEYS[e.key]);
-      if (e.key === ']' || e.key === '.') return step(1);
-      if (e.key === '[' || e.key === ',') return step(-1);
-      if (e.key === '/' && cmd) { e.preventDefault(); cmd.focus(); }
+      const k = e.key;
+      if (k === '0' || k === 'h' || k === 'H') return show('home');
+      if (k === 'e' || k === 'E') return showSec('evds');
+      if (k === 'b' || k === 'B') return showSec('bddk');
+      if (/^[1-9]$/.test(k)) { const list = SECTIONS[secOf(cur)]; const p = list[+k - 1]; if (p && secOf(cur) !== 'home') return show(p); if (secOf(cur) === 'home') return showSec(+k === 1 ? 'evds' : +k === 2 ? 'bddk' : 'home'); return; }
+      if (k === ']' || k === '.') return step(1);
+      if (k === '[' || k === ',') return step(-1);
+      if (k === '/' && cmd) { e.preventDefault(); cmd.focus(); }
     });
     const h = (location.hash || '').slice(1).split('/');
-    let saved = null; try { saved = localStorage.getItem('tlft-page'); } catch (e) { /* ignore */ }
     if (h[0] && PAGES.includes(h[0])) show(h[0], h[1] && h[1].toUpperCase());
-    else if (h[0] && go(h[0])) { /* alias */ } else show(saved || 'tcmb');
+    else if (h[0] && go(h[0])) { /* alias */ } else show('home');
   });
 })();
 </script>
