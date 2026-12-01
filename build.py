@@ -67,6 +67,7 @@ def main():
 <script>{read('src/fin1.js')}</script>
 <script>{read('src/fin2.js')}</script>
 <script>{read('src/real.js')}</script>
+<script>{read('src/cbm.js')}</script>
 <script>{read('src/nav.js')}</script>
 </body>
 </html>

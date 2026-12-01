@@ -33,6 +33,7 @@
 
   dash.calc('cb_w', { inputs: ['cb_ab', 'cb_res'], title: 'cb_w', fn: (ab, res) => {
     const rs = {}; (res || []).forEach((r) => { rs[r.tarih] = r; });
+    let prev = null;
     return (ab || []).filter((r) => isN(r.AB_A02) && isN(r.AB_A24)).sort((a, b) => a.tarih < b.tarih ? -1 : 1).map((r) => {
       const o = { date: r.tarih, usd: r.DK_USD_A_YTL, liq: tn(r.AB_A24) };
       COMP.forEach(([k, , , f]) => { o[k] = tn(f(r)); });
@@ -48,7 +49,11 @@
       // quoted in the press. The analytical-balance-sheet measure (foreign assets − all FX liabilities, i.e. also netting
       // the Treasury's and other public FX deposits) is stricter and kept as nir_ab.
       o.nir_ab = D(r.AB_A02 - r.AB_A10);
-      o.nir = isN(r.AB_N06) ? D(r.AB_N06) : o.nir_ab;
+      // the programme balance sheet is published a week after the analytical one: until it arrives, carry the
+      // last CBRT-definition figure forward by the week's change in the analytical measure (flagged as an estimate)
+      o.nir = isN(r.AB_N06) ? D(r.AB_N06) : (prev && prev.nir != null && o.nir_ab != null && prev.nir_ab != null ? prev.nir + (o.nir_ab - prev.nir_ab) : o.nir_ab);
+      o.nir_est = !isN(r.AB_N06);
+      prev = o;
       const s = rs[r.tarih];
       if (s) {
         o.gross = isN(s.AB_TOPLAM) ? s.AB_TOPLAM / 1000 : null; o.gold = isN(s.AB_C1) ? s.AB_C1 / 1000 : null; o.fx = isN(s.AB_C2) ? s.AB_C2 / 1000 : null;
@@ -172,7 +177,7 @@
   kv('cb-k-gross', () => { const r = last('cb_gross', 'gross'); return r && { text: '$' + N(r.gross, 1) + ' bn' }; });
   kv('cb-k-gross-c', () => { const g = rows('cb_gross'); const l = g[g.length - 1], p = g[g.length - 2]; return l && p && { text: S(l.gross - p.gross, 1) + ' bn w/w · ' + TT.dShort(PD(l.date)), tone: l.gross - p.gross }; });
   kv('cb-k-nir', () => { const r = last('cb_w', 'nir'); return r && { text: '$' + N(r.nir, 1) + ' bn' }; });
-  kv('cb-k-nir-c', () => { const w = W().filter((x) => x.nir != null); const l = w[w.length - 1], p = w[w.length - 2]; return l && p && { text: S(l.nir - p.nir, 1) + ' bn w/w · ' + TT.dShort(PD(l.date)), tone: l.nir - p.nir }; });
+  kv('cb-k-nir-c', () => { const w = W().filter((x) => x.nir != null); const l = w[w.length - 1], p = w[w.length - 2]; return l && p && { text: S(l.nir - p.nir, 1) + ' bn w/w · ' + TT.dShort(PD(l.date)) + (l.nir_est ? ' · estimate' : ''), tone: l.nir - p.nir }; });
   kv('cb-k-nxs', () => { const r = last('cb_w', 'nir_xs'); return r && { text: '$' + N(r.nir_xs, 1) + ' bn' }; });
   kv('cb-k-nxs-c', () => { const r = last('cb_w', 'nir_xs'); return r && { text: 'net swap stock ' + S(r.sw_net, 1) + ' bn' }; });
   kv('cb-k-gold', () => { const r = last('cb_gross', 'gold'); return r && { text: N(r.gold / r.gross * 100, 1) + '%' }; });

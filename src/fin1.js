@@ -98,6 +98,15 @@
   const QY = (d) => 'Q' + (Math.floor(d.getUTCMonth() / 3) + 1) + ' ' + String(d.getUTCFullYear()).slice(2);
   function unitOf(g, name) {
     name = name || '';
+    if (/Safi Gram/i.test(name)) return [1, 'n'];
+    if (/^(pyrepo|pyintbnk|apifon|bisttlref|onrepofbap|fxswap|pydibs)$/.test(g) && /Faiz|\(%\)|Maliyeti|Oran/i.test(name)) return [1, '%'];
+    if (/^(apifon|ppibsm)$/.test(g)) return [1e6, 'TL'];
+    if (/^(tldov|tluzvdov|swaptektarf)$/.test(g)) return [1e6, '$'];
+    if (g === 'onrepofbap' || g === 'pydovef' && /Hacim/.test(name)) return g === 'onrepofbap' ? [1, 'TL'] : [1, '$'];
+    if (g === 'fxswap') return /USD/.test(name) ? [1, '$'] : [1, '%'];
+    if (g === 'pydovef') return /Adet/.test(name) ? [1, 'n'] : [1, 'idx'];
+    if (g === 'bisttlref') return [1, 'idx'];
+    if (g === 'mkbrgn') return /Hacmi/.test(name) ? [1e3, 'TL'] : /Miktar/.test(name) ? [1e3, 'n'] : [1, 'idx'];
     if (/milyar ABD/i.test(name)) return [1e9, '$'];
     if (/milyar TL/i.test(name)) return [1e9, 'TL'];
     if (/Milyon ABD/i.test(name)) return [1e6, '$'];
@@ -162,10 +171,10 @@
   window.F45 = { store,  ld, need, D, S, F, col, near, last, yago, yoy, roll, ann, from, lastN, usd, usdEnd, N, SG, big, ML, QL, WL, MY, QY, LN, STK, ln, C, PAL, tone, heatBg, isN, ok, z, msg, PD, unitOf, scaler, fmtB, hidden, G45 };
 
   // ---- data browser: every group of a screen, every series, four transforms, CSV ----
-  const SCREEN = { 4501: 'MNY', 4502: 'WKLY', 4503: 'SEC', 4504: 'NBFI', 4505: 'RATE', 4506: 'RRQ', 4507: 'FINA', 4508: 'CARD', 5001: 'KKO', 5002: 'HOUS', 5003: 'ACT', 5004: 'BS25', 5005: 'FXP', 5006: 'BS09', 5007: 'PRDV' };
-  const pageOf = (cat) => String(cat).startsWith('50') ? 'real' : 'fin';
+  const SCREEN = { 3001: 'ANB', 3002: 'MKT', 3003: 'MBS', 3004: 'WVZ', 4501: 'MNY', 4502: 'WKLY', 4503: 'SEC', 4504: 'NBFI', 4505: 'RATE', 4506: 'RRQ', 4507: 'FINA', 4508: 'CARD', 5001: 'KKO', 5002: 'HOUS', 5003: 'ACT', 5004: 'BS25', 5005: 'FXP', 5006: 'BS09', 5007: 'PRDV' };
+  const pageOf = (cat) => String(cat).startsWith('50') ? 'real' : String(cat).startsWith('30') ? 'tcmb' : 'fin';
   const screenOf = (cat) => SCREEN[String(cat).slice(0, 4)];
-  const FREQ = { 'AYLIK': 'monthly', 'HAFTALIK(CUMA)': 'weekly', 'ÜÇ AYLIK': 'quarterly', 'GÜNLÜK': 'daily', 'YILLIK': 'annual' };
+  const FREQ = { 'AYLIK': 'monthly', 'HAFTALIK(CUMA)': 'weekly', 'ÜÇ AYLIK': 'quarterly', 'GÜNLÜK': 'daily', 'YILLIK': 'annual', 'İŞ GÜNÜ': 'business days' };
   const fq = (f) => FREQ[f] || (f || '').toLowerCase();
   const TRS = [['lv', 'LEVEL'], ['yy', '% Y/Y'], ['dy', 'Δ Y/Y'], ['pp', '% PERIOD']];
   const RGS = [['2', '2Y'], ['5', '5Y'], ['10', '10Y'], ['0', 'ALL']];
