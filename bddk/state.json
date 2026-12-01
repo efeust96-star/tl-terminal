@@ -1,0 +1,27 @@
+{
+"b_alias": {},
+"f_na": {},
+"m_groups": {
+"kalkinma-ve-yatirim": "Kalkınma ve Yatırım",
+"kalkinma-ve-yatirim-kamu": "Kalkınma ve Yatırım-Kamu",
+"kalkinma-ve-yatirim-yabanci": "Kalkınma ve Yatırım-Yabancı",
+"kalkinma-ve-yatirim-yerli-ozel": "Kalkınma ve Yatırım-Yerli Özel",
+"kamu": "Kamu",
+"katilim": "Katılım",
+"katilim-kamu": "Katılım-Kamu",
+"katilim-yabanci": "Katılım-Yabancı",
+"katilim-yerli-ozel": "Katılım-Yerli Özel",
+"mevduat": "Mevduat",
+"mevduat-kamu": "Mevduat-Kamu",
+"mevduat-yabanci": "Mevduat-Yabancı",
+"mevduat-yerli-ozel": "Mevduat-Yerli Özel",
+"sektor": "Sektör",
+"yabanci": "Yabancı",
+"yerli-ozel": "Yerli Özel"
+},
+"m_na": [
+"2026-12",
+"2026-11"
+],
+"w_per": {}
+}
