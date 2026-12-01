@@ -36,6 +36,30 @@ def norm(n):
         n = re.sub(r"\s*\((?=[^)]*\d)(?:[\d\s+\-.,…]|den|dan|'?[yı]?a|ye|'ya|'ye|ile)+\)\s*$", '', n).strip()
         n = re.sub(r'\s*-\s*$', '', n).strip()
     return n
+RANK = {'b': 0, '': 1, 'i': 2, 'ii': 3}
+def qualify(lst):
+    """Names repeat inside some tables ('a) Gerçek Kişiler' under TL, FX and gold deposits): give every repeated
+    name its parent's name ('Parent › a) Gerçek Kişiler'), going up one level at a time until the names are unique."""
+    names = [n for n, _ in lst]; rk = [RANK.get(f, 1) for _, f in lst]
+    par = []
+    for i in range(len(lst)):
+        j = i - 1
+        while j >= 0 and rk[j] >= rk[i]: j -= 1
+        par.append(j)
+    keys = list(names); up = list(range(len(lst)))
+    for _ in range(4):
+        cnt = {}
+        for k in keys: cnt[k] = cnt.get(k, 0) + 1
+        dup = [i for i, k in enumerate(keys) if cnt[k] > 1]
+        if not dup: break
+        for i in dup:
+            j = par[up[i]]
+            if j >= 0: keys[i] = names[j] + ' › ' + keys[i]; up[i] = j
+    seen = {}
+    for i, k in enumerate(keys):
+        if k in seen: seen[k] += 1; keys[i] = f'{k} #{seen[k]}'
+        else: seen[k] = 1
+    return keys
 def clean(s): return re.sub(r'\s+', ' ', H.unescape(re.sub(r'<[^>]+>', ' ', s)).replace('\xa0', ' ')).strip()
 def trnum(s):
     s = H.unescape(re.sub(r'<[^>]+>', '', s)).replace('\xa0', '').replace('%', '').strip()
@@ -91,8 +115,12 @@ class Store:
         self.path = ROOT / path; self.meta = {}; self.rows = {}; self.items = {}; self.dirty = False
         if self.path.exists():
             j = json.loads(self.path.read_text())
-            names = [norm(it['n']) for it in j['items']]
-            for i, it in enumerate(j['items']): it['n'] = norm(it['n']); it['_o'] = i; self.items[it['n']] = it
+            raw = [it['n'] for it in j['items']]
+            if any(re.search(r' \(\d{1,2}\)$', n) and re.sub(r' \(\d{1,2}\)$', '', n) in raw for n in raw):
+                base = [re.sub(r' \(\d{1,2}\)$', '', n) if re.sub(r' \(\d{1,2}\)$', '', n) in raw else n for n in raw]
+                names = qualify([(norm(n), it.get('f', '')) for n, it in zip(base, j['items'])]); self.dirty = True
+            else: names = [n if ' › ' in n or ' #' in n else norm(n) for n in raw]
+            for i, it in enumerate(j['items']): it['n'] = names[i]; it['_o'] = i; self.items[it['n']] = it
             for d, vals in j['rows'].items():
                 self.rows[d] = {names[i]: v for i, v in enumerate(vals) if v is not None}
                 for n in self.rows[d]: self.items[n]['_d'] = d
@@ -100,12 +128,11 @@ class Store:
         self.meta.update({k: v for k, v in meta.items() if v not in (None, '', [])})
     def has(self, d): return d in self.rows
     def put(self, d, items):
-        """items: list of (name, info dict, values list)."""
+        """items: list of (name, info dict, values list) in the bulletin's own order."""
         with LOCK:
+            keys = qualify([(norm(n), (info or {}).get('f', '')) for n, info, _ in items])
             row = {}
-            for i, (n, info, vals) in enumerate(items):
-                n = norm(n); key = n; k = 2
-                while key in row: key = f'{n} ({k})'; k += 1
+            for i, ((n, info, vals), key) in enumerate(zip(items, keys)):
                 row[key] = [rnd(v) for v in vals]
                 it = dict(info); it['n'] = key; it['_o'] = i
                 prev = self.items.get(key)
