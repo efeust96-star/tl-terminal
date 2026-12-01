@@ -24,7 +24,7 @@
     if (ds[0].length === 10) { const gap = (PD(ds[ds.length - 1]) - PD(ds[0])) / 864e5 / (ds.length - 1); return gap > 4 ? 'weekly' : 'daily'; }
     const m = ds.slice(-6).map((d) => +d.slice(5, 7)); return m.every((x) => x % 3 === 0) && ds.length > 3 ? 'quarterly' : 'monthly';
   }
-  LOADERS['b:'] = (g) => fetch('bddk/' + g.slice(2) + '.json?v=' + BV).then((r) => { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); }).then((raw) => prep(raw, g));
+  LOADERS['b:'] = (g) => fetch('bddk/' + g.slice(2) + '.json?v=' + BV).then((r) => { if (r.status === 404) throw new Error('not downloaded yet: the BDDK history is still being fetched'); if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); }).then((raw) => prep(raw, g));
   let IDX = null, idxP = null;
   function idx() {
     if (IDX) return Promise.resolve(IDX);
