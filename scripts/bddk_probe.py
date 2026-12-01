@@ -1,7 +1,6 @@
-"""Probe v2: sessions + anti-forgery tokens; history depth of the weekly/daily series endpoints; FinTürk; multi-party monthly;
-credit-card / BDMK / advanced monthly pages. Saves to bddk/probe2/."""
+"""Probe v3: credit-card app, BDMK sectors, metadata downloads, edge cases. Saves to bddk/probe3/."""
 import json, re, pathlib, urllib.request, urllib.parse, http.cookiejar, time
-OUT = pathlib.Path('bddk/probe2'); OUT.mkdir(parents=True, exist_ok=True)
+OUT = pathlib.Path('bddk/probe3'); OUT.mkdir(parents=True, exist_ok=True)
 B = 'https://www.bddk.org.tr'
 UA = {'User-Agent': 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/120 Safari/537.36', 'Accept-Language': 'tr-TR,tr;q=0.9'}
 log = []
@@ -16,70 +15,62 @@ def req(op, url, data=None, name=None, ajax=False, referer=None):
     t = time.time()
     try:
         with op.open(urllib.request.Request(url, data=body, headers=h), timeout=60) as r:
-            b = r.read(); log.append(f'{r.status} {len(b):>9} {time.time()-t:5.1f}s {url} {str(data)[:160] if data else ""}')
+            b = r.read(); log.append(f'{r.status} {len(b):>9} {time.time()-t:5.1f}s {r.headers.get("Content-Type","")[:40]} {url} {str(data)[:140] if data else ""}')
             if name: (OUT / name).write_bytes(b)
             return b.decode('utf-8', 'replace')
     except Exception as e:
-        log.append(f'ERR {type(e).__name__}: {str(e)[:120]} {url} {str(data)[:160] if data else ""}'); return ''
+        log.append(f'ERR {type(e).__name__}: {str(e)[:120]} {url} {str(data)[:140] if data else ""}'); return ''
 def tok(html):
     m = re.search(r'name="__RequestVerificationToken" type="hidden" value="([^"]+)"', html); return m.group(1) if m else ''
-def summ(name, txt):
-    try:
-        j = json.loads(txt); x = j.get('XEkseni') or []; y = j.get('YEkseni') or []
-        log.append(f'   -> {name}: {j.get("Baslik")!r} n={len(x)} first={x[:2]} last={x[-2:]} y={y[:2]}..{y[-2:]}')
-    except Exception as e: log.append(f'   -> {name}: not json ({txt[:120]!r})')
-
-# ---------- weekly ----------
-op = session(); W = B + '/BultenHaftalik/tr/'
-h = req(op, W, name='w_home.html')
-for gun in (90, 400, 5000, 100000):
-    summ(f'w gun={gun}', req(op, B + '/BultenHaftalik/tr/Home/KiyaslamaJsonGetir', {'dil': 'tr', 'tarih': '20.11.2026', 'id': '1.0.1', 'parabirimi': 'TRY', 'sutun': 1, 'tarafKodu': '10001', 'gun': gun}, f'w_kj_{gun}.json', True, W))
-summ('w USD', req(op, B + '/BultenHaftalik/tr/Home/KiyaslamaJsonGetir', {'dil': 'tr', 'tarih': '20.11.2026', 'id': '1.0.1', 'parabirimi': 'USD', 'sutun': 3, 'tarafKodu': '10006', 'gun': 5000}, 'w_kj_usd.json', True, W))
-summ('w old date', req(op, B + '/BultenHaftalik/tr/Home/KiyaslamaJsonGetir', {'dil': 'tr', 'tarih': '01.01.2016', 'id': '1.0.1', 'parabirimi': 'TRY', 'sutun': 3, 'tarafKodu': '10001', 'gun': 5000}, 'w_kj_old.json', True, W))
-for tid in range(289, 298):
-    h = req(op, B + '/BultenHaftalik/', {'__RequestVerificationToken': tok(h), 'tabloId': tid}, f'w_t{tid}.html', referer=W) or h
-    time.sleep(.5)
-h2 = req(op, B + '/BultenHaftalik/tr/Home/TarafSec', {'__RequestVerificationToken': tok(h), 'tarafKodu': '10004'}, 'w_taraf10004.html', referer=W)
-# oldest period
-opts = re.findall(r'<option value="(\d+)" class="Yil-(\d{4}) YilDonem"[^>]*>\s*([^<]+?)\s*</option>', h)
-log.append(f'   weekly periods: {len(opts)} first={opts[:2]} last={opts[-2:]}')
-if opts:
-    h3 = req(op, B + '/BultenHaftalik/tr/Home/DonemDegistir', {'__RequestVerificationToken': tok(h2 or h), 'yil': opts[-1][1], 'donemId': opts[-1][0]}, 'w_oldest.html', referer=W)
-# ---------- daily ----------
-op = session(); G = B + '/BultenGunluk/tr/'
-g = req(op, G, name='g_home.html')
-for s in (1, 3):
-    summ(f'g sutun={s}', req(op, B + '/BultenGunluk/tr/Home/KiyaslamaJsonGetir', {'__RequestVerificationToken': tok(g), 'id': '1.1.0', 'parabirimi': 'TRY', 'form': '', 'sutun': s}, f'g_kj_{s}.json', True, G))
-summ('g dep', req(op, B + '/BultenGunluk/tr/Home/KiyaslamaJsonGetir', {'__RequestVerificationToken': tok(g), 'id': '2.1.0', 'parabirimi': 'USD', 'form': '', 'sutun': 3}, 'g_kj_dep.json', True, G))
-for u in ('Home/Index?tarih=20.11.2026', 'Home/TarihDegistir', '?tarih=20.11.2026'):
-    req(op, G + u, name='g_try_' + re.sub(r'\W', '_', u) + '.html')
-# ---------- FinTürk ----------
-op = session(); F = B + '/BultenFinturk/tr/'
-f = req(op, F, name='f_home.html')
-d = {'tabloNo': '1', 'donem': '2026-9', 'tarafList[0]': '10001', 'tarafList[1]': '10006', 'sehirList[0]': 'HEPSİ'}
-req(op, B + '/BultenFinturk/tr/Home/VeriGetir', d, 'f_t1_hepsi.json', True, F)
-d = {'tabloNo': '2', 'donem': '2026-9', 'tarafList[0]': '10001'}
-for i, c in enumerate(re.findall(r'<option value="([^"]+)"', f[f.find('ddlSehir'):])[1:82]): d[f'sehirList[{i}]'] = c
-req(op, B + '/BultenFinturk/tr/Home/VeriGetir', d, 'f_t2_iller.json', True, F)
-for t in range(1, 8):
-    req(op, B + '/BultenFinturk/tr/Home/VeriGetir', {'tabloNo': str(t), 'donem': '2007-12', 'tarafList[0]': '10001', 'sehirList[0]': 'HEPSİ'}, f'f_t{t}_2007.json', True, F); time.sleep(.3)
-# ---------- monthly ----------
+# credit cards
+op = session(); K = B + '/BultenKrediKartiBilgileri/'
+k = req(op, K, name='k_home.html')
+r = req(op, K + 'Home/BankaDegisti', {'banka': '13'}, 'k_banka13.json', True, K); log.append('   ' + r[:300])
+try:
+    per = json.loads(r); d0 = per[0]['donemKodu']
+    r2 = req(op, K + 'Home/DonemDegisti', {'banka': '13', 'donemKodu': d0}, 'k_donem.json', True, K); log.append('   ' + r2[:300])
+    cards = json.loads(r2)
+    req(op, K + 'Home/SonucGetir', {'__RequestVerificationToken': tok(k), 'Banka': '13', 'Donem': d0, 'Kart': cards[0]['KrediKartiIsmi']}, 'k_sonuc.html', referer=K)
+    req(op, K + 'Home/SonucGetir', {'__RequestVerificationToken': tok(k), 'Banka': '13', 'Donem': d0, 'Kart': 'Kredi Kartı Seçiniz'}, 'k_sonuc_all.html', referer=K)
+except Exception as e: log.append(f'   kart err {e}')
+# BDMK sectors
+for sec in ('Faktoring', 'FinansmanSirketleri', 'VYS'):
+    op = session(); u = B + '/BultenAylikBdmk/tr/Gosterim/' + sec
+    h = req(op, u, name=f'b_{sec}.html')
+    for m in re.finditer(r'<form action="([^"]+)"', h): log.append(f'   form {sec}: {m.group(1)}')
+    log.append(f'   tables {sec}: ' + str(re.findall(r"RaporOlusturButonunaBasildi\('(\d+)'\)[^>]*>\s*<span[^>]*>([^<]+)", h)))
+    log.append(f'   years {sec}: ' + str(re.findall(r'<option value="(\d{4})"', h)[-1:]))
+    log.append(f'   meta {sec}: ' + str(re.findall(r'MetaVeriIndir\([^)]*\)', h)[:6]))
+    act = re.search(r'<form action="([^"]*BasitRaporGetir[^"]*)"', h)
+    if act: req(op, B + act.group(1), {'__RequestVerificationToken': tok(h), 'tabloNo': '1', 'yil': '2015', 'ay': '6', 'paraBirimi': 'TL'}, f'b_{sec}_t1_201506.html', referer=u)
+op = session(); u = B + '/BultenAylikBdmk/tr/'
+h = req(op, u, name='b_fk.html')
+req(op, B + '/BultenAylikBdmk/tr/Gosterim/FinansalKiralamaBasitRaporGetir', {'__RequestVerificationToken': tok(h), 'tabloNo': '7', 'yil': '2008', 'ay': '1', 'paraBirimi': 'TL'}, 'b_fk_t7_200801.html', referer=u)
+req(op, B + '/BultenAylikBdmk/tr/Gosterim/MetaVeriIndir?tabloId=1&tarafId=1', None, 'b_meta_1_1.bin')
+# monthly edge: earliest month and metadata
 op = session(); A = B + '/BultenAylik/tr/'
-req(op, A, name='a_home.html')
-M = B + '/BultenAylik/tr/Home/BasitRaporGetir'
-req(op, M, {'tabloNo': '3', 'yil': 2026, 'ay': 9, 'paraBirimi': 'TL', 'taraf': ['10001', '10002', '10003', '10008']}, 'a_t3_multi.json', True, A)
-req(op, M, {'tabloNo': '1', 'yil': 2002, 'ay': 12, 'paraBirimi': 'TL', 'taraf': '10001'}, 'a_t1_200212.json', True, A)
-req(op, M, {'tabloNo': '1', 'yil': 2026, 'ay': 9, 'paraBirimi': 'USD', 'taraf': [str(x) for x in range(10001, 10017)]}, 'a_t1_allgroups_usd.json', True, A)
-for t in range(1, 18):
-    req(op, M, {'tabloNo': str(t), 'yil': 2026, 'ay': 9, 'paraBirimi': 'TL', 'taraf': '10001'}, f'a_t{t}.json', True, A); time.sleep(.3)
-req(op, M, {'tabloNo': '1', 'yil': 2026, 'ay': 10, 'paraBirimi': 'TL', 'taraf': '10001'}, 'a_t1_202610.json', True, A)
-# ---------- other bulletins ----------
-for k, u in {'kart': B + '/BultenKrediKartiBilgileri', 'kart_tr': B + '/BultenKrediKartiBilgileri/tr/', 'bdmk': B + '/BultenAylikBdmk', 'bdmk_tr': B + '/BultenAylikBdmk/tr/', 'gelismis': A + 'Home/Gelismis'}.items():
-    op = session(); html = req(op, u, name=f'o_{k}.html')
-    for s in re.findall(r'<script[^>]+src="([^"]+)"', html):
-        full = urllib.parse.urljoin(u, s)
-        if 'bddk' in full and not re.search(r'jquery|bootstrap|popper|moment|select2|kendo|Chart|tableExport|locale', full, re.I):
-            req(op, full, name=f'o_{k}__' + re.sub(r'[^A-Za-z0-9._-]', '_', s.split('?')[0])[-70:])
-    for a in sorted(set(re.findall(r'(?:url|href|action)\s*[:=]\s*["\']([^"\']+)["\']', html)))[:120]: log.append(f'   ref {k}: {a}')
+a = req(op, A)
+for ym in ((2002, 1), (2002, 6), (2002, 11)):
+    r = req(op, A + 'Home/BasitRaporGetir', {'tabloNo': '1', 'yil': ym[0], 'ay': ym[1], 'paraBirimi': 'TL', 'taraf': '10001'}, f'a_{ym[0]}{ym[1]:02d}.json', True, A); log.append('   ' + r[:160])
+log.append('   aylik meta: ' + str(re.findall(r'MetaVeri[^"\']*', a)[:5]))
+log.append('   aylik taraf: ' + str(re.findall(r'<option value="(100\d\d)"[^>]*>([^<]+)', a)))
+log.append('   aylik years: ' + str(re.findall(r'<option value="(\d{4})"', a)[-2:]))
+# FinTürk: cities batch and list of periods
+op = session(); F = B + '/BultenFinturk/tr/'
+f = req(op, F)
+cities = re.findall(r'<option value="([^"]+)"', f[f.find('ddlSehir'):f.find('ddlSehir') + 20000])
+log.append(f'   cities {len(cities)}: {cities[:4]}')
+d = {'tabloNo': '7', 'donem': '2026-9', 'sehirList[0]': 'HEPSİ'}
+for i, p in enumerate(range(10001, 10008)): d[f'tarafList[{i}]'] = str(p)
+r = req(op, F + 'Home/VeriGetir', d, 'f_t7_all.json', True, F)
+dons = re.findall(r'<option value="(\d{4}-\d+)"', f); log.append(f'   donem {len(dons)} {dons[:2]} {dons[-2:]}')
+# daily: does a date work?
+op = session(); G = B + '/BultenGunluk/tr/'
+g = req(op, G)
+r = req(op, G + 'Home/KiyaslamaJsonGetir', {'__RequestVerificationToken': tok(g), 'id': '1.1.0', 'parabirimi': 'TRY', 'form': '', 'sutun': 3, 'tarih': '01.06.2026', 'gun': 400}, 'g_date.json', True, G); log.append('   ' + r[:300])
+# weekly: USD view of a page?
+op = session(); W = B + '/BultenHaftalik/tr/'
+w = req(op, W)
+log.append('   weekly para: ' + str(re.findall(r'(?:ParaBirimi|paraBirimi|parabirimi)[^<]{0,120}', w)[:6]))
 (OUT / 'log.txt').write_text('\n'.join(log) + '\n')
 print('\n'.join(log))
