@@ -4748,7 +4748,9 @@ window.TT_G45 = [["bie_pbpanal1", "450101", "Parasal Durum", "AYLIK", "01-01-198
   // ======================================================================= WEEKLY BULLETIN
   const W1 = WT(289), W2 = WT(290), W3 = WT(291), W4 = WT(292), W5 = WT(293), W6 = WT(294), W8 = WT(296), W9 = WT(297);
   const WI = { tot: /^toplam krediler$/, cc: /^tuketici kredileri ve bireysel kredi kartlari$/, con: /^tuketici kredileri$/, crd: /^bireysel kredi kartlari$/, com: /^ticari ve diger krediler$/, sme: /^kobi kredileri/, dep: /^mevduat \(katilim fonu\)$/, hh: /^gercek kisiler$/, firm: /^ticari kuruluslar$/, pub: /^resmi ve diger kuruluslar$/, sec: /^toplam menkul degerler$/ };
-  const wusd = (sr) => { const u = F.usd(); return sr.map((p) => { const r = near(u, +p.x, 4); return r ? { x: p.x, d: p.d, y: p.y / r.y } : null; }).filter(Boolean); };
+  // USD/TRY for a Friday: the CBRT daily rate where we have it (2024 →), else the weekly rate implied by the reserve-requirement tables
+  const dailyUsd = () => { const d = dash.data('cb_fx'); const out = []; if (d && d.status === 'ok' && Array.isArray(d.data)) d.data.forEach((r) => { if (isN(r.DK_USD_A_YTL)) out.push({ x: F.PD(r.tarih), y: r.DK_USD_A_YTL }); }); return out.sort((a, b) => a.x - b.x); };
+  const wusd = (sr) => { const u = F.usd(), dd = dailyUsd(); return sr.map((p) => { const r = near(dd, +p.x, 3) || near(u, +p.x, 4); return r ? { x: p.x, d: p.d, y: p.y / r.y } : null; }).filter(Boolean); };
   const wlast = (g, re, c, k) => last(g, re, c, k);
   kv('w-k-lon', [W1], () => { const p = wlast(W1, WI.tot); return p && { text: TN(p.y) + ' TL' }; });
   kv('w-k-lon-c', [W1], () => { const sr = s(W1, WI.tot), p = lastN(sr), q = sr[sr.length - 2]; return p && { text: 'loans · ' + TT.dt(p.x) + ' · 1w ' + SG(pct(p.y, q.y), 1) + '% · y/y ' + SG(yyW(sr, p), 0) + '%' }; });
