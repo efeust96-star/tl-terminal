@@ -9,7 +9,7 @@ import pathlib
 import sys
 
 ROOT = pathlib.Path(__file__).resolve().parent
-IDS = ['cb_ab', 'cb_res', 'cb_irfcl', 'cb_m', 'cb_liqd', 'mc_gdp', 'mc_sec', 'mc_lab', 'mc_fis', 'bp_ca', 'bp_fin', 'bp_trd', 'bp_px', 'bp_ext', 'bp_iip', 'bp_st',
+IDS = ['cb_ab', 'cb_res', 'cb_irfcl', 'cb_m', 'cb_fx', 'cb_liqd', 'mc_gdp', 'mc_sec', 'mc_lab', 'mc_fis', 'bp_ca', 'bp_fin', 'bp_trd', 'bp_px', 'bp_ext', 'bp_iip', 'bp_st',
        'bp_srv', 'bp_inc', 'bp_isx', 'bp_ism', 'bp_gold', 'bp_und', 'tr_tou', 'tr_touq', 'fdi_in', 'fdi_out', 'fdi_stk', 'fdi_ult', 'prt', 'prt_eb', 'ed_cur', 'ed_ins', 'ed_crt', 'ed_crk', 'ed_cro', 'ed_crc', 'ed_poz', 'ed_stm', 'ed_rm', 'ed_ds', 'ed_wk', 'rs_lr', 'und_tih', 'und_tit', 'und_yih', 'und_yit', 'und_tbg', 'und_ybg', 'tr_zyvs', 'ed_kvdk', 'iip_dep', 'rs_irfcl', 'bp_uv', 'cli', 'fis_gen', 'fis_gel', 'fis_gid', 'fis_debt', 'lab_sa', 'lab_y', 'lab_nsa', 'lab_ynsa', 'gdp_sa', 'gdp_inc', 'gdp_prod', 'gdp_prsa', 'gdp_gfcf', 'gdp_hh', 'gdpa_main', 'gdpa_a21', 'gdpa_a21z', 'gdpa_coi', 'gdpa_coiz', 'prv']
 
 

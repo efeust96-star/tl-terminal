@@ -36,6 +36,8 @@ FEEDS = {
     'cb_irfcl': ('TP.REZVARPD.K3-TP.REZVARPD.K4-TP.REZVARPD.K8-TP.REZVARPD.K9-TP.REZVARPD.K10-TP.DOVVARNC.K14', '', 120),
     # month-end analytical balance sheet items and USD/TRY (last business day), to pair net reserves with IRFCL month-end data
     'cb_m': ('TP.AB.A02-TP.AB.A10-TP.DK.USD.A.YTL-TP.AB.N06', '5', 70, '2023-01-01'),
+    # daily USD/TRY, EUR/TRY and gold (USD/oz, Borsa İstanbul close) to value the daily balance sheet in dollars
+    'cb_fx': ('TP.DK.USD.A.YTL-TP.DK.EUR.A.YTL-TP.ALTINPIYASA.KAP03', '', 40, '2024-01-01'),
     # growth, employment, public finance (released monthly/quarterly; a short window catches revisions)
     'mc_gdp': ('TP.GSYIH20.CY.B1GQ-TP.GSYIH20.CY.P311-TP.GSYIH20.CY.P312-TP.GSYIH20.CY.P32-TP.GSYIH20.CY.P51G-TP.GSYIH20.CY.P6-TP.GSYIH20.CY.P7-TP.GSYIH30.HY.B1GQ-TP.GSYIH20.BY.B1GQ', '', 400),
     'mc_sec': ('TP.GSYIH40.IFC.B1GQ-TP.GSYIH40.IFC.A-TP.GSYIH40.IFC.BTE-TP.GSYIH40.IFC.C-TP.GSYIH40.IFC.F-TP.GSYIH40.IFC.GTI-TP.GSYIH40.IFC.J-TP.GSYIH40.IFC.K-TP.GSYIH40.IFC.L-TP.GSYIH40.IFC.MN-TP.GSYIH40.IFC.OTQ-TP.GSYIH40.IFC.RTU-TP.GSYIH40.IFC.D21X31', '', 400),
