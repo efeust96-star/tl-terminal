@@ -1,78 +1,86 @@
-"""Probe v2: TBB data query system (its server omits the intermediate certificate, so we fetch it from the AIA URL),
-TBB statistical reports section, Risk Merkezi monthly bulletins. Saves to tbb/probe2/."""
-import re, ssl, subprocess, pathlib, urllib.request, urllib.parse, http.cookiejar, time
-OUT = pathlib.Path('tbb/probe2'); OUT.mkdir(parents=True, exist_ok=True)
-UA = {'User-Agent': 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/120 Safari/537.36', 'Accept-Language': 'tr-TR,tr;q=0.9'}
+"""Probe v3: the TBB data query system's JSON API (/api/router) for all three reports — bank financial statements,
+regional (province) statistics and Risk Merkezi statistics — plus the statistical reports list. Saves to tbb/probe3/."""
+import json, re, ssl, subprocess, pathlib, urllib.request, urllib.parse, time
+OUT = pathlib.Path('tbb/probe3'); OUT.mkdir(parents=True, exist_ok=True)
+H = 'verisistemi.tbb.org.tr'; API = f'https://{H}/api/router'
 log = []
 def chain_ctx(host):
-    """Default trust store plus the intermediate certificate named in the server certificate's AIA extension."""
     ctx = ssl.create_default_context()
-    try:
-        leaf = subprocess.run(f'echo | openssl s_client -connect {host}:443 -servername {host} -showcerts 2>/dev/null', shell=True, capture_output=True, text=True, timeout=30).stdout
-        pems = re.findall(r'-----BEGIN CERTIFICATE-----.*?-----END CERTIFICATE-----', leaf, re.S)
-        log.append(f'   {host}: server sent {len(pems)} certificate(s)')
-        txt = subprocess.run(['openssl', 'x509', '-noout', '-text'], input=pems[0], capture_output=True, text=True).stdout
-        for uri in re.findall(r'CA Issuers - URI:(\S+)', txt):
-            der = urllib.request.urlopen(uri, timeout=30).read()
-            pem = subprocess.run(['openssl', 'x509', '-inform', 'DER' if not der.startswith(b'-----') else 'PEM', '-outform', 'PEM'], input=der, capture_output=True).stdout.decode()
-            ctx.load_verify_locations(cadata=pem); log.append(f'   {host}: added intermediate from {uri}')
-    except Exception as e: log.append(f'   chain fix failed for {host}: {e}')
+    pem0 = subprocess.run(f'echo | openssl s_client -connect {host}:443 -servername {host} 2>/dev/null | openssl x509', shell=True, capture_output=True, text=True).stdout
+    txt = subprocess.run(['openssl', 'x509', '-noout', '-text'], input=pem0, capture_output=True, text=True).stdout
+    for uri in re.findall(r'CA Issuers - URI:(\S+)', txt):
+        der = urllib.request.urlopen(uri, timeout=30).read()
+        ctx.load_verify_locations(cadata=subprocess.run(['openssl', 'x509', '-inform', 'DER', '-outform', 'PEM'], input=der, capture_output=True).stdout.decode())
     return ctx
-CTX = {'verisistemi.tbb.org.tr': chain_ctx('verisistemi.tbb.org.tr')}
-jar = http.cookiejar.CookieJar()
-def opener(host):
-    hs = [urllib.request.HTTPCookieProcessor(jar)]
-    if host in CTX: hs.append(urllib.request.HTTPSHandler(context=CTX[host]))
-    return urllib.request.build_opener(*hs)
-def get(url, name=None, data=None, hdr=None, keep=True):
-    h = dict(UA); h.update(hdr or {})
-    if data is not None and not isinstance(data, bytes): data = urllib.parse.urlencode(data, doseq=True).encode(); h.setdefault('Content-Type', 'application/x-www-form-urlencoded; charset=UTF-8')
+CTX = chain_ctx(H)
+HDR = {'User-Agent': 'Mozilla/5.0', 'Content-Type': 'application/json', 'Accept': 'application/json', 'token': 'asd', 'role': '1', 'LANG': 'tr', 'X-Requested-With': 'XMLHttpRequest', 'Origin': f'https://{H}', 'Referer': f'https://{H}/index.php?/tbb/report_mali'}
+def api(name, body):
     t = time.time()
     try:
-        with opener(urllib.parse.urlparse(url).hostname).open(urllib.request.Request(url, data=data, headers=h), timeout=90) as r:
-            b = r.read(); log.append(f'{r.status} {len(b):>9} {time.time()-t:5.1f}s {r.headers.get("Content-Type","")[:45]} {r.geturl()} {str(data)[:120] if data else ""}')
-            if name and keep: (OUT / name).write_bytes(b)
-            return b.decode('utf-8', 'replace')
+        req = urllib.request.Request(API, data=json.dumps(body).encode(), headers=HDR, method='POST')
+        with urllib.request.urlopen(req, context=CTX, timeout=120) as r:
+            b = r.read(); (OUT / (name + '.json')).write_bytes(b)
+            try: j = json.loads(b)
+            except ValueError: j = None
+            n = len(j) if isinstance(j, list) else (len(j.get('data', [])) if isinstance(j, dict) and isinstance(j.get('data'), list) else '?')
+            log.append(f'{r.status} {len(b):>9} {time.time()-t:5.1f}s n={n} {name} {json.dumps(body, ensure_ascii=False)[:160]} -> {b[:300]!r}')
+            return j
     except Exception as e:
-        log.append(f'ERR {type(e).__name__}: {str(e)[:150]} {url}'); return ''
-def safe(u): return re.sub(r'[^A-Za-z0-9._-]', '_', u)[-90:]
-def links(h, base): return sorted(set(urllib.parse.urljoin(base, a.replace('&amp;', '&')) for a in re.findall(r'href="([^"#]+)"', h)))
-def scripts(h, base, name):
-    for s in re.findall(r'<script[^>]+src="([^"]+)"', h):
-        full = urllib.parse.urljoin(base, s)
-        if not re.search(r'jquery|bootstrap|popper|gtag|googletag|analytics|recaptcha|cookie|webfont|/core/|drupal', full, re.I):
-            get(full, name + '__' + safe(s.split('?')[0]))
-# 1. data query system
-V = 'https://verisistemi.tbb.org.tr/'
-for path, n in [('', 'vs_home.html'), ('index.php?/tbb/report_mali', 'vs_mali.html'), ('index.php?/tbb/report_rasyo', 'vs_rasyo.html'), ('index.php?/tbb/report_rm', 'vs_rm.html'), ('index.php?/tbb/report', 'vs_report.html')]:
-    h = get(V + path, n); scripts(h, V + path, n)
-    for a in links(h, V)[:150]: log.append(f'      {n}: {a}')
-    for m in re.findall(r'(?:url|ajax|post|get)\s*[:(]\s*["\']([^"\']+)["\']', h, re.I)[:60]: log.append(f'      {n} ajax: {m}')
-# 2. TBB statistical reports: crawl two levels below the section
-S = 'https://www.tbb.org.tr/banka-ve-sektor-bilgileri/istatistiki-raporlar'
-seen = set(); files = set()
-todo = [S, 'https://www.tbb.org.tr/banka-ve-sektor-bilgileri', 'https://www.tbb.org.tr/banka-ve-sektor-bilgileri/banka-bilgileri/bankalarimiz', 'https://www.tbb.org.tr/banka-ve-sektor-bilgileri/banka-bilgileri/bankalar/banka-ve-sube-sayilari']
-for depth in range(3):
-    nxt = []
-    for u in todo:
-        if u in seen or len(seen) > 90: continue
-        seen.add(u); h = get(u, 'tbb_' + safe(u.replace('https://www.tbb.org.tr/', '')) + '.html')
-        for a in links(h, u):
-            if re.search(r'\.(xlsx?|csv|pdf|zip)(\?|$)', a, re.I) or '/pdf/' in a or '/excel/' in a or 'download' in a.lower(): files.add(a)
-            elif a.startswith('https://www.tbb.org.tr/banka-ve-sektor-bilgileri') and a not in seen: nxt.append(a)
-    todo = nxt
-log.append(f'   TBB pages crawled: {len(seen)}')
-for u in sorted(seen): log.append(f'      page: {u}')
-log.append(f'   TBB files linked: {len(files)}')
-for f in sorted(files): log.append(f'      file: {f}')
-for f in [x for x in sorted(files) if re.search(r'xlsx?', x, re.I)][:3]: get(f, 'file_' + safe(f))
-# 3. Risk Merkezi monthly bulletins
-R = 'https://www.riskmerkezi.org/istatistiki-raporlar'
-h = get(R, 'rm_ist.html'); rl = links(h, R)
-for a in rl: log.append(f'      rm: {a}')
-for a in [x for x in rl if 'istatistiki-raporlar/' in x][:3]:
-    hh = get(a, 'rm_' + safe(a) + '.html')
-    for b in links(hh, a):
-        if re.search(r'\.(xlsx?|pdf|csv|zip)', b, re.I) or 'sites/default/files' in b: log.append(f'      rm file: {b}')
-for x in [y for y in rl if '?page=' in y][:2]: get(x, 'rm_' + safe(x) + '.html')
+        log.append(f'ERR {type(e).__name__}: {str(e)[:200]} {name}'); return None
+lst = lambda j: j if isinstance(j, list) else (j.get('data') if isinstance(j, dict) else None) or []
+# --- financial statements
+don = api('donemler', {'route': 'donemler'})
+banks = api('allBankalar', {'route': 'allBankalar'})
+params = api('maliTablolarAll', {'route': 'maliTablolarAll'})
+api('bankaGrupDonemlerAll', {'route': 'bankaGrupDonemlerAll'})
+D = lst(don); B = lst(banks); P = lst(params)
+log.append(f'   periods {len(D)} sample {D[:3]} · banks {len(B)} sample {B[:2]} · params {len(P)} sample {P[:3]}')
+if D and P:
+    last = sorted(D, key=lambda d: (d.get('YIL', 0), d.get('AY', 0)))[-1]
+    roots = [p for p in P if not p.get('PID') and not p.get('PARENT_ID')][:3] or P[:3]
+    keys = [p.get('UNIQUE_KEY') or p.get('ID') for p in P[:40]]
+    bk = [b.get('ID') for b in B[:3]]
+    api('degerler_one', {'route': 'degerler', 'donemler': [last], 'maliTablolar': keys, 'bankalar': bk, 'bankaGruplari': []})
+    api('degerler_grp', {'route': 'degerler', 'donemler': [last], 'maliTablolar': keys, 'bankalar': [], 'bankaGruplari': [1]})
+    api('allDegerler', {'route': 'allDegerler', 'donemler': [last], 'maliTablolar': keys, 'bankalar': bk})
+    api('bankaGruplari', {'route': 'bankaGruplari', 'donemler': [last], 'maliTablolar': keys})
+    api('bankalar', {'route': 'bankalar', 'donemler': [last], 'maliTablolar': keys})
+# --- regional statistics
+api('blgYillarAll', {'route': 'blgYillarAll'}); api('blgBolgelerAll', {'route': 'blgBolgelerAll'}); api('blgParametrelerAll', {'route': 'blgParametrelerAll'})
+Y = lst(json.loads((OUT / 'blgYillarAll.json').read_text() or 'null')) if (OUT / 'blgYillarAll.json').exists() else []
+R = lst(json.loads((OUT / 'blgBolgelerAll.json').read_text() or 'null')) if (OUT / 'blgBolgelerAll.json').exists() else []
+PR = lst(json.loads((OUT / 'blgParametrelerAll.json').read_text() or 'null')) if (OUT / 'blgParametrelerAll.json').exists() else []
+log.append(f'   blg years {Y[:3]}.. {len(Y)} · regions {len(R)} {R[:2]} · params {len(PR)} {PR[:3]}')
+if Y and R and PR:
+    idk = lambda x: x.get('ID', x.get('id', x)) if isinstance(x, dict) else x
+    api('blgDegerler', {'route': 'blgDegerler', 'paramYillar': [idk(y) for y in Y[-2:]], 'paramBolgeler': [idk(r) for r in R[:5]], 'paramParametreler': [idk(p) for p in PR[:5]]})
+    api('blgDegerler_obj', {'route': 'blgDegerler', 'paramYillar': Y[-2:], 'paramBolgeler': R[:5], 'paramParametreler': PR[:5]})
+# --- Risk Merkezi
+for r in ('kkbYillarAll', 'kkbRaporAdiAll', 'kkbKategorilerAll'): api(r, {'route': r})
+KY = lst(json.loads((OUT / 'kkbYillarAll.json').read_text() or 'null')) if (OUT / 'kkbYillarAll.json').exists() else []
+KR = lst(json.loads((OUT / 'kkbRaporAdiAll.json').read_text() or 'null')) if (OUT / 'kkbRaporAdiAll.json').exists() else []
+KK = lst(json.loads((OUT / 'kkbKategorilerAll.json').read_text() or 'null')) if (OUT / 'kkbKategorilerAll.json').exists() else []
+log.append(f'   kkb years {len(KY)} {KY[:3]} · reports {len(KR)} {KR[:3]} · categories {len(KK)} {KK[:3]}')
+if KY and KR and KK:
+    idk = lambda x: x.get('ID', x.get('id', x)) if isinstance(x, dict) else x
+    api('kkbDegerler', {'route': 'kkbDegerler', 'paramKategoriler': [idk(k) for k in KK[:5]], 'paramYillar': [idk(y) for y in KY[-2:]], 'paramRaporAdlari': [idk(r) for r in KR[:2]]})
+    api('kkbDegerler_obj', {'route': 'kkbDegerler', 'paramKategoriler': KK[:5], 'paramYillar': KY[-2:], 'paramRaporAdlari': KR[:2]})
+# --- page scripts of the other two reports (to see the exact request shapes)
+for rep in ('report_bolgeler', 'report_rm'):
+    try:
+        h = urllib.request.urlopen(urllib.request.Request(f'https://{H}/index.php?/tbb/{rep}', headers={'User-Agent': 'Mozilla/5.0'}), context=CTX, timeout=60).read().decode('utf-8', 'replace')
+        (OUT / f'{rep}.html').write_text(h)
+        for s in re.findall(r'<script[^>]+src="([^"]+)"', h):
+            if '/views/js/' in s and not re.search(r'helper|3rd|sample_data|api_consumer|lang/', s):
+                u = urllib.parse.urljoin(f'https://{H}/', s)
+                (OUT / (rep + '__' + re.sub(r'[^A-Za-z0-9._-]', '_', s.split('?')[0])[-60:])).write_bytes(urllib.request.urlopen(urllib.request.Request(u, headers={'User-Agent': 'Mozilla/5.0'}), context=CTX, timeout=60).read())
+                log.append(f'   saved {rep} script {s}')
+    except Exception as e: log.append(f'ERR {rep}: {e}')
+# --- statistical reports list on tbb.org.tr
+try:
+    h = urllib.request.urlopen(urllib.request.Request('https://www.tbb.org.tr/banka-ve-sektor-bilgileri/istatistiki-raporlar', headers={'User-Agent': 'Mozilla/5.0'}), timeout=60).read().decode('utf-8', 'replace')
+    (OUT / 'tbb_ist.html').write_text(h)
+    for a, t in re.findall(r'<a[^>]+href="([^"]+)"[^>]*>\s*([^<]{4,120}?)\s*</a>', h):
+        if 'rapor' in a or 'istatist' in a: log.append(f'      report link: {t.strip()} -> {a}')
+except Exception as e: log.append(f'ERR tbb_ist {e}')
 (OUT / 'log.txt').write_text('\n'.join(log) + '\n'); print('\n'.join(log))
