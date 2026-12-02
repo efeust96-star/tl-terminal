@@ -36,7 +36,11 @@ def main():
     gf = ROOT / 'data45' / 'groups.tsv'
     if gf.exists():
         g45 = [l.split('\t')[:5] for l in gf.read_text(encoding='utf-8').splitlines() if l.strip() and (ROOT / 'data45' / (l.split('\t')[0] + '.json')).exists()]
-    data_js = 'window.TT_ASOF = ' + json.dumps(asof) + ';\nwindow.TT_RAW = ' + json.dumps(raw, ensure_ascii=False) + ';\nwindow.TT_G45 = ' + json.dumps(g45, ensure_ascii=False) + ';'
+    cats = []
+    cf = ROOT / 'meta' / 'categories.tsv'
+    if cf.exists():
+        cats = [[l.split('\t')[0].replace('.0', ''), l.split('\t')[1].strip()] for l in cf.read_text(encoding='utf-8').splitlines() if '\t' in l]
+    data_js = 'window.TT_CAT = ' + json.dumps(cats, ensure_ascii=False) + ';\nwindow.TT_ASOF = ' + json.dumps(asof) + ';\nwindow.TT_RAW = ' + json.dumps(raw, ensure_ascii=False) + ';\nwindow.TT_G45 = ' + json.dumps(g45, ensure_ascii=False) + ';'
     safe = lambda s: s.replace('</script', '<\\/script')
 
     html = f'''<!DOCTYPE html>
@@ -68,6 +72,8 @@ def main():
 <script>{read('src/fin2.js')}</script>
 <script>{read('src/real.js')}</script>
 <script>{read('src/cbm.js')}</script>
+<script>{read('src/fxm.js')}</script>
+<script>{read('src/svy.js')}</script>
 <script>{read('src/bddk.js')}</script>
 <script>{read('src/bddk2.js')}</script>
 <script>{read('src/tbb.js')}</script>

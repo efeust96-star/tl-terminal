@@ -414,6 +414,11 @@
     ['Bounced-cheque rate', { s: { A: { p: 'r/', item: '^karsiliksiz islemi yapilan cekler$', col: 'Tutar (milyon TL)', rm: 'chk' }, B: { p: 'r/', item: '^bankalara ibraz edilen cekler$', col: 'Tutar (milyon TL)', rm: 'chk' } }, f: ['A/B*100', 'ma(A/B*100,12)'] }],
     ['TBB sector loans vs BDDK monthly bulletin', { s: { A: { p: 'm/s18/g5.json', item: '^2\\.1\\. krediler$' }, B: { src: 'bddk', p: 'm/t01/sektor.json', item: '^krediler$' } }, f: ['A/1000', 'B/1000'] }],
     ['BDDK: TL loans, 13-week change', { s: { A: { src: 'bddk', p: 'w/p10001/t289.json', item: '^toplam krediler$', col: 'TP' } }, f: ['(A/lag(A,13))^4*100-100'] }],
+    ['Bank loans / GDP (TBB + TÜİK)', { s: { A: { p: 'm/s18/g5.json', item: '^2\\.1\\. krediler$' }, B: { src: 'tcmb', p: '150201/bie_gsyhhrccar.json', item: '^gayrisafi yurt ici hasila' } }, f: ['A/sum(B,4)*100000'] }],
+    ['Sector deposits in dollars', { s: { A: { p: 'm/s18/g5.json', item: '^i\\. mevduat$' }, B: { src: 'tcmb', p: '2501/bie_dkdovytl.json', item: 'usd.*doviz\\s+alis' } }, f: ['A/B/1000'], fq: 'quarterly:end' }],
+    ['Loan growth vs real GDP growth', { s: { A: { p: 'm/s18/g5.json', item: '^2\\.1\\. krediler$' }, B: { src: 'tcmb', p: '150201/bie_gsyhhrczinc.json', item: '^gayrisafi' } }, f: ['yoy(A)', 'yoy(sum(B,4))'] }],
+    ['USD/TRY in real terms (÷ CPI)', { s: { A: { src: 'tcmb', p: '2501/bie_dkdovytl.json', item: 'usd.*doviz\\s+alis' }, B: { src: 'tcmb', p: '2005/bie_tukfiy2003.json', item: '^genel' } }, f: ['idx(A)/idx(B)*100'], fq: 'monthly:avg' }],
+    ['Gold vs inflation, y/y', { s: { A: { src: 'tcmb', p: '2502/bie_altinbistbul.json', item: 'kapanis fiyati.*tl/kg' }, B: { src: 'tcmb', p: '2005/bie_tukfiy2003.json', item: '^genel' } }, f: ['yoy(A)', 'yoy(B)'], fq: 'monthly:avg' }],
   ];
   dash.draw('x-ex', (el) => {
     if (hidden(el) || el.childElementCount) return;
@@ -425,6 +430,6 @@
     }); bar.appendChild(b); });
     el.appendChild(bar);
   });
-  dash.draw('x-story', (el) => { if (hidden(el) || el.childElementCount) return; story(el, [['A–D', 'Each row picks a source (TBB or BDDK), a table or bank family, a file (bank, group, province, report), an item and a column. Click a letter to switch a series on or off.'], ['f(x)', 'Formulas use the letters, numbers, + − × / ^ and brackets, and functions such as d(), pct(), yoy(), dy(), lag(A,k), ma(A,k), sum(A,k), q(), ann(), avg(), idx(), cum(), log().'], ['ALIGN', 'Series are matched by date: a quarterly bank series and a monthly bulletin series meet at quarter ends.']]); });
+  dash.draw('x-story', (el) => { if (hidden(el) || el.childElementCount) return; story(el, [['A–D', 'Each row picks a source (TBB, BDDK or TCMB-EVDS), a table, bank family or EVDS category, a file (bank, group, province, report, datagroup), an item and a column. Click a letter to switch a series on or off.'], ['f(x)', 'Formulas use the letters, numbers, + − × / ^ and brackets, and functions such as d(), pct(), yoy(), dy(), lag(A,k), ma(A,k), sum(A,k), q(), ann(), avg(), idx(), cum(), log().'], ['ALIGN', 'Series of different frequencies are converted to the lowest one (average) automatically; the frequency menu sets months, quarters or years and average, end-of-period or sum. Quarters are dated by their last month.'], ['EVDS', 'TCMB-EVDS gives every series on the CBRT pages: GDP, prices, exchange rates, gold, surveys, money, rates and more.']]); });
   dash.draw('tx-asof', (el) => { el.textContent = ''; });
 })();

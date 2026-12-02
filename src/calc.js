@@ -4,7 +4,7 @@
 (function () {
   const F = window.F45, B = window.BDDK; if (!F || !B) return;
   const { store, ld, N, SG, ML, QL, MY, QY, LN, ln, C, PAL, isN, msg, hidden, PD } = F;
-  const SRC = { tbb: 'TBB', bddk: 'BDDK' }, PFX = { tbb: 't:', bddk: 'b:' };
+  const SRC = { tbb: 'TBB', bddk: 'BDDK', tcmb: 'TCMB-EVDS' }, PFX = { tbb: 't:', bddk: 'b:', tcmb: 'e:' };
   const LET = ['A', 'B', 'C', 'D'];
   // ---------- expression engine ----------
   // values are arrays aligned on ctx.d (dates); scalars are numbers
@@ -124,18 +124,21 @@
   const FAMS = { s18: 'Bank statements · solo, TFRS 9 (2018 →)', k18: 'Bank statements · consolidated, TFRS 9 (2018 →)', s02: 'Bank statements · solo (2002–2017)', k02: 'Bank statements · consolidated (2002–2017)', q88: 'Bank statements · quarterly summary (1988–2001)', e01: 'Bank statements · inflation-adjusted (2001–02)' };
   function dirLabel(src, d, f) {
     if (src === 'tbb') { if (d.startsWith('m/')) return FAMS[d.slice(2)] || d; if (d === 'b') return 'Provinces and regions (yearly)'; if (d === 'r') return 'Risk Merkezi (monthly)'; }
+    if (src === 'tcmb') { const c = (el0Cat || {})[d]; return c ? c.replace(/\s*\([^)]*\)\s*$/, '').toLocaleLowerCase('tr').replace(/(^|[\s,-])(\S)/g, (m, a, b) => a + b.toLocaleUpperCase('tr')) : d; }
     if (src === 'bddk') { const k = { m: 'Monthly · ', w: 'Weekly · ', d: 'Daily · ', f: 'FinTürk · ', b: 'Non-banks · ' }[d[0]] || ''; return k + (f ? (f.title || d) + (d.includes('_usd') ? ' (USD)' : '') : d); }
     return d;
   }
   function fileLabel(src, f) {
     if (src === 'tbb' && f.p.startsWith('m/')) { const id = f.p.split('/').pop().replace('.json', ''); return (id[0] === 'g' ? '◆ ' : '') + (f.group || id); }
-    if (src === 'tbb') return f.title || f.p;
+    if (src === 'tbb' || src === 'tcmb') return f.title || f.p;
     return f.group || f.p.split('/').pop();
   }
+  let el0Cat = null;
   function ensureIdx(el, src) {
     if (el.__files[src]) return Promise.resolve();
     return B.idx(src).then((ix) => {
       let fs = ix.files.slice();
+      if (src === 'tcmb') { el0Cat = ix.cat; fs.sort((a, b) => a.cat.localeCompare(b.cat) || a.title.localeCompare(b.title, 'tr')); }
       if (src === 'tbb') fs.sort((a, b) => { const ga = a.p.includes('/g') ? 0 : 1, gb = b.p.includes('/g') ? 0 : 1; return a.p.split('/').slice(0, -1).join('/').localeCompare(b.p.split('/').slice(0, -1).join('/')) || ga - gb || String(a.group || a.title).localeCompare(String(b.group || b.title), 'tr'); });
       el.__files[src] = fs;
     }).catch(() => { el.__files[src] = []; });
@@ -144,14 +147,25 @@
     const st = el.__st.s[L]; if (!st.on || !st.p) return null;
     const g = PFX[st.src] + st.p.replace(/\.json$/, ''), j = store[g]; if (!j || !j.items[st.i]) return null;
     const v = j.v[j.I[st.i + ':' + st.k]]; if (!v) return null;
-    return { d: j.d, v, name: j.items[st.i].n, col: j.cols[st.k], file: j.meta.group || j.meta.title || st.p, unit: B.unitOf(j, st.k, j.items[st.i].n), f: j.f };
+    return { d: j.d, v, name: j.items[st.i].n, col: j.cols[st.k], file: j.meta.group || j.meta.title || st.p, unit: j.meta.evds ? [1, ''] : B.unitOf(j, st.k, j.items[st.i].n), f: j.f };
+  }
+  // one series onto months, quarters (dated by their last month, like the bank statements) or years: avg, end or sum
+  function conv(s, fq) {
+    const [to, how] = fq.split(':'); const key = (d) => { const y = d.slice(0, 4), m = +d.slice(5, 7); if (to === 'monthly') return y + '-' + d.slice(5, 7) + '-01'; if (to === 'quarterly') { const qm = s.f === 'quarterly' && m % 3 === 1 ? m + 2 : Math.ceil(m / 3) * 3; return y + '-' + String(qm).padStart(2, '0') + '-01'; } return y + '-12-01'; };
+    const acc = new Map(); s.d.forEach((d, i) => { const x = s.v[i]; if (!isN(x)) return; const k = key(d); const a = acc.get(k) || { n: 0, s: 0, l: null }; a.n++; a.s += x; a.l = x; acc.set(k, a); });
+    const d = Array.from(acc.keys()).sort(); return Object.assign({}, s, { d, v: d.map((k) => { const a = acc.get(k); return how === 'sum' ? a.s : how === 'end' ? a.l : a.s / a.n; }), f: to });
   }
   function run(el) {
     const ui = el.__ui, st = el.__st; save(el);
     const S = {}; LET.forEach((L) => { S[L] = seriesOf(el, L); });
-    ui.leg.replaceChildren(); LET.forEach((L) => { if (!S[L]) return; const p = elm('div', 'calc-s'); const b = elm('b', null, L + ' '); p.append(b, S[L].file + ' · ' + S[L].name + (S[L].col && S[L].col !== 'TOPLAM' && S[L].col !== 'Toplam' ? ' · ' + S[L].col : '') + ' · ' + (S[L].unit[1] === 'TL' ? 'million TL' : S[L].unit[1] === '%' ? 'per cent' : S[L].unit[1] === 'n' ? 'number' : S[L].unit[1])); ui.leg.appendChild(p); });
+    ui.leg.replaceChildren(); LET.forEach((L) => { if (!S[L]) return; const p = elm('div', 'calc-s'); const b = elm('b', null, L + ' '); p.append(b, S[L].file + ' · ' + S[L].name + (S[L].col && S[L].col !== 'TOPLAM' && S[L].col !== 'Toplam' && S[L].col !== 'Değer' ? ' · ' + S[L].col : '') + ' · ' + (S[L].unit[1] === 'TL' ? 'million TL' : S[L].unit[1] === '%' ? 'per cent' : S[L].unit[1] === 'n' ? 'number' : S[L].unit[1] || 'EVDS')); ui.leg.appendChild(p); });
     const used = LET.filter((L) => S[L]);
     if (!used.length) { msg(ui.ch, 'Pick a series for A to start.'); ui.tb.replaceChildren(); return; }
+    // frequency: series of different frequencies are put on the lowest one (average), or on the one chosen
+    const RK = { daily: 1, weekly: 2, monthly: 3, quarterly: 4, 'half-yearly': 5, yearly: 6 };
+    let fq = st.fq || 'auto';
+    if (fq === 'auto') { const fs = used.map((L) => S[L].f || 'daily'); if (new Set(fs).size > 1) { const lo = fs.reduce((a, b) => (RK[b] || 1) > (RK[a] || 1) ? b : a); fq = (lo === 'half-yearly' ? 'yearly' : lo === 'weekly' || lo === 'daily' ? 'monthly' : lo) + ':avg'; } }
+    if (fq !== 'auto' && fq !== 'raw') used.forEach((L) => { S[L] = conv(S[L], fq); });
     const dates = Array.from(new Set(used.flatMap((L) => S[L].d))).sort();
     const ctx = { d: dates, S: {} };
     used.forEach((L) => { const m = new Map(S[L].d.map((d, i) => [d, S[L].v[i]])); ctx.S[L] = dates.map((d) => { const x = m.get(d); return x == null ? null : x; }); });
@@ -165,14 +179,14 @@
     const mx = Math.max(0, ...out.flatMap((o) => o.v.filter(isN).map(Math.abs)));
     const sc = mx >= 1e6 ? [1e-6, ' (×10⁶)'] : mx >= 1e4 ? [1e-3, ' (×10³)'] : [1, ''];
     const ser = out.map((o) => ln(o.fx + sc[1], o.c, dates.map((d, i) => ({ x: PD(d), y: isN(o.v[i]) ? o.v[i] * sc[0] : null })).filter((p) => isN(p.y) && +p.x >= t0), { width: 2.2, step: st.ty === 'step' }));
-    const freq = S[used[0]].f, o = freq === 'monthly' ? { tipDate: ML, xFmt: MY } : freq === 'quarterly' ? { tipDate: QL, xFmt: QY } : {};
+    const freq = S[used[0]].f, o = freq === 'monthly' ? { tipDate: ML, xFmt: MY } : freq === 'quarterly' ? { tipDate: QL, xFmt: QY } : freq === 'yearly' ? { tipDate: (d) => String(PD(d).getUTCFullYear()), xFmt: (d) => String(d.getUTCFullYear()) } : {};
     if (!ser.some((s) => s.values.length)) msg(ui.ch, 'No observations: check the formula and the series.');
     else if (st.ty === 'bar' && ser.length === 1) TT.bars ? TT.bars(ui.ch, ser[0].values.map((p) => ({ x: p.x, y: p.y })), Object.assign({ height: 320, yFmt: (v) => N(v, 1) }, o)) : LN(ui.ch, ser, Object.assign({ height: 320 }, o));
     else LN(ui.ch, ser, Object.assign({ height: 320, yFmt: (v) => N(v, Math.abs(v) < 10 ? 2 : Math.abs(v) < 100 ? 1 : 0), tipFmt: (v) => N(v, 3), refs: [{ y: 0, label: '' }] }, o));
     // table: last 12 observations of each formula and series
     ui.tb.replaceChildren(); const head = ui.tb.createTHead().insertRow(), body = ui.tb.createTBody();
     const idx = dates.map((d, i) => i).filter((i) => out.some((o) => isN(o.v[i]))).slice(-12);
-    const lbl = (d) => freq === 'monthly' ? ML(d) : freq === 'quarterly' ? QL(d) : TT.dt(d);
+    const lbl = (d) => freq === 'monthly' ? ML(d) : freq === 'quarterly' ? QL(d) : freq === 'yearly' ? d.slice(0, 4) : TT.dt(d);
     head.appendChild(elm('th', null, '')); idx.forEach((i) => head.appendChild(elm('th', 'r', lbl(dates[i]))));
     out.forEach((o) => { const tr = body.insertRow(); const c0 = tr.insertCell(); c0.textContent = o.fx; c0.className = 'am'; idx.forEach((i) => { const c = tr.insertCell(); c.className = 'r'; c.textContent = isN(o.v[i]) ? N(o.v[i], Math.abs(o.v[i]) < 100 ? 2 : 0) : '—'; }); });
     used.forEach((L) => { const tr = body.insertRow(); const c0 = tr.insertCell(); c0.textContent = L; c0.className = 'mu'; idx.forEach((i) => { const c = tr.insertCell(); c.className = 'r mu'; const x = ctx.S[L][i]; c.textContent = isN(x) ? N(x, Math.abs(x) < 100 ? 2 : 0) : '—'; }); });
@@ -195,7 +209,8 @@
       const rg = elm('select'); [['0', 'all'], ['2', '2 years'], ['5', '5 years'], ['10', '10 years']].forEach(([k, t]) => rg.appendChild(new Option(t, k))); rg.value = el.__st.rg; rg.addEventListener('change', () => { el.__st.rg = rg.value; run(el); });
       const ty = elm('select'); [['line', 'lines'], ['step', 'steps'], ['bar', 'bars (one formula)']].forEach(([k, t]) => ty.appendChild(new Option(t, k))); ty.value = el.__st.ty; ty.addEventListener('change', () => { el.__st.ty = ty.value; run(el); });
       const dl = elm('button', 'csv', 'CSV ↓'); dl.type = 'button'; dl.addEventListener('click', () => csv(el));
-      ui.fx.append(rg, ty, dl);
+      const fq = elm('select'); fq.title = 'Frequency: series of different frequencies are converted to the lowest one (average) unless you choose'; [['auto', 'frequency: auto'], ['raw', 'as stored'], ['monthly:avg', 'monthly · average'], ['monthly:end', 'monthly · end of month'], ['monthly:sum', 'monthly · sum'], ['quarterly:avg', 'quarterly · average'], ['quarterly:end', 'quarterly · end of quarter'], ['quarterly:sum', 'quarterly · sum'], ['yearly:avg', 'yearly · average'], ['yearly:end', 'yearly · end of year'], ['yearly:sum', 'yearly · sum']].forEach(([k, t]) => fq.appendChild(new Option(t, k))); fq.value = el.__st.fq || 'auto'; fq.addEventListener('change', () => { el.__st.fq = fq.value; run(el); }); ui.fq = fq;
+      ui.fx.append(fq, rg, ty, dl);
       PRESETS.forEach(([t, f]) => { const b = elm('button', null, t); b.type = 'button'; b.title = f; b.addEventListener('click', () => { el.__st.f[0] = f; ui.inputs[0].value = f; run(el); }); ui.pre.appendChild(b); });
       const help = elm('details', 'calc-help'); const sm = elm('summary', null, 'functions'); help.appendChild(sm);
       const hl = elm('div'); hl.innerHTML = Object.entries(FN).map(([k, v]) => '<code>' + k + '(' + (v.n > 1 ? 'A,k' : 'A') + ')</code> ' + v.h).join(' · ') + ' · operators <code>+ − × / ^</code>, numbers and brackets; formulas apply to whole series, aligned by date.';
@@ -210,7 +225,7 @@
       if (el.__ready) return run(el);
       el.__ready = true; const srcs = Array.from(new Set(LET.map((L) => el.__st.s[L].src || 'tbb')));
       msg(el.__ui.ch, 'Loading the file lists…');
-      Promise.all(srcs.concat(['tbb', 'bddk']).map((s) => ensureIdx(el, s))).then(() => {
+      Promise.all(srcs.concat(['tbb', 'bddk', 'tcmb']).map((s) => ensureIdx(el, s))).then(() => {
         el.__ui.slotUI = LET.map((L) => { el.__st.s[L] = Object.assign({ on: false, src: 'tbb', dir: '', p: '', i: 0, k: null }, el.__st.s[L]); return slotUI(el, L); });
         el.__ui.slots.replaceChildren(...el.__ui.slotUI.map((u) => u.row));
         el.__ui.slotUI.forEach((u) => u.refresh()); run(el);
@@ -220,13 +235,13 @@
   // load a preset into a calculator: TTcalc.load('main', { s: { A: {src, p, item: 'name regexp', col}, B: … }, f: ['A/B*100'] })
   function loadPreset(id, pr) {
     const el = document.querySelector('[data-draw="x-calc"][data-id="' + id + '"]'); if (!el || !el.__st) return;
-    const st = el.__st; st.f = (pr.f || ['A']).concat(['', '', '']).slice(0, 3);
+    const st = el.__st; st.f = (pr.f || ['A']).concat(['', '', '']).slice(0, 3); st.fq = pr.fq || 'auto'; if (el.__ui.fq) el.__ui.fq.value = st.fq;
     const jobs = LET.map((L) => {
       const q = pr.s && pr.s[L]; st.s[L] = st.s[L] || {}; if (!q) { st.s[L].on = false; return Promise.resolve(); }
       const g = PFX[q.src || 'tbb'] + q.p.replace(/\.json$/, '');
       return ld(g).then(() => { const j = store[g]; const re = new RegExp(q.item || '.', 'i'); let i = j.items.findIndex((x) => re.test(B.fold(x.n))); if (i < 0) i = 0; const k = q.col == null ? j.cols.length - 1 : Math.max(0, j.cols.findIndex((c) => B.fold(c) === B.fold(q.col))); Object.assign(st.s[L], { on: true, src: q.src || 'tbb', dir: q.p.split('/').slice(0, -1).join('/'), p: q.p, i, k }); }).catch(() => { st.s[L].on = false; });
     });
-    Promise.all(jobs.concat(['tbb', 'bddk'].map((s) => ensureIdx(el, s)))).then(() => {
+    Promise.all(jobs.concat(['tbb', 'bddk', 'tcmb'].map((s) => ensureIdx(el, s)))).then(() => {
       if (el.__ui.inputs) el.__ui.inputs.forEach((x, i) => { x.value = st.f[i] || ''; });
       if (el.__ui.slotUI) el.__ui.slotUI.forEach((u) => u.refresh());
       run(el); el.scrollIntoView({ behavior: 'smooth', block: 'start' });
