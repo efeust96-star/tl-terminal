@@ -1,0 +1,101 @@
+
+<style>
+    .pivot-container {
+        width: 100%;
+        height: 100%;
+    }
+    .dx-pivotgrid {
+        width: 100%;
+        height: calc(100% - 24px);
+        height: -moz-calc(100% - 24px);
+        height: -webkit-calc(100% - 24px);
+    }
+    #pivotContainer,
+    #pivotBankaContainer,
+    #pivotBankaGrupContainer {
+        height: calc(100% - 80px);
+        height: -moz-calc(100% - 80px);
+        height: -webkit-calc(100% - 80px);
+    }
+</style>
+<div id=chartLoader class="chart-loader-background">
+    <div class="chart-loader-container">        
+		<div class="chart-loader-content"></div>
+    </div>
+</div>
+<div class="pivot-container">
+    <div class="birim-text">
+        <span class="birim-text-key" tag="unitValue"></span>
+        <span class="birim-text-value">1</span>
+     </div>
+    <div id='pivotBanka1'></div>
+    <div id='pivotBankaGrup1'></div>
+</div>
+
+
+<script >
+    //Dashboard içerisinde chartlar birbirlerine mantıksız etkileşimler yaparsa bu chartId çakışıyor olabilir.
+    
+
+jQuery(document).ready(function () {
+
+    $("span[tag='unitValue']").text(l("unitValue"));
+
+    var chartId = '1';
+    var donems = JSON.parse('[1477331001, 1477330040]');
+    var bankas = JSON.parse('[3, 5, 6, 8]');
+    var grups = JSON.parse('[]');
+    var tablos = JSON.parse('[{"ROOT_TR_ADI": "TFRS9-SOLO-BANKALARCA KAMUYA A\u00c7IKLANACAK F\u0130NANSAL TABLOLAR (3/2018-..) ", "TR_ADI": "Bal\u0131k\u00e7\u0131l\u0131k (16330)", "ROOT_KEY": 102080, "PARENTS": [102561, 16320, 102080, 16276, 102772, 16282, 16204], "SORT_KEY": "", "UST_UK": 16320, "BIRIM": "M", "UNIQUE_KEY": 16330}, {"ROOT_TR_ADI": "TFRS9-SOLO-BANKALARCA KAMUYA A\u00c7IKLANACAK F\u0130NANSAL TABLOLAR (3/2018-..) ", "TR_ADI": "3. NAZIM HESAPLAR (102519)", "ROOT_KEY": 102080, "PARENTS": [102080], "SORT_KEY": "100.102", "UST_UK": 102080, "BIRIM": "M", "UNIQUE_KEY": 102519}, {"ROOT_TR_ADI": "TFRS9-SOLO-BANKALARCA KAMUYA A\u00c7IKLANACAK F\u0130NANSAL TABLOLAR (3/2018-..) ", "TR_ADI": "I. F\u0130NANSAL VARLIKLAR (Net) (9996)", "ROOT_KEY": 102080, "PARENTS": [102080, 102087], "SORT_KEY": "100.100.100", "UST_UK": 102087, "BIRIM": "M", "UNIQUE_KEY": 9996}, {"ROOT_TR_ADI": "TFRS9-SOLO-BANKALARCA KAMUYA A\u00c7IKLANACAK F\u0130NANSAL TABLOLAR (3/2018-..) ", "TR_ADI": "  1.1.2 Bankalar (102095)", "ROOT_KEY": 102080, "PARENTS": [102080, 102087], "SORT_KEY": "100.100.103", "UST_UK": 102087, "BIRIM": "M", "UNIQUE_KEY": 102095}, {"ROOT_TR_ADI": "TFRS9-SOLO-BANKALARCA KAMUYA A\u00c7IKLANACAK F\u0130NANSAL TABLOLAR (3/2018-..) ", "TR_ADI": "  1.1.4 Beklenen Zarar Kar\u015f\u0131l\u0131klar\u0131 (-) (TFRS 9 uygulayan b.) (16002)", "ROOT_KEY": 102080, "PARENTS": [102080, 102087], "SORT_KEY": "100.100.105", "UST_UK": 102087, "BIRIM": "M", "UNIQUE_KEY": 16002}, {"ROOT_TR_ADI": "TFRS9-SOLO-BANKALARCA KAMUYA A\u00c7IKLANACAK F\u0130NANSAL TABLOLAR (3/2018-..) ", "TR_ADI": "  1.2.2 Sermayede Pay\u0131 Temsil Eden Menkul De\u011ferler  (104249)", "ROOT_KEY": 102080, "PARENTS": [102080, 102087], "SORT_KEY": "100.100.108", "UST_UK": 102087, "BIRIM": "M", "UNIQUE_KEY": 104249}, {"ROOT_TR_ADI": "TFRS9-SOLO-BANKALARCA KAMUYA A\u00c7IKLANACAK F\u0130NANSAL TABLOLAR (3/2018-..) ", "TR_ADI": "1.3 Ger\u00e7e\u011fe Uygun De\u011fer Fark\u0131 Di\u011fer Kapsaml\u0131 Gelire Yans\u0131t\u0131lan FV (102097)", "ROOT_KEY": 102080, "PARENTS": [102080, 102087], "SORT_KEY": "100.100.110", "UST_UK": 102087, "BIRIM": "M", "UNIQUE_KEY": 102097}, {"ROOT_TR_ADI": "TFRS9-SOLO-BANKALARCA KAMUYA A\u00c7IKLANACAK F\u0130NANSAL TABLOLAR (3/2018-..) ", "TR_ADI": "  1.3.3 Di\u011fer Finansal Varl\u0131klar (102128)", "ROOT_KEY": 102080, "PARENTS": [102080, 102087], "SORT_KEY": "100.100.113", "UST_UK": 102087, "BIRIM": "M", "UNIQUE_KEY": 102128}, {"ROOT_TR_ADI": "TFRS9-SOLO-BANKALARCA KAMUYA A\u00c7IKLANACAK F\u0130NANSAL TABLOLAR (3/2018-..) ", "TR_ADI": "2.1. Krediler (16005)", "ROOT_KEY": 102080, "PARENTS": [102080, 102087], "SORT_KEY": "100.100.119", "UST_UK": 102087, "BIRIM": "M", "UNIQUE_KEY": 16005}, {"ROOT_TR_ADI": "TFRS9-SOLO-BANKALARCA KAMUYA A\u00c7IKLANACAK F\u0130NANSAL TABLOLAR (3/2018-..) ", "TR_ADI": "  \u0130PTAL-2.2.2 Faaliyet Kiralamas\u0131 Alacaklar\u0131 (104264)", "ROOT_KEY": 102080, "PARENTS": [102080, 102087], "SORT_KEY": "100.100.125", "UST_UK": 102087, "BIRIM": "M", "UNIQUE_KEY": 104264}]');
+    var selected = JSON.parse('{"TP": true, "YP": true, "TOPLAM": true}');
+    var windowEnabled ='' != '' ?  JSON.parse(''): null;
+    var windowSize ='' != '' ?  JSON.parse(''): null;
+    var kkb_terms = '[]' != '' ? JSON.parse('[]') : null;
+    
+    var reportType = '1';
+    // var userId = '';
+    var pivotIndex = '0';
+    var birimVal = '1';
+    var decimal = '2';
+    var state = '';
+    var birimValWithText ="TL";
+    if(birimVal==1)
+        birimValWithText=l("birTl")
+    else if(birimVal==1000)
+        birimValWithText=l("binTl")
+    else if(birimVal==1000000)
+        birimValWithText=l("milyonTl")
+    else if(birimVal==1000000000)
+        birimValWithText=l("milyarTl")
+    var data = {};
+    data.chartId = chartId;
+    data.donems = donems;
+    data.bankas = bankas;
+    data.grups = grups;
+    data.tablos = tablos;
+    data.selected = selected;
+    data.reportType = reportType;
+    data.birimVal = birimVal;
+    data.birimValWithText=birimValWithText;
+    // data.userId = userId;
+    data.pivotIndex = pivotIndex;
+    data.kkb_terms = kkb_terms;
+    data.decimal = decimal;
+    data.windowEnabled = windowEnabled;
+    data.windowSize = windowSize;
+
+    if(state != ""){
+
+        data.state = state;
+    }
+
+
+    // return data;
+    initPivot(data);
+});
+
+
+</script>
+<script src="https://verisistemi.tbb.org.tr/tbb/views/js/charts/pivot.js?v=1.7"></script>
+<script src="https://verisistemi.tbb.org.tr/tbb/views/js/charts/chartHelper.js?v=1.7"></script>
+<script src="https://verisistemi.tbb.org.tr/tbb/views/js/lang/charts-tr.js?v=1.7"></script>
+<script src="https://verisistemi.tbb.org.tr/tbb/views/js/lang/charts-en.js?v=1.7"></script>
