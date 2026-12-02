@@ -136,7 +136,7 @@
     const mx = d3.max(ser.flatMap((q) => q.values), (p) => Math.abs(p.y)) || 0, dec = mx < 10 ? 2 : mx < 100 ? 1 : 0;
     if (!ser[0].values.length) msg(ui.ch, 'No observations in this range.');
     else TT.chart(ui.ch, ser, { height: 280, yFmt: (v) => N(v, dec), tipFmt: (v) => N(v, 2), refs: st.tr === 'lv' ? [] : [{ y: 0, label: '' }] });
-    ui.note.textContent = ((el.dataset.src === 'tbb' ? DST : DS)[st.p[0]] || '') + ' · ' + (j.meta.title || '') + ' · ' + (j.meta.group || '') + ' · column: ' + j.cols[k] + ' · unit: ' + (j.meta.unit || (cur === '%' ? 'per cent' : '—')) + ' · ' + j.f + ', ' + j.d.length + ' periods from ' + dateLbl(j, 0) + ' · file bddk/' + st.p;
+    ui.note.textContent = ((el.dataset.src === 'tbb' ? DST : DS)[st.p[0]] || '') + ' · ' + (j.meta.title || '') + ' · ' + (j.meta.group || '') + ' · column: ' + j.cols[k] + ' · unit: ' + (j.meta.unit || (cur === '%' ? 'per cent' : '—')) + ' · ' + j.f + ', ' + j.d.length + ' periods from ' + dateLbl(j, 0) + ' · file ' + (el.dataset.src || 'bddk') + '/' + st.p;
     ui.tb.replaceChildren();
     const tw = (t, cls, tr) => { const x = tr.insertCell(); x.textContent = t; if (cls) x.className = cls; return x; };
     j.items.forEach((it, i) => {

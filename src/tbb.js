@@ -233,11 +233,11 @@
 
   // ---- groups ----
   const GG = [[2, C.rd], [3, C.am], [4, C.cy], [9, C.pu], [13, C.gy]];
-  const gser = (K, f) => { const all = []; chainOf(FAM).forEach((x) => periodsOf(K, x).forEach((q) => { if (!all.includes(q)) all.push(q); })); all.sort(); return GG.map(([g, c]) => ln(GRP[g], c, all.map((q) => { const v = f('g' + g, q); return isN(v) ? { x: PD(q + '-01'), y: v } : null; }).filter(Boolean), { width: 2 })); };
+  const gser = (K, f, no13) => { const all = []; chainOf(FAM).forEach((x) => periodsOf(K, x).forEach((q) => { if (!all.includes(q)) all.push(q); })); all.sort(); return GG.filter(([g]) => !(no13 && g === 13)).map(([g, c]) => ln(GRP[g], c, all.map((q) => { const v = f('g' + g, q); return isN(v) ? { x: PD(q + '-01'), y: v } : null; }).filter(Boolean), { width: 2 })); };
   W('t-g-shr', [KEYF], (el, K) => LN(el, gser(K, (id, q) => { const a = atAny(K, id, 'ast', q), T = atAny(K, 'g5', 'ast', q); return isN(a) && T ? a / T * 100 : null; }), Object.assign({ height: 300, yFmt: (v) => N(v, 0) + '%', tipFmt: (v) => N(v, 1) + '%' }, Qo)));
-  W('t-g-roe', [KEYF], (el, K) => LN(el, gser(K, (id, q) => ratio4(K, id, 'np', 'eq', q)), Object.assign({ height: 300, yFmt: (v) => N(v, 0) + '%', tipFmt: (v) => N(v, 1) + '%', refs: [{ y: 0, label: '' }] }, Qo)));
-  W('t-g-nim', [KEYF], (el, K) => LN(el, gser(K, (id, q) => ratio4(K, id, 'nii', 'ast', q)), Object.assign({ height: 280, yFmt: (v) => N(v, 1) + '%', tipFmt: (v) => N(v, 2) + '%' }, Qo)));
-  W('t-g-ld', [KEYF], (el, K) => LN(el, gser(K, (id, q) => { const d = atAny(K, id, 'dep', q); return d ? atAny(K, id, 'loan', q) / d * 100 : null; }), Object.assign({ height: 280, yFmt: (v) => N(v, 0) + '%', tipFmt: (v) => N(v, 1) + '%' }, Qo)));
+  W('t-g-roe', [KEYF], (el, K) => LN(el, gser(K, (id, q) => ratio4(K, id, 'np', 'eq', q), true), Object.assign({ height: 300, yFmt: (v) => N(v, 0) + '%', tipFmt: (v) => N(v, 1) + '%', refs: [{ y: 0, label: '' }] }, Qo)));
+  W('t-g-nim', [KEYF], (el, K) => LN(el, gser(K, (id, q) => ratio4(K, id, 'nii', 'ast', q), true), Object.assign({ height: 280, yFmt: (v) => N(v, 1) + '%', tipFmt: (v) => N(v, 2) + '%' }, Qo)));
+  W('t-g-ld', [KEYF], (el, K) => LN(el, gser(K, (id, q) => { const d = atAny(K, id, 'dep', q); return d ? atAny(K, id, 'loan', q) / d * 100 : null; }, true), Object.assign({ height: 280, yFmt: (v) => N(v, 0) + '%', tipFmt: (v) => N(v, 1) + '%' }, Qo)));
 
   // ====================================================================== provinces and regions
   // b/p<uk>.json: items = provinces then regions ('b'), one row per year ('YYYY-12'); column TOPLAM

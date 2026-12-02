@@ -96,8 +96,9 @@ def put_values(path, title, group, items, period, rows, key):
     with LOCK:   # qualify is not needed: names are unique already; keep the store's own normaliser away from them
         row = dict(st.rows.get(period) or {})   # several requests fill one period: merge
         row.update({n: [BD.rnd(v) for v in vals] for n, _, vals in lst})
-        for i, (n, info, _) in enumerate(lst):
-            it = dict(info); it['n'] = n; it['_o'] = i
+        pos = {o['uk']: i for i, o in enumerate(items)}   # statement order, whichever request brought the line
+        for n, info, _ in lst:
+            it = dict(info); it['n'] = n; it['_o'] = pos[info['uk']]
             prev = st.items.get(n)
             if prev is None or period >= prev.get('_d', ''): it['_d'] = period; st.items[n] = it
         if st.rows.get(period) != row: st.rows[period] = row; st.dirty = True
