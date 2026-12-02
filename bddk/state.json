@@ -5094,13 +5094,13 @@
 "8": {
 "cards": 25,
 "name": "TÜRKİYE VAKIFLAR BANKASI T.A.O.",
-"p": "2026 - Ekim"
+"p": "2026 - Kasım"
 }
 },
 "last_run": {
-"at": "2026-12-01T23:45Z",
-"err": 14,
-"req": 6971,
+"at": "2026-12-02T01:42Z",
+"err": 23,
+"req": 5604,
 "secs": 2464
 },
 "m_groups": {
