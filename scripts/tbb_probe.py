@@ -1,8 +1,7 @@
-"""Probe v3: the TBB data query system's JSON API (/api/router) for all three reports — bank financial statements,
-regional (province) statistics and Risk Merkezi statistics — plus the statistical reports list. Saves to tbb/probe3/."""
+"""Probe v4: value queries of the TBB data query system (JSON API with period KEYs, the pivot endpoint, getExcel). → tbb/probe4/"""
 import json, re, ssl, subprocess, pathlib, urllib.request, urllib.parse, time
-OUT = pathlib.Path('tbb/probe3'); OUT.mkdir(parents=True, exist_ok=True)
-H = 'verisistemi.tbb.org.tr'; API = f'https://{H}/api/router'
+OUT = pathlib.Path('tbb/probe4'); OUT.mkdir(parents=True, exist_ok=True)
+H = 'verisistemi.tbb.org.tr'; ORIG = f'https://{H}'
 log = []
 def chain_ctx(host):
     ctx = ssl.create_default_context()
@@ -13,74 +12,67 @@ def chain_ctx(host):
         ctx.load_verify_locations(cadata=subprocess.run(['openssl', 'x509', '-inform', 'DER', '-outform', 'PEM'], input=der, capture_output=True).stdout.decode())
     return ctx
 CTX = chain_ctx(H)
-HDR = {'User-Agent': 'Mozilla/5.0', 'Content-Type': 'application/json', 'Accept': 'application/json', 'token': 'asd', 'role': '1', 'LANG': 'tr', 'X-Requested-With': 'XMLHttpRequest', 'Origin': f'https://{H}', 'Referer': f'https://{H}/index.php?/tbb/report_mali'}
-def api(name, body):
+BASE = {'User-Agent': 'Mozilla/5.0 (X11; Linux x86_64) Chrome/120', 'token': 'asd', 'role': '1', 'LANG': 'tr', 'X-Requested-With': 'XMLHttpRequest', 'Origin': ORIG}
+def call(name, url, body, form=False, ref='report_mali'):
+    h = dict(BASE); h['Referer'] = f'{ORIG}/index.php?/tbb/{ref}'
+    if form: data = urllib.parse.urlencode(body).encode(); h['Content-Type'] = 'application/x-www-form-urlencoded; charset=UTF-8'
+    else: data = json.dumps(body).encode(); h['Content-Type'] = 'application/json'
     t = time.time()
     try:
-        req = urllib.request.Request(API, data=json.dumps(body).encode(), headers=HDR, method='POST')
-        with urllib.request.urlopen(req, context=CTX, timeout=120) as r:
-            b = r.read(); (OUT / (name + '.json')).write_bytes(b)
-            try: j = json.loads(b)
-            except ValueError: j = None
-            n = len(j) if isinstance(j, list) else (len(j.get('data', [])) if isinstance(j, dict) and isinstance(j.get('data'), list) else '?')
-            log.append(f'{r.status} {len(b):>9} {time.time()-t:5.1f}s n={n} {name} {json.dumps(body, ensure_ascii=False)[:160]} -> {b[:300]!r}')
-            return j
-    except Exception as e:
-        log.append(f'ERR {type(e).__name__}: {str(e)[:200]} {name}'); return None
-lst = lambda j: j if isinstance(j, list) else (j.get('data') if isinstance(j, dict) else None) or []
-# --- financial statements
-don = api('donemler', {'route': 'donemler'})
-banks = api('allBankalar', {'route': 'allBankalar'})
-params = api('maliTablolarAll', {'route': 'maliTablolarAll'})
-api('bankaGrupDonemlerAll', {'route': 'bankaGrupDonemlerAll'})
-D = lst(don); B = lst(banks); P = lst(params)
-log.append(f'   periods {len(D)} sample {D[:3]} · banks {len(B)} sample {B[:2]} · params {len(P)} sample {P[:3]}')
-if D and P:
-    last = sorted(D, key=lambda d: (d.get('YIL', 0), d.get('AY', 0)))[-1]
-    roots = [p for p in P if not p.get('PID') and not p.get('PARENT_ID')][:3] or P[:3]
-    keys = [p.get('UNIQUE_KEY') or p.get('ID') for p in P[:40]]
-    bk = [b.get('ID') for b in B[:3]]
-    api('degerler_one', {'route': 'degerler', 'donemler': [last], 'maliTablolar': keys, 'bankalar': bk, 'bankaGruplari': []})
-    api('degerler_grp', {'route': 'degerler', 'donemler': [last], 'maliTablolar': keys, 'bankalar': [], 'bankaGruplari': [1]})
-    api('allDegerler', {'route': 'allDegerler', 'donemler': [last], 'maliTablolar': keys, 'bankalar': bk})
-    api('bankaGruplari', {'route': 'bankaGruplari', 'donemler': [last], 'maliTablolar': keys})
-    api('bankalar', {'route': 'bankalar', 'donemler': [last], 'maliTablolar': keys})
-# --- regional statistics
-api('blgYillarAll', {'route': 'blgYillarAll'}); api('blgBolgelerAll', {'route': 'blgBolgelerAll'}); api('blgParametrelerAll', {'route': 'blgParametrelerAll'})
-Y = lst(json.loads((OUT / 'blgYillarAll.json').read_text() or 'null')) if (OUT / 'blgYillarAll.json').exists() else []
-R = lst(json.loads((OUT / 'blgBolgelerAll.json').read_text() or 'null')) if (OUT / 'blgBolgelerAll.json').exists() else []
-PR = lst(json.loads((OUT / 'blgParametrelerAll.json').read_text() or 'null')) if (OUT / 'blgParametrelerAll.json').exists() else []
-log.append(f'   blg years {Y[:3]}.. {len(Y)} · regions {len(R)} {R[:2]} · params {len(PR)} {PR[:3]}')
-if Y and R and PR:
-    idk = lambda x: x.get('ID', x.get('id', x)) if isinstance(x, dict) else x
-    api('blgDegerler', {'route': 'blgDegerler', 'paramYillar': [idk(y) for y in Y[-2:]], 'paramBolgeler': [idk(r) for r in R[:5]], 'paramParametreler': [idk(p) for p in PR[:5]]})
-    api('blgDegerler_obj', {'route': 'blgDegerler', 'paramYillar': Y[-2:], 'paramBolgeler': R[:5], 'paramParametreler': PR[:5]})
-# --- Risk Merkezi
-for r in ('kkbYillarAll', 'kkbRaporAdiAll', 'kkbKategorilerAll'): api(r, {'route': r})
-KY = lst(json.loads((OUT / 'kkbYillarAll.json').read_text() or 'null')) if (OUT / 'kkbYillarAll.json').exists() else []
-KR = lst(json.loads((OUT / 'kkbRaporAdiAll.json').read_text() or 'null')) if (OUT / 'kkbRaporAdiAll.json').exists() else []
-KK = lst(json.loads((OUT / 'kkbKategorilerAll.json').read_text() or 'null')) if (OUT / 'kkbKategorilerAll.json').exists() else []
-log.append(f'   kkb years {len(KY)} {KY[:3]} · reports {len(KR)} {KR[:3]} · categories {len(KK)} {KK[:3]}')
-if KY and KR and KK:
-    idk = lambda x: x.get('ID', x.get('id', x)) if isinstance(x, dict) else x
-    api('kkbDegerler', {'route': 'kkbDegerler', 'paramKategoriler': [idk(k) for k in KK[:5]], 'paramYillar': [idk(y) for y in KY[-2:]], 'paramRaporAdlari': [idk(r) for r in KR[:2]]})
-    api('kkbDegerler_obj', {'route': 'kkbDegerler', 'paramKategoriler': KK[:5], 'paramYillar': KY[-2:], 'paramRaporAdlari': KR[:2]})
-# --- page scripts of the other two reports (to see the exact request shapes)
-for rep in ('report_bolgeler', 'report_rm'):
-    try:
-        h = urllib.request.urlopen(urllib.request.Request(f'https://{H}/index.php?/tbb/{rep}', headers={'User-Agent': 'Mozilla/5.0'}), context=CTX, timeout=60).read().decode('utf-8', 'replace')
-        (OUT / f'{rep}.html').write_text(h)
-        for s in re.findall(r'<script[^>]+src="([^"]+)"', h):
-            if '/views/js/' in s and not re.search(r'helper|3rd|sample_data|api_consumer|lang/', s):
-                u = urllib.parse.urljoin(f'https://{H}/', s)
-                (OUT / (rep + '__' + re.sub(r'[^A-Za-z0-9._-]', '_', s.split('?')[0])[-60:])).write_bytes(urllib.request.urlopen(urllib.request.Request(u, headers={'User-Agent': 'Mozilla/5.0'}), context=CTX, timeout=60).read())
-                log.append(f'   saved {rep} script {s}')
-    except Exception as e: log.append(f'ERR {rep}: {e}')
-# --- statistical reports list on tbb.org.tr
-try:
-    h = urllib.request.urlopen(urllib.request.Request('https://www.tbb.org.tr/banka-ve-sektor-bilgileri/istatistiki-raporlar', headers={'User-Agent': 'Mozilla/5.0'}), timeout=60).read().decode('utf-8', 'replace')
-    (OUT / 'tbb_ist.html').write_text(h)
-    for a, t in re.findall(r'<a[^>]+href="([^"]+)"[^>]*>\s*([^<]{4,120}?)\s*</a>', h):
-        if 'rapor' in a or 'istatist' in a: log.append(f'      report link: {t.strip()} -> {a}')
-except Exception as e: log.append(f'ERR tbb_ist {e}')
+        with urllib.request.urlopen(urllib.request.Request(url, data=data, headers=h, method='POST'), context=CTX, timeout=180) as r:
+            b = r.read(); ext = 'xlsx' if b[:2] == b'PK' else 'json' if b[:1] in b'[{' else 'html'
+            (OUT / f'{name}.{ext}').write_bytes(b)
+            log.append(f'{r.status} {len(b):>9} {time.time()-t:5.1f}s {r.headers.get("Content-Type","")[:40]} {name} -> {b[:400]!r}')
+            return b
+    except urllib.error.HTTPError as e:
+        b = e.read(); log.append(f'HTTP {e.code} {name} -> {b[:300]!r}')
+    except Exception as e: log.append(f'ERR {type(e).__name__}: {str(e)[:200]} {name}')
+    return b''
+API = ORIG + '/api/router'
+don = json.loads(call('donemler', API, {'route': 'donemler'}) or b'[]')
+don.sort(key=lambda d: (d['YIL'], d['AY']))
+last, prev = don[-1], don[-5]
+log.append(f'   periods {len(don)}: first {don[0]} last {last}')
+K = [last['KEY'], prev['KEY']]
+call('donemlerIds', API, {'route': 'donemlerIds', 'donemler': [don[-9]['KEY'], last['KEY']]})
+call('donemlerIds_obj', API, {'route': 'donemlerIds', 'donemler': [don[-9], last]})
+P = json.loads((pathlib.Path('tbb/probe3/maliTablolarAll.json')).read_text()) if pathlib.Path('tbb/probe3/maliTablolarAll.json').exists() else json.loads(call('maliTablolarAll', API, {'route': 'maliTablolarAll'}))
+roots = {}
+for p in P: roots.setdefault((p['ROOT_KEY'], p['ROOT_TR_ADI'].strip()), 0); roots[(p['ROOT_KEY'], p['ROOT_TR_ADI'].strip())] += 1
+for (k, n), c in sorted(roots.items(), key=lambda x: -x[1]): log.append(f'   root {k} {c:>6} {n}')
+# choose the solo (non-consolidated) current-format statements
+solo = [p for p in P if 'KONSOL' not in p['ROOT_TR_ADI'].upper()]
+root = max({p['ROOT_KEY'] for p in solo}, key=lambda r: sum(1 for p in solo if p['ROOT_KEY'] == r))
+mt = [p['UNIQUE_KEY'] for p in P if p['ROOT_KEY'] == root][:30]
+log.append(f'   using root {root}: {[p["TR_ADI"] for p in P if p["UNIQUE_KEY"] in mt[:5]]}')
+call('maliTablolar', API, {'route': 'maliTablolar', 'donemler': K, 'bankalar': []})
+bk = json.loads(call('bankalar', API, {'route': 'bankalar', 'donemler': K, 'maliTablolar': mt}) or b'[]')
+gr = json.loads(call('bankaGruplari', API, {'route': 'bankaGruplari', 'donemler': K, 'maliTablolar': mt}) or b'[]')
+bids = [b.get('BANKA_KODU', b.get('ID')) for b in bk[:4]] if isinstance(bk, list) else []
+log.append(f'   banks {len(bk) if isinstance(bk, list) else bk} sample {bk[:2] if isinstance(bk, list) else ""} · groups sample {gr[:2] if isinstance(gr, list) else gr}')
+call('degerler', API, {'route': 'degerler', 'donemler': K, 'maliTablolar': mt, 'bankalar': bids, 'bankaGruplari': []})
+call('degerler_grp', API, {'route': 'degerler', 'donemler': K, 'maliTablolar': mt, 'bankalar': [], 'bankaGruplari': [1, 2]})
+call('allDegerler', API, {'route': 'allDegerler', 'donemler': K, 'maliTablolar': mt, 'bankalar': bids})
+sel = {'TP': True, 'YP': True, 'TOPLAM': True}
+call('getExcel', ORIG + '/api/getExcel', {'donemler': K, 'bankalar': bids, 'maliTablolar': mt, 'bankaGruplari': [], 'grups': [], 'olcum': None, 'kkb_terms': [], 'chartId': 1, 'reportType': 1, 'birimVal': 1, 'decimal': 2, 'selected': sel})
+pv = {'donems': json.dumps(K), 'bankas': json.dumps(bids), 'tablos': json.dumps([{'UNIQUE_KEY': k} for k in mt[:10]]), 'grups': json.dumps([]), 'olcum': '', 'kkb_terms': json.dumps([]), 'chartId': 1, 'reportType': 1, 'birimVal': 1, 'pivotIndex': 0, 'decimal': 2, 'selected': json.dumps(sel)}
+call('pivot_mali', f'{ORIG}/index.php?/tbb/pivot/{int(time.time()*1000)}', pv, form=True)
+pv2 = dict(pv); pv2['tablos'] = json.dumps([next(p for p in P if p['UNIQUE_KEY'] == k) for k in mt[:10]])
+call('pivot_mali2', f'{ORIG}/index.php?/tbb/pivot/{int(time.time()*1000)}', pv2, form=True)
+# regional
+BP = json.loads(pathlib.Path('tbb/probe3/blgParametrelerAll.json').read_text())
+BR = json.loads(pathlib.Path('tbb/probe3/blgBolgelerAll.json').read_text())
+log.append(f'   blg param sample {BP[0]} · region sample {BR[0]}')
+uks = sorted({p['PARAMETRE_UK'] for p in BP})[:5]; regs = [r['KEY'] for r in BR[:4]]
+call('blgDegerler', API, {'route': 'blgDegerler', 'paramYillar': [2023, 2024], 'paramBolgeler': regs, 'paramParametreler': uks}, ref='report_bolgeler')
+call('blgDegerler_uk', API, {'route': 'blgDegerler', 'paramYillar': [2023, 2024], 'paramBolgeler': regs, 'paramParametreler': [p['UNIQUE_KEY'] for p in BP[:5]]}, ref='report_bolgeler')
+for nm, par in (('uk', uks[:3]), ('unique', [p['UNIQUE_KEY'] for p in BP[:3]])):
+    call(f'pivot_blg_{nm}', f'{ORIG}/index.php?/tbb/pivot/{int(time.time()*1000)}', {'donems': json.dumps([2023, 2024]), 'bankas': json.dumps(regs), 'tablos': json.dumps([{'param': x} for x in par]), 'grups': '[]', 'ranges': '[]', 'kkb_terms': '[]', 'chartId': 3, 'reportType': 3, 'birimVal': 1, 'pivotIndex': 0, 'decimal': 2, 'selected': json.dumps(sel)}, form=True, ref='report_bolgeler')
+# Risk Merkezi
+KR = json.loads(pathlib.Path('tbb/probe3/kkbRaporAdiAll.json').read_text()); KK = json.loads(pathlib.Path('tbb/probe3/kkbKategorilerAll.json').read_text())
+r0 = KR[0]; cats = [k['UK_KATEGORI'] for k in KK if k['RAPOR_ADI'] == r0['RAPOR_ADI']][:6]
+log.append(f'   kkb report {r0} cats {len(cats)} sample {[k for k in KK if k["RAPOR_ADI"] == r0["RAPOR_ADI"]][:2]}')
+call('kkbDegerler', API, {'route': 'kkbDegerler', 'paramKategoriler': cats, 'paramYillar': ['2026-08', '2026-09'], 'paramRaporAdlari': [r0['UK_RAPOR']]}, ref='report_rm')
+call('pivot_kkb', f'{ORIG}/index.php?/tbb/pivot/{int(time.time()*1000)}', {'donems': '[]', 'bankas': json.dumps(cats), 'tablos': json.dumps([{'reportname': r0['UK_RAPOR']}]), 'kkb_terms': json.dumps(['2026-08', '2026-09']), 'grups': '[]', 'olcum': '', 'chartId': 4, 'reportType': 4, 'birimVal': 1, 'pivotIndex': 0, 'decimal': 2, 'selected': json.dumps({'PERSON': True, 'COUNT': True, 'AMOUNT': True})}, form=True, ref='report_rm')
+call('getExcel_kkb', ORIG + '/api/getExcel', {'donemler': [], 'bankalar': cats, 'maliTablolar': [{'reportname': r0['UK_RAPOR']}], 'kkb_terms': ['2026-08', '2026-09'], 'grups': [], 'bankaGruplari': [], 'chartId': 4, 'reportType': 4, 'birimVal': 1, 'decimal': 2, 'selected': {'PERSON': True, 'COUNT': True, 'AMOUNT': True}}, ref='report_rm')
 (OUT / 'log.txt').write_text('\n'.join(log) + '\n'); print('\n'.join(log))
