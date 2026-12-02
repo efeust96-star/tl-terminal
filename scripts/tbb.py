@@ -30,9 +30,11 @@ def chain_ctx(host):
         der = urllib.request.urlopen(uri, timeout=30).read()
         ctx.load_verify_locations(cadata=subprocess.run(['openssl', 'x509', '-inform', 'DER', '-outform', 'PEM'], input=der, capture_output=True).stdout.decode())
     return ctx
-CTX = chain_ctx(H)
+CTX = None
 HDR = {'User-Agent': 'Mozilla/5.0 (X11; Linux x86_64) Chrome/120', 'Content-Type': 'application/json', 'Accept': 'application/json', 'token': 'asd', 'role': '1', 'LANG': 'tr', 'X-Requested-With': 'XMLHttpRequest', 'Origin': ORIG, 'Referer': ORIG + '/'}
 def api(body, tries=3):
+    global CTX
+    if CTX is None: CTX = chain_ctx(H)
     for k in range(tries):
         try:
             with urllib.request.urlopen(urllib.request.Request(API, data=json.dumps(body).encode(), headers=HDR, method='POST'), context=CTX, timeout=300) as r:
@@ -161,6 +163,66 @@ def rm_job(rep, cats, terms):
         st.put(d, [(nm(r), {'en': ' › '.join(x for x in (r.get('KATEGORI_EN'), r.get('ALT_KATEGORI_1_EN'), r.get('ALT_KATEGORI_2_EN')) if x and x.strip() not in ('-', ''))}, [r.get('TEKIL_KISI_SAYISI'), r.get('ADET'), mil(r.get('TUTAR'))]) for r in rs])
     log(f'risk merkezi {rep["RAPOR_ADI"][:60]}: {len(rows)} values, {len(by)} months')
 
+# ------------------------------------------------------------------ key items for rankings (all banks in one small file)
+KEYS = [  # (key, label, regexps on folded item names; several = summed; family-specific alternatives in order)
+    ('ast', 'Total assets', [r'^xi\. varliklar toplami$', r'^aktif toplami$', r'^toplam aktif', r'^aktif toplam']),
+    ('loan', 'Loans', [r'^2\.1\. krediler$', r'^krediler ve alacaklar$', r'^ii*\.? ?krediler$', r'^krediler$']),
+    ('dep', 'Deposits', [r'^i\. mevduat$', r'^mevduat$', r'^[iv]+\. ?mevduat$']),
+    ('eq', 'Equity', [r'^xvi\. ozkaynaklar$', r'^ozkaynaklar$', r'^[iv]+\. ?ozkaynaklar$', r'^ozkaynak toplami$']),
+    ('np', 'Net profit, year to date', [r'^xxv\. donem net kari/zarari', r'^donem net kar', r'^[iv]+\. ?donem net kar']),
+    ('nii', 'Net interest income, year to date', [r'^iii\. net faiz geliri/gideri', r'^net faiz geliri', r'^[iv]+\. ?net faiz geliri']),
+    ('fee', 'Net fees and commissions, year to date', [r'^iv\. net ucret ve komisyon', r'^net ucret ve komisyon']),
+    ('ii', 'Interest income, year to date', [r'^i\. faiz gelirleri$', r'^faiz gelirleri$']),
+    ('ie', 'Interest expense, year to date', [r'^ii\. faiz giderleri', r'^faiz giderleri']),
+    ('gop', 'Gross operating profit, year to date', [r'^viii\. faaliyet brut kari', r'^faaliyet brut kari', r'^faaliyet gelirleri toplami']),
+    ('ecl', 'Provisions for losses, year to date', [r'^ix\. beklenen zarar karsiliklari giderleri', r'^ix\. kredi karsiliklari', r'^kredi ve diger alacaklar deger dusus karsiligi']),
+    ('pers', 'Staff costs, year to date', [r'^xi\. personel giderleri', r'^personel giderleri']),
+    ('opx', 'Other operating expenses, year to date', [r'^xii\. diger faaliyet giderleri', r'^diger faaliyet giderleri']),
+    ('pre', 'Profit before tax, year to date', [r'^xvii\. surdurulen faaliyetler vergi oncesi', r'^vergi oncesi k', r'^surdurulen faaliyetler vergi oncesi']),
+    ('sec', 'Securities', [r'^1\.2 gercege uygun deger farki kar zarara yansitilan fv$', r'^1\.3 gercege uygun deger farki diger kapsamli gelire yansitilan fv$', r'^2\.4 itfa edilmis maliyeti ile olculen diger finansal varliklar$']),
+    ('borr', 'Borrowing from banks', [r'^ii\. alinan krediler$', r'^alinan krediler$']),
+    ('iss', 'Securities issued', [r'^iv\. ihrac edilen menkul kiymetler', r'^ihrac edilen menkul']),
+    ('gar', 'Guarantees and sureties', [r'^i\. garanti ve kefaletler$', r'^garanti ve kefaletler$']),
+    ('der', 'Derivatives (notional)', [r'^iii\. turev finansal araclar$', r'^turev finansal araclar$']),
+]
+FOLD = str.maketrans('çğıöşüâîİIÇĞÖŞÜÂ', 'cgiosuaiiicgosua')
+def fold(s): return s.translate(FOLD).lower()
+def keys():
+    """m/key.json: the KEYS for every bank and group and every period, per statement family, plus TL/FX split for assets, loans, deposits."""
+    out = {'keys': [[k, l] for k, l, _ in KEYS], 'fam': {}}
+    for fam in ('s18', 'k18', 's02', 'k02', 'q88', 'e01'):
+        d = ROOT / 'm' / fam
+        if not d.exists(): continue
+        F = {'periods': set(), 'ids': {}, 'names': {}, 'src': {}}
+        for p in sorted(d.glob('*.json')):
+            j = json.loads(p.read_text()); names = [fold(it['n']) for it in j['items']]
+            idx = {}
+            for k, _, res in KEYS:
+                if k == 'sec':
+                    hit = [i for i, n in enumerate(names) if any(re.search(r, n) for r in res)]
+                else:
+                    hit = []
+                    for r in res:
+                        hit = [i for i, n in enumerate(names) if re.search(r, n)][:1]
+                        if hit: break
+                if hit: idx[k] = hit
+            rows = {}
+            for per, vals in j['rows'].items():
+                F['periods'].add(per)
+                def tot(ii, c=2):
+                    v = [vals[i][c] if vals[i] and vals[i][c] is not None else None for i in ii]
+                    v = [x for x in v if x is not None]
+                    return round(sum(v), 2) if v else None
+                r = [tot(idx[k]) if k in idx else None for k, _, _ in KEYS]
+                r += [tot(idx[k], 1) if k in idx else None for k in ('ast', 'loan', 'dep')]
+                rows[per] = r
+            id_ = p.stem; F['ids'][id_] = rows; F['names'][id_] = j.get('group')
+            F['src'][id_] = {k: [j['items'][i]['n'] for i in ii] for k, ii in idx.items()} if id_ in ('g5', 'b3') else None
+        F['periods'] = sorted(F['periods']); F['src'] = {k: v for k, v in F['src'].items() if v}
+        out['fam'][fam] = F
+    out['cols'] = [k for k, _, _ in KEYS] + ['astYP', 'loanYP', 'depYP']
+    wjson('m/key.json', out)
+
 def save_all():
     n = 0
     for s in list(BD.Store.ALL.values()):
@@ -171,6 +233,7 @@ def save_all():
 def index():
     files = []
     for p in sorted(ROOT.glob('[mbr]/**/*.json')):
+        if p.name == 'key.json': continue
         try:
             with open(p) as f: head = f.readline().rstrip(',\n') + '}'; items = f.readline()
             meta = json.loads(head)
@@ -239,8 +302,9 @@ def main():
         for fu in cf.as_completed(futs):
             try: fu.result()
             except Exception as e: log('job failed', futs[fu], repr(e)[:300])
-    stop.set(); n = save_all(); index()
+    stop.set(); n = save_all(); keys(); index()
     log(f'done: {n} files written, {STATS}, {time.time() - T0:.0f}s')
     (ROOT / 'log.txt').write_text('\n'.join(LOG[-3000:]) + '\n')
 if __name__ == '__main__':
-    main()
+    if sys.argv[1:] == ['keys']: keys(); index()
+    else: main()
