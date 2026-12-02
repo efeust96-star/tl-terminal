@@ -1,5 +1,5 @@
 {"title":"İbrazında Ödenen Çek Bilgileri","group":"Information About Paid Checks","cols":["Kişi", "Adet", "Tutar (milyon TL)"],"cur":"TL","first":"2009-01","last":"2026-09","n":213,
-"items":[{"en":"","n":""}],
+"items":[{"en":"","n":"Toplam"}],
 "rows":{
 "2009-01":[[383937,1764349,18850.64]],
 "2009-02":[[374544,1724622,17986.57]],
