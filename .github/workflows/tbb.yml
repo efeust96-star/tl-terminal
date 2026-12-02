@@ -3,6 +3,8 @@ name: TBB data
 
 on:
   workflow_dispatch:
+  schedule:
+    - cron: '41 3 * * *'   # 06:41 Istanbul; quarterly statements, yearly regional data, monthly Risk Merkezi
   push:
     branches: [main]
     paths: ['.github/workflows/tbb.yml', 'scripts/tbb*.py']
@@ -25,7 +27,7 @@ jobs:
       - name: Fetch
         continue-on-error: true
         run: |
-          if [ -f scripts/tbb.py ]; then python3 scripts/tbb.py; else python3 scripts/tbb_probe.py; fi
+          python3 scripts/tbb.py
       - name: Commit and push
         if: always()
         run: |
