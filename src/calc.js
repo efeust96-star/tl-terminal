@@ -64,7 +64,7 @@
       if (t.t === '(') { p++; const e = expr(); eat(')'); return e; }
       if (t.t === 'id') {
         p++; const v = t.v;
-        if (/^[A-Da-d]$/.test(v)) return { s: v.toUpperCase() };
+        if (/^[A-Da-d]$/.test(v) && !(peek() && peek().t === '(' && FN[v.toLowerCase()])) return { s: v.toUpperCase() };   // d(A) is the function, d or D alone the series
         const fn = FN[v.toLowerCase()]; if (!fn) throw new Error('unknown name “' + v + '”');
         eat('('); const args = [expr()]; while (peek() && peek().t === ',') { p++; args.push(expr()); } eat(')');
         if (args.length !== fn.n) throw new Error(v + '() takes ' + fn.n + ' argument' + (fn.n > 1 ? 's' : ''));
