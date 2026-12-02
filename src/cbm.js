@@ -243,11 +243,13 @@
   kv('c-k-cr-c', (r, p) => ({ text: 'reverse repo ' + N(z(p.repo), 1) + ' · private-sector bonds ' + N(z(p.ost), 1) + ' · equities (memo) ' + N(z(p.eqt), 1) }));
   kv('c-k-cl', (r, p) => ({ text: isN(p.leq) ? B(p.leq * 0.10) : '—' }));
   kv('c-k-cl-c', (r, p) => ({ text: '10% of banks’ legal equity · 7 days ' + N(p.leq * 0.05, 1) + ' · 1 year ' + N(p.leq * 0.30, 1) + ' bn$' }));
-  D('c-c-story', GS, (el) => {
+  D('c-c-story', GS.concat(['tldov', 'fdvy']), (el) => {
     const r = weeks(); if (!r.length) return; const p = r[r.length - 1]; let pk = r[0]; r.forEach((x) => { if (x.foot > pk.foot) pk = x; });
     const y = ytd(r), q = back(r, 4);
     const t = 'In the week to ' + TT.dt(p.x) + ' foreigners’ TL carry positions are estimated at ' + N(p.foot, 1) + ' bn$: ' + N(p.adj, 1) + ' bn$ through derivatives (banks’ off-balance FX position of ' + N(p.head, 1) + ' bn$, ' + SG(-(p.sb - p.ss + p.fw), 1) + ' bn$ for the CBRT’s own swaps and forwards), ' + N(p.dibs, 1) + ' bn$ in government bonds and ' + N(z(p.repo) + z(p.ost), 1) + ' bn$ in reverse repo and private bonds. That is ' + SG(p.foot - q.foot, 1) + ' bn$ in four weeks and ' + SG(p.foot - y.foot, 1) + ' bn$ since the end of ' + y.d.slice(0, 4) + '; the peak was ' + N(pk.foot, 1) + ' bn$ on ' + TT.dt(pk.x) + '.';
     const pp = document.createElement('p'); pp.className = 'story'; const b = document.createElement('b'); b.textContent = 'CARRY'; pp.append(b, ' ' + t); el.replaceChildren(pp);
+    const e = store.tldov && store.fdvy ? est() : []; const qe = e[e.length - 1];
+    if (qe && isN(qe.est)) { const p2 = document.createElement('p'); p2.className = 'story'; const b2 = document.createElement('b'); b2.textContent = 'FOREIGN?'; p2.append(b2, ' Not all of the derivative leg is foreign. Less firms’ own FX derivatives it is ' + N(qe.ex, 1) + ' bn$; non-residents do ' + N(qe.s1 * 100, 0) + '% of banks’ TL swap volume (' + N(qe.s2 * 100, 0) + '% of swaps and forwards), which puts foreign derivative carry at roughly ' + N(qe.low, 0) + '–' + N(qe.est, 0) + ' bn$ (CBRS 17).'); el.appendChild(p2); }
   });
   D('c-c-stack', GS, (el) => STK(el, weeks().map((o) => ({ x: o.x, adj: o.adj, dibs: o.dibs, repo: z(o.repo), ost: z(o.ost), foot: o.foot })), [{ key: 'adj', label: 'Derivatives: net long TL (adjusted)', color: C.am }, { key: 'dibs', label: 'Government bonds', color: C.cy }, { key: 'repo', label: 'Reverse repo', color: C.pu }, { key: 'ost', label: 'Private-sector bonds', color: C.gr }], Object.assign({ line: 'foot', lineLabel: 'Carry footprint', yFmt: (v) => N(v, 0), tipFmt: (v) => N(v, 1) + ' bn$', height: 340 }, Wo)));
   D('c-c-adj', GS, (el) => { const r = weeks(); const s = (f) => r.map((o) => ({ x: o.x, y: f(o) })).filter((p) => isN(p.y));
@@ -258,6 +260,37 @@
     LN(el, [ln('Stock, market value', C.cy, r.map((o) => ({ x: o.x, y: o.dibs })), { width: 2.4 }), ln('Cumulative net purchases since Jan 2021', C.am, cum, { width: 2 })], Object.assign({ yFmt: (v) => N(v, 0), tipFmt: (v) => N(v, 2) + ' bn$', height: 300, refs: [{ y: 0, label: '' }] }, Wo)); });
   D('c-c-cb', ['swaptektarf', 'tluzvdov'], (el) => { const k = (s) => s.map((p) => ({ x: p.x, y: p.y / 1e3 }));
     LN(el, [ln('Buy-direction swaps: CBRT borrowed FX (adds to headline)', C.rd, k(S('swaptektarf', 'SWAPTEKTAR.TOTALSTOKALIMYONLU')), { width: 2 }), ln('Sell-direction swaps: CBRT lent FX (lowers headline)', C.gr, k(S('swaptektarf', 'SWAPTEKTAR.TOTALSTOKSATIMYONLU')), { width: 2 }), ln('TL-settled FX forward sales (adds to headline)', C.am, k(S('tluzvdov', 'TLUZVADDOV.S3')), { width: 2 })], { yFmt: (v) => N(v, 0), tipFmt: (v) => N(v, 2) + ' bn$', height: 300 }); });
+  // ---- CBRS 16–17: counterparty volumes and the foreign estimate ----
+  const VG = ['tldov', 'fdvy'];
+  function vol() {
+    const T = {}; ['02', '03', '04'].forEach((k) => ['SWP', 'FWD'].forEach((t) => { T[k + t] = new Map(S('tldov', 'TLDOV' + k + '.' + t).map((p) => [p.d, p.y])); }));
+    const days = Array.from(T['02SWP'].keys()).filter((d) => T['04SWP'].has(d)).sort();
+    return { T, days };
+  }
+  function share(V, d, n, keys) {
+    let lo = 0, hi = V.days.length; while (lo < hi) { const m = (lo + hi) >> 1; if (V.days[m] <= d) lo = m + 1; else hi = m; }
+    const ds = V.days.slice(Math.max(0, lo - n), lo); if (ds.length < n / 2) return null; let f = 0, h = 0;
+    ds.forEach((x) => keys.forEach((k) => { f += z(V.T['04' + k].get(x)) + z(V.T['03' + k].get(x)); h += z(V.T['02' + k].get(x)); }));
+    return f + h ? f / (f + h) : null;
+  }
+  function est() {
+    const r = weeks(); if (!r.length || !store.tldov || !store.fdvy) return [];
+    const V = vol(), fa = S('fdvy', 'FDVY47'), fl = new Map(S('fdvy', 'FDVY50').map((p) => [p.d, p.y]));
+    const firm = fa.filter((p) => isN(fl.get(p.d))).map((p) => ({ x: new Date(Date.UTC(p.x.getUTCFullYear(), p.x.getUTCMonth() + 1, 0)), y: (p.y - fl.get(p.d)) / 1e3 }));   // month-end
+    return r.map((o) => { const f = last(firm, +o.x); const ex = o.adj + (f ? f.y : 0); const s1 = share(V, o.d, 60, ['SWP']), s2 = share(V, o.d, 60, ['SWP', 'FWD']);
+      return Object.assign({}, o, { firm: f ? f.y : null, ex, s1, s2, est: isN(s1) ? ex * s1 : null, low: isN(s2) ? ex * s2 : null, cap: isN(o.leq) ? o.leq * 0.30 : null }); });
+  }
+  D('c-c-vol', GS.concat(VG), (el) => {
+    const V = vol(); const m = new Map(); V.days.forEach((d) => { const k = d.slice(0, 7); const a = m.get(k) || { n: 0, ds: 0, fs: 0, df: 0, ff: 0 }; a.n++; a.ds += z(V.T['02SWP'].get(d)); a.fs += z(V.T['04SWP'].get(d)) + z(V.T['03SWP'].get(d)); a.df += z(V.T['02FWD'].get(d)); a.ff += z(V.T['04FWD'].get(d)) + z(V.T['03FWD'].get(d)); m.set(k, a); });
+    const rows = Array.from(m.entries()).sort().filter(([k]) => k >= '2021-01').map(([k, a]) => ({ x: PD(k + '-01'), ds: a.ds / a.n / 1e3, fs: a.fs / a.n / 1e3, df: a.df / a.n / 1e3, ff: a.ff / a.n / 1e3 }));
+    const s = (k) => rows.map((o) => ({ x: o.x, y: o[k] }));
+    LN(el, [ln('Swaps with non-residents', C.cy, s('fs'), { width: 2.4 }), ln('Swaps with domestic customers', C.am, s('ds'), { width: 2.4 }), ln('Forwards with non-residents', C.cy, s('ff'), { dash: true }), ln('Forwards with domestic customers', C.am, s('df'), { dash: true }), ln('Non-residents’ share of swaps, % ÷ 20', C.wh, rows.map((o) => ({ x: o.x, y: o.fs / (o.fs + o.ds) * 5 })), { width: 1 })], { yFmt: (v) => N(v, 1), tipFmt: (v) => N(v, 2), height: 300, tipDate: (x) => d3.utcFormat('%b %Y')(x), xFmt: (x) => d3.utcFormat('%b %y')(x) });
+  });
+  D('c-c-est', GS.concat(VG), (el) => {
+    const r = est().filter((o) => o.d >= '2024-01-01'); const s = (f) => r.map((o) => ({ x: o.x, y: f(o) })).filter((p) => isN(p.y));
+    const art = [{ x: PD('2026-08-28'), y: 30 }, { x: PD('2026-10-02'), y: 26.5 }];
+    LN(el, [ln('Adjusted (CBRS 11)', C.gy, s((o) => o.adj), { width: 1.4 }), ln('Less firms’ derivatives', C.am, s((o) => o.ex), { width: 1.6, dash: true }), ln('Estimate: × foreign share of swaps', C.wh, s((o) => o.est), { width: 2.8 }), ln('Low: × foreign share of swaps and forwards', C.cy, s((o) => o.low), { width: 1.6 }), ln('1-year ceiling (30% of equity)', C.pk, s((o) => o.cap), { dash: true }), ln('Monetary Reflections estimate (end-Aug, early Oct)', C.rd, art, { width: 3 })], Object.assign({ yFmt: (v) => N(v, 0), tipFmt: (v) => N(v, 1) + ' bn$', height: 300, refs: [{ y: 0, label: '' }] }, Wo));
+  });
   D('c-c-tbl', GS, (tb) => {
     const r = weeks(); if (!r.length) return; tb.replaceChildren(); const p = r[r.length - 1], y = ytd(r), yr = r.slice(-52);
     const R = [['foot', 'Carry footprint', 'yl'], ['adj', '  Derivatives, adjusted'], ['dibs', '  Government bonds'], ['repo', '  Reverse repo'], ['ost', '  Private-sector bonds'], ['head', 'Headline off-balance FX position', 'mu'], ['sb', '  less: CBRT buy-direction swaps', 'mu'], ['ss', '  plus: CBRT sell-direction swaps', 'mu'], ['fw', '  less: CBRT TL-settled forwards', 'mu'], ['eqt', 'Equities (memo)', 'mu']];
