@@ -45,7 +45,7 @@ def main():
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta http-equiv="refresh" content="1800">
-<title>Ağababa Terminal · TCMB-EVDS · BDDK</title>
+<title>Ağababa Terminal · TCMB-EVDS · BDDK · TBB</title>
 {style}
 <script>{read('vendor/d3.min.js')}</script>
 <script>{safe(data_js)}</script>
@@ -70,6 +70,8 @@ def main():
 <script>{read('src/cbm.js')}</script>
 <script>{read('src/bddk.js')}</script>
 <script>{read('src/bddk2.js')}</script>
+<script>{read('src/tbb.js')}</script>
+<script>{read('src/calc.js')}</script>
 <script>{read('src/home.js')}</script>
 <script>{read('src/nav.js')}</script>
 </body>

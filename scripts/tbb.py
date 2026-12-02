@@ -94,7 +94,8 @@ def put_values(path, title, group, items, period, rows, key):
     if not lst: return 0
     st = BD.Store.of(path, title=title, group=group, unit='Milyon TL', cols=['TP', 'YP', 'TOPLAM'], cur='TL')
     with LOCK:   # qualify is not needed: names are unique already; keep the store's own normaliser away from them
-        row = {n: [BD.rnd(v) for v in vals] for n, _, vals in lst}
+        row = dict(st.rows.get(period) or {})   # several requests fill one period: merge
+        row.update({n: [BD.rnd(v) for v in vals] for n, _, vals in lst})
         for i, (n, info, _) in enumerate(lst):
             it = dict(info); it['n'] = n; it['_o'] = i
             prev = st.items.get(n)
@@ -103,6 +104,10 @@ def put_values(path, title, group, items, period, rows, key):
     return len(lst)
 STATE_P = ROOT / 'state.json'
 STATE = json.loads(STATE_P.read_text()) if STATE_P.exists() else {}
+if STATE.get('v', 1) < 2:   # v1 kept only the last request of each period in the group files: refetch them
+    STATE['fin_done'] = {k: v for k, v in STATE.get('fin_done', {}).items() if not k.startswith(('s18:', 's02:'))}; STATE['v'] = 2
+if STATE.get('v') < 3:   # v2 divided the regional counts (staff, ATMs, POS, accounts) by a million: refetch them
+    STATE['blg_done'] = []; STATE['v'] = 3
 def fin_job(per, root, items_main, items_all, banks, groups, gnames, bnames, recent):
     y, m = per['YIL'], per['AY']; label = f'{y}-{m:02d}'; fam = FAM[root]
     done = STATE.setdefault('fin_done', {})
@@ -138,7 +143,7 @@ def regional_job(year, regions, params, pinfo):
     by = {}
     for r in rows: by.setdefault(r['PARAMETRE_UK'], []).append(r)
     for puk, rs in by.items():
-        pi = pinfo[puk]; money = pi['BIRIM'] == 'M'
+        pi = pinfo[puk]; money = pi['BIRIM'] == 'M' and not re.search(r'sayisi|adedi|adet', fold(pi['PARAMETRE']))   # counts come flagged as money too
         f = lambda v: (mil(v) if money else v)
         order = {r['KEY']: i for i, r in enumerate(regions)}
         rs.sort(key=lambda r: order.get(r['IL_BOLGE_KEY'], 999))
@@ -153,7 +158,7 @@ def rm_job(rep, cats, terms):
     if left() < 90: return
     rows = api({'route': 'kkbDegerler', 'paramKategoriler': [c['UK_KATEGORI'] for c in cats], 'paramYillar': terms, 'paramRaporAdlari': [rep['UK_RAPOR']]}) or []
     if not rows: log('risk merkezi: nothing for', rep['RAPOR_ADI']); return
-    nm = lambda c: ' › '.join(x for x in (c.get('KATEGORI'), c.get('ALT_KATEGORI_1'), c.get('ALT_KATEGORI_2')) if x and x.strip() not in ('-', ''))
+    nm = lambda c: ' › '.join(x.strip() for x in (c.get('KATEGORI'), c.get('ALT_KATEGORI_1'), c.get('ALT_KATEGORI_2')) if x and x.strip() not in ('-', '')) or 'Toplam'
     order = {c['UK_KATEGORI']: i for i, c in enumerate(cats)}
     by = {}
     for r in rows: by.setdefault(r['DONEM'], []).append(r)
@@ -165,25 +170,25 @@ def rm_job(rep, cats, terms):
 
 # ------------------------------------------------------------------ key items for rankings (all banks in one small file)
 KEYS = [  # (key, label, regexps on folded item names; several = summed; family-specific alternatives in order)
-    ('ast', 'Total assets', [r'^xi\. varliklar toplami$', r'^aktif toplami$', r'^toplam aktif', r'^aktif toplam']),
-    ('loan', 'Loans', [r'^2\.1\. krediler$', r'^krediler ve alacaklar$', r'^ii*\.? ?krediler$', r'^krediler$']),
-    ('dep', 'Deposits', [r'^i\. mevduat$', r'^mevduat$', r'^[iv]+\. ?mevduat$']),
+    ('ast', 'Total assets', [r'^xi\. varliklar toplami$', r'^1\. aktif$', r'^1\. a k t i f$', r'^aktif toplami$', r'^toplam aktif']),
+    ('loan', 'Loans', [r'^2\.1\. krediler$', r'^krediler ve alacaklar', r'^krediler$', r'+^(ihtisas disi krediler|ihtisas kredileri|takipteki alacaklar)$']),
+    ('dep', 'Deposits', [r'^i\. mevduat$', r'^mevduat$', r'^mevduat \(', r'^[iv]+\. ?mevduat$']),
     ('eq', 'Equity', [r'^xvi\. ozkaynaklar$', r'^ozkaynaklar$', r'^[iv]+\. ?ozkaynaklar$', r'^ozkaynak toplami$']),
-    ('np', 'Net profit, year to date', [r'^xxv\. donem net kari/zarari', r'^donem net kar', r'^[iv]+\. ?donem net kar']),
+    ('np', 'Net profit, year to date', [r'^xxv\. donem net kari/zarari', r'^donem net kar', r'^net donem kari', r'^[iv]+\. ?donem net kar', r'^kar$']),
     ('nii', 'Net interest income, year to date', [r'^iii\. net faiz geliri/gideri', r'^net faiz geliri', r'^[iv]+\. ?net faiz geliri']),
-    ('fee', 'Net fees and commissions, year to date', [r'^iv\. net ucret ve komisyon', r'^net ucret ve komisyon']),
+    ('fee', 'Net fees and commissions, year to date', [r'^iv\. net ucret ve komisyon', r'^net ucret (ve )?komisyon', r'^alinan ucret ve komisyonlar$']),
     ('ii', 'Interest income, year to date', [r'^i\. faiz gelirleri$', r'^faiz gelirleri$']),
     ('ie', 'Interest expense, year to date', [r'^ii\. faiz giderleri', r'^faiz giderleri']),
-    ('gop', 'Gross operating profit, year to date', [r'^viii\. faaliyet brut kari', r'^faaliyet brut kari', r'^faaliyet gelirleri toplami']),
-    ('ecl', 'Provisions for losses, year to date', [r'^ix\. beklenen zarar karsiliklari giderleri', r'^ix\. kredi karsiliklari', r'^kredi ve diger alacaklar deger dusus karsiligi']),
+    ('gop', 'Gross operating profit, year to date', [r'^viii\. faaliyet brut kari', r'^faaliyet brut kari', r'^faaliyet gelirleri/giderleri toplami', r'^faaliyet gelirleri toplami']),
+    ('ecl', 'Provisions for losses, year to date', [r'^ix\. beklenen zarar karsiliklari giderleri', r'^ix\. kredi karsiliklari', r'^kredi ve diger alacaklar deger dusus karsiligi', r'+^(takipteki alacaklar provizyonu|diger provizyonlar)$']),
     ('pers', 'Staff costs, year to date', [r'^xi\. personel giderleri', r'^personel giderleri']),
     ('opx', 'Other operating expenses, year to date', [r'^xii\. diger faaliyet giderleri', r'^diger faaliyet giderleri']),
     ('pre', 'Profit before tax, year to date', [r'^xvii\. surdurulen faaliyetler vergi oncesi', r'^vergi oncesi k', r'^surdurulen faaliyetler vergi oncesi']),
     ('sec', 'Securities', [r'^1\.2 gercege uygun deger farki kar zarara yansitilan fv$', r'^1\.3 gercege uygun deger farki diger kapsamli gelire yansitilan fv$', r'^2\.4 itfa edilmis maliyeti ile olculen diger finansal varliklar$']),
-    ('borr', 'Borrowing from banks', [r'^ii\. alinan krediler$', r'^alinan krediler$']),
-    ('iss', 'Securities issued', [r'^iv\. ihrac edilen menkul kiymetler', r'^ihrac edilen menkul']),
+    ('borr', 'Borrowing from banks', [r'^ii\. alinan krediler$', r'^alinan krediler', r'+^(merkez bankasi kredileri|alinan diger krediler)$']),
+    ('iss', 'Securities issued', [r'^iv\. ihrac edilen menkul kiymetler', r'^ihrac edilen menkul', r'^cikarilan menkul kiymetler']),
     ('gar', 'Guarantees and sureties', [r'^i\. garanti ve kefaletler$', r'^garanti ve kefaletler$']),
-    ('der', 'Derivatives (notional)', [r'^iii\. turev finansal araclar$', r'^turev finansal araclar$']),
+    ('der', 'Derivatives (notional)', [r'^iii\. turev finansal araclar$', r'^turev finansal araclar$', r'^doviz ve faiz haddi ile ilgili islemler$']),
 ]
 FOLD = str.maketrans('çğıöşüâîİIÇĞÖŞÜÂ', 'cgiosuaiiicgosua')
 def fold(s): return s.translate(FOLD).lower()
@@ -202,8 +207,9 @@ def keys():
                     hit = [i for i, n in enumerate(names) if any(re.search(r, n) for r in res)]
                 else:
                     hit = []
-                    for r in res:
-                        hit = [i for i, n in enumerate(names) if re.search(r, n)][:1]
+                    for r in res:   # '+' sums every match
+                        hit = [i for i, n in enumerate(names) if re.search(r.lstrip('+'), n)]
+                        if not r.startswith('+'): hit = hit[:1]
                         if hit: break
                 if hit: idx[k] = hit
             rows = {}

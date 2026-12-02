@@ -16,6 +16,18 @@ html, body { margin: 0; background: #000; }
 @keyframes tape { from { transform: translateX(0); } to { transform: translateX(-50%); } }
 .tape-in .it { display: inline-block; margin: 0 14px; font-size: 11.5px; }
 .tape-in .it b { color: var(--am); font-weight: 600; margin-right: 6px; }
+.calc-l, .br-c b.calc-l { display: inline-block; width: 22px; text-align: center; background: var(--am); color: #000; cursor: pointer; }
+.br-c.off .calc-l, .br-c.off b.calc-l { background: #333; color: #888; }
+.br-c.off select, .br-c.off input { opacity: .45; }
+.calc-f { width: 260px; font-family: inherit; }
+.calc-pre button { font: inherit; font-size: 10.5px; background: #0b0b0b; color: #bbb; border: 1px solid #2a2a2a; padding: 1px 6px; cursor: pointer; }
+.calc-pre button:hover { color: var(--am); border-color: var(--am); }
+.calc-err { color: var(--rd); font-size: 11px; min-height: 14px; }
+.calc-leg { font-size: 11px; color: var(--mu); margin: 2px 0 4px; }
+.calc-leg b { color: var(--am); }
+.calc-help { font-size: 10.5px; color: var(--mu); margin: 2px 0; }
+.calc-help summary { cursor: pointer; color: var(--yl); }
+.calc-help code { color: var(--cy); }
 .secbar { display: flex; flex-wrap: wrap; gap: 3px; align-items: stretch; border-bottom: 1px solid var(--ln); padding-bottom: 4px; }
 .secbar button { font: inherit; font-size: 12.5px; font-weight: 700; letter-spacing: .1em; background: #0b0b0b; color: var(--mu); border: 1px solid var(--ln); padding: 5px 16px 5px 6px; cursor: pointer; }
 .secbar button .k { background: #333; color: #ddd; padding: 0 5px; margin-right: 8px; }
@@ -245,7 +257,8 @@ table.hm td { padding: 3px 6px; }
     <button role="tab" data-sec="home"><span class="k">0</span>ANA SAYFA</button>
     <button role="tab" data-sec="evds"><span class="k">E</span>TCMB · EVDS</button>
     <button role="tab" data-sec="bddk"><span class="k">B</span>BDDK</button>
-    <span class="sechint">0 home · E / B sections · 1–9 pages · [ ] screens · / command</span>
+    <button role="tab" data-sec="tbb"><span class="k">T</span>TBB</button>
+    <span class="sechint">0 home · E / B / T sections · 1–9 pages · [ ] screens · / command</span>
   </nav>
   <nav class="tabs" role="tablist">
     <button role="tab" data-tab="tcmb"><span class="k">1</span>LİKİDİTE VE REZERV</button>
@@ -259,6 +272,10 @@ table.hm td { padding: 3px 6px; }
     <button role="tab" data-tab="bf" hidden><span class="k">4</span>FİNTÜRK · İLLER</button>
     <button role="tab" data-tab="bn" hidden><span class="k">5</span>BANKA DIŞI FİNANS (BDMK)</button>
     <button role="tab" data-tab="bk" hidden><span class="k">6</span>KREDİ KARTLARI</button>
+    <button role="tab" data-tab="ta" hidden><span class="k">1</span>BANKALAR · MALİ TABLOLAR</button>
+    <button role="tab" data-tab="tl" hidden><span class="k">2</span>İLLER VE BÖLGELER</button>
+    <button role="tab" data-tab="tr" hidden><span class="k">3</span>RİSK MERKEZİ</button>
+    <button role="tab" data-tab="tx" hidden><span class="k">4</span>SERİ HESAPLAMA</button>
   </nav>
   <div class="cmdline"><label for="cmd">&lt;GO&gt;</label><input id="cmd" type="text" autocomplete="off" spellcheck="false" placeholder="Type a function and press Enter: CBLQ, CBBS, CBRS, ANB, MKT, WVZ, MBS, CLI, FIS, DEBT, LAB, GDP, GDPA, PRV, BOP, TRD, FDI, EXD, TOU, IIP, RES, MNY, WKLY, SEC, NBFI, RATE, RRQ, FINA, CARD, FXP, KKO, HOUS, BS09, BS25, ACT, PRDV   ( / to focus · 1–5 pages · [ ] functions )" aria-label="Command line"></div>
 
@@ -267,6 +284,7 @@ table.hm td { padding: 3px 6px; }
 <div class="home-g">
 <div class="hs"><h2 data-go="evds"><span class="k">E</span>TCMB · EVDS<span class="s">Central Bank data: liquidity, reserves, macro, external, money, real sector</span></h2><div data-home="evds"></div></div>
 <div class="hs"><h2 data-go="bddk"><span class="k">B</span>BDDK<span class="s">Banking regulator bulletins: monthly, weekly, daily, provinces, non-banks, cards</span></h2><div data-home="bddk"></div></div>
+<div class="hs"><h2 data-go="tbb"><span class="k">T</span>TBB<span class="s">Banks Association: every bank’s statements, provinces, Risk Merkezi, series calculator</span></h2><div data-home="tbb"></div></div>
 </div>
 <div class="home-g" style="margin-top:4px">
 <div class="hs"><h2>GÜNLÜK HABERLER<span class="s">daily news</span></h2><div class="soon"><b>Coming next.</b> A daily feed of market and economy headlines will appear here.</div></div>
@@ -1337,6 +1355,156 @@ table.hm td { padding: 3px 6px; }
 </div>
   </section>
 <!-- BDDK:END -->
+
+<!-- TBB:BEGIN -->
+  <!-- TBB BANKS: FINANCIAL STATEMENTS (every bank and bank group, quarterly; data loaded on demand from tbb/m/) -->
+  <section class="page" id="ta" hidden>
+<div class="kv">
+      <div><div class="l">SECTOR ASSETS</div><div class="v" data-kv="1" data-draw="t-k-ast">—</div><div class="c" data-kv="1" data-draw="t-k-ast-c">—</div></div>
+      <div><div class="l">LOANS</div><div class="v" data-kv="1" data-draw="t-k-lon">—</div><div class="c" data-kv="1" data-draw="t-k-lon-c">—</div></div>
+      <div><div class="l">DEPOSITS</div><div class="v" data-kv="1" data-draw="t-k-dep">—</div><div class="c" data-kv="1" data-draw="t-k-dep-c">—</div></div>
+      <div><div class="l">NET PROFIT (4Q)</div><div class="v" data-kv="1" data-draw="t-k-np">—</div><div class="c" data-kv="1" data-draw="t-k-np-c">—</div></div>
+      <div><div class="l">RETURN ON EQUITY</div><div class="v" data-kv="1" data-draw="t-k-roe">—</div><div class="c" data-kv="1" data-draw="t-k-roe-c">—</div></div>
+      <div><div class="l">NET INTEREST MARGIN</div><div class="v" data-kv="1" data-draw="t-k-nim">—</div><div class="c" data-kv="1" data-draw="t-k-nim-c">—</div></div>
+    </div>
+<div class="kv" style="margin-top:4px">
+      <div><div class="l">BANKS REPORTING</div><div class="v" data-kv="1" data-draw="t-k-nb">—</div><div class="c" data-kv="1" data-draw="t-k-nb-c">—</div></div>
+      <div><div class="l">LARGEST BANK</div><div class="v" data-kv="1" data-draw="t-k-top">—</div><div class="c" data-kv="1" data-draw="t-k-top-c">—</div></div>
+      <div><div class="l">TOP-5 SHARE</div><div class="v" data-kv="1" data-draw="t-k-c5">—</div><div class="c" data-kv="1" data-draw="t-k-c5-c">—</div></div>
+      <div><div class="l">CONCENTRATION (HHI)</div><div class="v" data-kv="1" data-draw="t-k-hhi">—</div><div class="c" data-kv="1" data-draw="t-k-hhi-c">—</div></div>
+      <div><div class="l">COST / INCOME</div><div class="v" data-kv="1" data-draw="t-k-ci">—</div><div class="c" data-kv="1" data-draw="t-k-ci-c">—</div></div>
+      <div><div class="l">FX SHARE OF DEPOSITS</div><div class="v" data-kv="1" data-draw="t-k-fx">—</div><div class="c" data-kv="1" data-draw="t-k-fx-c">—</div></div>
+    </div>
+<div style="margin-top:4px"><div class="pn"><h2><span class="n">STORY</span>Bank by bank<span class="s">written from the latest quarterly statements</span></h2><div class="bd"><div data-draw="t-story"></div><p class="note" data-draw="ta-asof"></p></div></div></div>
+<div style="margin-top:4px"><div class="pn"><h2><span class="n">GUIDE</span>How to read this page<span class="s">one minute primer</span></h2><div class="bd"><p class="note" style="margin:0"><b>The TBB data query system</b> holds every bank’s published statements: balance sheet, off-balance sheet, income statement, cash flow and (for bank groups) the footnotes, from 1988. The current format (TFRS 9) runs from March 2018; 2002–2017 and earlier formats are kept as separate families. Statements are <b>solo</b> (the bank alone) or <b>consolidated</b> (with subsidiaries). Income-statement lines are <b>year to date</b>: this page turns them into quarters and last-four-quarter sums. Amounts in million TL.</p></div></div></div>
+<div class="fnbar" style="margin-top:4px" role="tablist"><button data-fn="TRNK" aria-selected="true"><b>TRNK</b>Sıralama</button><button data-fn="TBNK" aria-selected="false"><b>TBNK</b>Banka</button><button data-fn="TCMP" aria-selected="false"><b>TCMP</b>Karşılaştır</button><button data-fn="TGRP" aria-selected="false"><b>TGRP</b>Gruplar</button><button data-fn="TTAB" aria-selected="false"><b>TTAB</b>Tüm tablolar</button></div>
+<div class="fsub" data-fn="TRNK">
+<div style="margin-top:4px"><div class="pn"><h2><span class="n">TRNK 1</span>Every bank, side by side<span class="s">click a column to sort, a bank to open it <a class="src" href="#" data-bopen="tbb:m/key.json" title="Open this BDDK table in the data browser">key items</a></span></h2><div class="bd"><div data-draw="t-rank"></div><p class="note">Profit, margins and ratios use the last four quarters. ROE and ROA divide by the average of the latest and year-earlier balance sheet.</p></div></div></div>
+<div class="g w2" style="margin-top:4px">
+<div class="pn"><h2><span class="n">TRNK 2</span>Market share of the largest banks<span class="s">share of sector assets, % <a class="src" href="#" data-bopen="tbb:m/key.json" title="Open this BDDK table in the data browser">key items</a></span></h2><div class="bd"><div class="tt-chart" style="min-height:320px" data-draw="t-shr" aria-label="Market share of the largest banks"></div></div></div>
+<div class="pn"><h2><span class="n">TRNK 3</span>How concentrated is the sector?<span class="s">share of the 5 and 10 largest banks, % · HHI ÷ 100 <a class="src" href="#" data-bopen="tbb:m/key.json" title="Open this BDDK table in the data browser">key items</a></span></h2><div class="bd"><div class="tt-chart" style="min-height:320px" data-draw="t-conc" aria-label="How concentrated is the sector?"></div><p class="note">HHI: sum of squared market shares (0–10,000); above 1,500 is usually called moderately concentrated.</p></div></div>
+</div>
+</div>
+<div class="fsub" data-fn="TBNK" hidden>
+<div style="margin-top:4px"><div class="pn"><h2><span class="n">TBNK 1</span>Bank<span class="s">pick a bank or group </span></h2><div class="bd"><div data-draw="t-bpick"></div></div></div></div>
+<div class="g w2" style="margin-top:4px">
+<div class="pn"><h2><span class="n">TBNK 2</span>Size<span class="s">TL bn <a class="src" href="#" data-bopen="tbb:m/key.json" title="Open this BDDK table in the data browser">key items</a></span></h2><div class="bd"><div class="tt-chart" style="min-height:280px" data-draw="t-b-size" aria-label="Size"></div></div></div>
+<div class="pn"><h2><span class="n">TBNK 3</span>Market share<span class="s">% of sector <a class="src" href="#" data-bopen="tbb:m/key.json" title="Open this BDDK table in the data browser">key items</a></span></h2><div class="bd"><div class="tt-chart" style="min-height:280px" data-draw="t-b-shr" aria-label="Market share"></div></div></div>
+</div>
+<div class="g w2" style="margin-top:4px">
+<div class="pn"><h2><span class="n">TBNK 4</span>Quarterly earnings<span class="s">TL bn per quarter <a class="src" href="#" data-bopen="tbb:m/key.json" title="Open this BDDK table in the data browser">key items</a></span></h2><div class="bd"><div class="tt-chart" style="min-height:300px" data-draw="t-b-pl" aria-label="Quarterly earnings"></div><p class="note">Single-quarter figures from the year-to-date statements.</p></div></div>
+<div class="pn"><h2><span class="n">TBNK 5</span>Profitability against the sector<span class="s">%, last four quarters <a class="src" href="#" data-bopen="tbb:m/key.json" title="Open this BDDK table in the data browser">key items</a></span></h2><div class="bd"><div class="tt-chart" style="min-height:300px" data-draw="t-b-rat" aria-label="Profitability against the sector"></div><p class="note">Solid: the bank; dashed: the sector.</p></div></div>
+</div>
+<div class="g w2" style="margin-top:4px">
+<div class="pn"><h2><span class="n">TBNK 6</span>Balance-sheet mix<span class="s">% of total assets <a class="src" href="#" data-bopen="tbb:m/key.json" title="Open this BDDK table in the data browser">key items</a></span></h2><div class="bd"><div class="tt-chart" style="min-height:280px" data-draw="t-b-mix" aria-label="Balance-sheet mix"></div></div></div>
+<div class="pn"><h2><span class="n">TBNK 7</span>Foreign-currency share<span class="s">% <a class="src" href="#" data-bopen="tbb:m/key.json" title="Open this BDDK table in the data browser">key items</a></span></h2><div class="bd"><div class="tt-chart" style="min-height:280px" data-draw="t-b-fx" aria-label="Foreign-currency share"></div></div></div>
+</div>
+<div style="margin-top:4px"><div class="pn"><h2><span class="n">TBNK 8</span>The statements, line by line<span class="s">latest quarter · TL bn </span></h2><div class="bd"><p class="note" data-cap="1" style="margin:0 0 4px">Click a line to chart it in the data browser at the bottom of the page.</p><div class="tw"><table class="tb"><thead><tr><th>Item</th><th class="r">TL</th><th class="r">FX</th><th class="r">Total</th><th class="r">Year earlier</th><th class="r">Change</th><th class="r">% of assets</th></tr></thead><tbody data-draw="t-b-tbl"></tbody></table></div></div></div></div>
+</div>
+<div class="fsub" data-fn="TCMP" hidden>
+<div style="margin-top:4px"><div class="pn"><h2><span class="n">TCMP 1</span>Compare banks<span class="s">any key item, any measure, any banks <a class="src" href="#" data-bopen="tbb:m/key.json" title="Open this BDDK table in the data browser">key items</a></span></h2><div class="bd"><div data-draw="t-cmp"></div><p class="note">Tick banks in the list; measures that use income are last-four-quarter sums.</p></div></div></div>
+</div>
+<div class="fsub" data-fn="TGRP" hidden>
+<div class="g w2" style="margin-top:4px">
+<div class="pn"><h2><span class="n">TGRP 1</span>Bank groups<span class="s">share of sector assets, % <a class="src" href="#" data-bopen="tbb:m/key.json" title="Open this BDDK table in the data browser">key items</a></span></h2><div class="bd"><div class="tt-chart" style="min-height:300px" data-draw="t-g-shr" aria-label="Bank groups"></div></div></div>
+<div class="pn"><h2><span class="n">TGRP 2</span>Return on equity by group<span class="s">%, last four quarters <a class="src" href="#" data-bopen="tbb:m/key.json" title="Open this BDDK table in the data browser">key items</a></span></h2><div class="bd"><div class="tt-chart" style="min-height:300px" data-draw="t-g-roe" aria-label="Return on equity by group"></div></div></div>
+</div>
+<div class="g w2" style="margin-top:4px">
+<div class="pn"><h2><span class="n">TGRP 3</span>Net interest margin by group<span class="s">%, last four quarters <a class="src" href="#" data-bopen="tbb:m/key.json" title="Open this BDDK table in the data browser">key items</a></span></h2><div class="bd"><div class="tt-chart" style="min-height:280px" data-draw="t-g-nim" aria-label="Net interest margin by group"></div></div></div>
+<div class="pn"><h2><span class="n">TGRP 4</span>Loans / deposits by group<span class="s">% <a class="src" href="#" data-bopen="tbb:m/key.json" title="Open this BDDK table in the data browser">key items</a></span></h2><div class="bd"><div class="tt-chart" style="min-height:280px" data-draw="t-g-ld" aria-label="Loans / deposits by group"></div></div></div>
+</div>
+<div style="margin-top:4px"><div class="pn"><h2><span class="n">TGRP DATA</span>Bank groups in full, with the footnotes (solo statements)<span class="s">every bank / group, item and column · level, growth or change · CSV</span></h2><div class="bd"><div data-draw="b-br" data-src="tbb" data-ds="m/s18/g,m/s02/g,m/k18/g,m/k02/g" data-p="m/s18/g5.json"></div></div></div></div>
+</div>
+<div class="fsub" data-fn="TTAB" hidden>
+<div style="margin-top:4px"><div class="pn"><h2><span class="n">TTAB DATA</span>Every bank and group, every statement family<span class="s">every bank / group, item and column · level, growth or change · CSV</span></h2><div class="bd"><div data-draw="b-br" data-src="tbb" data-ds="m/" data-p="m/s18/g5.json"></div></div></div></div>
+</div>
+  </section>
+  <!-- TBB PROVINCES AND REGIONS (deposits by type, loans, staff, ATMs, POS; yearly from 1988) -->
+  <section class="page" id="tl" hidden>
+<div class="kv">
+      <div><div class="l">PROVINCES</div><div class="v" data-kv="1" data-draw="l-k-n">—</div><div class="c" data-kv="1" data-draw="l-k-n-c">—</div></div>
+      <div><div class="l">DEPOSITS</div><div class="v" data-kv="1" data-draw="l-k-dep">—</div><div class="c" data-kv="1" data-draw="l-k-dep-c">—</div></div>
+      <div><div class="l">İSTANBUL SHARE</div><div class="v" data-kv="1" data-draw="l-k-ist">—</div><div class="c" data-kv="1" data-draw="l-k-ist-c">—</div></div>
+      <div><div class="l">LOANS</div><div class="v" data-kv="1" data-draw="l-k-br">—</div><div class="c" data-kv="1" data-draw="l-k-br-c">—</div></div>
+      <div><div class="l">BANK STAFF</div><div class="v" data-kv="1" data-draw="l-k-st">—</div><div class="c" data-kv="1" data-draw="l-k-st-c">—</div></div>
+      <div><div class="l">POS TERMINALS</div><div class="v" data-kv="1" data-draw="l-k-pos">—</div><div class="c" data-kv="1" data-draw="l-k-pos-c">—</div></div>
+    </div>
+<div style="margin-top:4px"><div class="pn"><h2><span class="n">STORY</span>Banking by province<span class="s">written from the latest year</span></h2><div class="bd"><div data-draw="l-story"></div><p class="note" data-draw="tl-asof"></p></div></div></div>
+<div style="margin-top:4px"><div class="pn"><h2><span class="n">GUIDE</span>How to read this page<span class="s">one minute primer</span></h2><div class="bd"><p class="note" style="margin:0"><b>TBB’s regional statistics</b> give, for every province and the statistical regions, year-end deposits by type (savings, commercial, public, banks, FX, gold), loans (general and specialised: agriculture, housing, tradesmen, shipping, tourism) and the size of the network (staff, ATMs, POS and merchants). They start in 1988, so they show the long shifts in where Türkiye banks. Amounts in million TL.</p></div></div></div>
+<div class="fnbar" style="margin-top:4px" role="tablist"><button data-fn="LMAP" aria-selected="true"><b>LMAP</b>Sıralama</button><button data-fn="LIL" aria-selected="false"><b>LIL</b>İl detayı</button><button data-fn="LREG" aria-selected="false"><b>LREG</b>Bölgeler</button><button data-fn="LTAB" aria-selected="false"><b>LTAB</b>Tüm veriler</button></div>
+<div class="fsub" data-fn="LMAP">
+<div style="margin-top:4px"><div class="pn"><h2><span class="n">LMAP 1</span>Rank the provinces<span class="s">any measure, any year </span></h2><div class="bd"><div data-draw="l-rank"></div><p class="note">Click a province to open it.</p></div></div></div>
+<div style="margin-top:4px"><div class="pn"><h2><span class="n">LMAP 2</span>Every province<span class="s">latest year </span></h2><div class="bd"><p class="note" data-cap="1" style="margin:0 0 4px"></p><div class="tw"><table class="tb hm"><thead><tr><th>Province</th><th class="r">Deposits</th><th class="r">Share</th><th class="r">y/y</th><th class="r">Savings</th><th class="r">FX dep.</th><th class="r">Loans</th><th class="r">Staff</th><th class="r">Loans / dep.</th><th class="r">ATMs</th><th class="r">POS</th></tr></thead><tbody data-draw="l-tbl"></tbody></table></div></div></div></div>
+</div>
+<div class="fsub" data-fn="LIL" hidden>
+<div style="margin-top:4px"><div class="pn"><h2><span class="n">LIL 1</span>Province<span class="s">pick a province </span></h2><div class="bd"><div data-draw="l-pick"></div></div></div></div>
+<div class="g w2" style="margin-top:4px">
+<div class="pn"><h2><span class="n">LIL 2</span>Deposits by type<span class="s">TL bn </span></h2><div class="bd"><div class="tt-chart" style="min-height:300px" data-draw="l-c-dep" aria-label="Deposits by type"></div></div></div>
+<div class="pn"><h2><span class="n">LIL 3</span>Share of Türkiye<span class="s">% </span></h2><div class="bd"><div class="tt-chart" style="min-height:300px" data-draw="l-c-shr" aria-label="Share of Türkiye"></div></div></div>
+</div>
+<div class="g w2" style="margin-top:4px">
+<div class="pn"><h2><span class="n">LIL 4</span>Network<span class="s">bank staff and ATMs </span></h2><div class="bd"><div class="tt-chart" style="min-height:280px" data-draw="l-c-net" aria-label="Network"></div></div></div>
+<div class="pn"><h2><span class="n">LIL 5</span>Card acceptance<span class="s">POS terminals and merchants (thousand) </span></h2><div class="bd"><div class="tt-chart" style="min-height:280px" data-draw="l-c-pos" aria-label="Card acceptance"></div></div></div>
+</div>
+</div>
+<div class="fsub" data-fn="LREG" hidden>
+<div class="g w2" style="margin-top:4px">
+<div class="pn"><h2><span class="n">LREG 1</span>Deposits by region<span class="s">share of Türkiye, % </span></h2><div class="bd"><div class="tt-chart" style="min-height:320px" data-draw="l-r-dep" aria-label="Deposits by region"></div></div></div>
+<div class="pn"><h2><span class="n">LREG 2</span>Loans by region<span class="s">share of Türkiye, % </span></h2><div class="bd"><div class="tt-chart" style="min-height:320px" data-draw="l-r-br" aria-label="Loans by region"></div></div></div>
+</div>
+</div>
+<div class="fsub" data-fn="LTAB" hidden>
+<div style="margin-top:4px"><div class="pn"><h2><span class="n">LTAB DATA</span>Every regional series<span class="s">every bank / group, item and column · level, growth or change · CSV</span></h2><div class="bd"><div data-draw="b-br" data-src="tbb" data-ds="b/"></div></div></div></div>
+</div>
+  </section>
+  <!-- TBB RİSK MERKEZİ (monthly credit-bureau statistics: unpaid loans, cheques, protested bills, loans by sector and province) -->
+  <section class="page" id="tr" hidden>
+<div class="kv">
+      <div><div class="l">UNPAID BORROWERS</div><div class="v" data-kv="1" data-draw="r-k-np">—</div><div class="c" data-kv="1" data-draw="r-k-np-c">—</div></div>
+      <div><div class="l">BOUNCED CHEQUES</div><div class="v" data-kv="1" data-draw="r-k-bc">—</div><div class="c" data-kv="1" data-draw="r-k-bc-c">—</div></div>
+      <div><div class="l">BOUNCE RATE</div><div class="v" data-kv="1" data-draw="r-k-br">—</div><div class="c" data-kv="1" data-draw="r-k-br-c">—</div></div>
+      <div><div class="l">PROTESTED BILLS</div><div class="v" data-kv="1" data-draw="r-k-pb">—</div><div class="c" data-kv="1" data-draw="r-k-pb-c">—</div></div>
+      <div><div class="l">CHEQUE BANS</div><div class="v" data-kv="1" data-draw="r-k-ban">—</div><div class="c" data-kv="1" data-draw="r-k-ban-c">—</div></div>
+      <div><div class="l">CHEQUES PRESENTED</div><div class="v" data-kv="1" data-draw="r-k-pr">—</div><div class="c" data-kv="1" data-draw="r-k-pr-c">—</div></div>
+    </div>
+<div style="margin-top:4px"><div class="pn"><h2><span class="n">STORY</span>Payment stress<span class="s">written from the latest Risk Merkezi month</span></h2><div class="bd"><div data-draw="r-story"></div><p class="note" data-draw="tr-asof"></p></div></div></div>
+<div style="margin-top:4px"><div class="pn"><h2><span class="n">GUIDE</span>How to read this page<span class="s">one minute primer</span></h2><div class="bd"><p class="note" style="margin:0"><b>Risk Merkezi</b> is the banks’ credit register run by TBB. Its monthly statistics are the best early signal of payment stress: people newly unable to pay consumer loans or cards, cheques bounced as a share of those presented, protested bills and cheque bans, by province and region; and the sector split of loans from banks, leasing, factoring and financing companies. Counts are people or documents; amounts in million TL.</p></div></div></div>
+<div class="fnbar" style="margin-top:4px" role="tablist"><button data-fn="RSUM" aria-selected="true"><b>RSUM</b>Özet</button><button data-fn="RSEC" aria-selected="false"><b>RSEC</b>Sektörler</button><button data-fn="RIL" aria-selected="false"><b>RIL</b>İller</button><button data-fn="RTAB" aria-selected="false"><b>RTAB</b>Tüm raporlar</button></div>
+<div class="fsub" data-fn="RSUM">
+<div class="g w2" style="margin-top:4px">
+<div class="pn"><h2><span class="n">RSUM 1</span>People newly unable to pay<span class="s">number per month (unique persons) </span></h2><div class="bd"><div class="tt-chart" style="min-height:300px" data-draw="r-c-np" aria-label="People newly unable to pay"></div></div></div>
+<div class="pn"><h2><span class="n">RSUM 2</span>Bounced cheques<span class="s">share of cheques presented, % · by number and by amount </span></h2><div class="bd"><div class="tt-chart" style="min-height:300px" data-draw="r-c-ch" aria-label="Bounced cheques"></div></div></div>
+</div>
+<div class="g w2" style="margin-top:4px">
+<div class="pn"><h2><span class="n">RSUM 3</span>Protested bills<span class="s">number (thousand) and amount (TL bn) </span></h2><div class="bd"><div class="tt-chart" style="min-height:280px" data-draw="r-c-pb" aria-label="Protested bills"></div></div></div>
+<div class="pn"><h2><span class="n">RSUM 4</span>Cheque bans<span class="s">decisions per month </span></h2><div class="bd"><div class="tt-chart" style="min-height:280px" data-draw="r-c-ban" aria-label="Cheque bans"></div></div></div>
+</div>
+</div>
+<div class="fsub" data-fn="RSEC" hidden>
+<div style="margin-top:4px"><div class="pn"><h2><span class="n">RSEC 1</span>Loans by sector<span class="s">banks, leasing, factoring and financing companies · latest month </span></h2><div class="bd"><div data-draw="r-sec"></div><p class="note">Shares of cash loans; the NPL ratio is loans in liquidation / (cash + liquidation).</p></div></div></div>
+<div style="margin-top:4px"><div class="pn"><h2><span class="n">RSEC 2</span>Share of the largest sectors over time<span class="s">bank cash loans, % </span></h2><div class="bd"><div class="tt-chart" style="min-height:300px" data-draw="r-c-sec" aria-label="Share of the largest sectors over time"></div></div></div></div>
+</div>
+<div class="fsub" data-fn="RIL" hidden>
+<div style="margin-top:4px"><div class="pn"><h2><span class="n">RIL 1</span>Provinces<span class="s">bounced cheques, protested bills, loans </span></h2><div class="bd"><div data-draw="r-il"></div><p class="note">Bounce rate = amount bounced / amount presented in the last 12 months.</p></div></div></div>
+</div>
+<div class="fsub" data-fn="RTAB" hidden>
+<div style="margin-top:4px"><div class="pn"><h2><span class="n">RTAB DATA</span>Every Risk Merkezi report<span class="s">every bank / group, item and column · level, growth or change · CSV</span></h2><div class="bd"><div data-draw="b-br" data-src="tbb" data-ds="r/"></div></div></div></div>
+</div>
+  </section>
+  <!-- SERIES CALCULATOR (any TBB or BDDK series: divide, subtract, difference, annualise) -->
+  <section class="page" id="tx" hidden>
+<div style="margin-top:4px"><div class="pn"><h2><span class="n">STORY</span>How it works<span class="s">four series, three formulas</span></h2><div class="bd"><div data-draw="x-story"></div><p class="note" data-draw="tx-asof"></p></div></div></div>
+<div style="margin-top:4px"><div class="pn"><h2><span class="n">GUIDE</span>How to read this page<span class="s">one minute primer</span></h2><div class="bd"><p class="note" style="margin:0"><b>Pick up to four series</b> (A–D) from any TBB or BDDK file — a bank, a bank group, a province, a bulletin table — then write a formula. <code>A/B*100</code> gives a share, <code>A-B</code> a gap, <code>d(A)</code> the change on the previous period, <code>yoy(A)</code> the annual growth, <code>q(A)</code> turns year-to-date income into quarters and <code>ann(A)</code> into last-12-month sums, so <code>ann(A)/avg(B)*100</code> is a return on average assets or equity. Up to three formulas are drawn together; the table shows the last twelve values and the CSV has everything.</p></div></div></div>
+<div class="fnbar" style="margin-top:4px" role="tablist"><button data-fn="XCAL" aria-selected="true"><b>XCAL</b>Hesapla</button><button data-fn="XCMP" aria-selected="false"><b>XCMP</b>İkinci hesap</button></div>
+<div class="fsub" data-fn="XCAL">
+<div style="margin-top:4px"><div class="pn"><h2><span class="n">XCAL f(x)</span>Series calculator<span class="s">TBB · BDDK</span></h2><div class="bd"><div data-draw="x-calc" data-id="main" data-src="tbb" data-dir="m/s18" data-p="m/s18/g5.json" data-pb="m/s18/g5.json" data-f="A/B*100"></div></div></div></div>
+<div style="margin-top:4px"><div class="pn"><h2><span class="n">XCAL 1</span>Ready-made examples<span class="s">click to load into the calculator above </span></h2><div class="bd"><div data-draw="x-ex"></div></div></div></div>
+</div>
+<div class="fsub" data-fn="XCMP" hidden>
+<div style="margin-top:4px"><div class="pn"><h2><span class="n">XCMP f(x)</span>A second calculator<span class="s">kept separately, e.g. for BDDK series</span></h2><div class="bd"><div data-draw="x-calc" data-id="second" data-src="bddk" data-dir="m/t01" data-p="m/t01/sektor.json" data-f="yoy(A)"></div></div></div></div>
+</div>
+  </section>
+<!-- TBB:END -->
 
   <details class="foot">
     <summary>SOURCES &amp; METHODOLOGY</summary>

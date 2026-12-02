@@ -13,13 +13,17 @@
     bf: 'FinTürk: loans, deposits and branches in all 81 provinces, quarterly since 2007',
     bn: 'Leasing, factoring, financing and asset-management companies',
     bk: 'Fees and rates of every credit card, by bank',
+    ta: 'Every bank’s balance sheet, income statement and off-balance sheet, quarterly since 1988; rankings and comparisons',
+    tl: 'Deposits, specialised loans, branches, staff, ATMs and POS by province and region, yearly since 1988',
+    tr: 'Risk Merkezi: unpaid loans, bounced cheques, protested bills, loans by sector and province, monthly since 2009',
+    tx: 'Series calculator: divide, subtract, difference, annualise any TBB or BDDK series',
   };
   function build() {
     document.querySelectorAll('[data-home]').forEach((box) => {
       const sec = box.dataset.home; let html = '';
       document.querySelectorAll('.tabs button[data-tab]').forEach((b) => {
         const id = b.dataset.tab, page = document.getElementById(id);
-        const isSec = sec === 'evds' ? ['tcmb', 'macro', 'ext', 'fin', 'real'].includes(id) : ['bm', 'bw', 'bd', 'bf', 'bn', 'bk'].includes(id);
+        const isSec = ({ evds: ['tcmb', 'macro', 'ext', 'fin', 'real'], bddk: ['bm', 'bw', 'bd', 'bf', 'bn', 'bk'], tbb: ['ta', 'tl', 'tr', 'tx'] }[sec] || []).includes(id);
         if (!isSec || !page) return;
         const k = b.querySelector('.k') ? b.querySelector('.k').textContent : '';
         const name = b.textContent.replace(k, '').trim();
