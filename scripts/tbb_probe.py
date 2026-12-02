@@ -37,12 +37,8 @@ K = [last['KEY'], prev['KEY']]
 call('donemlerIds', API, {'route': 'donemlerIds', 'donemler': [don[-9]['KEY'], last['KEY']]})
 call('donemlerIds_obj', API, {'route': 'donemlerIds', 'donemler': [don[-9], last]})
 P = json.loads((pathlib.Path('tbb/probe3/maliTablolarAll.json')).read_text()) if pathlib.Path('tbb/probe3/maliTablolarAll.json').exists() else json.loads(call('maliTablolarAll', API, {'route': 'maliTablolarAll'}))
-roots = {}
-for p in P: roots.setdefault((p['ROOT_KEY'], p['ROOT_TR_ADI'].strip()), 0); roots[(p['ROOT_KEY'], p['ROOT_TR_ADI'].strip())] += 1
-for (k, n), c in sorted(roots.items(), key=lambda x: -x[1]): log.append(f'   root {k} {c:>6} {n}')
-# choose the solo (non-consolidated) current-format statements
-solo = [p for p in P if 'KONSOL' not in p['ROOT_TR_ADI'].upper()]
-root = max({p['ROOT_KEY'] for p in solo}, key=lambda r: sum(1 for p in solo if p['ROOT_KEY'] == r))
+P = [p for p in P if p.get('ROOT_KEY')]
+root = 102080   # TFRS9 solo statements, 3/2018 →
 mt = [p['UNIQUE_KEY'] for p in P if p['ROOT_KEY'] == root][:30]
 log.append(f'   using root {root}: {[p["TR_ADI"] for p in P if p["UNIQUE_KEY"] in mt[:5]]}')
 call('maliTablolar', API, {'route': 'maliTablolar', 'donemler': K, 'bankalar': []})
