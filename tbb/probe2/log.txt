@@ -1,0 +1,393 @@
+   verisistemi.tbb.org.tr: server sent 1 certificate(s)
+   verisistemi.tbb.org.tr: added intermediate from http://secure.globalsign.com/cacert/gsgccr46ovtlsca2025.crt
+200     29693   1.6s text/html;charset=UTF-8 https://verisistemi.tbb.org.tr/ 
+200      3766   1.3s application/javascript https://verisistemi.tbb.org.tr/tbb/views/3rd/md5.min.js?v=1.0 
+200    102328   1.8s application/javascript https://verisistemi.tbb.org.tr/tbb/views/3rd/dx/js/jszip.min.js?v=1.0 
+200   3026767   2.6s application/javascript https://verisistemi.tbb.org.tr/tbb/views/3rd/dx/js/dx.all.js?v=1.0 
+200     13900   0.8s application/javascript https://verisistemi.tbb.org.tr/tbb/views/3rd/dx/js/dx-intl.min.js?v=1.0 
+200     40822   1.0s application/javascript https://verisistemi.tbb.org.tr/tbb/views/3rd/numbro.min.js?v=1.0 
+200    102187   1.4s application/javascript https://verisistemi.tbb.org.tr/tbb/views/3rd/numbro-languages.min.js?v=1.0 
+200     21941   2.1s application/javascript https://verisistemi.tbb.org.tr/tbb/views/3rd/no_ui_slider/nouislider.min.js?v=1.0 
+200      5215   1.3s application/javascript https://verisistemi.tbb.org.tr/tbb/views/3rd/toastr.min.js?v=1.0 
+200      1745   1.1s application/javascript https://verisistemi.tbb.org.tr/tbb/views/3rd/class.min.js?v=1.0 
+200    914267   2.1s application/javascript https://verisistemi.tbb.org.tr/tbb/views/3rd/fontawesome-all.min.js?v=1.0 
+200     38436   1.4s application/javascript https://verisistemi.tbb.org.tr/tbb/views/3rd/mobile-detect.min.js?v=1.0 
+200     40627   1.0s application/javascript https://verisistemi.tbb.org.tr/tbb/views/3rd/platform.js?v=1.0 
+200      1488   0.8s application/javascript https://verisistemi.tbb.org.tr/tbb/views/js/helper/00_PrototypeHelpers.js?v=1.7 
+200     13441   1.5s application/javascript https://verisistemi.tbb.org.tr/tbb/views/js/helper/01_ArrayHelper.js?v=1.7 
+200      2498   0.8s application/javascript https://verisistemi.tbb.org.tr/tbb/views/js/helper/02_RestHelper.js?v=1.7 
+200     12520   2.0s application/javascript https://verisistemi.tbb.org.tr/tbb/views/js/helper/03_TreeHelper.js?v=1.7 
+200       392   1.4s application/javascript https://verisistemi.tbb.org.tr/tbb/views/js/helper/04_LocalStorageHelper.js?v=1.7 
+200      2237   1.0s application/javascript https://verisistemi.tbb.org.tr/tbb/views/js/helper/05_EventHost.js?v=1.7 
+200      2360   1.0s application/javascript https://verisistemi.tbb.org.tr/tbb/views/js/sample_data/donem_araligi_degerler.js?v=1.7 
+200    534445   2.3s application/javascript https://verisistemi.tbb.org.tr/tbb/views/js/sample_data/mali_tablolar.js?v=1.7 
+200      2100   0.8s application/javascript https://verisistemi.tbb.org.tr/tbb/views/js/sample_data/donemler.js?v=1.7 
+200      2330   1.3s application/javascript https://verisistemi.tbb.org.tr/tbb/views/js/sample_data/bankalar.js?v=1.7 
+200       896   1.0s application/javascript https://verisistemi.tbb.org.tr/tbb/views/js/sample_data/banka_gruplari.js?v=1.7 
+200     11658   1.7s application/javascript https://verisistemi.tbb.org.tr/tbb/views/js/sample_data/results_chart_data.js?v=1.7 
+200     52250   1.2s application/javascript https://verisistemi.tbb.org.tr/tbb/views/js/sample_data/results_pivot_data.js?v=1.7 
+200       450   0.8s application/javascript https://verisistemi.tbb.org.tr/tbb/views/js/3rd_party_options.js?v=1.7 
+200       415   1.0s application/javascript https://verisistemi.tbb.org.tr/tbb/views/js/languageHelper.js?v=1.7 
+200      5501   0.8s application/javascript https://verisistemi.tbb.org.tr/tbb/views/js/cached_data.js?v=1.7 
+200      5402   0.8s application/javascript https://verisistemi.tbb.org.tr/tbb/views/js/ui_helper.js?v=1.7 
+200       515   1.3s application/javascript https://verisistemi.tbb.org.tr/tbb/views/js/loader.js?v=1.7 
+200      1738   0.8s application/javascript https://verisistemi.tbb.org.tr/tbb/views/js/ui_mobile.js?v=1.7 
+200       924   1.0s application/javascript https://verisistemi.tbb.org.tr/tbb/views/js/menu_controls.js?v=1.7 
+200       640   1.3s application/javascript https://verisistemi.tbb.org.tr/tbb/views/js/uiProperties.js?v=1.7 
+200     13527   0.8s application/javascript https://verisistemi.tbb.org.tr/tbb/views/js/api_consumer.js?v=1.7 
+200       271   0.8s application/javascript https://verisistemi.tbb.org.tr/tbb/views/js/versionChecker.js?v=1.7 
+200     11891   0.8s application/javascript https://verisistemi.tbb.org.tr/tbb/views/js/home.js?v=1.7 
+200       817   0.8s application/javascript https://verisistemi.tbb.org.tr/tbb/views/js/lang/home-tr.js?v=1.7 
+200       790   1.0s application/javascript https://verisistemi.tbb.org.tr/tbb/views/js/lang/home-en.js?v=1.7 
+      vs_home.html: https://verisistemi.tbb.org.tr/docs/TBBDataSystem_InternetUsersGuide.pdf
+      vs_home.html: https://verisistemi.tbb.org.tr/docs/TBB_VeriSistemi_InternetKullanicilari_Elkitabı.pdf
+      vs_home.html: https://verisistemi.tbb.org.tr/docs/TBB_VeriSistemi_YonetimPaneli_Elkitabı.pdf
+      vs_home.html: https://verisistemi.tbb.org.tr/index.php?/
+      vs_home.html: https://verisistemi.tbb.org.tr/index.php?/tbb/login
+      vs_home.html: https://verisistemi.tbb.org.tr/index.php?/tbb/publicDashboards
+      vs_home.html: https://verisistemi.tbb.org.tr/index.php?/tbb/report_bolgeler
+      vs_home.html: https://verisistemi.tbb.org.tr/index.php?/tbb/report_mali
+      vs_home.html: https://verisistemi.tbb.org.tr/index.php?/tbb/report_rm
+      vs_home.html: https://verisistemi.tbb.org.tr/tbb/views/3rd/bootstrap-tour-standalone.min.css
+      vs_home.html: https://verisistemi.tbb.org.tr/tbb/views/3rd/bootstrap.min.css
+      vs_home.html: https://verisistemi.tbb.org.tr/tbb/views/3rd/dx/css/dx.common.css
+      vs_home.html: https://verisistemi.tbb.org.tr/tbb/views/3rd/dx/css/dx.material.blue.light.css
+      vs_home.html: https://verisistemi.tbb.org.tr/tbb/views/3rd/fa/all.css
+      vs_home.html: https://verisistemi.tbb.org.tr/tbb/views/3rd/no_ui_slider/nouislider.min.css
+      vs_home.html: https://verisistemi.tbb.org.tr/tbb/views/3rd/tbb-old.css?v=1.4
+      vs_home.html: https://verisistemi.tbb.org.tr/tbb/views/3rd/toastr.min.css
+      vs_home.html: https://verisistemi.tbb.org.tr/tbb/views/3rd/webslidemenu.css?v=1.4
+      vs_home.html: https://verisistemi.tbb.org.tr/tbb/views/css/roboto-font-family.css?v=1.4
+      vs_home.html: https://verisistemi.tbb.org.tr/tbb/views/css/style.css?v=1.4
+      vs_home.html: https://verisistemi.tbb.org.tr/tbb/views/css/tbb-mobile.css?v=1.4
+      vs_home.html: https://verisistemi.tbb.org.tr/tbb/views/css/tbb.css?v=1.4
+      vs_home.html: https://verisistemi.tbb.org.tr/tbb/views/favicon6.ico
+      vs_home.html: https://www.tbb.org.tr
+      vs_home.html: https://www.tbb.org.tr/en/home
+      vs_home.html: mailto:istatistik@tbb.org.tr
+200     43052   1.0s text/html;charset=UTF-8 https://verisistemi.tbb.org.tr/index.php?/tbb/report_mali 
+200      3766   0.8s application/javascript https://verisistemi.tbb.org.tr/tbb/views/3rd/md5.min.js?v=1.0 
+200    102328   1.3s application/javascript https://verisistemi.tbb.org.tr/tbb/views/3rd/dx/js/jszip.min.js?v=1.0 
+200   3026767   2.3s application/javascript https://verisistemi.tbb.org.tr/tbb/views/3rd/dx/js/dx.all.js?v=1.0 
+200     13900   1.0s application/javascript https://verisistemi.tbb.org.tr/tbb/views/3rd/dx/js/dx-intl.min.js?v=1.0 
+200     40822   1.0s application/javascript https://verisistemi.tbb.org.tr/tbb/views/3rd/numbro.min.js?v=1.0 
+200    102187   1.4s application/javascript https://verisistemi.tbb.org.tr/tbb/views/3rd/numbro-languages.min.js?v=1.0 
+200     21941   1.0s application/javascript https://verisistemi.tbb.org.tr/tbb/views/3rd/no_ui_slider/nouislider.min.js?v=1.0 
+200      5215   0.8s application/javascript https://verisistemi.tbb.org.tr/tbb/views/3rd/toastr.min.js?v=1.0 
+200      1745   0.8s application/javascript https://verisistemi.tbb.org.tr/tbb/views/3rd/class.min.js?v=1.0 
+200    914267   2.1s application/javascript https://verisistemi.tbb.org.tr/tbb/views/3rd/fontawesome-all.min.js?v=1.0 
+200     38436   1.0s application/javascript https://verisistemi.tbb.org.tr/tbb/views/3rd/mobile-detect.min.js?v=1.0 
+200     40627   1.0s application/javascript https://verisistemi.tbb.org.tr/tbb/views/3rd/platform.js?v=1.0 
+200      1488   0.8s application/javascript https://verisistemi.tbb.org.tr/tbb/views/js/helper/00_PrototypeHelpers.js?v=1.7 
+200     13441   1.0s application/javascript https://verisistemi.tbb.org.tr/tbb/views/js/helper/01_ArrayHelper.js?v=1.7 
+200      2498   0.9s application/javascript https://verisistemi.tbb.org.tr/tbb/views/js/helper/02_RestHelper.js?v=1.7 
+200     12520   0.8s application/javascript https://verisistemi.tbb.org.tr/tbb/views/js/helper/03_TreeHelper.js?v=1.7 
+200       392   0.8s application/javascript https://verisistemi.tbb.org.tr/tbb/views/js/helper/04_LocalStorageHelper.js?v=1.7 
+200      2237   0.8s application/javascript https://verisistemi.tbb.org.tr/tbb/views/js/helper/05_EventHost.js?v=1.7 
+200      2360   0.8s application/javascript https://verisistemi.tbb.org.tr/tbb/views/js/sample_data/donem_araligi_degerler.js?v=1.7 
+200    534445   1.7s application/javascript https://verisistemi.tbb.org.tr/tbb/views/js/sample_data/mali_tablolar.js?v=1.7 
+200      2100   1.0s application/javascript https://verisistemi.tbb.org.tr/tbb/views/js/sample_data/donemler.js?v=1.7 
+200      2330   0.8s application/javascript https://verisistemi.tbb.org.tr/tbb/views/js/sample_data/bankalar.js?v=1.7 
+200       896   0.8s application/javascript https://verisistemi.tbb.org.tr/tbb/views/js/sample_data/banka_gruplari.js?v=1.7 
+200     11658   0.8s application/javascript https://verisistemi.tbb.org.tr/tbb/views/js/sample_data/results_chart_data.js?v=1.7 
+200     52250   1.1s application/javascript https://verisistemi.tbb.org.tr/tbb/views/js/sample_data/results_pivot_data.js?v=1.7 
+200       450   0.8s application/javascript https://verisistemi.tbb.org.tr/tbb/views/js/3rd_party_options.js?v=1.7 
+200       415   1.0s application/javascript https://verisistemi.tbb.org.tr/tbb/views/js/languageHelper.js?v=1.7 
+200      5501   0.8s application/javascript https://verisistemi.tbb.org.tr/tbb/views/js/cached_data.js?v=1.7 
+200      5402   0.8s application/javascript https://verisistemi.tbb.org.tr/tbb/views/js/ui_helper.js?v=1.7 
+200       515   0.8s application/javascript https://verisistemi.tbb.org.tr/tbb/views/js/loader.js?v=1.7 
+200      1738   0.8s application/javascript https://verisistemi.tbb.org.tr/tbb/views/js/ui_mobile.js?v=1.7 
+200       924   0.8s application/javascript https://verisistemi.tbb.org.tr/tbb/views/js/menu_controls.js?v=1.7 
+200       640   0.8s application/javascript https://verisistemi.tbb.org.tr/tbb/views/js/uiProperties.js?v=1.7 
+200     13527   1.0s application/javascript https://verisistemi.tbb.org.tr/tbb/views/js/api_consumer.js?v=1.7 
+200       271   0.8s application/javascript https://verisistemi.tbb.org.tr/tbb/views/js/versionChecker.js?v=1.7 
+200      2862   0.8s application/javascript https://verisistemi.tbb.org.tr/tbb/views/js/lang/tour-tr.js?v=1.7 
+200      2772   0.8s application/javascript https://verisistemi.tbb.org.tr/tbb/views/js/lang/tour-en.js?v=1.7 
+200     26049   1.0s application/javascript https://verisistemi.tbb.org.tr/tbb/views/3rd/tour.js?v=1.0 
+200     14985   0.8s application/javascript https://verisistemi.tbb.org.tr/tbb/views/js/mali_tablolar/main.js?v=1.7 
+200     13192   0.8s application/javascript https://verisistemi.tbb.org.tr/tbb/views/js/mali_tablolar/filter_basket.js?v=1.7 
+200     10158   1.3s application/javascript https://verisistemi.tbb.org.tr/tbb/views/js/mali_tablolar/donemler_slider.js?v=1.7 
+200     11523   0.8s application/javascript https://verisistemi.tbb.org.tr/tbb/views/js/mali_tablolar/donemler_selector.js?v=1.7 
+200      8064   0.8s application/javascript https://verisistemi.tbb.org.tr/tbb/views/js/mali_tablolar/maliTablolar.js?v=1.7 
+200      2276   0.8s application/javascript https://verisistemi.tbb.org.tr/tbb/views/js/mali_tablolar/bankalar.js?v=1.7 
+200      7669   0.8s application/javascript https://verisistemi.tbb.org.tr/tbb/views/js/mali_tablolar/bankaGruplari.js?v=1.7 
+200     36355   1.0s application/javascript https://verisistemi.tbb.org.tr/tbb/views/js/mali_tablolar/results.js?v=1.7 
+200      3678   0.8s application/javascript https://verisistemi.tbb.org.tr/tbb/views/js/lang/mali_tablolar-tr.js?v=1.7 
+200      3507   1.0s application/javascript https://verisistemi.tbb.org.tr/tbb/views/js/lang/mali_tablolar-en.js?v=1.7 
+      vs_mali.html: https://verisistemi.tbb.org.tr/docs/TBBDataSystem_InternetUsersGuide.pdf
+      vs_mali.html: https://verisistemi.tbb.org.tr/docs/TBB_VeriSistemi_InternetKullanicilari_Elkitabı.pdf
+      vs_mali.html: https://verisistemi.tbb.org.tr/docs/TBB_VeriSistemi_YonetimPaneli_Elkitabı.pdf
+      vs_mali.html: https://verisistemi.tbb.org.tr/index.php?/
+      vs_mali.html: https://verisistemi.tbb.org.tr/index.php?/tbb/login
+      vs_mali.html: https://verisistemi.tbb.org.tr/index.php?/tbb/publicDashboards
+      vs_mali.html: https://verisistemi.tbb.org.tr/index.php?/tbb/report_bolgeler
+      vs_mali.html: https://verisistemi.tbb.org.tr/index.php?/tbb/report_mali
+      vs_mali.html: https://verisistemi.tbb.org.tr/index.php?/tbb/report_rm
+      vs_mali.html: https://verisistemi.tbb.org.tr/tbb/views/3rd/bootstrap-tour-standalone.min.css
+      vs_mali.html: https://verisistemi.tbb.org.tr/tbb/views/3rd/bootstrap.min.css
+      vs_mali.html: https://verisistemi.tbb.org.tr/tbb/views/3rd/dx/css/dx.common.css
+      vs_mali.html: https://verisistemi.tbb.org.tr/tbb/views/3rd/dx/css/dx.material.blue.light.css
+      vs_mali.html: https://verisistemi.tbb.org.tr/tbb/views/3rd/fa/all.css
+      vs_mali.html: https://verisistemi.tbb.org.tr/tbb/views/3rd/no_ui_slider/nouislider.min.css
+      vs_mali.html: https://verisistemi.tbb.org.tr/tbb/views/3rd/tbb-old.css?v=1.4
+      vs_mali.html: https://verisistemi.tbb.org.tr/tbb/views/3rd/toastr.min.css
+      vs_mali.html: https://verisistemi.tbb.org.tr/tbb/views/3rd/webslidemenu.css?v=1.4
+      vs_mali.html: https://verisistemi.tbb.org.tr/tbb/views/css/roboto-font-family.css?v=1.4
+      vs_mali.html: https://verisistemi.tbb.org.tr/tbb/views/css/style.css?v=1.4
+      vs_mali.html: https://verisistemi.tbb.org.tr/tbb/views/css/tbb-mobile.css?v=1.4
+      vs_mali.html: https://verisistemi.tbb.org.tr/tbb/views/css/tbb.css?v=1.4
+      vs_mali.html: https://verisistemi.tbb.org.tr/tbb/views/favicon6.ico
+      vs_mali.html: https://www.tbb.org.tr
+      vs_mali.html: https://www.tbb.org.tr/en/home
+      vs_mali.html: mailto:istatistik@tbb.org.tr
+ERR HTTPError: HTTP Error 404:  https://verisistemi.tbb.org.tr/index.php?/tbb/report_rasyo
+200     38515   1.0s text/html;charset=UTF-8 https://verisistemi.tbb.org.tr/index.php?/tbb/report_rm 
+200      3766   0.8s application/javascript https://verisistemi.tbb.org.tr/tbb/views/3rd/md5.min.js?v=1.0 
+200    102328   1.3s application/javascript https://verisistemi.tbb.org.tr/tbb/views/3rd/dx/js/jszip.min.js?v=1.0 
+200   3026767   2.1s application/javascript https://verisistemi.tbb.org.tr/tbb/views/3rd/dx/js/dx.all.js?v=1.0 
+200     13900   1.0s application/javascript https://verisistemi.tbb.org.tr/tbb/views/3rd/dx/js/dx-intl.min.js?v=1.0 
+200     40822   1.0s application/javascript https://verisistemi.tbb.org.tr/tbb/views/3rd/numbro.min.js?v=1.0 
+200    102187   1.4s application/javascript https://verisistemi.tbb.org.tr/tbb/views/3rd/numbro-languages.min.js?v=1.0 
+200     21941   1.0s application/javascript https://verisistemi.tbb.org.tr/tbb/views/3rd/no_ui_slider/nouislider.min.js?v=1.0 
+200      5215   1.0s application/javascript https://verisistemi.tbb.org.tr/tbb/views/3rd/toastr.min.js?v=1.0 
+200      1745   0.8s application/javascript https://verisistemi.tbb.org.tr/tbb/views/3rd/class.min.js?v=1.0 
+200    914267   1.9s application/javascript https://verisistemi.tbb.org.tr/tbb/views/3rd/fontawesome-all.min.js?v=1.0 
+200     38436   1.0s application/javascript https://verisistemi.tbb.org.tr/tbb/views/3rd/mobile-detect.min.js?v=1.0 
+200     40627   1.0s application/javascript https://verisistemi.tbb.org.tr/tbb/views/3rd/platform.js?v=1.0 
+200      1488   0.9s application/javascript https://verisistemi.tbb.org.tr/tbb/views/js/helper/00_PrototypeHelpers.js?v=1.7 
+200     13441   0.8s application/javascript https://verisistemi.tbb.org.tr/tbb/views/js/helper/01_ArrayHelper.js?v=1.7 
+200      2498   0.8s application/javascript https://verisistemi.tbb.org.tr/tbb/views/js/helper/02_RestHelper.js?v=1.7 
+200     12520   0.8s application/javascript https://verisistemi.tbb.org.tr/tbb/views/js/helper/03_TreeHelper.js?v=1.7 
+200       392   0.8s application/javascript https://verisistemi.tbb.org.tr/tbb/views/js/helper/04_LocalStorageHelper.js?v=1.7 
+200      2237   0.8s application/javascript https://verisistemi.tbb.org.tr/tbb/views/js/helper/05_EventHost.js?v=1.7 
+200      2360   0.8s application/javascript https://verisistemi.tbb.org.tr/tbb/views/js/sample_data/donem_araligi_degerler.js?v=1.7 
+200    534445   2.1s application/javascript https://verisistemi.tbb.org.tr/tbb/views/js/sample_data/mali_tablolar.js?v=1.7 
+200      2100   0.8s application/javascript https://verisistemi.tbb.org.tr/tbb/views/js/sample_data/donemler.js?v=1.7 
+200      2330   0.8s application/javascript https://verisistemi.tbb.org.tr/tbb/views/js/sample_data/bankalar.js?v=1.7 
+200       896   0.8s application/javascript https://verisistemi.tbb.org.tr/tbb/views/js/sample_data/banka_gruplari.js?v=1.7 
+200     11658   0.8s application/javascript https://verisistemi.tbb.org.tr/tbb/views/js/sample_data/results_chart_data.js?v=1.7 
+200     52250   1.2s application/javascript https://verisistemi.tbb.org.tr/tbb/views/js/sample_data/results_pivot_data.js?v=1.7 
+200       450   1.0s application/javascript https://verisistemi.tbb.org.tr/tbb/views/js/3rd_party_options.js?v=1.7 
+200       415   0.8s application/javascript https://verisistemi.tbb.org.tr/tbb/views/js/languageHelper.js?v=1.7 
+200      5501   0.8s application/javascript https://verisistemi.tbb.org.tr/tbb/views/js/cached_data.js?v=1.7 
+200      5402   0.8s application/javascript https://verisistemi.tbb.org.tr/tbb/views/js/ui_helper.js?v=1.7 
+200       515   0.8s application/javascript https://verisistemi.tbb.org.tr/tbb/views/js/loader.js?v=1.7 
+200      1738   0.8s application/javascript https://verisistemi.tbb.org.tr/tbb/views/js/ui_mobile.js?v=1.7 
+200       924   0.8s application/javascript https://verisistemi.tbb.org.tr/tbb/views/js/menu_controls.js?v=1.7 
+200       640   1.0s application/javascript https://verisistemi.tbb.org.tr/tbb/views/js/uiProperties.js?v=1.7 
+200     13527   0.8s application/javascript https://verisistemi.tbb.org.tr/tbb/views/js/api_consumer.js?v=1.7 
+200       271   0.8s application/javascript https://verisistemi.tbb.org.tr/tbb/views/js/versionChecker.js?v=1.7 
+200      2862   0.8s application/javascript https://verisistemi.tbb.org.tr/tbb/views/js/lang/tour-tr.js?v=1.7 
+200      2772   0.8s application/javascript https://verisistemi.tbb.org.tr/tbb/views/js/lang/tour-en.js?v=1.7 
+200     26049   1.0s application/javascript https://verisistemi.tbb.org.tr/tbb/views/3rd/tour.js?v=1.0 
+200      4966   1.0s application/javascript https://verisistemi.tbb.org.tr/tbb/views/js/kkb/main.js?v=1.7 
+200      1044   0.8s application/javascript https://verisistemi.tbb.org.tr/tbb/views/js/kkb/controllerYillar.js?v=1.7 
+200      6507   0.8s application/javascript https://verisistemi.tbb.org.tr/tbb/views/js/kkb/controllerKategoriler.js?v=1.7 
+200      2310   1.0s application/javascript https://verisistemi.tbb.org.tr/tbb/views/js/kkb/controllerRaporAdi.js?v=1.7 
+200     12662   0.8s application/javascript https://verisistemi.tbb.org.tr/tbb/views/js/kkb/filter_basket.js?v=1.7 
+200     19384   1.0s application/javascript https://verisistemi.tbb.org.tr/tbb/views/js/kkb/results.js?v=1.7 
+200      2383   1.0s application/javascript https://verisistemi.tbb.org.tr/tbb/views/js/lang/kkb-tr.js?v=1.7 
+200      2290   0.8s application/javascript https://verisistemi.tbb.org.tr/tbb/views/js/lang/kkb-en.js?v=1.7 
+      vs_rm.html: https://verisistemi.tbb.org.tr/docs/TBBDataSystem_InternetUsersGuide.pdf
+      vs_rm.html: https://verisistemi.tbb.org.tr/docs/TBB_VeriSistemi_InternetKullanicilari_Elkitabı.pdf
+      vs_rm.html: https://verisistemi.tbb.org.tr/docs/TBB_VeriSistemi_YonetimPaneli_Elkitabı.pdf
+      vs_rm.html: https://verisistemi.tbb.org.tr/index.php?/
+      vs_rm.html: https://verisistemi.tbb.org.tr/index.php?/tbb/login
+      vs_rm.html: https://verisistemi.tbb.org.tr/index.php?/tbb/publicDashboards
+      vs_rm.html: https://verisistemi.tbb.org.tr/index.php?/tbb/report_bolgeler
+      vs_rm.html: https://verisistemi.tbb.org.tr/index.php?/tbb/report_mali
+      vs_rm.html: https://verisistemi.tbb.org.tr/index.php?/tbb/report_rm
+      vs_rm.html: https://verisistemi.tbb.org.tr/tbb/views/3rd/bootstrap-tour-standalone.min.css
+      vs_rm.html: https://verisistemi.tbb.org.tr/tbb/views/3rd/bootstrap.min.css
+      vs_rm.html: https://verisistemi.tbb.org.tr/tbb/views/3rd/dx/css/dx.common.css
+      vs_rm.html: https://verisistemi.tbb.org.tr/tbb/views/3rd/dx/css/dx.material.blue.light.css
+      vs_rm.html: https://verisistemi.tbb.org.tr/tbb/views/3rd/fa/all.css
+      vs_rm.html: https://verisistemi.tbb.org.tr/tbb/views/3rd/no_ui_slider/nouislider.min.css
+      vs_rm.html: https://verisistemi.tbb.org.tr/tbb/views/3rd/tbb-old.css?v=1.4
+      vs_rm.html: https://verisistemi.tbb.org.tr/tbb/views/3rd/toastr.min.css
+      vs_rm.html: https://verisistemi.tbb.org.tr/tbb/views/3rd/webslidemenu.css?v=1.4
+      vs_rm.html: https://verisistemi.tbb.org.tr/tbb/views/css/roboto-font-family.css?v=1.4
+      vs_rm.html: https://verisistemi.tbb.org.tr/tbb/views/css/style.css?v=1.4
+      vs_rm.html: https://verisistemi.tbb.org.tr/tbb/views/css/tbb-mobile.css?v=1.4
+      vs_rm.html: https://verisistemi.tbb.org.tr/tbb/views/css/tbb.css?v=1.4
+      vs_rm.html: https://verisistemi.tbb.org.tr/tbb/views/favicon6.ico
+      vs_rm.html: https://www.tbb.org.tr
+      vs_rm.html: https://www.tbb.org.tr/en/home
+      vs_rm.html: mailto:istatistik@tbb.org.tr
+ERR HTTPError: HTTP Error 404:  https://verisistemi.tbb.org.tr/index.php?/tbb/report
+200    104224   1.3s text/html; charset=utf-8 https://www.tbb.org.tr/banka-ve-sektor-bilgileri/istatistiki-raporlar 
+200    151850   1.4s text/html; charset=utf-8 https://www.tbb.org.tr/banka-ve-sektor-bilgileri 
+200    102044   1.3s text/html; charset=utf-8 https://www.tbb.org.tr/banka-ve-sektor-bilgileri/banka-bilgileri/bankalarimiz 
+200    112159   1.3s text/html; charset=utf-8 https://www.tbb.org.tr/banka-ve-sektor-bilgileri/banka-bilgileri/bankalar/banka-ve-sube-sayilari 
+200    110231   1.4s text/html; charset=utf-8 https://www.tbb.org.tr/banka-ve-sektor-bilgileri/banka-bilgileri/bankalar/bankalar-icin-tatil-gunleri 
+200    121732   1.2s text/html; charset=utf-8 https://www.tbb.org.tr/banka-ve-sektor-bilgileri/banka-bilgileri/bankalar/internet-adresleri 
+200    115801   1.8s text/html; charset=utf-8 https://www.tbb.org.tr/banka-ve-sektor-bilgileri/banka-bilgileri/bankalar/yonetici-bilgileri 
+200    187244   1.3s text/html; charset=utf-8 https://www.tbb.org.tr/banka-ve-sektor-bilgileri/banka-bilgileri/bankalarimiz/sube-ve-atmler 
+200    112752   1.1s text/html; charset=utf-8 https://www.tbb.org.tr/banka-ve-sektor-bilgileri/banka-bilgileri/subeler 
+200    112578   1.5s text/html; charset=utf-8 https://www.tbb.org.tr/banka-ve-sektor-bilgileri/banka-bilgileri/tarihsel-bilgiler 
+200    103134   1.2s text/html; charset=utf-8 https://www.tbb.org.tr/banka-ve-sektor-bilgileri/istatistiki-raporlar/bankacilik-sektoru-gelismeler-tablosu 
+200    120765   1.1s text/html; charset=utf-8 https://www.tbb.org.tr/banka-ve-sektor-bilgileri/veri-giris-formlari-ve-hazirlama-kilavuzlari 
+200    101299   1.1s text/html; charset=utf-8 https://www.tbb.org.tr/banka-ve-sektor-bilgileri/banka-bilgileri/bankalar 
+200    187244   2.0s text/html; charset=utf-8 https://www.tbb.org.tr/banka-ve-sektor-bilgileri/banka-bilgileri/bankalarimiz/sube-ve-atmler 
+   TBB pages crawled: 14
+      page: https://www.tbb.org.tr/banka-ve-sektor-bilgileri
+      page: https://www.tbb.org.tr/banka-ve-sektor-bilgileri/banka-bilgileri/bankalar
+      page: https://www.tbb.org.tr/banka-ve-sektor-bilgileri/banka-bilgileri/bankalar/banka-ve-sube-sayilari
+      page: https://www.tbb.org.tr/banka-ve-sektor-bilgileri/banka-bilgileri/bankalar/bankalar-icin-tatil-gunleri
+      page: https://www.tbb.org.tr/banka-ve-sektor-bilgileri/banka-bilgileri/bankalar/internet-adresleri
+      page: https://www.tbb.org.tr/banka-ve-sektor-bilgileri/banka-bilgileri/bankalar/sube-ve-atmler
+      page: https://www.tbb.org.tr/banka-ve-sektor-bilgileri/banka-bilgileri/bankalar/yonetici-bilgileri
+      page: https://www.tbb.org.tr/banka-ve-sektor-bilgileri/banka-bilgileri/bankalarimiz
+      page: https://www.tbb.org.tr/banka-ve-sektor-bilgileri/banka-bilgileri/bankalarimiz/sube-ve-atmler
+      page: https://www.tbb.org.tr/banka-ve-sektor-bilgileri/banka-bilgileri/subeler
+      page: https://www.tbb.org.tr/banka-ve-sektor-bilgileri/banka-bilgileri/tarihsel-bilgiler
+      page: https://www.tbb.org.tr/banka-ve-sektor-bilgileri/istatistiki-raporlar
+      page: https://www.tbb.org.tr/banka-ve-sektor-bilgileri/istatistiki-raporlar/bankacilik-sektoru-gelismeler-tablosu
+      page: https://www.tbb.org.tr/banka-ve-sektor-bilgileri/veri-giris-formlari-ve-hazirlama-kilavuzlari
+   TBB files linked: 108
+      file: https://www.tbb.org.tr/pdf/faaliyetler/16/3219
+      file: https://www.tbb.org.tr/pdf/faaliyetler/79/6223
+      file: https://www.tbb.org.tr/pdf/faaliyetler/79/6485
+      file: https://www.tbb.org.tr/pdf/faaliyetler/79/6530
+      file: https://www.tbb.org.tr/pdf/faaliyetler/79/6531
+      file: https://www.tbb.org.tr/pdf/faaliyetler/79/6532
+      file: https://www.tbb.org.tr/pdf/faaliyetler/79/6533
+      file: https://www.tbb.org.tr/pdf/faaliyetler/80/5828
+      file: https://www.tbb.org.tr/pdf/faaliyetler/83/255
+      file: https://www.tbb.org.tr/pdf/faaliyetler/83/256
+      file: https://www.tbb.org.tr/pdf/faaliyetler/83/258
+      file: https://www.tbb.org.tr/pdf/faaliyetler/83/259
+      file: https://www.tbb.org.tr/pdf/faaliyetler/83/261
+      file: https://www.tbb.org.tr/pdf/faaliyetler/83/262
+      file: https://www.tbb.org.tr/pdf/faaliyetler/83/5049
+      file: https://www.tbb.org.tr/pdf/faaliyetler/83/5639
+      file: https://www.tbb.org.tr/pdf/faaliyetler/83/5895
+      file: https://www.tbb.org.tr/pdf/faaliyetler/83/6156
+      file: https://www.tbb.org.tr/pdf/faaliyetler/83/6297
+      file: https://www.tbb.org.tr/pdf/faaliyetler/83/6333
+      file: https://www.tbb.org.tr/pdf/faaliyetler/83/6413
+      file: https://www.tbb.org.tr/pdf/faaliyetler/83/6414
+      file: https://www.tbb.org.tr/pdf/faaliyetler/83/6430
+      file: https://www.tbb.org.tr/sites/default/files/docs/tbb_istatistikleri_yayinlama_takvimi.pdf
+      file: https://www.tbb.org.tr/sites/default/files/raporlar/54993/ekler/%C3%87a%C4%9Fr%C4%B1%20Merkezi%20%C4%B0statistikleri-Eyl%C3%BCl%202026.pdf
+      file: https://www.tbb.org.tr/sites/default/files/raporlar/54993/ekler/%C3%87a%C4%9Fr%C4%B1%20Merkezi%20%C4%B0statistikleri-Eyl%C3%BCl%202026.xls
+      file: https://www.tbb.org.tr/sites/default/files/raporlar/54999/ekler/Banka%20%C3%87al%C4%B1%C5%9Fan%20ve%20%C5%9Eube%20Say%C4%B1lar%C4%B1-Eyl%C3%BCl%202026.pdf
+      file: https://www.tbb.org.tr/sites/default/files/raporlar/54999/ekler/Banka%20%C3%87al%C4%B1%C5%9Fan%20ve%20%C5%9Eube%20Say%C4%B1lar%C4%B1-Eyl%C3%BCl%202026.xlsx
+      file: https://www.tbb.org.tr/sites/default/files/raporlar/55006/bankalar/%C4%B0ller%20Bankas%C4%B1%20A.%C5%9E..zip
+      file: https://www.tbb.org.tr/sites/default/files/raporlar/55006/bankalar/%C4%B0stanbul%20Takas%20ve%20Saklama%20Bankas%C4%B1%20A.%C5%9E..zip
+      file: https://www.tbb.org.tr/sites/default/files/raporlar/55006/bankalar/%C5%9Eekerbank%20T.A.%C5%9E..zip
+      file: https://www.tbb.org.tr/sites/default/files/raporlar/55006/bankalar/Akbank%20T.A.%C5%9E..zip
+      file: https://www.tbb.org.tr/sites/default/files/raporlar/55006/bankalar/Aktif%20Yat%C4%B1r%C4%B1m%20Bankas%C4%B1%20A.%C5%9E..zip
+      file: https://www.tbb.org.tr/sites/default/files/raporlar/55006/bankalar/Alternatifbank%20A.%C5%9E..zip
+      file: https://www.tbb.org.tr/sites/default/files/raporlar/55006/bankalar/Anadolubank%20A.%C5%9E..zip
+      file: https://www.tbb.org.tr/sites/default/files/raporlar/55006/bankalar/Arap%20T%C3%BCrk%20Bankas%C4%B1%20A.%C5%9E..zip
+      file: https://www.tbb.org.tr/sites/default/files/raporlar/55006/bankalar/Aytemiz%20Yat%C4%B1r%C4%B1m%20Bankas%C4%B1%20A.%C5%9E..zip
+      file: https://www.tbb.org.tr/sites/default/files/raporlar/55006/bankalar/Bank%20of%20America%20Yat%C4%B1r%C4%B1m%20Bank%20A.%C5%9E..zip
+      file: https://www.tbb.org.tr/sites/default/files/raporlar/55006/bankalar/Bank%20of%20China%20Turkey%20A.%C5%9E..zip
+      file: https://www.tbb.org.tr/sites/default/files/raporlar/55006/bankalar/BankPozitif%20Kredi%20ve%20Kalk%C4%B1nma%20Bankas%C4%B1%20A.%C5%9E..zip
+      file: https://www.tbb.org.tr/sites/default/files/raporlar/55006/bankalar/Birle%C5%9Fik%20Fon%20Bankas%C4%B1%20A.%C5%9E..zip
+      file: https://www.tbb.org.tr/sites/default/files/raporlar/55006/bankalar/Burgan%20Bank%20A.%C5%9E..zip
+      file: https://www.tbb.org.tr/sites/default/files/raporlar/55006/bankalar/Citibank%20A.%C5%9E..zip
+      file: https://www.tbb.org.tr/sites/default/files/raporlar/55006/bankalar/Colendi%20Bank%20A.%C5%9E.%20%28dijital%20banka%29.zip
+      file: https://www.tbb.org.tr/sites/default/files/raporlar/55006/bankalar/D%20Yat%C4%B1r%C4%B1m%20Bankas%C4%B1%20A.%C5%9E..zip
+      file: https://www.tbb.org.tr/sites/default/files/raporlar/55006/bankalar/Denizbank%20A.%C5%9E..zip
+      file: https://www.tbb.org.tr/sites/default/files/raporlar/55006/bankalar/Destek%20Yat%C4%B1r%C4%B1m%20Bankas%C4%B1%20A.%C5%9E..zip
+      file: https://www.tbb.org.tr/sites/default/files/raporlar/55006/bankalar/Deutsche%20Bank%20A.%C5%9E..zip
+      file: https://www.tbb.org.tr/sites/default/files/raporlar/55006/bankalar/Diler%20Yat%C4%B1r%C4%B1m%20Bankas%C4%B1%20A.%C5%9E..zip
+      file: https://www.tbb.org.tr/sites/default/files/raporlar/55006/bankalar/Enpara%20Bank%20A.%C5%9E..zip
+      file: https://www.tbb.org.tr/sites/default/files/raporlar/55006/bankalar/Fibabanka%20A.%C5%9E..zip
+      file: https://www.tbb.org.tr/sites/default/files/raporlar/55006/bankalar/Freedom%20Bank%20A.%C5%9E..zip
+      file: https://www.tbb.org.tr/sites/default/files/raporlar/55006/bankalar/GSD%20Yat%C4%B1r%C4%B1m%20Bankas%C4%B1%20A.%C5%9E..zip
+      file: https://www.tbb.org.tr/sites/default/files/raporlar/55006/bankalar/HSBC%20Bank%20A.%C5%9E..zip
+      file: https://www.tbb.org.tr/sites/default/files/raporlar/55006/bankalar/Hedef%20Yat%C4%B1r%C4%B1m%20Bankas%C4%B1%20A.%C5%9E..zip
+      file: https://www.tbb.org.tr/sites/default/files/raporlar/55006/bankalar/Hepsi%20Bank%20A.%C5%9E..zip
+      file: https://www.tbb.org.tr/sites/default/files/raporlar/55006/bankalar/ICBC%20Turkey%20Bank%20A.%C5%9E..zip
+      file: https://www.tbb.org.tr/sites/default/files/raporlar/55006/bankalar/ING%20Bank%20A.%C5%9E..zip
+      file: https://www.tbb.org.tr/sites/default/files/raporlar/55006/bankalar/Intesa%20Sanpaolo%20S.p.A..zip
+      file: https://www.tbb.org.tr/sites/default/files/raporlar/55006/bankalar/JPMorgan%20Chase%20Bank%20N.A..zip
+      file: https://www.tbb.org.tr/sites/default/files/raporlar/55006/bankalar/MUFG%20Bank%20Turkey%20A.%C5%9E..zip
+      file: https://www.tbb.org.tr/sites/default/files/raporlar/55006/bankalar/Misyon%20Yat%C4%B1r%C4%B1m%20Bankas%C4%B1%20A.%C5%9E..zip
+      file: https://www.tbb.org.tr/sites/default/files/raporlar/55006/bankalar/Nurol%20Yat%C4%B1r%C4%B1m%20Bankas%C4%B1%20A.%C5%9E..zip
+      file: https://www.tbb.org.tr/sites/default/files/raporlar/55006/bankalar/Odea%20Bank%20A.%C5%9E..zip
+      file: https://www.tbb.org.tr/sites/default/files/raporlar/55006/bankalar/Pasha%20Yat%C4%B1r%C4%B1m%20Bankas%C4%B1%20A.%C5%9E..zip
+      file: https://www.tbb.org.tr/sites/default/files/raporlar/55006/bankalar/Q%20Yat%C4%B1r%C4%B1m%20Bankas%C4%B1%20A.%C5%9E..zip
+      file: https://www.tbb.org.tr/sites/default/files/raporlar/55006/bankalar/QNB%20Bank%20A.%C5%9E..zip
+      file: https://www.tbb.org.tr/sites/default/files/raporlar/55006/bankalar/Soci%C3%A9t%C3%A9%20G%C3%A9n%C3%A9rale%20%28SA%29.zip
+      file: https://www.tbb.org.tr/sites/default/files/raporlar/55006/bankalar/Standard%20Chartered%20Yat%C4%B1r%C4%B1m%20Bankas%C4%B1%20T%C3%BCrk%20A.%C5%9E..zip
+      file: https://www.tbb.org.tr/sites/default/files/raporlar/55006/bankalar/T%C3%BCrk%20Ekonomi%20Bankas%C4%B1%20A.%C5%9E..zip
+      file: https://www.tbb.org.tr/sites/default/files/raporlar/55006/bankalar/T%C3%BCrk%20Eximbank.zip
+      file: https://www.tbb.org.tr/sites/default/files/raporlar/55006/bankalar/T%C3%BCrk%20Ticaret%20Bankas%C4%B1%20A.%C5%9E..zip
+      file: https://www.tbb.org.tr/sites/default/files/raporlar/55006/bankalar/T%C3%BCrkiye%20%C4%B0%C5%9F%20Bankas%C4%B1%20A.%C5%9E..zip
+      file: https://www.tbb.org.tr/sites/default/files/raporlar/55006/bankalar/T%C3%BCrkiye%20Cumhuriyeti%20Ziraat%20Bankas%C4%B1%20A.%C5%9E..zip
+      file: https://www.tbb.org.tr/sites/default/files/raporlar/55006/bankalar/T%C3%BCrkiye%20Garanti%20Bankas%C4%B1%20A.%C5%9E..zip
+      file: https://www.tbb.org.tr/sites/default/files/raporlar/55006/bankalar/T%C3%BCrkiye%20Halk%20Bankas%C4%B1%20A.%C5%9E..zip
+      file: https://www.tbb.org.tr/sites/default/files/raporlar/55006/bankalar/T%C3%BCrkiye%20Kalk%C4%B1nma%20ve%20Yat%C4%B1r%C4%B1m%20Bankas%C4%B1%20A.%C5%9E..zip
+      file: https://www.tbb.org.tr/sites/default/files/raporlar/55006/bankalar/T%C3%BCrkiye%20S%C4%B1nai%20Kalk%C4%B1nma%20Bankas%C4%B1%20A.%C5%9E..zip
+      file: https://www.tbb.org.tr/sites/default/files/raporlar/55006/bankalar/T%C3%BCrkiye%20Vak%C4%B1flar%20Bankas%C4%B1%20T.A.O..zip
+      file: https://www.tbb.org.tr/sites/default/files/raporlar/55006/bankalar/Turkland%20Bank%20A.%C5%9E..zip
+      file: https://www.tbb.org.tr/sites/default/files/raporlar/55006/bankalar/Yap%C4%B1%20ve%20Kredi%20Bankas%C4%B1%20A.%C5%9E..zip
+      file: https://www.tbb.org.tr/sites/default/files/raporlar/55006/bankalar/Ziraat%20Dinamik%20Banka%20A.%C5%9E.%20%28dijital%20banka%29.zip
+      file: https://www.tbb.org.tr/sites/default/files/raporlar/55007/bankalar/%C5%9Eekerbank%20T.A.%C5%9E..zip
+      file: https://www.tbb.org.tr/sites/default/files/raporlar/55007/bankalar/Akbank%20T.A.%C5%9E..zip
+      file: https://www.tbb.org.tr/sites/default/files/raporlar/55007/bankalar/Aktif%20Yat%C4%B1r%C4%B1m%20Bankas%C4%B1%20A.%C5%9E..zip
+      file: https://www.tbb.org.tr/sites/default/files/raporlar/55007/bankalar/Alternatifbank%20A.%C5%9E..zip
+      file: https://www.tbb.org.tr/sites/default/files/raporlar/55007/bankalar/Anadolubank%20A.%C5%9E..zip
+      file: https://www.tbb.org.tr/sites/default/files/raporlar/55007/bankalar/Burgan%20Bank%20A.%C5%9E..zip
+      file: https://www.tbb.org.tr/sites/default/files/raporlar/55007/bankalar/Denizbank%20A.%C5%9E..zip
+      file: https://www.tbb.org.tr/sites/default/files/raporlar/55007/bankalar/Destek%20Yat%C4%B1r%C4%B1m%20Bankas%C4%B1%20A.%C5%9E..zip
+      file: https://www.tbb.org.tr/sites/default/files/raporlar/55007/bankalar/Fibabanka%20A.%C5%9E..zip
+      file: https://www.tbb.org.tr/sites/default/files/raporlar/55007/bankalar/HSBC%20Bank%20A.%C5%9E..zip
+      file: https://www.tbb.org.tr/sites/default/files/raporlar/55007/bankalar/ING%20Bank%20A.%C5%9E..zip
+      file: https://www.tbb.org.tr/sites/default/files/raporlar/55007/bankalar/Nurol%20Yat%C4%B1r%C4%B1m%20Bankas%C4%B1%20A.%C5%9E..zip
+      file: https://www.tbb.org.tr/sites/default/files/raporlar/55007/bankalar/QNB%20Bank%20A.%C5%9E..zip
+      file: https://www.tbb.org.tr/sites/default/files/raporlar/55007/bankalar/T%C3%BCrk%20Ekonomi%20Bankas%C4%B1%20A.%C5%9E..zip
+      file: https://www.tbb.org.tr/sites/default/files/raporlar/55007/bankalar/T%C3%BCrkiye%20%C4%B0%C5%9F%20Bankas%C4%B1%20A.%C5%9E..zip
+      file: https://www.tbb.org.tr/sites/default/files/raporlar/55007/bankalar/T%C3%BCrkiye%20Cumhuriyeti%20Ziraat%20Bankas%C4%B1%20A.%C5%9E..zip
+      file: https://www.tbb.org.tr/sites/default/files/raporlar/55007/bankalar/T%C3%BCrkiye%20Garanti%20Bankas%C4%B1%20A.%C5%9E..zip
+      file: https://www.tbb.org.tr/sites/default/files/raporlar/55007/bankalar/T%C3%BCrkiye%20Halk%20Bankas%C4%B1%20A.%C5%9E..zip
+      file: https://www.tbb.org.tr/sites/default/files/raporlar/55007/bankalar/T%C3%BCrkiye%20Kalk%C4%B1nma%20ve%20Yat%C4%B1r%C4%B1m%20Bankas%C4%B1%20A.%C5%9E..zip
+      file: https://www.tbb.org.tr/sites/default/files/raporlar/55007/bankalar/T%C3%BCrkiye%20S%C4%B1nai%20Kalk%C4%B1nma%20Bankas%C4%B1%20A.%C5%9E..zip
+      file: https://www.tbb.org.tr/sites/default/files/raporlar/55007/bankalar/T%C3%BCrkiye%20Vak%C4%B1flar%20Bankas%C4%B1%20T.A.O..zip
+      file: https://www.tbb.org.tr/sites/default/files/raporlar/55007/bankalar/Yap%C4%B1%20ve%20Kredi%20Bankas%C4%B1%20A.%C5%9E..zip
+      file: https://www.tbb.org.tr/sites/default/files/raporlar/55008/ekler/Dijital-%C4%B0nternet-Mobil%20Bankac%C4%B1l%C4%B1k%20%C4%B0statistikleri-Eyl%C3%BCl%202026.pdf
+      file: https://www.tbb.org.tr/sites/default/files/raporlar/55008/ekler/Dijital-%C4%B0nternet-Mobil%20Bankac%C4%B1l%C4%B1k%20%C4%B0statistikleri-Eyl%C3%BCl%202026.xls
+      file: https://www.tbb.org.tr/sites/default/files/raporlar/55010/ekler/Uzaktan%20ve%20%C5%9Eubeden%20M%C3%BC%C5%9Fteri%20Edinimi%20%C4%B0statistikleri-Ekim%202026.pdf
+      file: https://www.tbb.org.tr/sites/default/files/raporlar/55010/ekler/Uzaktan%20ve%20%C5%9Eubeden%20M%C3%BC%C5%9Fteri%20Edinimi%20%C4%B0statistikleri-Ekim%202026.xlsx
+200    274432   1.7s application/vnd.ms-excel https://www.tbb.org.tr/sites/default/files/raporlar/54993/ekler/%C3%87a%C4%9Fr%C4%B1%20Merkezi%20%C4%B0statistikleri-Eyl%C3%BCl%202026.xls 
+200    141800   1.1s application/vnd.openxmlformats-officedocument https://www.tbb.org.tr/sites/default/files/raporlar/54999/ekler/Banka%20%C3%87al%C4%B1%C5%9Fan%20ve%20%C5%9Eube%20Say%C4%B1lar%C4%B1-Eyl%C3%BCl%202026.xlsx 
+200    458752   1.8s application/vnd.ms-excel https://www.tbb.org.tr/sites/default/files/raporlar/55008/ekler/Dijital-%C4%B0nternet-Mobil%20Bankac%C4%B1l%C4%B1k%20%C4%B0statistikleri-Eyl%C3%BCl%202026.xls 
+200     36666   1.2s text/html; charset=UTF-8 https://www.riskmerkezi.org/istatistiki-raporlar 
+      rm: https://basvuru.riskmerkezi.org/rmbasvuru/basvurubilgileri.xhtml
+      rm: https://basvuru.riskmerkezi.org/rmbasvuru/raporteslim.xhtml
+      rm: https://egitimportali.tbb.org.tr/
+      rm: https://fonts.googleapis.com/css2?family=Roboto+Condensed:ital,wght@0,200;0,400;0,500;0,600;1,200;1,400;1,500&display=swap
+      rm: https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,300;0,400;0,500;1,300;1,400;1,500&display=swap
+      rm: https://uye.riskmerkezi.org/
+      rm: https://verisistemi.tbb.org.tr/index.php?/tbb/report_rm
+      rm: https://www.riskmerkezi.org/
+      rm: https://www.riskmerkezi.org/duyurular
+      rm: https://www.riskmerkezi.org/duzenlemeler
+      rm: https://www.riskmerkezi.org/duzenlemeler/diger-duzenlemeler
+      rm: https://www.riskmerkezi.org/duzenlemeler/kanun
+      rm: https://www.riskmerkezi.org/duzenlemeler/yonetmelikler
+      rm: https://www.riskmerkezi.org/en/statistical-reports
+      rm: https://www.riskmerkezi.org/haberdar-et
+      rm: https://www.riskmerkezi.org/iletisim-bilgileri
+      rm: https://www.riskmerkezi.org/istatistiki-raporlar
+      rm: https://www.riskmerkezi.org/kullanim-kosullari
+      rm: https://www.riskmerkezi.org/risk-merkezi
+      rm: https://www.riskmerkezi.org/risk-merkezi-raporu
+      rm: https://www.riskmerkezi.org/risk-merkezi-raporu/e-devlet
+      rm: https://www.riskmerkezi.org/risk-merkezi-raporu/hakkinda
+      rm: https://www.riskmerkezi.org/risk-merkezi/kilometre-taslari
+      rm: https://www.riskmerkezi.org/risk-merkezi/risk-merkezi-hakkinda
+      rm: https://www.riskmerkezi.org/risk-merkezi/risk-merkezi-yonetim
+      rm: https://www.riskmerkezi.org/risk-merkezi/risk-merkezi-yonetimi-baskanlari
+      rm: https://www.riskmerkezi.org/risk-merkezi/uyeler
+      rm: https://www.riskmerkezi.org/sikca-sorulan-sorular
+      rm: https://www.riskmerkezi.org/sites/default/files/2025-01/rmistatistiktakvimi.pdf
+      rm: https://www.riskmerkezi.org/sites/default/files/css/css_5QERiFlBn1jrOLBLj1Lzkr3HMvEDvwAFkaG1sKsWgd0.css?delta=0&language=tr&theme=riskmerkezi&include=eJxtkGtuxDAIhC-UTY4UEXuyQcEmAtxue_pafajytn9A8w1IDBsiYCselzryurN06csdFUYyJTUsVa2Q8DsmtDWpnozeyiVMNWH5D64ZOzWJCY8QrueSrV0k87ecLjK6G12H_zi_ZG71apuwH8iTsZ8FduKdF1If9EaOEfi8GSgna2X747QIrf6M9x7ulrSGqTx7LVg4GONS1tQKagxwV-2PG9DRL3lC7EHRC59861nVhMYBB1k6BhQcgsnfPFC-Ir8wXn35rHPR3AQfDYOz3Q
+      rm: https://www.riskmerkezi.org/sites/default/files/css/css_Pju8gRBXX4lCO11IndpxlvJI0EuzIoxiGhFVDxOwr90.css?delta=1&language=tr&theme=riskmerkezi&include=eJxtkGtuxDAIhC-UTY4UEXuyQcEmAtxue_pafajytn9A8w1IDBsiYCselzryurN06csdFUYyJTUsVa2Q8DsmtDWpnozeyiVMNWH5D64ZOzWJCY8QrueSrV0k87ecLjK6G12H_zi_ZG71apuwH8iTsZ8FduKdF1If9EaOEfi8GSgna2X747QIrf6M9x7ulrSGqTx7LVg4GONS1tQKagxwV-2PG9DRL3lC7EHRC59861nVhMYBB1k6BhQcgsnfPFC-Ir8wXn35rHPR3AQfDYOz3Q
+      rm: https://www.riskmerkezi.org/themes/custom/riskmerkezi/favicon.ico
+      rm: https://www.tbb.org.tr/faaliyetler/teknoloji-ve-odeme-sistemleri/guvenlik/pdf/1299
+      rm: https://www.tbb.org.tr/tr
