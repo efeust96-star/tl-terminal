@@ -4,6 +4,8 @@ name: Refresh EVDS data
 on:
   schedule:
     - cron: '47 7 * * 1-5'    # 10:47 Istanbul (UTC+3)
+    - cron: '17 12 * * 1-5'   # 15:17 Istanbul: the CBRT publishes the previous day's analytical balance sheet at 14:30
+    - cron: '43 14 * * 1-5'   # 17:43 Istanbul: late publications
   workflow_dispatch:            # "Run workflow" button in the Actions tab
   push:
     branches: [main]

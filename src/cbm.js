@@ -167,13 +167,16 @@
     const out = [];
     A02.filter((p) => p.d >= '2025-01-01').forEach((p) => {
       const u = last(usd, +p.x), l = A10.get(p.d); if (!u || !isN(l)) return;
-      const ab = (p.y - l) / u.y / 1e6, f = last(off, +p.x), n = last(nd, +p.x), sw = swAt(+p.x), o = last(own, +p.x), g = last(au, +p.x);
+      const ab = (p.y - l) / u.y / 1e6, f = last(off, +p.x), n = last(nd, +p.x), sw = swAt(+p.x), o = last(own, +p.x), g = au.find((a) => +a.x === +p.x);   // gold: that day's close only
       out.push({ x: p.x, d: p.d, usd: u.y, ab, sw, nir: f ? f.r.nir + (ab - f.r.nir_ab) : null, nd: n ? n.y : null, oz: o ? o.y : null, au: g ? g.y : null });
     });
     out.forEach((r, i) => {
       r.lvl = isN(r.nir) && isN(r.sw) && isN(r.nd) ? r.nir - r.sw + r.nd : null;
       const q = out[i - 1]; if (!q) return;
-      r.gold = isN(r.oz) && isN(r.au) && isN(q.au) ? r.oz * (r.au - q.au) / 1e9 : 0;
+      // the balance sheet values gold during the day, between two Borsa İstanbul closes: use the change in the average of
+      // the day's and the previous day's close, i.e. half the change over two days (fits published daily estimates best)
+      const q2 = out[i - 2]; r.gp = !(isN(r.oz) && isN(r.au) && q2 && isN(q2.au));
+      r.gold = r.gp ? (isN(r.oz) && isN(r.au) && isN(q.au) ? r.oz * (r.au - q.au) / 1e9 : 0) : r.oz * (r.au - q2.au) / 2 / 1e9;
       r.dfx = r.ab - q.ab - r.gold; r.dsw = isN(r.sw) && isN(q.sw) ? -(r.sw - q.sw) : 0; r.chg = r.dfx + r.dsw;
     });
     return out;
@@ -188,6 +191,6 @@
     const r = daily().filter((x) => isN(x.chg)).slice(-15).reverse(); tb.replaceChildren();
     const td = (tr, t, c) => { const x = tr.insertCell(); x.textContent = t; if (c) x.className = c; return x; };
     const tone = (c, v) => { c.classList.toggle('up', v > 0.05); c.classList.toggle('dn', v < -0.05); return c; };
-    r.forEach((x) => { const tr = tb.insertRow(); td(tr, TT.dt(x.x), 'mu'); td(tr, N(x.usd, 4), 'r mu'); tone(td(tr, SG(x.dfx + x.gold, 2), 'r'), x.dfx + x.gold); td(tr, SG(x.gold, 2), 'r mu'); tone(td(tr, SG(x.dsw, 2), 'r'), x.dsw); tone(td(tr, SG(x.chg, 2), 'r yl'), x.chg); td(tr, isN(x.lvl) ? SG(x.lvl, 1) : '—', 'r'); });
-    const cap = tb.closest('.bd') && tb.closest('.bd').querySelector('[data-cap]'); const L = r[0]; if (cap && L) cap.textContent = '$ bn. Own gold ≈ ' + N(L.oz * OZ / 1e6, 0) + ' t valued at the Borsa İstanbul close (' + N(L.au, 0) + ' $/oz). Swaps outside the market book are taken from the latest IRFCL month-end and held constant in between.'; }));
+    r.forEach((x) => { const tr = tb.insertRow(); td(tr, TT.dt(x.x), 'mu'); td(tr, N(x.usd, 4), 'r mu'); tone(td(tr, SG(x.dfx + x.gold, 2), 'r'), x.dfx + x.gold); td(tr, x.gp ? 'pending' : SG(x.gold, 2), 'r mu'); tone(td(tr, SG(x.dsw, 2), 'r'), x.dsw); tone(td(tr, SG(x.chg, 2), 'r yl'), x.chg); td(tr, isN(x.lvl) ? SG(x.lvl, 1) : '—', 'r'); });
+    const cap = tb.closest('.bd') && tb.closest('.bd').querySelector('[data-cap]'); const L = r[0]; if (cap && L) cap.textContent = '$ bn. Own gold ≈ ' + N(L.oz * OZ / 1e6, 0) + ' t valued at the average of two Borsa İstanbul closes (latest ' + (isN(L.au) ? N(L.au, 0) + ' $/oz' : 'not yet published') + '); “pending”: the gold price for that day is not in EVDS yet, so its effect is not removed. Swaps outside the market book are taken from the latest IRFCL month-end and held constant in between.'; }));
 })();
