@@ -1,4 +1,4 @@
-02.12.2026 13:20
+02.12.2026 16:58
 bie_pbpanal1: 14 rows fetched, 202 stored
 bie_pbpanal2: 14 rows fetched, 202 stored
 bie_pbtablo2: 14 rows fetched, 202 stored
@@ -59,13 +59,13 @@ bie_kt100h: 9 rows fetched, 569 stored
 bie_kt200h: 9 rows fetched, 464 stored
 bie_mt100h: 9 rows fetched, 569 stored
 bie_mt200h: 9 rows fetched, 464 stored
-bie_fs101a: 13 rows fetched, 154 stored
-bie_kt210a: 13 rows fetched, 171 stored
-bie_kt210aks: 13 rows fetched, 105 stored
-bie_mt210ags: 13 rows fetched, 201 stored
-bie_kt210aisl: 13 rows fetched, 171 stored
-bie_mt210ak: 13 rows fetched, 201 stored
-bie_mt210as: 13 rows fetched, 178 stored
+bie_fs101a: 14 rows fetched, 155 stored
+bie_kt210a: 14 rows fetched, 172 stored
+bie_kt210aks: 14 rows fetched, 106 stored
+bie_mt210ags: 14 rows fetched, 202 stored
+bie_kt210aisl: 14 rows fetched, 172 stored
+bie_mt210ak: 14 rows fetched, 202 stored
+bie_mt210as: 14 rows fetched, 179 stored
 bie_reesavans: 41 rows fetched, 3989 stored
 bie_kybkatfon: 8 rows fetched, 568 stored
 bie_tldthvade: 8 rows fetched, 307 stored
@@ -259,7 +259,7 @@ bie_ursaat21: 8 rows fetched, 70 stored
 bie_isgucgrd: 9 rows fetched, 71 stored
 bie_isgucgrdmtea: 9 rows fetched, 71 stored
 bie_isgucgrdtea: 9 rows fetched, 71 stored
-bie_abanlbil: 27 rows fetched, 2739 stored
+bie_abanlbil: 28 rows fetched, 2740 stored
 bie_apifon: 28 rows fetched, 2740 stored
 bie_bisttlref: 28 rows fetched, 1963 stored
 bie_fxswap: 0 rows fetched, 547 stored
