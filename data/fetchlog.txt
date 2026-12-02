@@ -1,10 +1,10 @@
-01.12.2026 13:40
+02.12.2026 11:54
 cb_ab: 6 rows
 cb_res: 6 rows
 cb_liqd: 10 rows
 cb_irfcl: 3 rows
 cb_m: 4 rows
-cb_fx: NEW, 762 rows of history
+cb_fx: 29 rows
 mc_gdp: 3 rows
 mc_sec: 3 rows
 mc_lab: 3 rows
@@ -40,7 +40,7 @@ ed_stm: 2 rows
 ed_rm: 4 rows
 ed_ds: 2 rows
 ed_wk: 5 rows
-rs_lr: 3 rows
+rs_lr: 4 rows
 und_tih: 3 rows
 und_tit: 3 rows
 und_yih: 3 rows
