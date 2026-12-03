@@ -185,13 +185,16 @@ def fetch(f, theme):
     dn = [hdr[i] for i in dcols]
     dims = {d: {'name': hl.get(d, d)} for d in dn}
     lab = lambda di, code: labels.get((di, code)) or code
+    for old in (OUT / 'd').glob(f['id'] + '*.json'):   # the flow's previous files (a frequency may have gone)
+        if old.stem == f['id'] or old.stem.startswith(f['id'] + '__'): old.unlink()
+    FQ = {'AYLIK': 'M', 'ÜÇ AYLIK': 'Q', 'YILLIK': 'A', 'ALTI AYLIK': 'S', 'HAFTALIK': 'W', 'GÜNLÜK': 'D'}
     files = []
     for fq, ser in data.items():
         keys = sorted(ser)
         vary = [i for i in range(len(dn)) if len({k[i] for k in keys}) > 1]
         fixed = {(dims.get(dn[i]) or {}).get('name', dn[i]): lab(i, keys[0][i]) for i in range(len(dn)) if i not in vary and keys[0][i] not in ('_Z', '_T', '')}
         ds = sorted({d for s in ser.values() for d in s})
-        out = {'g': f['id'] if len(data) == 1 else f['id'] + '__' + fq[0], 't': f['tr'] or f['en'], 'f': fq, 'theme': theme,
+        out = {'g': f['id'] if len(data) == 1 else f['id'] + '__' + FQ.get(fq, 'X'), 't': f['tr'] or f['en'], 'f': fq, 'theme': theme,
                'c': ['.'.join(k) for k in keys], 'n': [' · '.join(lab(i, k[i]) for i in vary) or (f['tr'] or f['id']) for k in keys],
                'd': ds, 'v': [[ser[k].get(d) for d in ds] for k in keys],
                'dims': [{'id': dn[i], 'name': (dims.get(dn[i]) or {}).get('name', dn[i]), 'codes': {k[i]: lab(i, k[i]) for k in keys}} for i in vary], 'fixed': fixed}
