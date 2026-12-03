@@ -1708,17 +1708,69 @@ table.hm td { padding: 3px 6px; }
   </section>
 <!-- TBB:END -->
 <!-- TUIK:BEGIN -->
-  <!-- Consumer and producer prices (placeholder until its data arrive) -->
+  <!-- TÜİK: CONSUMER AND PRODUCER PRICES (tuik/d/, loaded on demand) -->
   <section class="page" id="ue" hidden>
-<div class="fnbar" role="tablist"><button data-fn="UE0" aria-selected="true"><b>UE0</b>Yakında</button></div>
-<div class="fsub" data-fn="UE0"><div style="margin-top:4px"><div class="pn"><h2><span class="n">SOON</span>Consumer and producer prices<span class="s">being downloaded</span></h2><div class="bd"><p class="note" style="margin:0">The CPI tables (item by item, contributions, core measures) are next in TÜİK’s download queue and will appear here after the next scheduled run. Meanwhile every table that has arrived can be opened in the <a href="#" data-go="ub/UDAT">data browser</a>.</p></div></div></div></div>
+<div class="kv">
+      <div><div class="l">CPI Y/Y</div><div class="v" data-kv="1" data-draw="ue-k-yy">—</div><div class="c" data-kv="1" data-draw="ue-k-yy-c">—</div></div>
+      <div><div class="l">CPI M/M</div><div class="v" data-kv="1" data-draw="ue-k-mm">—</div><div class="c" data-kv="1" data-draw="ue-k-mm-c">—</div></div>
+      <div><div class="l">CPI SA 3M ANN.</div><div class="v" data-kv="1" data-draw="ue-k-sa">—</div><div class="c" data-kv="1" data-draw="ue-k-sa-c">—</div></div>
+      <div><div class="l">CORE C Y/Y</div><div class="v" data-kv="1" data-draw="ue-k-c">—</div><div class="c" data-kv="1" data-draw="ue-k-c-c">—</div></div>
+      <div><div class="l">CORE C SA 3M ANN.</div><div class="v" data-kv="1" data-draw="ue-k-cs">—</div><div class="c" data-kv="1" data-draw="ue-k-cs-c">—</div></div>
+      <div><div class="l">SERVICES Y/Y</div><div class="v" data-kv="1" data-draw="ue-k-sv">—</div><div class="c" data-kv="1" data-draw="ue-k-sv-c">—</div></div>
+    </div>
+<div style="margin-top:4px"><div class="pn"><h2><span class="n">STORY</span>Prices<span class="s">written from the latest data on this page</span></h2><div class="bd"><div data-draw="ue-story"></div><p class="note" data-draw="ue-asof"></p></div></div></div>
+
+<div style="margin-top:4px"><div class="pn"><h2><span class="n">GUIDE</span>How to read this page<span class="s">one minute primer</span></h2><div class="bd"><p class="note" style="margin:0">The <b>CPI</b> measures the price of a fixed basket of about 400 goods and services (2025 = 100, 13 groups, 199 subclasses). <b>Weights</b> are households’ spending shares. A group’s <b>contribution</b> is its weight times its price change, so the contributions add up to headline inflation. <b>Core</b> measures leave out volatile items; <b>seasonally adjusted</b> three-month rates show the current pace.</p></div></div></div>
+<div class="fnbar" style="margin-top:4px" role="tablist"><button data-fn="CPI" aria-selected="true"><b>CPI</b>Tüketici fiyatları</button><button data-fn="PPI" aria-selected="false"><b>PPI</b>Üretici fiyatları</button></div>
+<div class="fsub" data-fn="CPI">
+<div class="g w2" style="margin-top:4px">
+<div class="pn"><h2><span class="n">CPI 1</span>Inflation and its parts<span class="s">annual % change · DF_TUFE_SDMX_TT01, DF_TUFE_SDMX_TT06 </span></h2><div class="bd"><div class="tt-chart" style="min-height:320px" data-draw="ue-c-yy" aria-label="Inflation and its parts"></div><p class="note">Core C leaves out energy, food, alcohol, tobacco and gold; B also keeps processed food.</p></div></div>
+<div class="pn"><h2><span class="n">CPI 2</span>Underlying momentum<span class="s">seasonally adjusted, 3-month change at an annual rate, % · DF_TUFE_SDMX_TT05 </span></h2><div class="bd"><div class="tt-chart" style="min-height:320px" data-draw="ue-c-sa" aria-label="Underlying momentum"></div><p class="note">The quickest read on where inflation is heading: compare it with the annual rate.</p></div></div>
+</div>
+<div style="margin-top:4px"><div class="pn"><h2><span class="n">CPI 3</span>Inflation by expenditure group, month by month<span class="s">annual % change · shading: above (red) or below (green) headline inflation · DF_TUFE_SDMX_TT01, DF_TUFE_SDMX_TT08 </span></h2><div class="bd"><div data-draw="ue-c-grp"></div><p class="note">Weights are 2026 spending shares, %.</p></div></div></div>
+<div class="g w2" style="margin-top:4px">
+<div class="pn"><h2><span class="n">CPI 4</span>What makes up annual inflation<span class="s">contribution of each group, percentage points · DF_TUFE_SDMX_TT03 </span></h2><div class="bd"><div class="tt-chart" style="min-height:320px" data-draw="ue-c-ctb" aria-label="What makes up annual inflation"></div><p class="note">The bars add up to the annual CPI rate.</p></div></div>
+<div class="pn"><h2><span class="n">CPI 5</span>This month’s biggest movers<span class="s">contribution to the monthly change, pp · DF_TUFE_SDMX_TT02, DF_TUFE_SDMX_TT04 </span></h2><div class="bd"><div data-draw="ue-c-top"></div></div></div>
+</div>
+<div class="g w2" style="margin-top:4px">
+<div class="pn"><h2><span class="n">CPI 6</span>How broad is inflation?<span class="s">share of the basket by annual price change · DF_TUFE_SDMX_TT02, DF_TUFE_SDMX_TT04 </span></h2><div class="bd"><div data-draw="ue-c-dist"></div></div></div>
+<div class="pn"><h2><span class="n">CPI 7</span>Every item in the basket<span class="s">199 subclasses · DF_TUFE_SDMX_TT02 </span></h2><div class="bd"><p class="note" data-cap="1" style="margin:0 0 4px"></p><div class="tw"><table class="tb hm"><thead><tr><th>Item</th><th class="r">Weight</th><th class="r">m/m</th><th class="r">y/y</th><th class="r">Contrib. m/m</th></tr></thead><tbody data-draw="ue-c-sub"></tbody></table></div></div></div>
+</div>
+</div>
+<div class="fsub" data-fn="PPI" hidden>
+<div style="margin-top:4px"><div class="pn"><h2><span class="n">PPI 1</span>Consumer and producer prices<span class="s">annual % change · DF_HUFE_EDO_V1, DF_TARIM_URUNLERI_UFE_DEGISIM_V1, EVDS tufe1yi </span></h2><div class="bd"><div class="tt-chart" style="min-height:320px" data-draw="ue-p-all" aria-label="Consumer and producer prices"></div><p class="note">Producer prices lead consumer goods prices by a few months; services PPI tracks wages and rents.</p></div></div></div>
+<div class="g w2" style="margin-top:4px">
+<div class="pn"><h2><span class="n">PPI 2</span>Services producer prices by sector<span class="s">annual % change · DF_HUFE_EDO_V1 </span></h2><div class="bd"><div data-draw="ue-p-hufe"></div></div></div>
+<div class="pn"><h2><span class="n">PPI 3</span>Farm-gate prices by product group<span class="s">annual % change · DF_TARIM_URUNLERI_UFE_DEGISIM_V1 </span></h2><div class="bd"><div data-draw="ue-p-agr"></div></div></div>
+</div>
+</div>
   </section>
   <!-- TÜİK: PRODUCTION, TURNOVER AND CONSTRUCTION (tuik/d/, loaded on demand) -->
   <section class="page" id="ua" hidden>
+<div class="kv">
+      <div><div class="l">INDUSTRIAL PROD. Y/Y</div><div class="v" data-kv="1" data-draw="ua-k-ip">—</div><div class="c" data-kv="1" data-draw="ua-k-ip-c">—</div></div>
+      <div><div class="l">MANUFACTURING 3M</div><div class="v" data-kv="1" data-draw="ua-k-mf">—</div><div class="c" data-kv="1" data-draw="ua-k-mf-c">—</div></div>
+      <div><div class="l">CAPITAL GOODS Y/Y</div><div class="v" data-kv="1" data-draw="ua-k-cap">—</div><div class="c" data-kv="1" data-draw="ua-k-cap-c">—</div></div>
+      <div><div class="l">HIGH-TECH Y/Y</div><div class="v" data-kv="1" data-draw="ua-k-ht">—</div><div class="c" data-kv="1" data-draw="ua-k-ht-c">—</div></div>
+      <div><div class="l">TURNOVER Y/Y</div><div class="v" data-kv="1" data-draw="ua-k-trn">—</div><div class="c" data-kv="1" data-draw="ua-k-trn-c">—</div></div>
+      <div><div class="l">CONSTRUCTION Y/Y</div><div class="v" data-kv="1" data-draw="ua-k-ins">—</div><div class="c" data-kv="1" data-draw="ua-k-ins-c">—</div></div>
+    </div>
+<div style="margin-top:4px"><div class="pn"><h2><span class="n">STORY</span>Activity<span class="s">written from the latest data on this page</span></h2><div class="bd"><div data-draw="ua-story"></div><p class="note" data-draw="ua-asof"></p></div></div></div>
 
 <div style="margin-top:4px"><div class="pn"><h2><span class="n">GUIDE</span>How to read this page<span class="s">one minute primer</span></h2><div class="bd"><p class="note" style="margin:0">TÜİK’s short-term business statistics. <b>Production</b> indices measure volume (real output); <b>turnover</b> indices measure sales in current lira, so with high inflation they rise mostly because of prices. “Calendar adjusted” removes the effect of working days and holidays; “seasonally adjusted” also removes the usual pattern of the year.</p></div></div></div>
-<div class="fnbar" style="margin-top:4px" role="tablist"><button data-fn="TRN" aria-selected="true"><b>TRN</b>Ciro endeksleri</button><button data-fn="INS" aria-selected="false"><b>INS</b>İnşaat üretimi</button></div>
-<div class="fsub" data-fn="TRN">
+<div class="fnbar" style="margin-top:4px" role="tablist"><button data-fn="IPI" aria-selected="true"><b>IPI</b>Sanayi üretimi</button><button data-fn="TRN" aria-selected="false"><b>TRN</b>Ciro endeksleri</button><button data-fn="INS" aria-selected="false"><b>INS</b>İnşaat üretimi</button></div>
+<div class="fsub" data-fn="IPI">
+<div class="g w2" style="margin-top:4px">
+<div class="pn"><h2><span class="n">IPI 1</span>Industrial production<span class="s">2021 = 100, calendar and seasonally adjusted · DF_SANAYI_URETIM_ENDEKS_ANA_C </span></h2><div class="bd"><div class="tt-chart" style="min-height:320px" data-draw="ua-p-main" aria-label="Industrial production"></div></div></div>
+<div class="pn"><h2><span class="n">IPI 2</span>By type of goods<span class="s">% y/y, 3-month average, calendar adjusted · DF_SANAYI_URETIM_ENDEKS_ANA_C </span></h2><div class="bd"><div class="tt-chart" style="min-height:320px" data-draw="ua-p-mig" aria-label="By type of goods"></div><p class="note">Capital goods signal investment; durable consumer goods signal household demand.</p></div></div>
+</div>
+<div class="g w2" style="margin-top:4px">
+<div class="pn"><h2><span class="n">IPI 3</span>Which industries grow and shrink<span class="s">% y/y, 3-month average · DF_SANAYI_URETIM_ENDEKS_ANA_C </span></h2><div class="bd"><div data-draw="ua-p-sec"></div></div></div>
+<div class="pn"><h2><span class="n">IPI 4</span>By technology level<span class="s">2021 = 100, seasonally adjusted · DF_SANAYI_URETIM_ENDEKS_ANA_C </span></h2><div class="bd"><div class="tt-chart" style="min-height:300px" data-draw="ua-p-tech" aria-label="By technology level"></div></div></div>
+</div>
+<div style="margin-top:4px"><div class="pn"><h2><span class="n">IPI 5</span>Every industry<span class="s">latest month · DF_SANAYI_URETIM_ENDEKS_ANA_C </span></h2><div class="bd"><p class="note" data-cap="1" style="margin:0 0 4px"></p><div class="tw"><table class="tb hm"><thead><tr><th>Indicator</th><th class="r">Latest</th><th class="r">Date</th><th class="r">Δ prev.</th><th class="r">Δ 1 year</th></tr></thead><tbody data-draw="ua-p-tbl"></tbody></table></div></div></div></div>
+</div>
+<div class="fsub" data-fn="TRN" hidden>
 <div class="g w2" style="margin-top:4px">
 <div class="pn"><h2><span class="n">TRN 1</span>Turnover across the economy<span class="s">2021 = 100, calendar and seasonally adjusted, nominal, since 2021 · DF_CIRO_ENDEKS_DEGISIM_C </span></h2><div class="bd"><div class="tt-chart" style="min-height:320px" data-draw="ua-c-main" aria-label="Turnover across the economy"></div><p class="note">Turnover is in current prices: with high inflation it mostly shows prices. Compare the sectors with each other, or deflate them in the calculator.</p></div></div>
 <div class="pn"><h2><span class="n">TRN 2</span>Manufacturers’ sales at home and abroad<span class="s">% y/y, calendar adjusted · DF_CIRO_ENDEKS_DEGISIM_C </span></h2><div class="bd"><div class="tt-chart" style="min-height:300px" data-draw="ua-c-dom" aria-label="Manufacturers’ sales at home and abroad"></div><p class="note">Foreign turnover tracks the lira’s exchange rate and export demand; domestic turnover tracks prices and home demand.</p></div></div>
@@ -1809,10 +1861,24 @@ table.hm td { padding: 3px 6px; }
 <div style="margin-top:4px"><div class="pn"><h2><span class="n">CNF 5</span>Every survey question<span class="s">latest month · DF_GUVEN_ENDEKS_SEKTOREL_EGILIM_SDMX </span></h2><div class="bd"><p class="note" data-cap="1" style="margin:0 0 4px"></p><div class="tw"><table class="tb hm"><thead><tr><th>Indicator</th><th class="r">Latest</th><th class="r">Date</th><th class="r">Δ prev.</th><th class="r">Δ 1 year</th></tr></thead><tbody data-draw="ut-g-tbl"></tbody></table></div></div></div></div>
 </div>
   </section>
-  <!-- Provinces and regions (placeholder until its data arrive) -->
+  <!-- TÜİK: PROVINCES AND REGIONS (tuik/d/, loaded on demand) -->
   <section class="page" id="ui" hidden>
-<div class="fnbar" role="tablist"><button data-fn="UI0" aria-selected="true"><b>UI0</b>Yakında</button></div>
-<div class="fsub" data-fn="UI0"><div style="margin-top:4px"><div class="pn"><h2><span class="n">SOON</span>Provinces and regions<span class="s">being downloaded</span></h2><div class="bd"><p class="note" style="margin:0">Provincial GDP and the population register are being downloaded by the scheduled job. Meanwhile every table that has arrived can be opened in the <a href="#" data-go="ub/UDAT">data browser</a>.</p></div></div></div></div>
+<div style="margin-top:4px"><div class="pn"><h2><span class="n">STORY</span>Provinces<span class="s">written from the latest data on this page</span></h2><div class="bd"><div data-draw="ui-story"></div><p class="note" data-draw="ui-asof"></p></div></div></div>
+
+<div style="margin-top:4px"><div class="pn"><h2><span class="n">GUIDE</span>How to read this page<span class="s">one minute primer</span></h2><div class="bd"><p class="note" style="margin:0">TÜİK’s <b>regional accounts</b> split GDP across 12 regions (NUTS-1), 26 sub-regions and 81 provinces, with a lag of about a year. Population comes from the <b>address-based register</b> (ADNKS), updated every year at the end of December. For bank deposits, loans and branches by province see the BDDK FinTürk and TBB pages.</p></div></div></div>
+<div class="fnbar" style="margin-top:4px" role="tablist"><button data-fn="REG" aria-selected="true"><b>REG</b>İller ve bölgeler</button></div>
+<div class="fsub" data-fn="REG">
+<div style="margin-top:4px"><div class="pn"><h2><span class="n">REG 1</span>All 81 provinces<span class="s">ranked by population · DF_ADNKS_T30, DF_ADNKS_T29, DF_ADNKS_T23, DF_UH_BH_KISI_BASI </span></h2><div class="bd"><p class="note" data-cap="1" style="margin:0 0 4px"></p><div class="tw"><table class="tb hm"><thead><tr><th>#</th><th class="r">Province</th><th class="r">Population</th><th class="r">Since 2015</th><th class="r">Growth ‰</th><th class="r">Density</th><th class="r">Median age</th><th class="r">GDP per head</th></tr></thead><tbody data-draw="ui-r-tbl"></tbody></table></div></div></div></div>
+<div class="g w2" style="margin-top:4px">
+<div class="pn"><h2><span class="n">REG 2</span>Richest and poorest provinces<span class="s">GDP per head, US dollars · DF_UH_BH_KISI_BASI </span></h2><div class="bd"><div data-draw="ui-r-gdp"></div></div></div>
+<div class="pn"><h2><span class="n">REG 3</span>Growing and shrinking provinces<span class="s">annual population growth, ‰ · DF_ADNKS_T29 </span></h2><div class="bd"><div data-draw="ui-r-pop"></div></div></div>
+</div>
+<div class="g w2" style="margin-top:4px">
+<div class="pn"><h2><span class="n">REG 4</span>Regional income gaps<span class="s">GDP per head, Türkiye = 100, 12 NUTS-1 regions · DF_UH_BH_KISI_BASI </span></h2><div class="bd"><div class="tt-chart" style="min-height:320px" data-draw="ui-r-reg" aria-label="Regional income gaps"></div></div></div>
+<div class="pn"><h2><span class="n">REG 5</span>Who drives growth<span class="s">contribution of each region to GDP growth, pp · DF_UH_BH_KATKI </span></h2><div class="bd"><div class="tt-chart" style="min-height:320px" data-draw="ui-r-ctb" aria-label="Who drives growth"></div></div></div>
+</div>
+<div style="margin-top:4px"><div class="pn"><h2><span class="n">REG 6</span>What each region produces<span class="s">sector shares of gross value added · DF_UH_BH_PAY_SEKTOREL </span></h2><div class="bd"><div data-draw="ui-r-sec"></div></div></div></div>
+</div>
   </section>
   <!-- TÜİK · HMB: PUBLIC FINANCE (Treasury and Finance Ministry statistics via EVDS; data loaded on demand from data45/) -->
   <section class="page" id="uk" hidden>
