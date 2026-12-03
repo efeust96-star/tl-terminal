@@ -254,7 +254,7 @@
       return Promise.all(keys.map((k) => ld(parFile(ix, k)).then(() => [k, store[parFile(ix, k)]])).concat(lf.map((g) => ld(g).then(() => ['~' + g, store[g]])))).then((a) => {
         const R = {}, L = []; a.forEach(([k, j]) => { if (k[0] === '~') L.push(j); else R[k] = j; });
         if (L.length) R.loan = sumJ(L);
-        return popData().catch(() => null).then(() => R);
+        return Promise.all([popData().catch(() => null), cpiData().catch(() => null)]).then(() => R);
       });
     }).catch((e) => { RDP = null; throw e; }));
   }
@@ -270,13 +270,22 @@
       Object.entries(dm).forEach(([c, l]) => { if (c === '_T') return; const m = new Map(); U.one(POPG, { IKAMET_YERI: c, ADNKS_GOSTERGE: 'NUFUS_TAHMINI' }).forEach((q) => m.set(+q.d.slice(0, 4), q.y)); U.one(POPG, { IKAMET_YERI: c, ADNKS_GOSTERGE: 'NUFUS' }).forEach((q) => m.set(+q.d.slice(0, 4), q.y));
         M[c === 'TR' ? 'Tüm Bölgeler' : l] = m; const r = NUTS[c.slice(0, 3)]; if (c.length === 5 && r) { const rm = REG[r] || (REG[r] = new Map()); m.forEach((v, y) => rm.set(y, (rm.get(y) || 0) + v)); } });
       Object.entries(REG).forEach(([r, m]) => { if (!M[r]) M[r] = m; });
+      const TOT = new Map(); Object.values(REG).forEach((m) => m.forEach((v, y) => TOT.set(y, (TOT.get(y) || 0) + v))); const tr = M['Tüm Bölgeler'] || new Map(); TOT.forEach((v, y) => { if (!tr.has(y)) tr.set(y, v); }); M['Tüm Bölgeler'] = tr;
       return (POPM = M);
     }).catch((e) => { POPP = null; throw e; }));
   }
   // population of a province or region in year y (the latest year stands in for the year after it)
   function popOf(n, y) { if (!POPM) return null; const m = POPM[PALIAS[n] || n]; if (!m) return null; if (m.has(y)) return m.get(y); const mx = Math.max(...m.keys()); return y === mx + 1 ? m.get(mx) : null; }
   const PCK = { dep: [1e9, 'TL per person'], sav: [1e9, 'TL per person'], fx: [1e9, 'TL per person'], com: [1e9, 'TL per person'], gold: [1e9, 'TL per person'], loan: [1e9, 'TL per person'], st: [1e4, 'per 10,000 people'], atm: [1e4, 'per 10,000 people'], pos: [1e3, 'per 1,000 people'], mer: [1e3, 'per 1,000 people'] };
-  const PCDRAW = ['l-rank', 'l-tbl', 'l-c-dep', 'l-c-net', 'l-c-pos', 'l-r-dep', 'l-r-br', 'l-pc', 'l-k-dep-c', 'l-k-br-c'];
+  // real terms: deflated by December CPI (EVDS, 2003 = 100) to the prices of the latest year in the data
+  let REAL = false; try { REAL = localStorage.getItem('tt-treal') === '1'; } catch (e) { /* */ }
+  let CPIY = null;
+  function cpiData() { return ld('tukfiy2003').then(() => { const j = store.tukfiy2003; const i = j.I['TUFE'] != null ? j.I['TUFE'] : 0; const m = new Map(); j.d.forEach((d, t) => { if (d.slice(5, 7) === '12' && j.v[i][t] != null) m.set(+d.slice(0, 4), j.v[i][t]); }); CPIY = m; return m; }); }
+  const MONEY = ['dep', 'sav', 'fx', 'com', 'gold', 'loan'];
+  // factor that turns TL of year y into TL of year y0 (null when CPI is missing)
+  const rf = (y, y0) => { if (!CPIY) return null; const a = CPIY.get(y), b = CPIY.get(y0) || CPIY.get(Math.max(...CPIY.keys())); return a && b ? b / a : null; };
+  const PCDRAW = ['l-rank', 'l-tbl', 'l-c-dep', 'l-c-net', 'l-c-pos', 'l-r-dep', 'l-r-br', 'l-pc', 'l-k-dep-c', 'l-k-br-c', 'l-trd', 'l-hm'];
+  function setReal(v) { REAL = !!v; try { localStorage.setItem('tt-treal', REAL ? '1' : '0'); } catch (e) { /* */ } PCDRAW.forEach((n) => window.TTredraw && window.TTredraw(n)); }
   function setPC(v) { PC = !!v; try { localStorage.setItem('tt-tpc', PC ? '1' : '0'); } catch (e) { /* */ } PCDRAW.forEach((n) => window.TTredraw && window.TTredraw(n)); }
   // one table-like object that adds several regional files item by item and year by year (all loan types)
   function sumJ(L) {
@@ -329,10 +338,10 @@
     if (m === 'ld') { const v = R.loan && rv(R.loan, n, tIdx(R.loan, y)), d = depOf(R, n, t); return isN(v) && d ? v / d * 100 : null; }
     const j = R[m]; if (!j) return null; const v = rv(j, n, tIdx(j, y)); return ['sav', 'fx', 'com', 'gold'].includes(m) ? (isN(v) ? v / 1e3 : null) : v;
   }
-  function lv(R, m, n, y) { const v = lval(R, m, n, y); if (!PC || !PCK[m] || !isN(v)) return v; const p = popOf(n, y); if (!p) return null; return (['dep', 'sav', 'fx', 'com', 'gold', 'loan'].includes(m) ? v * 1e9 : v * PCK[m][0]) / p; }
+  function lv(R, m, n, y) { let v = lval(R, m, n, y); if (!isN(v)) return v; if (REAL && MONEY.includes(m)) { const f = rf(y, lastY(R)); if (!f) return null; v *= f; } if (!PC || !PCK[m]) return v; const p = popOf(n, y); if (!p) return null; return (MONEY.includes(m) ? v * 1e9 : v * PCK[m][0]) / p; }
   function paintLR(el) {
     const ui = el.__ui, R = el.__R, m = ui.m.value, y = +(ui.y.value || lastY(R));
-    Array.from(ui.m.options).forEach((o) => { const l = LMEAS.find((x) => x[0] === o.value)[1]; o.textContent = PC && PCK[o.value] ? l.replace(/\s*\(TL bn\)$/, '') + ' — ' + PCK[o.value][1] : l; });
+    Array.from(ui.m.options).forEach((o) => { const l = LMEAS.find((x) => x[0] === o.value)[1]; o.textContent = (PC && PCK[o.value] ? l.replace(/\s*\(TL bn\)$/, '') + ' — ' + PCK[o.value][1] : l) + (REAL && MONEY.includes(o.value) ? ' · real, ' + lastY(R) + ' prices' : ''); });
     const rows = provs(R.sav).map((n) => ({ n, v: lv(R, m, n, y) })).filter((r) => isN(r.v)).sort((a, b) => b.v - a.v);
     if (!rows.length && PC) { ui.box.replaceChildren(); msg(ui.box, 'No population for ' + y + ': TÜİK’s province populations start in 2000.'); return; }
     const mx = d3.max(rows, (r) => Math.abs(r.v)) || 1, mn = Math.min(0, d3.min(rows, (r) => r.v)); const t = elm('div', 'rk');
@@ -356,19 +365,66 @@
   });
   const pser = (j, n, k, per) => { if (!j) return []; const i = j.items.findIndex((it) => it.n === n); if (i < 0) return []; const v = j.v[j.I[i + ':' + (j.cols.length - 1)]]; return j.d.map((d, t) => { if (!isN(v[t])) return null; if (PC && per) { const p = popOf(n, +d.slice(0, 4)); return p ? { x: PD(d), y: v[t] * per / p } : null; } return { x: PD(d), y: v[t] * (k || 1) }; }).filter(Boolean); };
   const DL = { sav: 'Savings', com: 'Commercial', pub: 'Public', bnk: 'Banks', oth: 'Other', fx: 'FX', gold: 'Gold' };
-  RW('l-c-dep', (el, R) => { const rows = R.sav.d.map((d, t) => { const o = { x: PD(d), d }; const p = PC ? popOf(PROV, +d.slice(0, 4)) : null; DEPK.forEach((k) => { const v = R[k] ? rv(R[k], PROV, R[k].d.indexOf(d)) : null; o[k] = !isN(v) ? null : PC ? (p ? v * 1e3 / p : null) : v / 1e3; }); return o; }).filter((r) => DEPK.some((k) => r[k])); if (!rows.length) return msg(el, 'No population for these years.'); STK(el, rows.slice(-25), DEPK.map((k, i) => ({ key: k, label: DL[k], color: [C.am, C.cy, C.rd, C.bl, C.gy, C.pu, C.yl][i] })), Object.assign({ height: 300, yFmt: (v) => N(v, 0), tipFmt: (v) => PC ? N(v, 1) + ' thousand TL per person' : N(v, 1) + ' bn TL' }, Yo)); });
+  RW('l-c-dep', (el, R) => { const rows = R.sav.d.map((d, t) => { const o = { x: PD(d), d }; const p = PC ? popOf(PROV, +d.slice(0, 4)) : null; DEPK.forEach((k) => { const v = R[k] ? rv(R[k], PROV, R[k].d.indexOf(d)) : null; const f = REAL ? rf(+d.slice(0, 4), lastY(R)) : 1; o[k] = !isN(v) || !f ? null : PC ? (p ? v * f * 1e3 / p : null) : v * f / 1e3; }); return o; }).filter((r) => DEPK.some((k) => r[k])); if (!rows.length) return msg(el, 'No population for these years.'); STK(el, rows.slice(-25), DEPK.map((k, i) => ({ key: k, label: DL[k], color: [C.am, C.cy, C.rd, C.bl, C.gy, C.pu, C.yl][i] })), Object.assign({ height: 300, yFmt: (v) => N(v, 0), tipFmt: (v) => PC ? N(v, 1) + ' thousand TL per person' : N(v, 1) + ' bn TL' }, Yo)); });
   RW('l-c-shr', (el, R) => { const sh = (k) => R[k] && R[k].d ? R[k].d.map((d, t) => { const tot = provs(R[k]).reduce((a, n) => a + (rv(R[k], n, t) || 0), 0); const v = rv(R[k], PROV, t); return isN(v) && tot ? { x: PD(d), y: v / tot * 100 } : null; }).filter(Boolean) : []; const dep = R.sav.d.map((d, t) => { const tot = provs(R.sav).reduce((a, n) => a + depOf(R, n, t), 0); return tot ? { x: PD(d), y: depOf(R, PROV, t) / tot * 100 } : null; }).filter(Boolean); LN(el, [ln('Deposits', C.am, dep, { width: 2.4 }), ln('Loans', C.cy, sh('loan'), { width: 2 }), ln('Staff', C.pu, sh('st')), ln('POS', C.gr, sh('pos'), { dash: true })], Object.assign({ height: 300, yFmt: (v) => N(v, v < 10 ? 1 : 0) + '%', tipFmt: (v) => N(v, 2) + '%' }, Yo)); });
   RW('l-c-net', (el, R) => LN(el, [ln(PC ? 'Bank staff per 10,000 people' : 'Bank staff', C.cy, pser(R.st, PROV, 1, 1e4), { width: 2.4 }), ln(PC ? 'ATMs per 10,000 people' : 'ATMs', C.pu, pser(R.atm, PROV, 1, 1e4), { width: 2 })], Object.assign({ height: 280, yFmt: (v) => N(v, PC ? 1 : 0), tipFmt: (v) => N(v, PC ? 2 : 0) }, Yo)));
   RW('l-c-pos', (el, R) => LN(el, [ln(PC ? 'POS terminals per 1,000 people' : 'POS terminals (thousand)', C.gr, pser(R.pos, PROV, 1e-3, 1e3), { width: 2.4 }), ln(PC ? 'Merchants per 1,000 people' : 'Merchants (thousand)', C.yl, pser(R.mer, PROV, 1e-3, 1e3))], Object.assign({ height: 280, yFmt: (v) => N(v, 0), tipFmt: (v) => N(v, 1) }, Yo)));
-  const regPC = (n, d, v) => { const p = popOf(n, +d.slice(0, 4)); return p && isN(v) ? { x: PD(d), y: v * 1e3 / p } : null; };
+  const regPC = (n, d, v) => { const y = +d.slice(0, 4), p = popOf(n, y), f = REAL ? rf(y, Math.max(...(CPIY ? CPIY.keys() : [y]))) : 1; return p && f && isN(v) ? { x: PD(d), y: v * f * 1e3 / p } : null; };
   const PCO = { yFmt: (v) => N(v, 0), tipFmt: (v) => N(v, 1) + ' thousand TL per person' };
   RW('l-r-dep', (el, R) => { const rs = regs(R.sav).filter((n) => !PC || popOf(n, lastY(R))); LN(el, rs.map((n, i) => ln(n, PAL[i % PAL.length], R.sav.d.map((d, t) => { const v = depOf(R, n, t); if (PC) return regPC(n, d, v); const tot = provs(R.sav).reduce((a, p) => a + depOf(R, p, t), 0); return v && tot ? { x: PD(d), y: v / tot * 100 } : null; }).filter(Boolean), { width: n === 'Tüm Bölgeler' ? 2.6 : 1.8 })), Object.assign({ height: 320 }, PC ? PCO : { yFmt: (v) => N(v, 0) + '%', tipFmt: (v) => N(v, 1) + '%' }, Yo)); });
   RW('l-r-br', (el, R) => { const j = R.loan; if (!j) return msg(el, 'Not downloaded yet.'); LN(el, regs(R.sav).filter((n) => !PC || popOf(n, lastY(R))).map((n, i) => ln(n, PAL[i % PAL.length], j.d.map((d, t) => { const v = rv(j, n, t); if (PC) return regPC(n, d, v); const T = provs(R.sav).reduce((a, p) => a + (rv(j, p, t) || 0), 0); return isN(v) && T ? { x: PD(d), y: v / T * 100 } : null; }).filter(Boolean), { width: n === 'Tüm Bölgeler' ? 2.6 : 1.8 })), Object.assign({ height: 320 }, PC ? PCO : { yFmt: (v) => N(v, 0) + '%', tipFmt: (v) => N(v, 1) + '%' }, Yo)); });
   RW('l-pc', (el, R) => {
-    if (!el.__seg) { el.__seg = elm('span', 'seg'); [['0', 'TOTALS'], ['1', 'PER PERSON']].forEach(([k, l]) => { const b = elm('button', null, l); b.type = 'button'; b.dataset.k = k; b.addEventListener('click', () => setPC(k === '1')); el.__seg.appendChild(b); }); el.__note = elm('span', 'note'); const bar = elm('div', 'br-c'); bar.append(el.__seg, el.__note); el.appendChild(bar); }
-    el.__seg.querySelectorAll('button').forEach((b) => b.setAttribute('aria-pressed', String((b.dataset.k === '1') === PC)));
+    if (!el.__seg) { const mk = (opts, on) => { const g = elm('span', 'seg'); opts.forEach(([k, l]) => { const b2 = elm('button', null, l); b2.type = 'button'; b2.dataset.k = k; b2.addEventListener('click', () => on(k === '1')); g.appendChild(b2); }); return g; };
+      el.__seg = mk([['0', 'TOTALS'], ['1', 'PER PERSON']], setPC); el.__rs = mk([['0', 'NOMINAL'], ['1', 'REAL']], setReal); el.__note = elm('p', 'note'); el.__note.style.margin = '4px 0 0'; const bar = elm('div', 'br-c'); bar.append(el.__seg, el.__rs); el.append(bar, el.__note); }
+    el.__seg.querySelectorAll('button').forEach((x) => x.setAttribute('aria-pressed', String((x.dataset.k === '1') === PC)));
+    el.__rs.querySelectorAll('button').forEach((x) => x.setAttribute('aria-pressed', String((x.dataset.k === '1') === REAL)));
     const y = lastY(R), tp = popOf('Tüm Bölgeler', y);
-    el.__note.textContent = !POPM ? 'TÜİK populations could not be loaded, so per-person figures are not available right now.' : PC ? 'Money in TL per person (or thousand TL per person on the charts); staff and ATMs per 10,000 people; POS and merchants per 1,000. Population ' + y + ': ' + (tp ? N(tp / 1e6, 2) + ' million' : '—') + '. Shares and growth rates are unchanged. Years before 2000 have no population and are left out.' : 'Switch to per person to divide every amount and count by the province’s (or region’s) population from TÜİK.';
+    const a1 = !POPM ? 'TÜİK populations could not be loaded, so per-person figures are not available right now.' : PC ? 'Per person: money in TL per person (thousand TL on the charts); staff and ATMs per 10,000 people; POS and merchants per 1,000. Population ' + y + ': ' + (tp ? N(tp / 1e6, 2) + ' million' : '—') + '. Years before 2000 have no population.' : 'Totals as TBB publishes them.';
+    const a2 = !CPIY ? ' CPI could not be loaded, so real figures are not available right now.' : REAL ? ' Real: TL amounts are restated in ' + y + ' prices with December CPI (2003 = 100), so years can be compared; years before 2003 are left out.' : ' Nominal: TL of each year.';
+    el.__note.textContent = a1 + a2 + ' Shares and growth rates do not change.';
+  });
+  // ---- over the years: chosen provinces and regions, and a province × year heat table ----
+  let TSEL = null; try { TSEL = JSON.parse(localStorage.getItem('tt-tsel') || 'null'); } catch (e) { /* */ }
+  if (!Array.isArray(TSEL) || !TSEL.length) TSEL = ['Tüm Bölgeler', 'İstanbul', 'Ankara', 'İzmir'];
+  const yearsOf = (R) => R.sav.d.map((d) => +d.slice(0, 4)).filter((y) => y <= lastY(R));
+  const unitTxt = (m, R) => { const l = LMEAS.find((x) => x[0] === m)[1]; return (PC && PCK[m] ? l.replace(/\s*\(TL bn\)$/, '') + ' — ' + PCK[m][1] : l) + (REAL && MONEY.includes(m) ? ' · real, ' + lastY(R) + ' prices' : ''); };
+  const vName = (n) => n === 'Tüm Bölgeler' ? 'Türkiye' : n;
+  // national value: provinces summed (shares and ratios computed from the sums)
+  function lvAll(R, m, y) {
+    if (m === 'shr' || m === 'lshr') return 100;
+    if (['gr', 'fxs', 'ld', 'dps'].includes(m)) { const n = 'Tüm Bölgeler'; const v = lval(R, m, n, y); return v; }
+    return lv(R, m, 'Tüm Bölgeler', y);
+  }
+  dash.draw('l-trd', {
+    mount(el) { const ui = {}; el.__ui = ui; const bar = elm('div', 'br-c'); ui.m = elm('select'); LMEAS.forEach(([k, l]) => ui.m.appendChild(new Option(l, k))); try { ui.m.value = localStorage.getItem('tt-tm') || 'dep'; } catch (e) { ui.m.value = 'dep'; }
+      ui.add = elm('select'); ui.chips = elm('span', 'seg'); bar.append(elm('b', null, 'MEASURE'), ui.m, elm('b', null, 'ADD'), ui.add, ui.chips); ui.ch = elm('div', 'tt-chart'); ui.ch.style.minHeight = '340px'; ui.note = elm('p', 'note'); el.append(bar, ui.ch, ui.note);
+      ui.m.addEventListener('change', () => { try { localStorage.setItem('tt-tm', ui.m.value); } catch (e) { /* */ } window.TTredraw('l-trd'); window.TTredraw('l-hm'); });
+      ui.add.addEventListener('change', () => { const v = ui.add.value; ui.add.value = ''; if (v && !TSEL.includes(v) && TSEL.length < 10) { TSEL.push(v); try { localStorage.setItem('tt-tsel', JSON.stringify(TSEL)); } catch (e) { /* */ } window.TTredraw('l-trd'); } });
+      return ui; },
+    update(el) { const ui = el.__ui; if (!ui || hidden(el)) return; regData().then((R) => {
+      if (ui.add.options.length < 2) { ui.add.appendChild(new Option('— add a province or region (up to 10) —', '')); const a = elm('optgroup'); a.label = 'Provinces'; provs(R.sav).slice().sort((x, y) => x.localeCompare(y, 'tr')).forEach((n) => a.appendChild(new Option(n, n))); const b2 = elm('optgroup'); b2.label = 'Regions'; regs(R.sav).forEach((n) => b2.appendChild(new Option(vName(n), n))); ui.add.append(a, b2); }
+      ui.chips.replaceChildren(...TSEL.map((n, i) => { const b2 = elm('button', null, vName(n) + ' ×'); b2.type = 'button'; b2.style.borderLeft = '3px solid ' + PAL[i % PAL.length]; b2.title = 'Remove'; b2.addEventListener('click', () => { TSEL = TSEL.filter((x) => x !== n); try { localStorage.setItem('tt-tsel', JSON.stringify(TSEL)); } catch (e) { /* */ } window.TTredraw('l-trd'); }); return b2; }));
+      const m = ui.m.value, ys = yearsOf(R);
+      Array.from(ui.m.options).forEach((o) => { o.textContent = unitTxt(o.value, R); });
+      const ser = TSEL.map((n, i) => ln(vName(n), PAL[i % PAL.length], ys.map((y) => { const v = n === 'Tüm Bölgeler' ? lvAll(R, m, y) : lv(R, m, n, y); return isN(v) ? { x: PD(y + '-12-01'), y: v } : null; }).filter(Boolean), { width: n === 'Tüm Bölgeler' ? 2.6 : 1.8, dash: n === 'Tüm Bölgeler' }));
+      const mx = d3.max(ser.flatMap((q) => q.values), (q) => Math.abs(q.y)) || 0; const dec = mx < 10 ? 2 : mx < 100 ? 1 : 0;
+      if (!ser.some((q) => q.values.length)) return msg(ui.ch, 'No data for this choice.');
+      LN(ui.ch, ser, Object.assign({ height: 340, yFmt: (v) => N(v, dec), tipFmt: (v) => N(v, dec) }, Yo));
+      ui.note.textContent = unitTxt(m, R) + ' · year-end · ' + (PC ? 'per-person years start in 2000' : 'from 1988') + (REAL ? '; real years start in 2003' : '') + '. Türkiye = all provinces together (dashed).';
+    }).catch(() => msg(ui.ch, 'Not downloaded yet.')); }
+  });
+  RW('l-hm', (el, R) => {
+    let m = 'dep'; try { m = localStorage.getItem('tt-tm') || 'dep'; } catch (e) { /* */ }
+    const ys = yearsOf(R).slice(-15); const rows = provs(R.sav).map((n) => ({ n, v: ys.map((y) => lv(R, m, n, y)) })); const last = ys.length - 1;
+    rows.sort((a, b) => (b.v[last] || -1e18) - (a.v[last] || -1e18));
+    const all = rows.flatMap((r) => r.v).filter(isN); const nat = ys.map((y) => lvAll(R, m, y));
+    const t = elm('table', 'tb hm'); const h = t.createTHead().insertRow(); h.appendChild(elm('th', null, '#')); h.appendChild(elm('th', null, 'Province')); ys.forEach((y) => h.appendChild(elm('th', 'r', String(y)))); h.appendChild(elm('th', 'r', 'Rank ' + ys[0] + '→' + ys[last]));
+    const r0 = rows.slice().sort((a, b) => (b.v[0] || -1e18) - (a.v[0] || -1e18)).map((r) => r.n); const b2 = t.createTBody(); const mx = d3.max(all, Math.abs) || 1; const dec = mx < 10 ? 2 : mx < 1000 ? 1 : 0;
+    rows.forEach((r, k) => { const tr = b2.insertRow(); tr.style.cursor = 'pointer'; tr.addEventListener('click', () => { if (!TSEL.includes(r.n)) { TSEL.push(r.n); if (TSEL.length > 10) TSEL.splice(1, 1); try { localStorage.setItem('tt-tsel', JSON.stringify(TSEL)); } catch (e) { /* */ } } window.TTredraw('l-trd'); document.querySelector('[data-draw="l-trd"]').scrollIntoView({ behavior: 'smooth', block: 'center' }); });
+      td(tr, String(k + 1), 'mu'); td(tr, r.n, TSEL.includes(r.n) ? 'am' : null);
+      r.v.forEach((v, i) => { const c = td(tr, isN(v) ? N(v, dec) : '', 'r'); const ref = ['shr', 'lshr'].includes(m) ? 100 / 81 : nat[i]; c.style.background = heatBg(isN(v) && isN(ref) && ref ? (v / ref - 1) * 100 : null, 60); c.title = r.n + ' · ' + ys[i] + ' · ' + (isN(v) ? N(v, 2) : '—') + (isN(ref) && ref && isN(v) ? ' · ' + SG((v / ref - 1) * 100, 0) + '% vs Türkiye' : ''); });
+      const a = r0.indexOf(r.n) + 1, d = isN(r.v[0]) ? a - (k + 1) : null; const c = td(tr, isN(d) ? (d > 0 ? '▲' + d : d < 0 ? '▼' + -d : '=') : '', 'r'); tone(c, d); });
+    const tw = elm('div', 'tw br-t'); tw.style.maxHeight = '560px'; tw.appendChild(t); el.replaceChildren(elm('p', 'note', unitTxt(m, R) + ' · last 15 years, ranked by ' + ys[last] + ' · green above the Türkiye figure of that year, red below · click a province to add it to the chart above.'), tw);
   });
 
   // ====================================================================== Risk Merkezi
