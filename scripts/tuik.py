@@ -58,12 +58,14 @@ def catalogue():
         sys.exit('dataflow catalogue not available')
     s = x.decode('utf-8', 'replace')
     flows = []
-    for m in re.finditer(r'<str:Dataflow\b([^>]*)>(.*?)</str:Dataflow>', s, re.S):
-        a, inner = m.group(1), m.group(2)
+    for m in re.finditer(r'<(?:\w+:)?Dataflow\b([^>]*?)(?:/>|>(.*?)</(?:\w+:)?Dataflow>)', s, re.S):
+        a, inner = m.group(1), m.group(2) or ''
         g = lambda k: (re.search(k + r'="([^"]*)"', a) or [None, ''])[1]
-        nm = {l: re.sub(r'\s+', ' ', t).strip() for l, t in re.findall(r'<com:Name xml:lang="(\w+)">(.*?)</com:Name>', inner, re.S)}
+        nm = {l[:2]: re.sub(r'\s+', ' ', t).strip() for l, t in re.findall(r'<(?:\w+:)?Name xml:lang="([\w-]+)">(.*?)</(?:\w+:)?Name>', inner, re.S)}
         flows.append({'id': g('id'), 'agency': g('agencyID'), 'version': g('version'), 'tr': nm.get('tr', ''), 'en': nm.get('en', '')})
     print('dataflows:', len(flows))
+    if not flows:
+        print('  response starts:', re.sub(r'\s+', ' ', s[:800]))
     (OUT / 'meta').mkdir(parents=True, exist_ok=True)
     (OUT / 'meta' / 'dataflows.json').write_text(json.dumps(flows, ensure_ascii=False, indent=0), encoding='utf-8')
     for f in flows[:15]:

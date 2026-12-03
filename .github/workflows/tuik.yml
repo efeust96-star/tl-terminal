@@ -38,7 +38,7 @@ jobs:
           for i in 1 2 3 4 5; do
             rm -rf /tmp/tuik && cp -a tuik /tmp/tuik 2>/dev/null || exit 0
             git fetch -q origin main && git reset -q --hard origin/main
-            rm -rf tuik && cp -a /tmp/tuik tbb
+            rm -rf tuik && cp -a /tmp/tuik tuik
             git add -A tuik
             if git diff --cached --quiet; then echo "nothing changed"; exit 0; fi
             git commit -q -m "TUIK data $(TZ=Europe/Istanbul date +'%d.%m.%Y %H:%M') [actions]"
