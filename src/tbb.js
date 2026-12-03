@@ -254,13 +254,33 @@
       return Promise.all(keys.map((k) => ld(parFile(ix, k)).then(() => [k, store[parFile(ix, k)]])).concat(lf.map((g) => ld(g).then(() => ['~' + g, store[g]])))).then((a) => {
         const R = {}, L = []; a.forEach(([k, j]) => { if (k[0] === '~') L.push(j); else R[k] = j; });
         if (L.length) R.loan = sumJ(L);
-        return R;
+        return popData().catch(() => null).then(() => R);
       });
     }).catch((e) => { RDP = null; throw e; }));
   }
+  // ---- per person: TÜİK province populations (ADNKS year-end; 2000–2006 estimates), regions = sum of their provinces ----
+  const POPG = 'u:DF_ADNKS_T30';
+  let PC = false; try { PC = localStorage.getItem('tt-tpc') === '1'; } catch (e) { /* */ }
+  const NUTS = { TR1: 'İstanbul', TR2: 'Batı Marmara', TR3: 'Ege', TR4: 'Doğu Marmara', TR5: 'Batı Anadolu', TR6: 'Akdeniz', TR7: 'Orta Anadolu', TR8: 'Batı Karadeniz', TR9: 'Doğu Karadeniz', TRA: 'Kuzeydoğu Anadolu', TRB: 'Ortadoğu Anadolu', TRC: 'Güneydoğu Anadolu' };
+  const PALIAS = { 'İçel': 'Mersin', 'Nevsehir': 'Nevşehir', 'Afyon': 'Afyonkarahisar', 'K.Maraş': 'Kahramanmaraş', 'Kahramanmaras': 'Kahramanmaraş' };
+  let POPM = null, POPP = null;
+  function popData() {
+    return POPP || (POPP = ld(POPG).then(() => {
+      const U = window.TU, j = store[POPG]; const dm = j.dims.find((x) => x.id === 'IKAMET_YERI').codes; const M = {}, REG = {};
+      Object.entries(dm).forEach(([c, l]) => { if (c === '_T') return; const m = new Map(); U.one(POPG, { IKAMET_YERI: c, ADNKS_GOSTERGE: 'NUFUS_TAHMINI' }).forEach((q) => m.set(+q.d.slice(0, 4), q.y)); U.one(POPG, { IKAMET_YERI: c, ADNKS_GOSTERGE: 'NUFUS' }).forEach((q) => m.set(+q.d.slice(0, 4), q.y));
+        M[c === 'TR' ? 'Tüm Bölgeler' : l] = m; const r = NUTS[c.slice(0, 3)]; if (c.length === 5 && r) { const rm = REG[r] || (REG[r] = new Map()); m.forEach((v, y) => rm.set(y, (rm.get(y) || 0) + v)); } });
+      Object.entries(REG).forEach(([r, m]) => { if (!M[r]) M[r] = m; });
+      return (POPM = M);
+    }).catch((e) => { POPP = null; throw e; }));
+  }
+  // population of a province or region in year y (the latest year stands in for the year after it)
+  function popOf(n, y) { if (!POPM) return null; const m = POPM[PALIAS[n] || n]; if (!m) return null; if (m.has(y)) return m.get(y); const mx = Math.max(...m.keys()); return y === mx + 1 ? m.get(mx) : null; }
+  const PCK = { dep: [1e9, 'TL per person'], sav: [1e9, 'TL per person'], fx: [1e9, 'TL per person'], com: [1e9, 'TL per person'], gold: [1e9, 'TL per person'], loan: [1e9, 'TL per person'], st: [1e4, 'per 10,000 people'], atm: [1e4, 'per 10,000 people'], pos: [1e3, 'per 1,000 people'], mer: [1e3, 'per 1,000 people'] };
+  const PCDRAW = ['l-rank', 'l-tbl', 'l-c-dep', 'l-c-net', 'l-c-pos', 'l-r-dep', 'l-r-br', 'l-pc', 'l-k-dep-c', 'l-k-br-c'];
+  function setPC(v) { PC = !!v; try { localStorage.setItem('tt-tpc', PC ? '1' : '0'); } catch (e) { /* */ } PCDRAW.forEach((n) => window.TTredraw && window.TTredraw(n)); }
   // one table-like object that adds several regional files item by item and year by year (all loan types)
   function sumJ(L) {
-    const ds = Array.from(new Set(L.flatMap((j) => j.d))).sort(), names = Array.from(new Set(L.flatMap((j) => j.items.map((it) => it.n))));
+    const ds = Array.from(new Set(L.flatMap((j) => j.d))).sort().filter((d) => L.filter((j) => j.d.includes(d)).length * 2 >= L.length), names = Array.from(new Set(L.flatMap((j) => j.items.map((it) => it.n))));
     const items = names.map((n) => L.map((j) => j.items.find((it) => it.n === n)).find(Boolean));
     const o = { items, cols: ['TOPLAM'], d: ds, v: [], I: {} };
     names.forEach((n, i) => { o.I[i + ':0'] = i; o.v.push(ds.map((d) => { let t = null; L.forEach((j) => { const ii = j.items.findIndex((it) => it.n === n), tt = j.d.indexOf(d); if (ii < 0 || tt < 0) return; const x = j.v[j.I[ii + ':' + (j.cols.length - 1)]][tt]; if (isN(x)) t = (t || 0) + x; }); return t; })); });
@@ -270,7 +290,8 @@
   const rv = (j, name, t) => { if (!j) return null; const i = j.items.findIndex((it) => it.n === name); if (i < 0) return null; const v = j.v[j.I[i + ':' + (j.cols.length - 1)]]; return v[t == null ? v.length - 1 : t]; };
   const provs = (j) => j.items.filter((it) => it.f !== 'b').map((it) => it.n);
   const regs = (j) => j.items.filter((it) => it.f === 'b').map((it) => it.n);
-  const depOf = (R, name, t) => DEPK.reduce((a, k) => { const v = rv(R[k], name, t); return a + (isN(v) ? v : 0); }, 0);
+  // t indexes R.sav's dates; every other file is looked up by the same date (their histories start in different years)
+  const depOf = (R, name, t) => { const d = R.sav.d[t]; if (d == null) return 0; return DEPK.reduce((a, k) => { const j = R[k]; if (!j) return a; const v = rv(j, name, j === R.sav ? t : j.d.indexOf(d)); return a + (isN(v) ? v : 0); }, 0); };
   const tIdx = (j, y) => j.d.findIndex((d) => d.startsWith(String(y)));
   const lastY = (R) => { const j = R.sav || Object.values(R)[0]; return +j.d[j.d.length - 1].slice(0, 4); };
   const kvR = (id, fn) => RW(id, (el, R) => { const r = fn(R); el.textContent = r ? r.text : '—'; tone(el, r && r.tone); });
@@ -278,7 +299,7 @@
   kvR('l-k-n', (R) => ({ text: String(provs(R.sav || Object.values(R)[0]).length) }));
   kvR('l-k-n-c', (R) => ({ text: 'provinces · latest year ' + lastY(R) + ' · ' + regs(R.sav).length + ' regions' }));
   kvR('l-k-dep', (R) => ({ text: TN(TT_(R, lastY(R))) }));
-  kvR('l-k-dep-c', (R) => { const y = lastY(R), a = TT_(R, y), b = TT_(R, y - 1); return { text: 'deposits, all types · ' + y + ' · y/y ' + SG(b ? (a / b - 1) * 100 : null, 0) + '%' }; });
+  kvR('l-k-dep-c', (R) => { const y = lastY(R), a = TT_(R, y), b = TT_(R, y - 1); const p = popOf('Tüm Bölgeler', y); return { text: 'deposits, all types · ' + y + ' · y/y ' + SG(b ? (a / b - 1) * 100 : null, 0) + '%' + (p ? ' · ' + N(a * 1e6 / p / 1e3, 0) + 'k TL per person' : '') }; });
   const istS = (R, y) => { const t = tIdx(R.sav, y); return depOf(R, 'İstanbul', t) / TT_(R, y) * 100; };
   kvR('l-k-ist', (R) => ({ text: N(istS(R, lastY(R)), 1) + '%' }));
   kvR('l-k-ist-c', (R) => { const y = lastY(R); return { text: 'İstanbul’s share of deposits · 10y ago ' + N(istS(R, y - 10), 1) + '%' }; });
@@ -301,40 +322,54 @@
     const t = tIdx(R.sav, y);
     if (m === 'dep') return depOf(R, n, t) / 1e3; if (m === 'shr') return depOf(R, n, t) / TT_(R, y) * 100;
     if (m === 'gr') { const b = depOf(R, n, tIdx(R.sav, y - 1)); return b ? (depOf(R, n, t) / b - 1) * 100 : null; }
-    if (m === 'fxs') { const d = depOf(R, n, t); return d ? ((rv(R.fx, n, t) || 0) + (rv(R.gold, n, t) || 0)) / d * 100 : null; }
+    if (m === 'fxs') { const d = depOf(R, n, t); return d ? ((rv(R.fx, n, tIdx(R.fx, y)) || 0) + (R.gold ? rv(R.gold, n, tIdx(R.gold, y)) || 0 : 0)) / d * 100 : null; }
     if (m === 'dps') { const b = rv(R.st, n, tIdx(R.st, y)); return b ? depOf(R, n, t) / b : null; }
     if (m === 'loan') { const v = R.loan && rv(R.loan, n, tIdx(R.loan, y)); return isN(v) ? v / 1e3 : null; }
     if (m === 'lshr') { const v = R.loan && rv(R.loan, n, tIdx(R.loan, y)), T = sumP(R, 'loan', y); return isN(v) && T ? v / T * 100 : null; }
     if (m === 'ld') { const v = R.loan && rv(R.loan, n, tIdx(R.loan, y)), d = depOf(R, n, t); return isN(v) && d ? v / d * 100 : null; }
     const j = R[m]; if (!j) return null; const v = rv(j, n, tIdx(j, y)); return ['sav', 'fx', 'com', 'gold'].includes(m) ? (isN(v) ? v / 1e3 : null) : v;
   }
+  function lv(R, m, n, y) { const v = lval(R, m, n, y); if (!PC || !PCK[m] || !isN(v)) return v; const p = popOf(n, y); if (!p) return null; return (['dep', 'sav', 'fx', 'com', 'gold', 'loan'].includes(m) ? v * 1e9 : v * PCK[m][0]) / p; }
   function paintLR(el) {
     const ui = el.__ui, R = el.__R, m = ui.m.value, y = +(ui.y.value || lastY(R));
-    const rows = provs(R.sav).map((n) => ({ n, v: lval(R, m, n, y) })).filter((r) => isN(r.v)).sort((a, b) => b.v - a.v);
+    Array.from(ui.m.options).forEach((o) => { const l = LMEAS.find((x) => x[0] === o.value)[1]; o.textContent = PC && PCK[o.value] ? l.replace(/\s*\(TL bn\)$/, '') + ' — ' + PCK[o.value][1] : l; });
+    const rows = provs(R.sav).map((n) => ({ n, v: lv(R, m, n, y) })).filter((r) => isN(r.v)).sort((a, b) => b.v - a.v);
+    if (!rows.length && PC) { ui.box.replaceChildren(); msg(ui.box, 'No population for ' + y + ': TÜİK’s province populations start in 2000.'); return; }
     const mx = d3.max(rows, (r) => Math.abs(r.v)) || 1, mn = Math.min(0, d3.min(rows, (r) => r.v)); const t = elm('div', 'rk');
     rows.forEach((r, i) => { const row = elm('div', 'rk-r'); row.innerHTML = '<span class="rk-l"></span><span class="rk-t"><i></i></span><span class="rk-v"></span>'; row.children[0].textContent = (i + 1) + '. ' + r.n; const z0 = mn < 0 ? -mn / (mx - mn) * 100 : 0, w = Math.abs(r.v) / (mx - mn) * 100, b = row.querySelector('i'); b.style.left = (r.v >= 0 ? z0 : z0 - w) + '%'; b.style.width = w + '%'; if (r.v < 0) b.className = 'neg'; row.children[2].textContent = N(r.v, Math.abs(r.v) < 100 ? 1 : 0); row.addEventListener('click', () => goProv(r.n)); t.appendChild(row); });
     ui.box.replaceChildren(t);
   }
   RW('l-tbl', (el, R) => {
     const y = lastY(R), t = tIdx(R.sav, y), T = TT_(R, y); el.replaceChildren();
-    provs(R.sav).map((n) => ({ n, d: depOf(R, n, t) })).sort((a, b) => b.d - a.d).forEach((r) => {
+    const f = (m, n, d) => { const v = lv(R, m, n, y); return isN(v) ? N(v, d) : '—'; }, pd = PC ? 0 : 1;
+    provs(R.sav).map((n) => ({ n, d: depOf(R, n, t), k: lv(R, 'dep', n, y) })).sort((a, b) => PC ? (b.k || 0) - (a.k || 0) : b.d - a.d).forEach((r) => {
       const tr = el.insertRow(); tr.style.cursor = 'pointer'; tr.addEventListener('click', () => goProv(r.n)); td(tr, r.n, r.n === PROV ? 'am' : null);
-      td(tr, N(r.d / 1e3, 1), 'r yl'); td(tr, N(r.d / T * 100, 2) + '%', 'r'); const g = lval(R, 'gr', r.n, y); const c = td(tr, isN(g) ? SG(g, 0) + '%' : '—', 'r'); c.style.background = heatBg(isN(g) ? g - (T / TT_(R, y - 1) - 1) * 100 : null, 20);
-      td(tr, N((rv(R.sav, r.n, t) || 0) / 1e3, 1), 'r'); td(tr, N(lval(R, 'fxs', r.n, y), 0) + '%', 'r'); td(tr, N(lval(R, 'loan', r.n, y), 1), 'r'); td(tr, N(lval(R, 'st', r.n, y), 0), 'r mu'); td(tr, N(lval(R, 'ld', r.n, y), 0) + '%', 'r'); td(tr, N(lval(R, 'atm', r.n, y), 0), 'r mu'); td(tr, N(lval(R, 'pos', r.n, y), 0), 'r mu');
+      const p = popOf(r.n, y); td(tr, p ? N(p / 1e3, 0) + 'k' : '—', 'r mu');
+      td(tr, f('dep', r.n, pd), 'r yl'); td(tr, N(r.d / T * 100, 2) + '%', 'r'); const g = lval(R, 'gr', r.n, y); const c = td(tr, isN(g) ? SG(g, 0) + '%' : '—', 'r'); c.style.background = heatBg(isN(g) ? g - (T / TT_(R, y - 1) - 1) * 100 : null, 20);
+      td(tr, f('sav', r.n, pd), 'r'); td(tr, N(lval(R, 'fxs', r.n, y), 0) + '%', 'r'); td(tr, f('loan', r.n, pd), 'r'); td(tr, f('st', r.n, PC ? 1 : 0), 'r mu'); td(tr, N(lval(R, 'ld', r.n, y), 0) + '%', 'r'); td(tr, f('atm', r.n, PC ? 1 : 0), 'r mu'); td(tr, f('pos', r.n, 0), 'r mu');
     });
+    const cap = el.closest('.pn').querySelector('[data-cap]'); if (cap) cap.textContent = y + ' · ' + (PC ? 'per person: deposits, savings and loans in TL per person; staff and ATMs per 10,000 people; POS per 1,000 people · population ' + y + ' (TÜİK)' : 'deposits, savings and loans in TL bn; population in thousands (TÜİK)') + ' · click a province to open it.';
   });
   dash.draw('l-pick', {
     mount(el) { const bar = elm('div', 'br-c'); const sel = elm('select'); bar.append(elm('b', null, 'PROVINCE'), sel); el.appendChild(bar); el.__sel = sel; sel.addEventListener('change', () => { PROV = sel.value; try { localStorage.setItem('tt-tprov', PROV); } catch (e) { /* */ } ['l-c-dep', 'l-c-shr', 'l-c-net', 'l-c-pos'].forEach((n) => window.TTredraw && window.TTredraw(n)); }); return sel; },
     update(el) { if (hidden(el)) return; regData().then((R) => { const sel = el.__sel; if (!sel.options.length) { const a = elm('optgroup'); a.label = 'Provinces'; provs(R.sav).slice().sort((x, y) => x.localeCompare(y, 'tr')).forEach((n) => a.appendChild(new Option(n, n))); const b = elm('optgroup'); b.label = 'Regions'; regs(R.sav).forEach((n) => b.appendChild(new Option(n, n))); sel.append(a, b); } if (!PROV) PROV = 'İstanbul'; sel.value = PROV; }).catch(() => msg(el, 'Not downloaded yet.')); }
   });
-  const pser = (j, n, k) => { if (!j) return []; const i = j.items.findIndex((it) => it.n === n); if (i < 0) return []; const v = j.v[j.I[i + ':' + (j.cols.length - 1)]]; return j.d.map((d, t) => isN(v[t]) ? { x: PD(d), y: v[t] * (k || 1) } : null).filter(Boolean); };
+  const pser = (j, n, k, per) => { if (!j) return []; const i = j.items.findIndex((it) => it.n === n); if (i < 0) return []; const v = j.v[j.I[i + ':' + (j.cols.length - 1)]]; return j.d.map((d, t) => { if (!isN(v[t])) return null; if (PC && per) { const p = popOf(n, +d.slice(0, 4)); return p ? { x: PD(d), y: v[t] * per / p } : null; } return { x: PD(d), y: v[t] * (k || 1) }; }).filter(Boolean); };
   const DL = { sav: 'Savings', com: 'Commercial', pub: 'Public', bnk: 'Banks', oth: 'Other', fx: 'FX', gold: 'Gold' };
-  RW('l-c-dep', (el, R) => { const rows = R.sav.d.map((d, t) => { const o = { x: PD(d), d }; DEPK.forEach((k) => { o[k] = isN(rv(R[k], PROV, t)) ? rv(R[k], PROV, t) / 1e3 : null; }); return o; }).filter((r) => DEPK.some((k) => r[k])); STK(el, rows.slice(-25), DEPK.map((k, i) => ({ key: k, label: DL[k], color: [C.am, C.cy, C.rd, C.bl, C.gy, C.pu, C.yl][i] })), Object.assign({ height: 300, yFmt: (v) => N(v, 0), tipFmt: (v) => N(v, 1) + ' bn TL' }, Yo)); });
+  RW('l-c-dep', (el, R) => { const rows = R.sav.d.map((d, t) => { const o = { x: PD(d), d }; const p = PC ? popOf(PROV, +d.slice(0, 4)) : null; DEPK.forEach((k) => { const v = R[k] ? rv(R[k], PROV, R[k].d.indexOf(d)) : null; o[k] = !isN(v) ? null : PC ? (p ? v * 1e3 / p : null) : v / 1e3; }); return o; }).filter((r) => DEPK.some((k) => r[k])); if (!rows.length) return msg(el, 'No population for these years.'); STK(el, rows.slice(-25), DEPK.map((k, i) => ({ key: k, label: DL[k], color: [C.am, C.cy, C.rd, C.bl, C.gy, C.pu, C.yl][i] })), Object.assign({ height: 300, yFmt: (v) => N(v, 0), tipFmt: (v) => PC ? N(v, 1) + ' thousand TL per person' : N(v, 1) + ' bn TL' }, Yo)); });
   RW('l-c-shr', (el, R) => { const sh = (k) => R[k] && R[k].d ? R[k].d.map((d, t) => { const tot = provs(R[k]).reduce((a, n) => a + (rv(R[k], n, t) || 0), 0); const v = rv(R[k], PROV, t); return isN(v) && tot ? { x: PD(d), y: v / tot * 100 } : null; }).filter(Boolean) : []; const dep = R.sav.d.map((d, t) => { const tot = provs(R.sav).reduce((a, n) => a + depOf(R, n, t), 0); return tot ? { x: PD(d), y: depOf(R, PROV, t) / tot * 100 } : null; }).filter(Boolean); LN(el, [ln('Deposits', C.am, dep, { width: 2.4 }), ln('Loans', C.cy, sh('loan'), { width: 2 }), ln('Staff', C.pu, sh('st')), ln('POS', C.gr, sh('pos'), { dash: true })], Object.assign({ height: 300, yFmt: (v) => N(v, v < 10 ? 1 : 0) + '%', tipFmt: (v) => N(v, 2) + '%' }, Yo)); });
-  RW('l-c-net', (el, R) => LN(el, [ln('Bank staff', C.cy, pser(R.st, PROV), { width: 2.4 }), ln('ATMs', C.pu, pser(R.atm, PROV), { width: 2 })], Object.assign({ height: 280, yFmt: (v) => N(v, 0), tipFmt: (v) => N(v, 0) }, Yo)));
-  RW('l-c-pos', (el, R) => LN(el, [ln('POS terminals (thousand)', C.gr, pser(R.pos, PROV, 1e-3), { width: 2.4 }), ln('Merchants (thousand)', C.yl, pser(R.mer, PROV, 1e-3))], Object.assign({ height: 280, yFmt: (v) => N(v, 0), tipFmt: (v) => N(v, 1) }, Yo)));
-  RW('l-r-dep', (el, R) => { const rs = regs(R.sav); LN(el, rs.map((n, i) => ln(n, PAL[i % PAL.length], R.sav.d.map((d, t) => { const tot = provs(R.sav).reduce((a, p) => a + depOf(R, p, t), 0); const v = depOf(R, n, t); return v && tot ? { x: PD(d), y: v / tot * 100 } : null; }).filter(Boolean), { width: 1.8 })), Object.assign({ height: 320, yFmt: (v) => N(v, 0) + '%', tipFmt: (v) => N(v, 1) + '%' }, Yo)); });
-  RW('l-r-br', (el, R) => { const j = R.loan; if (!j) return msg(el, 'Not downloaded yet.'); LN(el, regs(R.sav).map((n, i) => ln(n, PAL[i % PAL.length], j.d.map((d, t) => { const T = provs(R.sav).reduce((a, p) => a + (rv(j, p, t) || 0), 0), v = rv(j, n, t); return isN(v) && T ? { x: PD(d), y: v / T * 100 } : null; }).filter(Boolean), { width: 1.8 })), Object.assign({ height: 320, yFmt: (v) => N(v, 0) + '%', tipFmt: (v) => N(v, 1) + '%' }, Yo)); });
+  RW('l-c-net', (el, R) => LN(el, [ln(PC ? 'Bank staff per 10,000 people' : 'Bank staff', C.cy, pser(R.st, PROV, 1, 1e4), { width: 2.4 }), ln(PC ? 'ATMs per 10,000 people' : 'ATMs', C.pu, pser(R.atm, PROV, 1, 1e4), { width: 2 })], Object.assign({ height: 280, yFmt: (v) => N(v, PC ? 1 : 0), tipFmt: (v) => N(v, PC ? 2 : 0) }, Yo)));
+  RW('l-c-pos', (el, R) => LN(el, [ln(PC ? 'POS terminals per 1,000 people' : 'POS terminals (thousand)', C.gr, pser(R.pos, PROV, 1e-3, 1e3), { width: 2.4 }), ln(PC ? 'Merchants per 1,000 people' : 'Merchants (thousand)', C.yl, pser(R.mer, PROV, 1e-3, 1e3))], Object.assign({ height: 280, yFmt: (v) => N(v, 0), tipFmt: (v) => N(v, 1) }, Yo)));
+  const regPC = (n, d, v) => { const p = popOf(n, +d.slice(0, 4)); return p && isN(v) ? { x: PD(d), y: v * 1e3 / p } : null; };
+  const PCO = { yFmt: (v) => N(v, 0), tipFmt: (v) => N(v, 1) + ' thousand TL per person' };
+  RW('l-r-dep', (el, R) => { const rs = regs(R.sav).filter((n) => !PC || popOf(n, lastY(R))); LN(el, rs.map((n, i) => ln(n, PAL[i % PAL.length], R.sav.d.map((d, t) => { const v = depOf(R, n, t); if (PC) return regPC(n, d, v); const tot = provs(R.sav).reduce((a, p) => a + depOf(R, p, t), 0); return v && tot ? { x: PD(d), y: v / tot * 100 } : null; }).filter(Boolean), { width: n === 'Tüm Bölgeler' ? 2.6 : 1.8 })), Object.assign({ height: 320 }, PC ? PCO : { yFmt: (v) => N(v, 0) + '%', tipFmt: (v) => N(v, 1) + '%' }, Yo)); });
+  RW('l-r-br', (el, R) => { const j = R.loan; if (!j) return msg(el, 'Not downloaded yet.'); LN(el, regs(R.sav).filter((n) => !PC || popOf(n, lastY(R))).map((n, i) => ln(n, PAL[i % PAL.length], j.d.map((d, t) => { const v = rv(j, n, t); if (PC) return regPC(n, d, v); const T = provs(R.sav).reduce((a, p) => a + (rv(j, p, t) || 0), 0); return isN(v) && T ? { x: PD(d), y: v / T * 100 } : null; }).filter(Boolean), { width: n === 'Tüm Bölgeler' ? 2.6 : 1.8 })), Object.assign({ height: 320 }, PC ? PCO : { yFmt: (v) => N(v, 0) + '%', tipFmt: (v) => N(v, 1) + '%' }, Yo)); });
+  RW('l-pc', (el, R) => {
+    if (!el.__seg) { el.__seg = elm('span', 'seg'); [['0', 'TOTALS'], ['1', 'PER PERSON']].forEach(([k, l]) => { const b = elm('button', null, l); b.type = 'button'; b.dataset.k = k; b.addEventListener('click', () => setPC(k === '1')); el.__seg.appendChild(b); }); el.__note = elm('span', 'note'); const bar = elm('div', 'br-c'); bar.append(el.__seg, el.__note); el.appendChild(bar); }
+    el.__seg.querySelectorAll('button').forEach((b) => b.setAttribute('aria-pressed', String((b.dataset.k === '1') === PC)));
+    const y = lastY(R), tp = popOf('Tüm Bölgeler', y);
+    el.__note.textContent = !POPM ? 'TÜİK populations could not be loaded, so per-person figures are not available right now.' : PC ? 'Money in TL per person (or thousand TL per person on the charts); staff and ATMs per 10,000 people; POS and merchants per 1,000. Population ' + y + ': ' + (tp ? N(tp / 1e6, 2) + ' million' : '—') + '. Shares and growth rates are unchanged. Years before 2000 have no population and are left out.' : 'Switch to per person to divide every amount and count by the province’s (or region’s) population from TÜİK.';
+  });
 
   // ====================================================================== Risk Merkezi
   const RMR = { np: /^bireysel kredi ve kredi karti borcunu odememis gercek kisi sayisi$/, chk: /^bankalara ibraz edilen ve karsiliksiz islemi yapilan cek bilgileri$/, pb: /^protesto edilen senetler$/, pbp: /^protesto edildikten sonra odenen senetler$/, ban: /^cek yasagi karari ve bu yasaklarin kaldirilmasina iliskin karar sayilari/, bsec: /^bankalarca kullandirilan kredilerin sektorel dagilimi$/, lsec: /^finansal kiralama sirketleri tarafindan kullandirilan kredilerin sektorel/, fsec: /^faktoring sirketleri tarafindan kullandirilan kredilerin sektorel/, nsec: /^finansman sirketlerince kullandirilan kredilerin/, bcp: /^karsiliksiz islemi yapilan ceklerin illere gore/, pcp: /^bankalara ibraz edilen ceklerin illere gore/, ppp: /^protesto edilen senetlerin il bazinda/, lp: /^nakdi kredilerin illere ve bolgelere gore/ };
