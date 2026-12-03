@@ -54,10 +54,13 @@ def token():
 
 def get(path, accept=None, tries=3, timeout=180):
     for i in range(tries):
+        # never run past the time budget: the job must still save and commit what it has
+        t = min(timeout, left() - 90)
+        if t < 10: print('  out of time', path[:80]); return None
         h = {'User-Agent': UA, 'Authorization': 'Bearer ' + token()}
         if accept: h['Accept'] = accept
         try:
-            r = urllib.request.urlopen(urllib.request.Request(BASE + path, headers=h), timeout=timeout)
+            r = urllib.request.urlopen(urllib.request.Request(BASE + path, headers=h), timeout=t)
             return r.read()
         except urllib.error.HTTPError as e:
             print('  HTTP', e.code, path[:120])
