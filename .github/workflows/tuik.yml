@@ -5,6 +5,7 @@ on:
   workflow_dispatch:
   schedule:
     - cron: '29 8 * * *'   # 11:29 Istanbul; TÜİK releases at 10:00
+    - cron: '29 1,4,14,18,22 * * *'   # catch-up runs for the rest of the 539 tables; harmless once all are fresh
   push:
     branches: [main]
     paths: ['.github/workflows/tuik.yml', 'scripts/tuik*.py']
