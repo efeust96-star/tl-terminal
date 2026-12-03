@@ -48,7 +48,7 @@ def token():
 
 def get(path, accept=None, tries=3, timeout=180):
     for i in range(tries):
-        h = {'User-Agent': UA, 'Authorization': 'Bearer ' + token(), 'Accept-Encoding': 'identity'}
+        h = {'User-Agent': UA, 'Authorization': 'Bearer ' + token()}
         if accept: h['Accept'] = accept
         try:
             r = urllib.request.urlopen(urllib.request.Request(BASE + path, headers=h), timeout=timeout)
@@ -82,6 +82,8 @@ def catalogue():
         g = lambda k: (re.search(k + r'="([^"]*)"', a) or [None, ''])[1]
         nm = {l[:2]: txt(t) for l, t in re.findall(r'<(?:\w+:)?Name xml:lang="([\w-]+)">(.*?)</(?:\w+:)?Name>', inner, re.S)}
         flows.append({'id': g('id'), 'agency': g('agencyID'), 'version': g('version'), 'tr': nm.get('tr', ''), 'en': nm.get('en', '')})
+    if not flows:
+        print('  catalogue response starts:', re.sub(r'\s+', ' ', s[:600]))
     return flows
 
 
