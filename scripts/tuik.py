@@ -8,7 +8,7 @@ Output, one file per dataflow (and per frequency when a flow mixes them), in the
                      "d": [dates YYYY-MM-DD], "v": [[values per date] per series], "dims": [...], "fixed": {...}}
   Quarters are dated by their last month, years by December (as the bank statements and the calculator expect).
   tuik/meta/dataflows.json  the catalogue (id, version, names, theme path, files, sizes, last fetch)
-Core flows are refreshed every run; the rest of the catalogue is fetched oldest-first within the time budget.
+Core flows are refreshed once a day (the largest every three days); the rest of the catalogue is fetched oldest-first within the time budget.
 """
 import csv, io, json, os, re, sys, threading, time, urllib.parse, urllib.request
 from concurrent.futures import ThreadPoolExecutor, as_completed
@@ -24,7 +24,7 @@ left = lambda: BUDGET - (time.time() - T0)
 MAX_OBS = 1_500_000          # skip a flow bigger than this (would be tens of MB on the site)
 _tok = {'t': None, 'exp': 0}
 _lock = threading.Lock()
-WORKERS = int(os.environ.get('TUIK_WORKERS', '4'))
+WORKERS = int(os.environ.get('TUIK_WORKERS', '6'))
 # the pages' flows first, so they are fresh even when a run runs out of time
 FIRST = re.compile(r'^DF_(TUFE_SDMX_TT0[1-9]|SANAYI_URETIM|ISGUCU_AYLIK_TEMEL|EKONOMIK_GUVEN|DIS_TICARET|INSAAT|HUFE|TARIM|ALTINSIZ|ENERJISIZ|GUVEN|UH_BH)')
 # refreshed every run (the site's pages use them); everything else is refreshed weekly
@@ -155,7 +155,7 @@ def pdate(p):
 def fetch(f, theme, timeout=90):
     ref = f"{f['agency']},{f['id']},{f['version']}"
     # labels=both returns 'CODE: Label' in every cell and header, so no structure query is needed
-    x = get(f'data/{ref}/all?dimensionAtObservation=AllDimensions', accept='application/vnd.sdmx.data+csv;version=2.0.0;labels=both', timeout=timeout, tries=2)
+    x = get(f'data/{ref}/all?dimensionAtObservation=AllDimensions', accept='application/vnd.sdmx.data+csv;version=2.0.0;labels=both', timeout=timeout, tries=2 if timeout > 600 else 4)
     if not x:
         return None
     rd = csv.reader(io.StringIO(x.decode('utf-8-sig', 'replace')))
@@ -217,15 +217,19 @@ if __name__ == '__main__':
     flows = catalogue(); th = themes(); print('dataflows', len(flows), '· themes for', len(th))
     now = time.time()
     todo = [f for f in flows if not SKIP.search(f['id']) and (not os.environ.get('TUIK_ONLY') or re.search(os.environ['TUIK_ONLY'], f['id']))]
-    core = [f for f in todo if CORE.search(f['id'])]
+    slow = set(state.get('slow', []))  # tables that timed out with the short limit: next time they get the long one
+    def age(f): return now - done.get(f['id'], {}).get('t', 0)
+    def big(f): return done.get(f['id'], {}).get('obs', 0) > 80000
+    # the pages' tables: once a day is enough (TÜİK publishes at 10:00), the very large ones every three days
+    core = [f for f in todo if CORE.search(f['id']) and age(f) > (3 * 86400 if big(f) else 20 * 3600)]
     rest = sorted([f for f in todo if not CORE.search(f['id']) and now - done.get(f['id'], {}).get('t', 0) > 6.5 * 86400], key=lambda f: done.get(f['id'], {}).get('t', 0))
-    print('core', len(core), '· others due', len(rest))
+    print('core due', len(core), '· others due', len(rest))
     core.sort(key=lambda f: (0 if FIRST.search(f['id']) else 1, f['id']))
     n = 0; queue = core + rest
 
     def job(f):
-        big = done.get(f['id'], {}).get('obs', 0) > 80000
-        t1 = time.time(); r = fetch(f, th.get(f['id'], []), timeout=900 if big else 90)
+        # small tables answer in seconds: a stalled request is cut early and retried; large ones get time
+        t1 = time.time(); r = fetch(f, th.get(f['id'], []), timeout=1500 if big(f) or f['id'] in slow else 40)
         return f, r, time.time() - t1
     with ThreadPoolExecutor(WORKERS) as ex:
         it = iter(queue); running = set()
@@ -239,7 +243,7 @@ if __name__ == '__main__':
             fut = next(as_completed(running)); running.discard(fut)
             try: f, r, dt = fut.result()
             except Exception as e: print('  crashed', repr(e)[:200]); feed(); continue
-            if r is None: print('  failed', f['id'])
+            if r is None: print('  failed', f['id']); slow.add(f['id']); state['slow'] = sorted(slow)
             else:
                 r['t'] = now; r['v'] = f['version']; done[f['id']] = r; n += 1
                 print(f"{f['id']}: {r.get('obs', 0)} obs, {len(r.get('files', []))} file(s), {dt:.1f}s")
