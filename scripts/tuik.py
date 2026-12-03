@@ -10,7 +10,8 @@ Output, one file per dataflow (and per frequency when a flow mixes them), in the
   tuik/meta/dataflows.json  the catalogue (id, version, names, theme path, files, sizes, last fetch)
 Core flows are refreshed every run; the rest of the catalogue is fetched oldest-first within the time budget.
 """
-import csv, io, json, os, re, sys, time, urllib.parse, urllib.request
+import csv, io, json, os, re, sys, threading, time, urllib.parse, urllib.request
+from concurrent.futures import ThreadPoolExecutor, as_completed
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -22,28 +23,33 @@ T0 = time.time(); BUDGET = float(os.environ.get('TUIK_BUDGET', '2700'))
 left = lambda: BUDGET - (time.time() - T0)
 MAX_OBS = 1_500_000          # skip a flow bigger than this (would be tens of MB on the site)
 _tok = {'t': None, 'exp': 0}
+_lock = threading.Lock()
+WORKERS = int(os.environ.get('TUIK_WORKERS', '4'))
+# the pages' flows first, so they are fresh even when a run runs out of time
+FIRST = re.compile(r'^DF_(TUFE_SDMX_TT0[1-9]|SANAYI_URETIM|ISGUCU_AYLIK_TEMEL|EKONOMIK_GUVEN|DIS_TICARET|INSAAT|HUFE|TARIM|ALTINSIZ|ENERJISIZ|GUVEN|UH_BH)')
 # refreshed every run (the site's pages use them); everything else is refreshed weekly
 CORE = re.compile(r'^DF_(TUFE|HUFE|TARIM_URUNLERI_UFE_DEGISIM|SANAYI_URETIM_ENDEKS_(ANA|ALT)_C|CIRO_ENDEKS_DEGISIM_C|INSAAT|ISGUCU_(AYLIK|CEYREK|MALIYET|GIRDI)|.*_(DTH|BDE|IME|ME)$|DIS_TICARET|EKONOMIK_GUVEN|GUVEN_|UH_BH)')
 SKIP = re.compile(r'_O$|REVIZYON', re.I)   # revision histories: large, not used yet
 
 
 def token():
-    if _tok['t'] and time.time() < _tok['exp']:
-        return _tok['t']
-    key = os.environ.get('TUIK_API_KEY', '').strip()
-    if not key:
-        sys.exit('TUIK_API_KEY is not set')
-    body = urllib.parse.urlencode({'grant_type': 'password', 'client_id': 'nsi-ws-consumer', 'api_key': key}).encode()
-    try:
-        r = urllib.request.urlopen(urllib.request.Request(TOKEN_URL, data=body, headers={'User-Agent': UA, 'Content-Type': 'application/x-www-form-urlencoded'}), timeout=40)
-        j = json.loads(r.read())
-    except urllib.error.HTTPError as e:   # never echo the response body: it may carry credentials
-        sys.exit(f'token request refused: HTTP {e.code}')
-    t = j.get('access_token')
-    if not t:
-        sys.exit('no access_token in the token response')
-    _tok['t'] = t; _tok['exp'] = time.time() + max(30, float(j.get('expires_in') or 300) * 0.8)
-    return t
+    with _lock:
+        if _tok['t'] and time.time() < _tok['exp']:
+            return _tok['t']
+        key = os.environ.get('TUIK_API_KEY', '').strip()
+        if not key:
+            sys.exit('TUIK_API_KEY is not set')
+        body = urllib.parse.urlencode({'grant_type': 'password', 'client_id': 'nsi-ws-consumer', 'api_key': key}).encode()
+        try:
+            r = urllib.request.urlopen(urllib.request.Request(TOKEN_URL, data=body, headers={'User-Agent': UA, 'Content-Type': 'application/x-www-form-urlencoded'}), timeout=40)
+            j = json.loads(r.read())
+        except urllib.error.HTTPError as e:   # never echo the response body: it may carry credentials
+            raise SystemExit(f'token request refused: HTTP {e.code}')
+        t = j.get('access_token')
+        if not t:
+            sys.exit('no access_token in the token response')
+        _tok['t'] = t; _tok['exp'] = time.time() + max(30, float(j.get('expires_in') or 300) * 0.8)
+        return t
 
 
 def get(path, accept=None, tries=3, timeout=180):
@@ -146,10 +152,10 @@ def pdate(p):
     return None, None
 
 
-def fetch(f, theme):
+def fetch(f, theme, timeout=90):
     ref = f"{f['agency']},{f['id']},{f['version']}"
     # labels=both returns 'CODE: Label' in every cell and header, so no structure query is needed
-    x = get(f'data/{ref}/all?dimensionAtObservation=AllDimensions', accept='application/vnd.sdmx.data+csv;version=2.0.0;labels=both', timeout=300)
+    x = get(f'data/{ref}/all?dimensionAtObservation=AllDimensions', accept='application/vnd.sdmx.data+csv;version=2.0.0;labels=both', timeout=timeout, tries=2)
     if not x:
         return None
     rd = csv.reader(io.StringIO(x.decode('utf-8-sig', 'replace')))
@@ -214,14 +220,32 @@ if __name__ == '__main__':
     core = [f for f in todo if CORE.search(f['id'])]
     rest = sorted([f for f in todo if not CORE.search(f['id']) and now - done.get(f['id'], {}).get('t', 0) > 6.5 * 86400], key=lambda f: done.get(f['id'], {}).get('t', 0))
     print('core', len(core), '· others due', len(rest))
-    n = 0
-    for f in core + rest:
-        if left() < 150: print('budget used up'); break
-        t1 = time.time(); r = fetch(f, th.get(f['id'], []))
-        if r is None: print('  failed', f['id']); continue
-        r['t'] = now; r['v'] = f['version']; done[f['id']] = r; n += 1
-        print(f"{f['id']}: {r.get('obs', 0)} obs, {len(r.get('files', []))} file(s), {time.time() - t1:.1f}s")
-        if n % 20 == 0: SP.write_text(json.dumps(state, ensure_ascii=False), encoding='utf-8')
+    core.sort(key=lambda f: (0 if FIRST.search(f['id']) else 1, f['id']))
+    n = 0; queue = core + rest
+
+    def job(f):
+        big = done.get(f['id'], {}).get('obs', 0) > 80000
+        t1 = time.time(); r = fetch(f, th.get(f['id'], []), timeout=900 if big else 90)
+        return f, r, time.time() - t1
+    with ThreadPoolExecutor(WORKERS) as ex:
+        it = iter(queue); running = set()
+        def feed():
+            while len(running) < WORKERS and left() > 200:
+                f = next(it, None)
+                if f is None: return
+                running.add(ex.submit(job, f))
+        feed()
+        while running:
+            fut = next(as_completed(running)); running.discard(fut)
+            try: f, r, dt = fut.result()
+            except Exception as e: print('  crashed', repr(e)[:200]); feed(); continue
+            if r is None: print('  failed', f['id'])
+            else:
+                r['t'] = now; r['v'] = f['version']; done[f['id']] = r; n += 1
+                print(f"{f['id']}: {r.get('obs', 0)} obs, {len(r.get('files', []))} file(s), {dt:.1f}s")
+                if n % 20 == 0: SP.write_text(json.dumps(state, ensure_ascii=False), encoding='utf-8')
+            feed()
+    if left() <= 200: print('budget used up')
     for f in flows:
         r = done.get(f['id'], {}); f['theme'] = th.get(f['id'], []); f['files'] = r.get('files', []); f['fetched'] = time.strftime('%Y-%m-%d', time.gmtime(r['t'])) if r.get('t') else None
         if r.get('skipped'): f['skipped'] = r['skipped']
