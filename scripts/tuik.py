@@ -148,31 +148,43 @@ def pdate(p):
 
 def fetch(f, theme):
     ref = f"{f['agency']},{f['id']},{f['version']}"
-    x = get(f'data/{ref}/all?dimensionAtObservation=AllDimensions', accept='application/vnd.sdmx.data+csv;version=2.0', timeout=300)
+    # labels=both returns 'CODE: Label' in every cell and header, so no structure query is needed
+    x = get(f'data/{ref}/all?dimensionAtObservation=AllDimensions', accept='application/vnd.sdmx.data+csv;version=2.0.0;labels=both', timeout=300)
     if not x:
         return None
     rd = csv.reader(io.StringIO(x.decode('utf-8-sig', 'replace')))
     hdr = next(rd, None)
+    hl = {}
+    if hdr:
+        hn = []
+        for h in hdr:
+            c, _, l = h.partition(': '); hn.append(c); hl[c] = l or c
+        hdr = hn
     if not hdr or 'TIME_PERIOD' not in hdr or 'OBS_VALUE' not in hdr:
         return None
     it, iv = hdr.index('TIME_PERIOD'), hdr.index('OBS_VALUE')
     dcols = [i for i in range(len(hdr)) if i < it and hdr[i] not in ('STRUCTURE', 'STRUCTURE_ID', 'ACTION')]
     data = {}; nobs = 0
+    labels = {}
     for row in rd:
         if len(row) <= iv: continue
-        try: v = float(row[iv])
+        try: v = float(row[iv].partition(': ')[0])
         except ValueError: continue
-        d, fq = pdate(row[it])
+        d, fq = pdate(row[it].partition(': ')[0])
         if not d: continue
-        key = tuple(row[i] for i in dcols)
+        key = []
+        for j, i in enumerate(dcols):
+            c, _, l = row[i].partition(': '); key.append(c)
+            if l: labels[(j, c)] = l
+        key = tuple(key)
         data.setdefault(fq, {}).setdefault(key, {})[d] = v; nobs += 1
         if nobs > MAX_OBS:
             print('  too large, skipped', f['id']); return {'skipped': 'size'}
     if not data:
         return {'empty': True}
-    dims, cls = structure(f)
     dn = [hdr[i] for i in dcols]
-    lab = lambda di, code: (cls.get((dims.get(dn[di]) or {}).get('cl'), {}) or {}).get(code) or code
+    dims = {d: {'name': hl.get(d, d)} for d in dn}
+    lab = lambda di, code: labels.get((di, code)) or code
     files = []
     for fq, ser in data.items():
         keys = sorted(ser)
@@ -195,7 +207,7 @@ if __name__ == '__main__':
     done = state.setdefault('done', {})
     flows = catalogue(); th = themes(); print('dataflows', len(flows), '· themes for', len(th))
     now = time.time()
-    todo = [f for f in flows if not SKIP.search(f['id'])]
+    todo = [f for f in flows if not SKIP.search(f['id']) and (not os.environ.get('TUIK_ONLY') or re.search(os.environ['TUIK_ONLY'], f['id']))]
     core = [f for f in todo if CORE.search(f['id'])]
     rest = sorted([f for f in todo if not CORE.search(f['id']) and now - done.get(f['id'], {}).get('t', 0) > 6.5 * 86400], key=lambda f: done.get(f['id'], {}).get('t', 0))
     print('core', len(core), '· others due', len(rest))
