@@ -1,4 +1,4 @@
-03.12.2026 10:26
+03.12.2026 13:35
 bie_pbpanal1: 14 rows fetched, 202 stored
 bie_pbpanal2: 14 rows fetched, 202 stored
 bie_pbtablo2: 14 rows fetched, 202 stored
@@ -150,7 +150,7 @@ bie_finhestnks6101314: 8 rows fetched, 51 stored
 bie_finhestnks61014: 8 rows fetched, 51 stored
 bie_finhestnks61015: 8 rows fetched, 51 stored
 bie_finhestnks6102: 8 rows fetched, 51 stored
-bie_kartmetre: 13 rows fetched, 138 stored
+bie_kartmetre: 14 rows fetched, 139 stored
 bie_kkhartut: 9 rows fetched, 569 stored
 bie_kkislade: 9 rows fetched, 569 stored
 bie_kko2: 15 rows fetched, 239 stored
@@ -316,8 +316,8 @@ bie_kbgen: 14 rows fetched, 250 stored
 bie_cli2: 14 rows fetched, 467 stored
 bie_kbicborc: 14 rows fetched, 464 stored
 bie_kfe: 14 rows fetched, 202 stored
-bie_tukfiy2003: 14 rows fetched, 286 stored
-bie_tukfiy2025: 14 rows fetched, 262 stored
+bie_tukfiy2003: 15 rows fetched, 287 stored
+bie_tukfiy2025: 15 rows fetched, 263 stored
 bie_tufe1yi: 14 rows fetched, 538 stored
 bie_dkdovytl: 41 rows fetched, 5528 stored
 bie_dkefkytl: 41 rows fetched, 5518 stored
@@ -337,14 +337,14 @@ bie_rktufey: 14 rows fetched, 394 stored
 bie_rkufey: 14 rows fetched, 394 stored
 bie_odana6: 13 rows fetched, 434 stored
 bie_abreserv: 13 rows fetched, 549 stored
-bie_kbmgel: 250 rows fetched, 250 stored (NEW)
-bie_kbmgid: 250 rows fetched, 250 stored (NEW)
-bie_brutdbborclu: 148 rows fetched, 148 stored (NEW)
-bie_brutdbalctcmb: 148 rows fetched, 148 stored (NEW)
-bie_brutdbalcozel: 148 rows fetched, 148 stored (NEW)
-bie_brutdbsdds: 84 rows fetched, 84 stored (NEW)
-bie_brutdbdovkomp: 104 rows fetched, 104 stored (NEW)
-bie_brutdborcozel: 99 rows fetched, 99 stored (NEW)
-bie_brutdbalckamu: 148 rows fetched, 148 stored (NEW)
-bie_netdisborc: 84 rows fetched, 84 stored (NEW)
-bie_brutdbalacaklitp: 148 rows fetched, 148 stored (NEW)
+bie_kbmgel: 14 rows fetched, 250 stored
+bie_kbmgid: 14 rows fetched, 250 stored
+bie_brutdbborclu: 9 rows fetched, 148 stored
+bie_brutdbalctcmb: 9 rows fetched, 148 stored
+bie_brutdbalcozel: 9 rows fetched, 148 stored
+bie_brutdbsdds: 9 rows fetched, 84 stored
+bie_brutdbdovkomp: 9 rows fetched, 104 stored
+bie_brutdborcozel: 9 rows fetched, 99 stored
+bie_brutdbalckamu: 9 rows fetched, 148 stored
+bie_netdisborc: 9 rows fetched, 84 stored
+bie_brutdbalacaklitp: 9 rows fetched, 148 stored
