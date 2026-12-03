@@ -4974,7 +4974,7 @@
 "31": {
 "cards": 30,
 "name": "ING BANK A.Ş.",
-"p": "2026 - Ekim"
+"p": "2026 - Kasım"
 },
 "34": {
 "cards": 10,
@@ -5098,10 +5098,10 @@
 }
 },
 "last_run": {
-"at": "2026-12-03T01:39Z",
-"err": 23,
-"req": 1172,
-"secs": 1274
+"at": "2026-12-03T04:07Z",
+"err": 21,
+"req": 1074,
+"secs": 703
 },
 "m_groups": {
 "kalkinma-ve-yatirim": "Kalkınma ve Yatırım",
