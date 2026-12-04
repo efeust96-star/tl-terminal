@@ -65,7 +65,8 @@ def get(path, accept=None, tries=3, timeout=180):
         except urllib.error.HTTPError as e:
             print('  HTTP', e.code, path[:120])
             if e.code == 401: _tok['t'] = None
-            if e.code in (400, 404, 413): return None
+            if e.code == 404: return b''   # the service has no data for this request
+            if e.code in (400, 413): return None
         except Exception as e:
             print('  error', repr(e)[:200], path[:120])
         time.sleep(3 * (i + 1))
@@ -159,6 +160,8 @@ def fetch(f, theme, timeout=90):
     ref = f"{f['agency']},{f['id']},{f['version']}"
     # labels=both returns 'CODE: Label' in every cell and header, so no structure query is needed
     x = get(f'data/{ref}/all?dimensionAtObservation=AllDimensions', accept='application/vnd.sdmx.data+csv;version=2.0.0;labels=both', timeout=timeout, tries=2 if timeout > 600 else 4)
+    if x == b'':
+        return {'files': [], 'obs': 0, 'skipped': 'TÜİK returns no data for this table'}
     if not x:
         return None
     rd = csv.reader(io.StringIO(x.decode('utf-8-sig', 'replace')))
@@ -256,6 +259,7 @@ if __name__ == '__main__':
     for f in flows:
         r = done.get(f['id'], {}); f['theme'] = th.get(f['id'], []); f['files'] = r.get('files', []); f['fetched'] = time.strftime('%Y-%m-%d', time.gmtime(r['t'])) if r.get('t') else None
         if r.get('skipped'): f['skipped'] = r['skipped']
+        elif SKIP.search(f['id']): f['skipped'] = 'revision history, not downloaded'
     (OUT / 'meta' / 'dataflows.json').write_text(json.dumps(flows, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
     state['checked'] = time.strftime('%Y-%m-%dT%H:%M:%SZ', time.gmtime())
     SP.write_text(json.dumps(state, ensure_ascii=False), encoding='utf-8')
