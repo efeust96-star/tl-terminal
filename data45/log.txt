@@ -1,4 +1,4 @@
-03.12.2026 19:54
+04.12.2026 12:05
 bie_pbpanal1: 14 rows fetched, 202 stored
 bie_pbpanal2: 14 rows fetched, 202 stored
 bie_pbtablo2: 14 rows fetched, 202 stored
@@ -66,7 +66,7 @@ bie_mt210ags: 14 rows fetched, 202 stored
 bie_kt210aisl: 14 rows fetched, 172 stored
 bie_mt210ak: 14 rows fetched, 202 stored
 bie_mt210as: 14 rows fetched, 179 stored
-bie_reesavans: 41 rows fetched, 3990 stored
+bie_reesavans: 41 rows fetched, 3991 stored
 bie_kybkatfon: 9 rows fetched, 569 stored
 bie_tldthvade: 9 rows fetched, 308 stored
 bie_zorundth: 9 rows fetched, 569 stored
@@ -162,7 +162,7 @@ bie_akonutsat4: 14 rows fetched, 166 stored
 bie_inypkl2: 13 rows fetched, 201 stored
 bie_inyprh2: 13 rows fetched, 201 stored
 bie_ackap2: 14 rows fetched, 202 stored
-bie_elektuketim: 37 rows fetched, 3986 stored
+bie_elektuketim: 36 rows fetched, 3986 stored
 bie_tsanay2021: 13 rows fetched, 261 stored
 bie_tsanaymt2021: 13 rows fetched, 261 stored
 bie_tsanaytkvm2021: 13 rows fetched, 261 stored
@@ -261,18 +261,18 @@ bie_isgucgrdmtea: 9 rows fetched, 71 stored
 bie_isgucgrdtea: 9 rows fetched, 71 stored
 bie_abanlbil: 28 rows fetched, 2741 stored
 bie_apifon: 29 rows fetched, 2742 stored
-bie_bisttlref: 28 rows fetched, 1964 stored
+bie_bisttlref: 29 rows fetched, 1965 stored
 bie_fxswap: 0 rows fetched, 547 stored
-bie_mkbrgn: 28 rows fetched, 2740 stored
+bie_mkbrgn: 29 rows fetched, 2741 stored
 bie_onrepofbap: 29 rows fetched, 1988 stored
-bie_ppibsm: 29 rows fetched, 2741 stored
+bie_ppibsm: 30 rows fetched, 2742 stored
 bie_pydovef: 0 rows fetched, 1645 stored
 bie_pyintbnk: 29 rows fetched, 2742 stored
 bie_pyrepo: 15 rows fetched, 203 stored
 bie_rtrnr: 25 rows fetched, 2736 stored
 bie_swaptektarf: 29 rows fetched, 1486 stored
 bie_tldov: 24 rows fetched, 2735 stored
-bie_tluzvdov: 28 rows fetched, 1485 stored
+bie_tluzvdov: 29 rows fetched, 1486 stored
 bie_mbblnca: 14 rows fetched, 166 stored
 bie_abstc2: 10 rows fetched, 570 stored
 bie_mbblnch: 10 rows fetched, 570 stored
@@ -319,16 +319,16 @@ bie_kfe: 14 rows fetched, 202 stored
 bie_tukfiy2003: 15 rows fetched, 287 stored
 bie_tukfiy2025: 15 rows fetched, 263 stored
 bie_tufe1yi: 15 rows fetched, 539 stored
-bie_dkdovytl: 41 rows fetched, 5528 stored
-bie_dkefkytl: 41 rows fetched, 5518 stored
-bie_dkkurbil: 41 rows fetched, 4446 stored
+bie_dkdovytl: 41 rows fetched, 5529 stored
+bie_dkefkytl: 41 rows fetched, 5519 stored
+bie_dkkurbil: 41 rows fetched, 4447 stored
 bie_altinadt: 14 rows fetched, 202 stored
 bie_altinbistbul: 29 rows fetched, 2093 stored
 bie_altingr: 14 rows fetched, 202 stored
 bie_goldimprt: 14 rows fetched, 374 stored
 bie_mkaltytl: 9 rows fetched, 609 stored
 bie_uraltin: 14 rows fetched, 226 stored
-bie_brentpetrol: 27 rows fetched, 5503 stored
+bie_brentpetrol: 28 rows fetched, 5504 stored
 bie_gumusbistbul: 29 rows fetched, 2009 stored
 bie_paladiumbistbul: 29 rows fetched, 19 stored
 bie_platinbistbul: 29 rows fetched, 63 stored
