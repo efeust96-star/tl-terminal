@@ -4937,19 +4937,19 @@
 "p": "2026 - Ekim"
 },
 "13": {
-"cards": 11,
+"cards": 12,
 "name": "AKBANK T.A.Ş.",
-"p": "2026 - Ekim"
+"p": "2026 - Kasım"
 },
 "15": {
 "cards": 4,
 "name": "ŞEKERBANK T.A.Ş.",
-"p": "2026 - Ekim"
+"p": "2026 - Kasım"
 },
 "17": {
 "cards": 12,
 "name": "TÜRKİYE GARANTİ BANKASI A.Ş.",
-"p": "2026 - Ekim"
+"p": "2026 - Kasım"
 },
 "19": {
 "cards": 43,
@@ -4959,7 +4959,7 @@
 "20": {
 "cards": 21,
 "name": "YAPI VE KREDİ BANKASI A.Ş.",
-"p": "2026 - Ekim"
+"p": "2026 - Kasım"
 },
 "25": {
 "cards": 1,
@@ -4969,7 +4969,7 @@
 "28": {
 "cards": 3,
 "name": "FREEDOM BANK A.Ş.",
-"p": "2026 - Ekim"
+"p": "2026 - Kasım"
 },
 "31": {
 "cards": 30,
@@ -5029,7 +5029,7 @@
 "5": {
 "cards": 10,
 "name": "T.C. ZİRAAT BANKASI A.Ş.",
-"p": "2026 - Ekim"
+"p": "2026 - Kasım"
 },
 "51": {
 "cards": 3,
@@ -5074,7 +5074,7 @@
 "6": {
 "cards": 28,
 "name": "TÜRKİYE HALK BANKASI A.Ş.",
-"p": "2026 - Ekim"
+"p": "2026 - Kasım"
 },
 "61": {
 "cards": 2,
@@ -5094,14 +5094,14 @@
 "8": {
 "cards": 25,
 "name": "TÜRKİYE VAKIFLAR BANKASI T.A.O.",
-"p": "2026 - Ekim"
+"p": "2026 - Kasım"
 }
 },
 "last_run": {
-"at": "2026-12-04T23:30Z",
-"err": 31,
-"req": 1022,
-"secs": 733
+"at": "2026-12-05T00:30Z",
+"err": 2,
+"req": 1145,
+"secs": 871
 },
 "m_groups": {
 "kalkinma-ve-yatirim": "Kalkınma ve Yatırım",
