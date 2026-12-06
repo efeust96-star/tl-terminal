@@ -11,6 +11,8 @@ import sys
 ROOT = pathlib.Path(__file__).resolve().parent
 IDS = ['cb_ab', 'cb_res', 'cb_irfcl', 'cb_m', 'cb_fx', 'cb_liqd', 'mc_gdp', 'mc_sec', 'mc_lab', 'mc_fis', 'bp_ca', 'bp_fin', 'bp_trd', 'bp_px', 'bp_ext', 'bp_iip', 'bp_st',
        'bp_srv', 'bp_inc', 'bp_isx', 'bp_ism', 'bp_gold', 'bp_und', 'tr_tou', 'tr_touq', 'fdi_in', 'fdi_out', 'fdi_stk', 'fdi_ult', 'prt', 'prt_eb', 'ed_cur', 'ed_ins', 'ed_crt', 'ed_crk', 'ed_cro', 'ed_crc', 'ed_poz', 'ed_stm', 'ed_rm', 'ed_ds', 'ed_wk', 'rs_lr', 'und_tih', 'und_tit', 'und_yih', 'und_yit', 'und_tbg', 'und_ybg', 'tr_zyvs', 'ed_kvdk', 'iip_dep', 'rs_irfcl', 'bp_uv', 'cli', 'fis_gen', 'fis_gel', 'fis_gid', 'fis_debt', 'lab_sa', 'lab_y', 'lab_nsa', 'lab_ynsa', 'gdp_sa', 'gdp_inc', 'gdp_prod', 'gdp_prsa', 'gdp_gfcf', 'gdp_hh', 'gdpa_main', 'gdpa_a21', 'gdpa_a21z', 'gdpa_coi', 'gdpa_coiz', 'prv']
+# PİYASA page: data files mirrored from thedifference4/Terminal into data/pm/ (.github/workflows/piyasa.yml)
+PM_IDS = ['band', 'bills', 'bist', 'bist_hist', 'bist_quotes', 'bonds', 'cal_global', 'cal_global_next', 'cal_next', 'cal_this', 'cds', 'coupons1', 'coupons2', 'crypto', 'eco_cpi', 'fa_bist', 'fx', 'fxops', 'fxq1', 'gundem', 'heat_bist', 'heat_bistx', 'heat_ndx', 'inflation', 'kap', 'nav_h', 'nav_q', 'news', 'nonres', 'pka', 'polrates1', 'polrates2', 'portwatch', 'rates', 'ratings', 'reserves', 'stories', 'us_quotes', 'usd', 'volq1', 'watch', 'wgb', 'xu100_hist']
 
 
 def read(p):
@@ -21,6 +23,10 @@ def main():
     raw = {}
     for i in IDS:
         f = ROOT / 'data' / f'{i}.txt'
+        raw[i] = f.read_text(encoding='utf-8') if f.exists() else ''
+    for i in PM_IDS:
+        if i in raw: continue
+        f = ROOT / 'data' / 'pm' / f'{i}.txt'
         raw[i] = f.read_text(encoding='utf-8') if f.exists() else ''
     # sanity checks so a bad fetch never replaces a good page
     for i, n in (('cb_ab', 50), ('cb_res', 50), ('cb_liqd', 50), ('cb_irfcl', 12), ('mc_gdp', 20), ('mc_sec', 20), ('mc_lab', 24), ('mc_fis', 24), ('bp_ca', 24), ('bp_fin', 24), ('bp_trd', 24), ('bp_px', 24), ('bp_ext', 12), ('bp_iip', 12), ('bp_st', 24),
@@ -81,6 +87,12 @@ def main():
 <script>{read('src/tuik.js')}</script>
 <script>{read('src/tuik2.js')}</script>
 <script>{read('src/hmb.js')}</script>
+<script>{read('src/pm/logic_pm.js')}</script>
+<script>{read('src/pm/fi.js')}</script>
+<script>{read('src/pm/fi2.js')}</script>
+<script>{read('src/pm/overview.js')}</script>
+<script>{read('src/pm/mkt.js')}</script>
+<script>{read('src/pm/news.js')}</script>
 <script>{read('src/home.js')}</script>
 <script>{read('src/nav.js')}</script>
 </body>

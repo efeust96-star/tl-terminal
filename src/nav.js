@@ -1,7 +1,7 @@
 // Navigation. Three layers: section (HOME · TCMB-EVDS · BDDK) → page tab → function bar.
 // Deep links #page/FUNCTION; keys: 0/H home, E/B sections, 1–9 pages of the current section, [ ] functions, / command line.
 (function () {
-  const SECTIONS = { home: ['home'], evds: ['tcmb', 'macro', 'ext', 'fin', 'real', 'fxm', 'svy'], bddk: ['bm', 'bw', 'bd', 'bf', 'bn', 'bk'], tbb: ['ta', 'tl', 'tr', 'tx'], tuik: ['ue', 'ua', 'ul', 'ut', 'ui', 'uk', 'ub'] };
+  const SECTIONS = { home: ['home'], evds: ['tcmb', 'macro', 'ext', 'fin', 'real', 'fxm', 'svy'], bddk: ['bm', 'bw', 'bd', 'bf', 'bn', 'bk'], tbb: ['ta', 'tl', 'tr', 'tx'], tuik: ['ue', 'ua', 'ul', 'ut', 'ui', 'uk', 'ub'], pm: ['piyasa'] };
   const PAGES = [].concat(...Object.values(SECTIONS));
   const secOf = (p) => Object.keys(SECTIONS).find((s) => SECTIONS[s].includes(p)) || 'home';
   const ALIAS = { TCMB: ['tcmb', 'CBLQ'], CBRT: ['tcmb', 'CBLQ'], LIQ: ['tcmb', 'CBLQ'], LIKIT: ['tcmb', 'CBLQ'], ABS: ['tcmb', 'CBBS'], RES: ['tcmb', 'CBRS'], NIR: ['tcmb', 'CBRS'], SWAP: ['tcmb', 'CBRS'],
@@ -9,7 +9,7 @@
     BOP: ['ext', 'BOP'], CA: ['ext', 'BOP'], CARI: ['ext', 'BOP'], ODEMELER: ['ext', 'BOP'], FINANCE: ['ext', 'BOP'], FINANSMAN: ['ext', 'BOP'], TRADE: ['ext', 'TRD'], TICARET: ['ext', 'TRD'], TURIZM: ['ext', 'TOU'], TOURISM: ['ext', 'TOU'], TOUR: ['ext', 'TOU'], YDY: ['ext', 'FDI'], DY: ['ext', 'FDI'], CAB: ['ext', 'BOP'], FIN: ['ext', 'BOP'], PRT: ['ext', 'IIP'], PORTFOLIO: ['ext', 'IIP'], PORTFOY: ['ext', 'IIP'], EUROBOND: ['ext', 'BOP'], RESERVES: ['ext', 'RES'], REZERV: ['ext', 'RES'], EXTDEBT: ['ext', 'EXD'], DISBORC: ['ext', 'EXD'], UYP: ['ext', 'IIP'],
     MONEY: ['fin', 'MNY'], PARA: ['fin', 'MNY'], M2: ['fin', 'MNY'], M3: ['fin', 'MNY'], KKM: ['fin', 'MNY'], DEPOSIT: ['fin', 'MNY'], WEEKLY: ['fin', 'WKLY'], HAFTALIK: ['fin', 'WKLY'], CREDIT: ['fin', 'WKLY'], LOANS: ['fin', 'WKLY'], DOLAR: ['fin', 'WKLY'], MENKUL: ['fin', 'SEC'], BONDS: ['fin', 'SEC'], DIBS: ['fin', 'SEC'], HOTMONEY: ['fin', 'SEC'], NBF: ['fin', 'NBFI'], SIGORTA: ['fin', 'NBFI'], RATES: ['fin', 'RATE'], FAIZ: ['fin', 'RATE'], INT: ['fin', 'RATE'], RR: ['fin', 'RRQ'], ZK: ['fin', 'RRQ'], FA: ['fin', 'FINA'], FINHES: ['fin', 'FINA'], CARDS: ['fin', 'CARD'], FIN4: ['fin', 'MNY'],
     REAL: ['real', 'ACT'], REEL: ['real', 'ACT'], IP: ['real', 'ACT'], SANAYI: ['real', 'ACT'], URETIM: ['real', 'ACT'], ELEKTRIK: ['real', 'ACT'], POWER: ['real', 'ACT'], OTO: ['real', 'ACT'], AUTO: ['real', 'ACT'], CAPU: ['real', 'KKO'], KAPASITE: ['real', 'KKO'], HOUSING: ['real', 'HOUS'], KONUT: ['real', 'HOUS'], INSAAT: ['real', 'HOUS'], RUHSAT: ['real', 'HOUS'], SEKTOR: ['real', 'BS25'], FIRMS: ['real', 'BS25'], FXPOS: ['real', 'FXP'], VERIMLILIK: ['real', 'PRDV'], PROD: ['real', 'PRDV'],
-    ANALITIK: ['tcmb', 'ANB'], AB: ['tcmb', 'ANB'], MARKET: ['tcmb', 'MKT'], PIYASA: ['tcmb', 'MKT'], TLREF: ['tcmb', 'MKT'], BIST: ['tcmb', 'MKT'], REPO: ['tcmb', 'MKT'], VAZIYET: ['tcmb', 'WVZ'], ALTIN: ['tcmb', 'WVZ'], GOLD: ['tcmb', 'WVZ'], MBBS: ['tcmb', 'MBS'], BILANCOTCMB: ['tcmb', 'MBS'],
+    ANALITIK: ['tcmb', 'ANB'], AB: ['tcmb', 'ANB'], MARKET: ['piyasa', 'MKT'], PIYASA: ['piyasa', 'MKT'], MKTS: ['piyasa', 'MKT'], MW: ['piyasa', 'MKT'], WATCH: ['piyasa', 'MKT'], NEWS: ['piyasa', 'NEWS'], HABER: ['piyasa', 'NEWS'], HABERLER: ['piyasa', 'NEWS'], KAP: ['piyasa', 'NEWS'], TCMBMKT: ['tcmb', 'MKT'], TLREF: ['tcmb', 'MKT'], BIST: ['tcmb', 'MKT'], REPO: ['tcmb', 'MKT'], VAZIYET: ['tcmb', 'WVZ'], ALTIN: ['tcmb', 'WVZ'], GOLD: ['tcmb', 'WVZ'], MBBS: ['tcmb', 'MBS'], BILANCOTCMB: ['tcmb', 'MBS'],
     FX: ['fxm', 'KUR'], KUR: ['fxm', 'KUR'], KURLAR: ['fxm', 'KUR'], DOVIZ: ['fxm', 'KUR'], USD: ['fxm', 'KUR'], USDTRY: ['fxm', 'KUR'], EUR: ['fxm', 'KUR'], CONVERT: ['fxm', 'KUR'], CEVIR: ['fxm', 'KUR'], REER: ['fxm', 'REER'], REK: ['fxm', 'REER'], GOLDS: ['fxm', 'GOLD'], ALTINLAR: ['fxm', 'GOLD'], MADEN: ['fxm', 'GOLD'], GUMUS: ['fxm', 'GOLD'], SILVER: ['fxm', 'GOLD'], BRENT: ['fxm', 'OIL'], PETROL: ['fxm', 'OIL'], OIL: ['fxm', 'OIL'],
     ANKET: ['svy', 'PKA'], SURVEY: ['svy', 'PKA'], BEKLENTI: ['svy', 'PKA'], EXPECT: ['svy', 'PKA'], PKA: ['svy', 'PKA'], ENFBEK: ['svy', 'ENF'], HANEHALKI: ['svy', 'ENF'], RKGE: ['svy', 'RKG'], IYA: ['svy', 'RKG'], GUVEN: ['svy', 'GUV'], CONF: ['svy', 'GUV'], CONFIDENCE: ['svy', 'GUV'], BKEA: ['svy', 'BKEA'], LENDING: ['svy', 'BKEA'],
     CARRY: ['tcmb', 'CBRS'], CARRYTRADE: ['tcmb', 'CBRS'], TASIMA: ['tcmb', 'CBRS'],
@@ -74,7 +74,8 @@
       if (k === 'b' || k === 'B') return showSec('bddk');
       if (k === 't' || k === 'T') return showSec('tbb');
       if (k === 'u' || k === 'U') return showSec('tuik');
-      if (/^[1-9]$/.test(k)) { const list = SECTIONS[secOf(cur)]; const p = list[+k - 1]; if (p && secOf(cur) !== 'home') return show(p); if (secOf(cur) === 'home') return showSec(['home', 'evds', 'bddk', 'tbb', 'tuik'][+k] || 'home'); return; }
+      if (k === 'p' || k === 'P') return showSec('pm');
+      if (/^[1-9]$/.test(k)) { const list = SECTIONS[secOf(cur)]; const p = list[+k - 1]; if (p && secOf(cur) !== 'home') return show(p); if (secOf(cur) === 'home') return showSec(['home', 'evds', 'bddk', 'tbb', 'tuik', 'pm'][+k] || 'home'); return; }
       if (k === ']' || k === '.') return step(1);
       if (k === '[' || k === ',') return step(-1);
       if (k === '/' && cmd) { e.preventDefault(); cmd.focus(); }

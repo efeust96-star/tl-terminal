@@ -244,6 +244,51 @@ table.hm td { padding: 3px 6px; }
 .rk-t i.neg { background: var(--dn); }
 .rk-t u { position: absolute; top: -2px; bottom: -2px; border-left: 1px dashed #e8e8e8; }
 .rk-v { text-align: right; color: var(--yl); }
+
+/* PİYASA page (copied from thedifference4/Terminal) */
+.nw-bar { display: flex; flex-wrap: wrap; gap: 4px; align-items: center; padding: 2px 0 6px; }
+.nw-bar button { font: inherit; font-size: 11px; background: #161616; color: var(--tx); border: 1px solid var(--ln); border-left: 3px solid var(--c, var(--am)); padding: 2px 8px; cursor: pointer; }
+.nw-bar button[aria-pressed="true"] { background: var(--c, var(--am)); color: #000; }
+.nw-search { font: inherit; font-size: 11px; background: #0a0a0a; color: var(--tx); border: 1px solid var(--ln); padding: 3px 7px; margin-left: auto; min-width: 240px; }
+.nw-tag { display: inline-block; font-size: 10px; padding: 0 5px; border: 1px solid var(--c, #aaa); color: var(--c, #aaa); white-space: nowrap; }
+.nw-code { color: var(--am); font-weight: 700; white-space: nowrap; }
+tr.nw-day td { color: var(--cy); font-weight: 700; padding-top: 8px; border-bottom: 1px solid var(--ln); letter-spacing: .06em; }
+.nw-list { max-height: 640px; overflow: auto; }
+.nw-item { display: grid; grid-template-columns: 82px 74px 1fr auto; gap: 8px; align-items: baseline; padding: 5px 2px; border-bottom: 1px solid var(--ln); font-size: 11.5px; }
+.nw-dt { color: var(--mu); font-size: 10.5px; }
+.nw-src { color: var(--mu); font-size: 10.5px; white-space: nowrap; }
+.nw-h a, .tb td a { color: var(--tx); text-decoration: none; }
+.nw-h a:hover, .tb td a:hover { color: var(--am); text-decoration: underline; }
+@media (max-width: 700px){ .nw-item { grid-template-columns: 1fr; gap: 2px; } .nw-search { min-width: 0; width: 100%; }}
+.mk-tab .k { background:#3cc8f0; }
+.mk-frame { display:block; width:100%; height:calc(100vh - 175px); min-height:640px; border:0; background:#000; }
+.mk-board { columns: 3 340px; column-gap: 8px; }
+.mk-t th:first-child, .mk-t td:first-child { padding-right: 4px; }
+.mk-board section { break-inside: avoid; margin-bottom: 8px; }
+.mk-board h3 { margin: 0 0 2px; font-size: 10px; color: var(--yl); letter-spacing: .08em; text-transform: uppercase; border-bottom: 1px solid var(--am); padding-bottom: 2px; }
+.mk-t { width: 100%; }
+.mk-t th { font-size: 9.5px; }
+.mk-t td { padding-top: 1px; padding-bottom: 1px; height: 20px; }
+.mk-t td svg { display: block; margin-left: auto; }
+.mk-ch .tt-legend { display: none; }
+.mk-t .mk-n { color: var(--tx); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 118px; }
+.mk-t .mk-l { color: var(--am); }
+.mk-t .mk-d { font-weight: 700; }
+.mk-go { cursor: pointer; }
+.mk-go:hover td { background: #141414; }
+.mk-br { display: flex; flex-wrap: wrap; gap: 4px 16px; font-size: 11px; color: var(--mu); margin-bottom: 4px; }
+.mk-br b { color: var(--tx); }
+.mk-ad { display: flex; height: 5px; margin-bottom: 6px; }
+.mk-ad .u { background: var(--up); }
+.mk-ad .d { background: var(--dn); }
+.mk-mv { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.mk-charts { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 6px 10px; }
+.mk-chh { display: flex; gap: 8px; align-items: baseline; font-size: 11px; }
+.mk-chh b { color: var(--yl); font-size: 10px; letter-spacing: .06em; text-transform: uppercase; }
+.mk-chh .v { color: var(--tx); margin-left: auto; }
+.mk-chh .c { font-size: 10.5px; }
+.mk-low { grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); }
+@media (max-width: 900px){ .mk-low { grid-template-columns: 1fr; }}
 </style>
 
 <div class="bt">
@@ -259,7 +304,8 @@ table.hm td { padding: 3px 6px; }
     <button role="tab" data-sec="bddk"><span class="k">B</span>BDDK</button>
     <button role="tab" data-sec="tbb"><span class="k">T</span>TBB</button>
     <button role="tab" data-sec="tuik"><span class="k">U</span>TÜİK · HMB</button>
-    <span class="sechint">0 home · E / B / T / U sections · 1–9 pages · [ ] screens · / command</span>
+    <button role="tab" data-sec="pm"><span class="k">P</span>PİYASA</button>
+    <span class="sechint">0 home · E / B / T / U / P sections · 1–9 pages · [ ] screens · / command</span>
   </nav>
   <nav class="tabs" role="tablist">
     <button role="tab" data-tab="tcmb"><span class="k">1</span>LİKİDİTE VE REZERV</button>
@@ -286,6 +332,7 @@ table.hm td { padding: 3px 6px; }
     <button role="tab" data-tab="ui" hidden><span class="k">5</span>İLLER · BÖLGELER</button>
     <button role="tab" data-tab="uk" hidden><span class="k">6</span>KAMU MALİYESİ (HMB)</button>
     <button role="tab" data-tab="ub" hidden><span class="k">7</span>VERİ TARAYICISI</button>
+    <button role="tab" data-tab="piyasa" hidden><span class="k">1</span>PİYASA · HABERLER</button>
   </nav>
   <div class="cmdline"><label for="cmd">&lt;GO&gt;</label><input id="cmd" type="text" autocomplete="off" spellcheck="false" placeholder="Type a function and press Enter: CBLQ, CBBS, CBRS, ANB, MKT, WVZ, MBS, CLI, FIS, DEBT, LAB, GDP, GDPA, PRV, BOP, TRD, FDI, EXD, TOU, IIP, RES, MNY, WKLY, SEC, NBFI, RATE, RRQ, FINA, CARD, FXP, KKO, HOUS, BS09, BS25, ACT, PRDV   ( / to focus · 1–5 pages · [ ] functions )" aria-label="Command line"></div>
 
@@ -296,6 +343,7 @@ table.hm td { padding: 3px 6px; }
 <div class="hs"><h2 data-go="bddk"><span class="k">B</span>BDDK<span class="s">Banking regulator bulletins: monthly, weekly, daily, provinces, non-banks, cards</span></h2><div data-home="bddk"></div></div>
 <div class="hs"><h2 data-go="tbb"><span class="k">T</span>TBB<span class="s">Banks Association: every bank’s statements, provinces, Risk Merkezi, series calculator</span></h2><div data-home="tbb"></div></div>
 <div class="hs"><h2 data-go="tuik"><span class="k">U</span>TÜİK · HMB<span class="s">Statistics institute and Treasury: prices, production, jobs, trade, provinces, public finance, every SDMX table</span></h2><div data-home="tuik"></div></div>
+<div class="hs"><h2 data-go="pm"><span class="k">P</span>PİYASA<span class="s">Markets at a glance: quotes, movers, calendar and news</span></h2><div data-home="pm"></div></div>
 </div>
 <div class="home-g" style="margin-top:4px">
 <div class="hs"><h2>GÜNLÜK HABERLER<span class="s">daily news</span></h2><div class="soon"><b>Coming next.</b> A daily feed of market and economy headlines will appear here.</div></div>
@@ -1953,6 +2001,44 @@ table.hm td { padding: 3px 6px; }
 </div>
   </section>
 <!-- TUIK:END -->
+<!-- PIYASA:BEGIN (markets page copied from thedifference4/Terminal; data mirrored into data/pm/ by .github/workflows/piyasa.yml) -->
+  <section class="page" id="piyasa" hidden>
+<div class="kv">
+      <div><div class="l">BIST 100</div><div class="v" data-draw="mk-k1">—</div><div class="c" data-draw="mk-k1-c">—</div></div>
+      <div><div class="l">USD/TRY</div><div class="v" data-draw="mk-k2">—</div><div class="c" data-draw="mk-k2-c">—</div></div>
+      <div><div class="l">TÜRKİYE 2Y</div><div class="v" data-draw="mk-k3">—</div><div class="c" data-draw="mk-k3-c">—</div></div>
+      <div><div class="l">S&amp;P 500</div><div class="v" data-draw="mk-k4">—</div><div class="c" data-draw="mk-k4-c">—</div></div>
+      <div><div class="l">UST 10Y</div><div class="v" data-draw="mk-k5">—</div><div class="c" data-draw="mk-k5-c">—</div></div>
+      <div><div class="l">EUR/USD</div><div class="v" data-draw="mk-k6">—</div><div class="c" data-draw="mk-k6-c">—</div></div>
+      <div><div class="l">BRENT $/BBL</div><div class="v" data-draw="mk-k7">—</div><div class="c" data-draw="mk-k7-c">—</div></div>
+      <div><div class="l">GOLD $/OZ</div><div class="v" data-draw="mk-k8">—</div><div class="c" data-draw="mk-k8-c">—</div></div>
+    </div>
+<div class="fnbar" role="tablist" style="margin-top:4px"><button data-fn="MKT" aria-selected="true"><b>MKT</b>Overview</button><button data-fn="NEWS" aria-selected="false"><b>NEWS</b>News &amp; headlines</button></div>
+<div class="fsub" data-fn="MKT">
+<div class="fsub" data-fn="MKT">
+<div style="margin-top:4px"><div class="pn"><div class="bd"><div class="mk-board" data-draw="mk-board"></div>
+<p class="note">1D is the change on the previous session's close (today's live price while the market is open). Yields and the Türkiye rows are in % with changes in basis points; FX is the quoted pair, so USD/TRY up means a weaker lira. Green and red follow the market reading: lower yields, a stronger lira and lower volatility are green. Türkiye 2Y/10Y are the fitted benchmark yields; Bund, Gilt and JGB 10Y are the daily close from World bonds. <span data-draw="mk-asof"></span>.</p></div></div></div>
+<div class="g w2" style="margin-top:4px">
+<div class="pn"><h2>Movers · BIST 100<span class="s">today's leaders and laggards · breadth across the 100 members</span></h2><div class="bd"><div data-draw="mk-mv-bist"></div></div></div>
+<div class="pn"><h2>Movers · Nasdaq 100<span class="s">today's leaders and laggards · breadth across the 100 members</span></h2><div class="bd"><div data-draw="mk-mv-ndx"></div></div></div>
+</div>
+<div style="margin-top:4px"><div class="pn"><h2>Key charts<span class="s">3 months · daily closes</span></h2><div class="bd"><div class="mk-charts" data-draw="mk-charts"></div></div></div></div>
+<div class="g mk-low" style="margin-top:4px">
+<div class="pn"><h2>Calendar<span class="s">high-importance releases ahead · Istanbul time</span></h2><div class="bd"><div class="tw"><table class="tb"><thead><tr><th>Day</th><th>Time</th><th>Ctry</th><th>Event</th><th class="r">Fcst</th><th class="r">Prev.</th></tr></thead><tbody data-draw="ov-cal"></tbody></table></div></div></div>
+<div>
+<div class="pn"><h2>Headlines<span class="s">markets and Türkiye · <a href="#" data-go="piyasa/NEWS">all news →</a></span></h2><div class="bd"><div class="tw"><table class="tb ov-news"><tbody data-draw="ov-news"></tbody></table></div></div></div>
+<div class="pn" style="margin-top:4px"><h2>KAP · latest<span class="s">company disclosures</span></h2><div class="bd"><div class="tw"><table class="tb ov-news"><tbody data-draw="ov-kap"></tbody></table></div></div></div>
+<div class="pn" style="margin-top:4px"><h2>Central banks<span class="s">policy rates, most recent movers first · BIS</span></h2><div class="bd"><div class="tw" style="max-height:420px"><table class="tb sticky"><thead><tr><th>Central bank</th><th class="r">Rate</th><th class="r">Last move</th><th class="r">When</th><th class="r">Hikes / cuts 12M</th><th>Stance</th></tr></thead><tbody data-draw="ov-cb"></tbody></table></div></div></div>
+</div>
+</div>
+</div>
+</div>
+<div class="fsub" data-fn="NEWS" hidden>
+<div class="kv" style="margin-top:4px"><div><div class="l">HEADLINES</div><div class="v" data-draw="nw-k-gnd">—</div><div class="c" data-draw="nw-k-gnd-c">—</div></div><div><div class="l">KAP DISCLOSURES</div><div class="v" data-draw="nw-k-kap">—</div><div class="c" data-draw="nw-k-kap-c">—</div></div></div>
+<div class="g w2" style="margin-top:4px"><div class="pn"><h2><span class="n">NEWS 1</span>Headlines<span class="s">Türkiye and world · publishers' RSS headlines · click to open</span></h2><div class="bd"><div class="nw-bar" data-draw="nw-cats"></div><div class="nw-list" data-draw="nw-gnd"></div></div></div><div class="pn"><h2><span class="n">NEWS 2</span>Markets &amp; fixed income news<span class="s">central banks · Treasuries · credit · ratings · headlines link to the source</span></h2><div class="bd"><div class="seg" data-draw="news-tags" style="margin-bottom:5px;flex-wrap:wrap"></div><div class="tw"><table class="tb"><thead><tr><th>Date</th><th>Topic</th><th>Headline</th><th>Source</th></tr></thead><tbody data-draw="news-list"></tbody></table></div><p class="note">Headlines from a web search at each refresh; titles only, open the link for the article.</p></div></div></div>
+</div>
+</section>
+<!-- PIYASA:END -->
 
   <details class="foot">
     <summary>SOURCES &amp; METHODOLOGY</summary>

@@ -33,3 +33,8 @@ Live: https://efeust96-star.github.io/tl-terminal/
 4. `python3 build.py` rebuilds `index.html`; the result is committed and pushed.
 
 Only the recent window passes through the model, so a refresh costs a few thousand tokens.
+
+
+## P · PİYASA
+
+Market watch (quote board, BIST 100 and Nasdaq 100 movers, key charts, calendar, headlines, KAP, central banks, news) taken from [thedifference4/Terminal](https://github.com/thedifference4/Terminal) with its owner's permission. The page code is in `src/pm/` (copied from that repository's `src/mkt.js`, `overview.js`, `news.js`, `fi.js`, `fi2.js`, `logic.js`); its data files are mirrored into `data/pm/` by `.github/workflows/piyasa.yml` and embedded in the page by `build.py`.

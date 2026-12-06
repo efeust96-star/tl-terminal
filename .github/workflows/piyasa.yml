@@ -1,0 +1,51 @@
+name: PIYASA mirror
+# The PİYASA page shows the market watch of thedifference4/Terminal (shared with permission). Its data files are
+# produced there (Yahoo Finance quotes, heatmaps, KAP, RSS headlines, calendars, world bonds, EVDS) and copied here
+# into data/pm/, then the page is rebuilt. Weekdays every 15 minutes during market hours, otherwise every three hours.
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '7,22,37,52 5-19 * * 1-5'
+    - cron: '13 */3 * * *'
+  push:
+    paths: ['.github/workflows/piyasa.yml']
+concurrency:
+  group: piyasa
+  cancel-in-progress: false
+permissions:
+  contents: write
+jobs:
+  mirror:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Copy the data files
+        run: |
+          mkdir -p /tmp/pm
+          ids=$(python3 -c "import re;s=open('build.py').read();print(' '.join(eval(re.search(r'PM_IDS = (\[[^\]]*\])', s).group(1))))")
+          ok=0
+          for id in $ids; do
+            if curl -fsSL --retry 3 --max-time 60 "https://raw.githubusercontent.com/thedifference4/Terminal/main/data/$id.txt" -o "/tmp/pm/$id.txt.new"; then
+              # keep the previous copy when the source answers with an empty file
+              if [ -s "/tmp/pm/$id.txt.new" ]; then mv "/tmp/pm/$id.txt.new" "/tmp/pm/$id.txt"; ok=$((ok+1)); fi
+            else echo "could not fetch $id"; fi
+          done
+          echo "fetched $ok files"
+      - name: Commit and push
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for i in 1 2 3 4 5; do
+            git fetch -q origin main && git reset -q --hard origin/main
+            mkdir -p data/pm && cp /tmp/pm/*.txt data/pm/ 2>/dev/null || true
+            python3 build.py || exit 1
+            git add -A data/pm index.html
+            if git diff --cached --quiet; then echo "nothing changed"; exit 0; fi
+            git commit -q -m "PIYASA data $(TZ=Europe/Istanbul date +'%d.%m.%Y %H:%M') [actions]"
+            git push -q origin HEAD:main && exit 0
+            sleep $((i * 7))
+          done
+          exit 1
