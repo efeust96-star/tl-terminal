@@ -5054,7 +5054,7 @@
 "52": {
 "cards": 70,
 "name": "ANADOLUBANK A.Ş.",
-"p": "2026 - Ekim"
+"p": "2026 - Kasım"
 },
 "526": {
 "cards": 2,
@@ -5098,10 +5098,10 @@
 }
 },
 "last_run": {
-"at": "2026-12-06T00:44Z",
-"err": 25,
-"req": 1372,
-"secs": 2431
+"at": "2026-12-06T02:11Z",
+"err": 16,
+"req": 1101,
+"secs": 1790
 },
 "m_groups": {
 "kalkinma-ve-yatirim": "Kalkınma ve Yatırım",
