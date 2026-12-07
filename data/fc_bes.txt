@@ -1,6 +1,6 @@
 ## metadata
 source: TEFAS (tefas.gov.tr)
-timestamp: 2026-12-07T11:42:22
+timestamp: 2026-12-07T17:28:49
 fund_type: EMK
 sort_by: return_1y
 ## funds
