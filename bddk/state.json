@@ -5049,7 +5049,7 @@
 "518": {
 "cards": 4,
 "name": "DÜNYA KATILIM BANKASI A.Ş.",
-"p": "2026 - Ekim"
+"p": "2026 - Kasım"
 },
 "52": {
 "cards": 70,
@@ -5084,7 +5084,7 @@
 "62": {
 "cards": 9,
 "name": "TÜRKİYE FİNANS KATILIM BANKASI A.Ş.",
-"p": "2026 - Kasım"
+"p": "2026 - Ekim"
 },
 "68": {
 "cards": 2,
@@ -5098,10 +5098,10 @@
 }
 },
 "last_run": {
-"at": "2026-12-06T23:13Z",
-"err": 14,
-"req": 1030,
-"secs": 380
+"at": "2026-12-07T00:12Z",
+"err": 0,
+"req": 1039,
+"secs": 429
 },
 "m_groups": {
 "kalkinma-ve-yatirim": "Kalkınma ve Yatırım",
