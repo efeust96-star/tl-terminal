@@ -1,31 +1,31 @@
 ## metadata
 source: yayıncıların RSS akışları (AA, NTV, BBC Türkçe, Cumhuriyet, Milliyet, Yeni Şafak, Sabah); başlık ve bağlantı yayıncınındır
-updated: 2026-12-07 06:46 Istanbul
+updated: 2026-12-07 11:02 Istanbul
 ## data
 ```tsv
 date	category	headline	source	url
 2026-12-07	Politika	Son dakika deprem mi oldu? Az önce deprem nerede oldu? İstanbul, Ankara, İzmir ve il il AFAD son depremler 07 Aralık 2026	NTV	https://www.ntv.com.tr/turkiye/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-izmir-ve-il-il-afad-son-depremler-07-aralik-2026-1754265
-2026-12-07	Politika	Birçok il ve ilçede eğitime kar engeli	NTV	https://www.ntv.com.tr/turkiye/bircok-il-ve-ilcede-egitime-kar-engeli-1754236
-2026-12-07	Politika	Adana'da mahsur kalan 36 dağcıya ulaşıldı	NTV	https://www.ntv.com.tr/turkiye/adanada-mahsur-kalan-36-dagciya-ulasildi-1754260
-2026-12-07	Politika	Ekrem İmamoğlu'ndan Adanalılara mesaj: 'Adalet mücadelemizde mutlak başarılı olacağız'	Cumhuriyet	https://www.cumhuriyet.com.tr/siyaset/ekrem-imamoglu-ndan-adanalilara-mesaj-adalet-mucadelemizde-mutlak-basarili-olacagiz-2562609
-2026-12-07	Politika	Dışişleri'nden 'KKTC seçimleri' açıklaması: 'Anavatan ve garantör Türkiye olarak...'	Cumhuriyet	https://www.cumhuriyet.com.tr/siyaset/disisleri-nden-kktc-secimleri-aciklamasi-anavatan-ve-garantor-turkiye-olarak-2562608
-2026-12-06	Politika	Turhan Çömez 'iddialar çok vahim' diyerek ayrıntılarını anlattı: 'Babasına arkadaşlarıyla yemek yarışı yaparken fenalaştığı söyleniyor'	Cumhuriyet	https://www.cumhuriyet.com.tr/siyaset/turhan-comez-iddialar-cok-vahim-diyerek-ayrintilarini-anlatti-babasina-arkadaslariyla-yemek-yarisi-yaparken-fenalastigi-soyleniyor-2562595
-2026-12-06	Ekonomi	2. Palandöken Ekonomi Forumu'nda sermayede insanın konumu konuşuldu	AA	https://www.aa.com.tr/tr/ekonomi/2-palandoken-ekonomi-forumunda-sermayede-insanin-konumu-konusuldu/4149728
-2026-12-06	Ekonomi	ABD Başkanı Trump'tan Fed toplantısı öncesi faiz indirimi çağrısı	AA	https://www.aa.com.tr/tr/ekonomi/abd-baskani-trumptan-fed-toplantisi-oncesi-faiz-indirimi-cagrisi/4149715
-2026-12-06	Ekonomi	2. Palandöken Ekonomi Forumu'nda enerji güvenliği ve iklim hedefleri konuşuldu	AA	https://www.aa.com.tr/tr/ekonomi/2-palandoken-ekonomi-forumunda-enerji-guvenligi-ve-iklim-hedefleri-konusuldu/4149697
-2026-12-06	Ekonomi	2. Palandöken Ekonomi Forumu, güçlü bir diyalog ve işbirliği platformu haline geldi	AA	https://www.aa.com.tr/tr/ekonomi/2-palandoken-ekonomi-forumu-guclu-bir-diyalog-ve-isbirligi-platformu-haline-geldi/4149594
-2026-12-06	Ekonomi	Rusya'da akaryakıt piyasasında zorluklar devam ediyor	AA	https://www.aa.com.tr/tr/ekonomi/rusyada-akaryakit-piyasasinda-zorluklar-devam-ediyor/4149572
-2026-12-06	Ekonomi	Gazprom: Avrupa'da doğal gaz depolarından çekilen gaz miktarı rekor kırdı	AA	https://www.aa.com.tr/tr/ekonomi/gazprom-avrupada-dogal-gaz-depolarindan-cekilen-gaz-miktari-rekor-kirdi/4149565
-2026-12-07	Dünya	KKTC'de genel seçimin resmi olmayan sonuçlarına göre CTP birinci parti oldu	AA	https://www.aa.com.tr/tr/dunya/kktcde-genel-secimin-resmi-olmayan-sonuclarina-gore-ctp-birinci-parti-oldu/4149975
-2026-12-07	Dünya	KKTC Başbakanı Üstel: Halkımızın verdiği karara saygılıyız	AA	https://www.aa.com.tr/tr/dunya/kktc-basbakani-ustel-halkimizin-verdigi-karara-saygiliyiz/4149966
-2026-12-07	Dünya	İsrail'de Eisenkot'un yeni hükümet duyurusu Netanyahu liderliğindeki aşırı sağcı blokta tepkiye yol açtı	AA	https://www.aa.com.tr/tr/dunya/israilde-eisenkotun-yeni-hukumet-duyurusu-netanyahu-liderligindeki-asiri-sagci-blokta-tepkiye-yol-acti/4149955
-2026-12-07	Dünya	ABD ordusu: Hürmüz Boğazı yakınlarında düşen F-16, başka bir ABD uçağının "yanlış hedeflemesi" sonucu düştü	AA	https://www.aa.com.tr/tr/dunya/abd-ordusu-hurmuz-bogazi-yakinlarinda-dusen-f-16-baska-bir-abd-ucaginin-yanlis-hedeflemesi-sonucu-dustu/4149934
-2026-12-06	Dünya	KKTC'de CTP Genel Başkanı İncirli: Türkiye ile KKTC arasındaki ilişkiler yaşamsal ilişkilerdir	AA	https://www.aa.com.tr/tr/dunya/kktcde-ctp-genel-baskani-incirli-turkiye-ile-kktc-arasindaki-iliskiler-yasamsal-iliskilerdir/4149916
-2026-12-06	Dünya	ABD kamuoyunun yüzde 60’ı İran'la savaşa destek vermiyor	AA	https://www.aa.com.tr/tr/dunya/abd-kamuoyunun-yuzde-60-i-iranla-savasa-destek-vermiyor/4149896
+2026-12-07	Politika	Ekrem İmamoğlu'na ikinci diploma soruşturmasında 3 kişi ifadeye çağrıldı	NTV	https://www.ntv.com.tr/turkiye/ekrem-imamogluna-ikinci-diploma-sorusturmasinda-3-kisi-ifadeye-cagrildi-1754314
+2026-12-07	Politika	Kar tatili olan iller 7 Aralık 2026: Bugün okullar tatil mi, İstanbul'da okullar tatil oldu mu?	NTV	https://www.ntv.com.tr/turkiye/galeri-kar-tatili-olan-iller-7-aralik-2026-bugun-okullar-tatil-mi-istanbulda-okullar-tatil-oldu-mu-1754280
+2026-12-07	Politika	İmamoğlu’nun VUB diploması AKP kulislerini hareketlendirdi: Zamanlamadan memnun olanlar var	Cumhuriyet	https://www.cumhuriyet.com.tr/siyaset/imamoglu-nun-vub-diplomasi-akp-kulislerini-hareketlendirdi-zamanlamadan-memnun-olanlar-var-2562648
+2026-12-07	Politika	AKP'li Savcı Sayan'dan partisine ve bürokrasiye 'uyarı': 'İsimlerinizi kamuoyuna açıklamaktan çekinmeyiz'	Cumhuriyet	https://www.cumhuriyet.com.tr/siyaset/akp-li-savci-sayan-dan-partisine-ve-burokrasiye-uyari-isimlerinizi-kamuoyuna-aciklamaktan-cekinmeyiz-2562642
+2026-12-07	Politika	İBB Başkanvekili Nuri Aslan'dan 'İmamoğlu' vurgulu 'eşitlik' açıklaması	Cumhuriyet	https://www.cumhuriyet.com.tr/siyaset/ibb-baskanvekili-nuri-aslan-dan-imamoglu-vurgulu-esitlik-aciklamasi-2562632
+2026-12-07	Ekonomi	Sanayide çalışan kişi başına üretim endeksi üçüncü çeyrekte yıllık bazda yüzde 1,5 arttı	AA	https://www.aa.com.tr/tr/ekonomi/sanayide-calisan-kisi-basina-uretim-endeksi-ucuncu-ceyrekte-yillik-bazda-yuzde-1-5-artti/4150114
+2026-12-07	Ekonomi	Türkiye'de 2025'te eğitim harcamaları 3 trilyon lirayı geçti	AA	https://www.aa.com.tr/tr/ekonomi/turkiyede-2025te-egitim-harcamalari-3-trilyon-lirayi-gecti/4150080
+2026-12-07	Ekonomi	Bitcoin, "yapay zeka ve kuantum" endişesiyle sarsılmasının ardından toparlanma arayışında	AA	https://www.aa.com.tr/tr/ekonomi/bitcoin-yapay-zeka-ve-kuantum-endisesiyle-sarsilmasinin-ardindan-toparlanma-arayisinda/4150075
+2026-12-07	Ekonomi	Borsa güne düşüşle başladı	AA	https://www.aa.com.tr/tr/ekonomi/borsa-gune-dususle-basladi/4150066
+2026-12-07	Ekonomi	Tarım ve Orman Bakanlığı 24 uzman yardımcısı alacak	AA	https://www.aa.com.tr/tr/ekonomi/tarim-ve-orman-bakanligi-24-uzman-yardimcisi-alacak/4150061
+2026-12-07	Ekonomi	Türkiye'de gıda işletmelerine kasımda 125 bin 301 denetim yapıldı	AA	https://www.aa.com.tr/tr/ekonomi/turkiyede-gida-isletmelerine-kasimda-125-bin-301-denetim-yapildi/4150058
+2026-12-07	Dünya	Malezya, 12 yıldır kayıp olan "MH370" uçağını arama çalışmalarını yeniden başlattı	AA	https://www.aa.com.tr/tr/dunya/malezya-12-yildir-kayip-olan-mh370-ucagini-arama-calismalarini-yeniden-baslatti/4150105
+2026-12-07	Dünya	Rusya: Ukrayna'da askeri sanayi tesisini ve bir gemiyi vurduk	AA	https://www.aa.com.tr/tr/dunya/rusya-ukraynada-askeri-sanayi-tesisini-ve-bir-gemiyi-vurduk/4150104
+2026-12-07	Dünya	ABD'nin Arkansas eyaletinde şiddetli fırtına nedeniyle oluşan hortum sonucu 25 kişi yaralandı	AA	https://www.aa.com.tr/tr/dunya/abdnin-arkansas-eyaletinde-siddetli-firtina-nedeniyle-olusan-hortum-sonucu-25-kisi-yaralandi/4150098
+2026-12-07	Dünya	İsrail'de Eisenkot'un önünde İran'a olası saldırılar ve Gazze'deki durum başta olmak üzere birçok konu var	AA	https://www.aa.com.tr/tr/dunya/israilde-eisenkotun-onunde-irana-olasi-saldirilar-ve-gazzedeki-durum-basta-olmak-uzere-bircok-konu-var-/4150069
+2026-12-07	Dünya	İsrail'in ateşkese rağmen Gazze'de bir evi bombalaması sonucu 1'i çocuk 2 Filistinli yaşamını yitirdi	AA	https://www.aa.com.tr/tr/dunya/israilin-ateskese-ragmen-gazzede-bir-evi-bombalamasi-sonucu-1i-cocuk-2-filistinli-yasamini-yitirdi/4150050
+2026-12-07	Dünya	Eisenkot, İsrail'in ilk Mizrahi başbakanı olmaya çok yaklaştı	AA	https://www.aa.com.tr/tr/dunya/eisenkot-israilin-ilk-mizrahi-basbakani-olmaya-cok-yaklasti/4150046
+2026-12-07	Spor	NBA'de Alperen Şengün'den Suns karşısında 35 sayılık performans	AA	https://www.aa.com.tr/tr/spor/nbade-alperen-sengunden-suns-karsisinda-35-sayilik-performans/4150070
+2026-12-07	Spor	VakıfBank Voleybol Takımı, FIVB Kulüpler Dünya Şampiyonası'nda sahneye çıkacak	AA	https://www.aa.com.tr/tr/spor/vakifbank-voleybol-takimi-fivb-kulupler-dunya-sampiyonasinda-sahneye-cikacak/4150045
+2026-12-07	Spor	Eczacıbaşı Peron İstanbul, Kulüpler Dünya Şampiyonası'nda yarın ilk maçına çıkacak	AA	https://www.aa.com.tr/tr/spor/eczacibasi-peron-istanbul-kulupler-dunya-sampiyonasinda-yarin-ilk-macina-cikacak/4150027
+2026-12-07	Spor	Galatasaray, Şampiyonlar Ligi'nde yarın AEK ile deplasmanda karşılaşacak	AA	https://www.aa.com.tr/tr/spor/galatasaray-sampiyonlar-liginde-yarin-aek-ile-deplasmanda-karsilasacak/4150017
 2026-12-07	Spor	Abu Dabi Grand Prix'si, 2040'a kadar Formula 1'de	AA	https://www.aa.com.tr/tr/spor/abu-dabi-grand-prixsi-2040a-kadar-formula-1de/4149969
 2026-12-06	Spor	Badminton Milli Takımı, Avrupa Şampiyonası finallerine yükseldi	AA	https://www.aa.com.tr/tr/spor/badminton-milli-takimi-avrupa-sampiyonasi-finallerine-yukseldi/4149813
-2026-12-06	Spor	Milli tenisçi İpek Öz, Quito Açık'ta şampiyon oldu	AA	https://www.aa.com.tr/tr/spor/milli-tenisci-ipek-oz-quito-acikta-sampiyon-oldu/4149795
-2026-12-06	Spor	EURO 2028 elemelerinin kura çekimi yapıldı	AA	https://www.aa.com.tr/tr/spor/euro-2028-elemelerinin-kura-cekimi-yapildi/4149778
-2026-12-06	Spor	Türkiye'nin EURO 2028 elemelerindeki rakipleri belli oldu	AA	https://www.aa.com.tr/tr/spor/turkiyenin-euro-2028-elemelerindeki-rakipleri-belli-oldu/4149766
-2026-12-06	Spor	Trabzonspor, zirve takibini sürdürdü	AA	https://www.aa.com.tr/tr/spor/trabzonspor-zirve-takibini-surdurdu/4149731
 ```
