@@ -1,6 +1,6 @@
 ## metadata
 source: scripts/stories.py — data/*.txt ve makro/bddk bültenlerinden üretilmiş başlıklar
-updated: 2026-12-07 06:47 Istanbul
+updated: 2026-12-07 07:07 Istanbul
 ## data
 ```tsv
 id	tag	headline	src	page	fn	weight	asof
@@ -14,7 +14,7 @@ gdp	BÜYÜME	Türkiye ekonomisi 2026 yılının 3. çeyreğinde yıllık %2,2 b�
 ca	CARİ DENGE	Cari işlemler hesabı Eylül'de 2,72 milyar dolar fazla verdi. Yıllıklandırılmış cari açık 39,1 milyar dolar oldu.	evds	eco	BOP	2	2026-09
 res	TCMB REZERV	TCMB brüt rezervleri 27 Kasım ile biten haftada 5,3 milyar dolar azalarak 136,7 milyar dolara indi. Son dört haftadaki değişim −21,4 milyar dolar.	evds	fx	REZV	2	2026-11-27
 nonres	YABANCI	Yurt dışı yerleşikler 27 Kasım ile biten haftada devlet tahvillerinde 1.185 milyon dolarlık net satış yaptı. Son dört haftada net çıkış 1.514 milyon dolar.	evds	fx	FLOW	2	2026-11-27
-tlref	PARA PİYASASI	Gecelik referans faiz TLREF bir haftada 112 baz puan yükselerek %38,99'a çıktı. Piyasa faizi %36,00 olan politika faizinin 299 baz puan üzerinde oluşuyor.	evds	mm		2	2026-12-03
+tlref	PARA PİYASASI	Gecelik referans faiz TLREF bir haftada 0 baz puan yükselerek %38,99'a çıktı. Piyasa faizi %36,00 olan politika faizinin 299 baz puan üzerinde oluşuyor.	evds	mm		2	2026-12-04
 real	REEL FAİZ	Politika faizi %36,00, yıllık enflasyon %30,08 ile reel faiz %4,5 seviyesinde pozitif bölgede.	evds	fixed		2	2026-10
 cb	MERKEZ BANKALARI	Küresel politika faizlerinde son tablo: Fed %3,88, ECB %2,50, İngiltere Merkez Bankası %3,75, Brezilya %13,75, Meksika %6,50.	evds	eco	CB	1	2026-10
 lrates	KREDİ FAİZİ	Bankaların ihtiyaç kredisi faizi son dört haftada 0,16 puan düşerek %61,70'ye geriledi. Ticari kredide faiz %49,41, TL mevduatta %42,35.	evds	credit		2	2026-11-27
