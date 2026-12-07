@@ -5084,7 +5084,7 @@
 "62": {
 "cards": 9,
 "name": "TÜRKİYE FİNANS KATILIM BANKASI A.Ş.",
-"p": "2026 - Ekim"
+"p": "2026 - Kasım"
 },
 "68": {
 "cards": 2,
@@ -5098,10 +5098,10 @@
 }
 },
 "last_run": {
-"at": "2026-12-07T00:12Z",
-"err": 0,
+"at": "2026-12-07T01:57Z",
+"err": 30,
 "req": 1039,
-"secs": 429
+"secs": 689
 },
 "m_groups": {
 "kalkinma-ve-yatirim": "Kalkınma ve Yatırım",
