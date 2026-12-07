@@ -101,15 +101,18 @@
     svg.append('g').attr('class', 'grid').attr('transform', `translate(${m.l},0)`).call(d3.axisLeft(y).ticks(3).tickSize(-(W - m.l - m.r)).tickFormat(''));
     svg.append('g').attr('class', 'axis').attr('transform', `translate(${m.l},0)`).call(d3.axisLeft(y).ticks(3).tickFormat(yF).tickSizeOuter(0));
     const every = Math.max(1, Math.ceil(data.length / Math.max(2, Math.floor((W - m.l - m.r) / 60))));
-    svg.append('g').attr('class', 'axis').attr('transform', `translate(0,${H - m.b})`).call(d3.axisBottom(x).tickValues(x.domain().filter((d, i) => i % every === 0)).tickFormat((d) => xF(new Date(d))).tickSizeOuter(0));
+    svg.append('g').attr('class', 'axis').attr('transform', `translate(0,${H - m.b})`).call(d3.axisBottom(x).tickValues((() => { const dom = x.domain(), n = dom.length - 1; // always label the latest bar
+      const v = dom.filter((d, i) => i % every === 0 && n - i >= Math.ceil(every * 0.6)); v.push(dom[n]);
+      // weekly bars over ~6 months: two ticks can fall in the same month; keep one label per month (the latest bar always)
+      const out = []; v.forEach((d, i) => { const l = xF(new Date(d)); if (out.length && xF(new Date(out[out.length - 1])) === l) { if (i === v.length - 1) out[out.length - 1] = d; } else out.push(d); }); return out; })()).tickFormat((d) => xF(new Date(d))).tickSizeOuter(0));
     const tip = d3.select(el).append('div').attr('class', 'tt-tip').style('display', 'none');
     svg.append('g').selectAll('rect').data(data).join('rect')
       .attr('x', (d) => x(+d.x)).attr('width', x.bandwidth())
       .attr('y', (d) => TT.anim && TT.motion() ? y(0) : y(Math.max(0, d.y))).attr('height', (d) => TT.anim && TT.motion() ? 0 : Math.abs(y(d.y) - y(0)))
-      .style('fill', (d) => o.signColor ? (d.y >= 0 ? '#22d160' : '#ff3b3b') : (o.color || '#3cc8f0'))
+      .style('fill', (d) => o.signColor ? ((d.y >= 0) !== !!o.signInvert ? '#22d160' : '#ff3b3b') : (o.color || '#3cc8f0'))
       .on('pointerenter', (ev, d) => { tip.selectAll('*').remove(); tip.append('div').attr('class', 'tt-tip-d').text(TT.dt(d.x)); tip.append('div').text(tF(d.y)); const px = x(+d.x); tip.style('display', null).style('top', '20px').style('left', Math.min(px + 10, W - 140) + 'px'); })
       .on('pointerleave', () => tip.style('display', 'none'));
-    if (TT.anim && TT.motion()) svg.selectAll('rect').filter((d) => d && d.x).transition().delay((d, i) => i * 35).duration(600).ease(d3.easeCubicOut).attr('y', (d) => y(Math.max(0, d.y))).attr('height', (d) => Math.abs(y(d.y) - y(0)));
+    if (TT.anim && TT.motion()) svg.selectAll('rect').filter((d) => d && d.x).transition().delay((d, i) => i * Math.min(35, 800 / data.length)).duration(600).ease(d3.easeCubicOut).attr('y', (d) => y(Math.max(0, d.y))).attr('height', (d) => Math.abs(y(d.y) - y(0)));
   };
 
   // Numeric x-axis chart (yield curve). series: [{name,color,dash,dots,width,values:[{x,y}]}]
@@ -121,7 +124,9 @@
     const lg = d3.select(el).append('div').attr('class', 'tt-legend');
     series.forEach((s) => lg.append('span').attr('class', s.dash ? 'dash' : null).style('--sw', s.color).text(s.name));
     const W = Math.max(280, el.clientWidth), H = o.height || 260, m = { t: 8, r: 16, b: 24, l: 44 };
-    const x = d3.scaleLinear().domain([0, d3.max(all, (d) => d.x) * 1.03]).range([m.l, W - m.r]);
+    // x starts at 0 for maturity curves; series with negative x or o.xFit use their own extent
+    const xe = d3.extent(all, (d) => d.x), xFit = o.xFit || xe[0] < 0;
+    const x = d3.scaleLinear().domain(xFit ? [xe[0], xe[1]] : [0, xe[1] * 1.03]).range([m.l, W - m.r]);
     const ye = d3.extent(all, (d) => d.y); const pad = Math.max(0.3, (ye[1] - ye[0]) * 0.1);
     const y = d3.scaleLinear().domain([ye[0] - pad, ye[1] + pad]).nice().range([H - m.b, m.t]);
     const svg = d3.select(el).append('svg').attr('width', W).attr('height', H).attr('role', 'img').attr('aria-label', el.getAttribute('aria-label') || 'Chart');

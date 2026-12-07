@@ -1,64 +1,118 @@
-// Navigation. Three layers: section (HOME · TCMB-EVDS · BDDK) → page tab → function bar.
-// Deep links #page/FUNCTION; keys: 0/H home, E/B sections, 1–9 pages of the current section, [ ] functions, / command line.
+// Navigation: 13 top-level tabs, Bloomberg-style function bars inside each tab, a global command line,
+// deep links (#page/FUNCTION), keyboard shortcuts .
 (function () {
-  const SECTIONS = { home: ['home'], evds: ['tcmb', 'macro', 'ext', 'fin', 'real', 'fxm', 'svy'], bddk: ['bm', 'bw', 'bd', 'bf', 'bn', 'bk'], tbb: ['ta', 'tl', 'tr', 'tx'], tuik: ['ue', 'ua', 'ul', 'ut', 'ui', 'uk', 'ub'], pm: ['piyasa'] };
-  const PAGES = [].concat(...Object.values(SECTIONS));
-  const secOf = (p) => Object.keys(SECTIONS).find((s) => SECTIONS[s].includes(p)) || 'home';
-  const ALIAS = { TCMB: ['tcmb', 'CBLQ'], CBRT: ['tcmb', 'CBLQ'], LIQ: ['tcmb', 'CBLQ'], LIKIT: ['tcmb', 'CBLQ'], ABS: ['tcmb', 'CBBS'], RES: ['tcmb', 'CBRS'], NIR: ['tcmb', 'CBRS'], SWAP: ['tcmb', 'CBRS'],
-    MACRO: ['macro', 'GDP'], ECO: ['macro', 'GDP'], GDP: ['macro', 'GDP'], GROWTH: ['macro', 'GDP'], BUYUME: ['macro', 'GDP'], JOBS: ['macro', 'LAB'], ISTIHDAM: ['macro', 'LAB'], UNEMP: ['macro', 'LAB'], BUDGET: ['macro', 'FIS'], BUTCE: ['macro', 'FIS'], GRW: ['macro', 'GDP'], ICBORC: ['macro', 'DEBT'], OZEL: ['macro', 'PRV'], CLI2: ['macro', 'CLI'], ONCU: ['macro', 'CLI'], MALIYE: ['macro', 'FIS'],
-    BOP: ['ext', 'BOP'], CA: ['ext', 'BOP'], CARI: ['ext', 'BOP'], ODEMELER: ['ext', 'BOP'], FINANCE: ['ext', 'BOP'], FINANSMAN: ['ext', 'BOP'], TRADE: ['ext', 'TRD'], TICARET: ['ext', 'TRD'], TURIZM: ['ext', 'TOU'], TOURISM: ['ext', 'TOU'], TOUR: ['ext', 'TOU'], YDY: ['ext', 'FDI'], DY: ['ext', 'FDI'], CAB: ['ext', 'BOP'], FIN: ['ext', 'BOP'], PRT: ['ext', 'IIP'], PORTFOLIO: ['ext', 'IIP'], PORTFOY: ['ext', 'IIP'], EUROBOND: ['ext', 'BOP'], RESERVES: ['ext', 'RES'], REZERV: ['ext', 'RES'], EXTDEBT: ['ext', 'EXD'], DISBORC: ['ext', 'EXD'], UYP: ['ext', 'IIP'],
-    MONEY: ['fin', 'MNY'], PARA: ['fin', 'MNY'], M2: ['fin', 'MNY'], M3: ['fin', 'MNY'], KKM: ['fin', 'MNY'], DEPOSIT: ['fin', 'MNY'], WEEKLY: ['fin', 'WKLY'], HAFTALIK: ['fin', 'WKLY'], CREDIT: ['fin', 'WKLY'], LOANS: ['fin', 'WKLY'], DOLAR: ['fin', 'WKLY'], MENKUL: ['fin', 'SEC'], BONDS: ['fin', 'SEC'], DIBS: ['fin', 'SEC'], HOTMONEY: ['fin', 'SEC'], NBF: ['fin', 'NBFI'], SIGORTA: ['fin', 'NBFI'], RATES: ['fin', 'RATE'], FAIZ: ['fin', 'RATE'], INT: ['fin', 'RATE'], RR: ['fin', 'RRQ'], ZK: ['fin', 'RRQ'], FA: ['fin', 'FINA'], FINHES: ['fin', 'FINA'], CARDS: ['fin', 'CARD'], FIN4: ['fin', 'MNY'],
-    REAL: ['real', 'ACT'], REEL: ['real', 'ACT'], IP: ['real', 'ACT'], SANAYI: ['real', 'ACT'], URETIM: ['real', 'ACT'], ELEKTRIK: ['real', 'ACT'], POWER: ['real', 'ACT'], OTO: ['real', 'ACT'], AUTO: ['real', 'ACT'], CAPU: ['real', 'KKO'], KAPASITE: ['real', 'KKO'], HOUSING: ['real', 'HOUS'], KONUT: ['real', 'HOUS'], INSAAT: ['real', 'HOUS'], RUHSAT: ['real', 'HOUS'], SEKTOR: ['real', 'BS25'], FIRMS: ['real', 'BS25'], FXPOS: ['real', 'FXP'], VERIMLILIK: ['real', 'PRDV'], PROD: ['real', 'PRDV'],
-    ANALITIK: ['tcmb', 'ANB'], AB: ['tcmb', 'ANB'], MARKET: ['piyasa', 'MKT'], PIYASA: ['piyasa', 'MKT'], MKTS: ['piyasa', 'MKT'], MW: ['piyasa', 'MKT'], WATCH: ['piyasa', 'MKT'], NEWS: ['piyasa', 'NEWS'], HABER: ['piyasa', 'NEWS'], HABERLER: ['piyasa', 'NEWS'], KAP: ['piyasa', 'NEWS'], TCMBMKT: ['tcmb', 'MKT'], TLREF: ['tcmb', 'MKT'], BIST: ['tcmb', 'MKT'], REPO: ['tcmb', 'MKT'], VAZIYET: ['tcmb', 'WVZ'], ALTIN: ['tcmb', 'WVZ'], GOLD: ['tcmb', 'WVZ'], MBBS: ['tcmb', 'MBS'], BILANCOTCMB: ['tcmb', 'MBS'],
-    FX: ['fxm', 'KUR'], KUR: ['fxm', 'KUR'], KURLAR: ['fxm', 'KUR'], DOVIZ: ['fxm', 'KUR'], USD: ['fxm', 'KUR'], USDTRY: ['fxm', 'KUR'], EUR: ['fxm', 'KUR'], CONVERT: ['fxm', 'KUR'], CEVIR: ['fxm', 'KUR'], REER: ['fxm', 'REER'], REK: ['fxm', 'REER'], GOLDS: ['fxm', 'GOLD'], ALTINLAR: ['fxm', 'GOLD'], MADEN: ['fxm', 'GOLD'], GUMUS: ['fxm', 'GOLD'], SILVER: ['fxm', 'GOLD'], BRENT: ['fxm', 'OIL'], PETROL: ['fxm', 'OIL'], OIL: ['fxm', 'OIL'],
-    ANKET: ['svy', 'PKA'], SURVEY: ['svy', 'PKA'], BEKLENTI: ['svy', 'PKA'], EXPECT: ['svy', 'PKA'], PKA: ['svy', 'PKA'], ENFBEK: ['svy', 'ENF'], HANEHALKI: ['svy', 'ENF'], RKGE: ['svy', 'RKG'], IYA: ['svy', 'RKG'], GUVEN: ['svy', 'GUV'], CONF: ['svy', 'GUV'], CONFIDENCE: ['svy', 'GUV'], BKEA: ['svy', 'BKEA'], LENDING: ['svy', 'BKEA'],
-    CARRY: ['tcmb', 'CBRS'], CARRYTRADE: ['tcmb', 'CBRS'], TASIMA: ['tcmb', 'CBRS'],
-    HOME: ['home'], ANA: ['home'], ANASAYFA: ['home'], MAIN: ['home'], EVDS: ['tcmb', 'CBLQ'],
-    BDDK: ['bm', 'BSUM'], BANKA: ['bm', 'BSUM'], BANK: ['bm', 'BSUM'], BANKS: ['bm', 'BSUM'], AYLIK: ['bm', 'BSUM'], BILANCO: ['bm', 'BBAL'], KARZARAR: ['bm', 'BPNL'], KAR: ['bm', 'BPNL'], PROFIT: ['bm', 'BPNL'], KREDI: ['bm', 'BLON'], NPL: ['bm', 'BLON'], MEVDUAT: ['bm', 'BDEP'], SERMAYE: ['bm', 'BCAP'], CAR: ['bm', 'BCAP'], RASYO: ['bm', 'BRAT'], GRUP: ['bm', 'BGRP'],
-    HAFTA: ['bw', 'WSUM'], BWEEK: ['bw', 'WSUM'], GUNLUK: ['bd', 'DSUM'], DAILY: ['bd', 'DSUM'], FINTURK: ['bf', 'FMAP'], IL: ['bf', 'FMAP'], ILLER: ['bf', 'FMAP'], PROVINCE: ['bf', 'FMAP'], BDMK: ['bn', 'NSUM'], LEASING: ['bn', 'NLEA'], KIRALAMA: ['bn', 'NLEA'], FAKTORING: ['bn', 'NFAC'], FACTORING: ['bn', 'NFAC'], VYS: ['bn', 'NVYS'], KART: ['bk', 'KCRD'], KREDIKARTI: ['bk', 'KCRD'],
-    TBB: ['ta', 'TRNK'], BANKALAR: ['ta', 'TRNK'], SIRALAMA: ['ta', 'TRNK'], RANK: ['ta', 'TRNK'], MALI: ['ta', 'TBNK'], BANKADETAY: ['ta', 'TBNK'], KARSILASTIR: ['ta', 'TCMP'], COMPARE: ['ta', 'TCMP'], BOLGE: ['tl', 'LMAP'], BOLGELER: ['tl', 'LMAP'], RISK: ['tr', 'RSUM'], RISKMERKEZI: ['tr', 'RSUM'], CEK: ['tr', 'RCHK'], SENET: ['tr', 'RCHK'], TUIK: ['ue', 'CPI'], TUFE: ['ue', 'CPI'], CPI: ['ue', 'CPI'], ENFLASYON: ['ue', 'CPI'], INFLATION: ['ue', 'CPI'], UFE: ['ue', 'PPI'], PPI: ['ue', 'PPI'], SANAYIURETIM: ['ua', 'IPI'], IPI: ['ua', 'IPI'], CIRO: ['ua', 'TRN'], TURNOVER: ['ua', 'TRN'], ISGUCU: ['ul', 'LFS'], LFS: ['ul', 'LFS'], ISSIZLIK: ['ul', 'LFS'], DISTICARET: ['ut', 'XTR'], HADLER: ['ut', 'TOT'], ILLERTUIK: ['ui', 'REG'], BOLGESEL: ['ui', 'REG'], NUFUS: ['ui', 'POP'], HMB: ['uk', 'BUD'], HAZINE: ['uk', 'BUD'], KAMU: ['uk', 'BUD'], VERGI: ['uk', 'TAX'], TAX: ['uk', 'TAX'], BORC: ['uk', 'DBT'], DISBORCHMB: ['uk', 'XDB'], TUIKVERI: ['ub', 'UDAT'], VERITARAYICI: ['ub', 'UDAT'], SDMX: ['ub', 'UDAT'], HESAPLA: ['tx', 'XCAL'], CALC: ['tx', 'XCAL'], FORMULA: ['tx', 'XCAL'] };
-  let cur = 'home';
-  const fnOf = {}; const lastOf = {};
-  try { Object.assign(fnOf, JSON.parse(localStorage.getItem('tlft-fns2') || '{}')); Object.assign(lastOf, JSON.parse(localStorage.getItem('tlft-secs') || '{}')); } catch (e) { /* storage blocked */ }
+  const PAGES = ['piyasa', 'equity', 'fixed', 'fx', 'cmdty', 'deriv', 'mm', 'eco', 'data', 'funds', 'credit', 'ship', 'analiz'];
+  const KEYS = { '0': 'piyasa', '1': 'equity', '2': 'fixed', '3': 'fx', '4': 'cmdty', '5': 'deriv', '6': 'mm', '7': 'eco', '8': 'funds', '9': 'credit', 'p': ['funds', 'ALTS'], 'P': ['funds', 'ALTS'], 't': 'ship', 'T': 'ship', 'a': 'analiz', 'A': 'analiz', 'n': ['piyasa', 'NEWS'], 'N': ['piyasa', 'NEWS'], 'h': ['equity', 'HMAP'], 'H': ['equity', 'HMAP'], 'd': 'data', 'D': 'data', 'e': ['data', 'TCMB'], 'E': ['data', 'TCMB'], 'b': ['data', 'BDDK'], 'B': ['data', 'BDDK'], 'k': ['data', 'TBB'], 'K': ['data', 'TBB'], 'u': ['data', 'TUIK'], 'U': ['data', 'TUIK'], 'v': ['data', 'UDAT'], 'V': ['data', 'UDAT'] };
+  let cur = 'piyasa';
+  // functions that were merged into others: old links, saved state and alerts follow them to their new home
+  const MOVED = {
+    'equity/EQS': ['equity', 'BIST'], 'equity/IMAP': ['equity', 'BIST'], 'equity/BSEC': ['equity', 'BIST'], 'equity/TECH': ['equity', 'BIST'], 'equity/KAPS': ['equity', 'KAP'], 'fixed/UST': ['fixed', 'WB'], 'fixed/SWAP': ['fixed', 'GOVT'], 'fixed/NEWS': ['piyasa', 'NEWS'], 'news/KAP': ['equity', 'KAP'], 'news/KAPS': ['equity', 'KAP'], 'news/TOP': ['piyasa', 'NEWS'], 'news/GNDM': ['piyasa', 'NEWS'],
+    'fx/REZV': ['fx', 'RES'], 'fx/CBFX': ['fx', 'RES'], 'fx/FWDP': ['fx', 'FRD'], 'deriv/OIS': ['mm', 'PPK'], 'deriv/VPPK': ['mm', 'PPK'], 'deriv/VIDX': ['deriv', 'FMON'],
+    'deriv/STRC': ['credit', 'CORP'], 'deriv/FUT': ['mm', 'USMM'], 'deriv/LIKT': ['mm', 'LIQ'], 'eco/ECO': ['eco', 'INFL'], 'eco/TCMB': ['data', 'TCMB'], 'eco/BDDK': ['data', 'BDDK'], 'eco/TBB': ['data', 'TBB'], 'eco/TUIK': ['data', 'TUIK'], 'eco/UDAT': ['data', 'UDAT'],
+    'funds/FSRT': ['funds', 'FSCR'], 'funds/FCAT': ['funds', 'FSCR'], 'funds/FDES': ['funds', 'FSCR'], 'funds/BETF': ['fixed', 'WB'],
+    'credit/NPL': ['credit', 'LOAN'], 'private/KIRA': ['eco', 'HOUS'], 'private/TRPM': ['eco', 'HOUS'], 'private/ALTS': ['funds', 'ALTS'], 'private/RLAS': ['funds', 'ALTS'], 'private/PCRD': ['credit', 'CORP'],
+    'mm/TLC': ['mm', 'BTMM'], 'mm/REAL': ['mm', 'BTMM'], 'mm/CP': ['mm', 'LIQ'],
+    'ship/TRPT': ['ship', 'SEA'], 'ship/CHKP': ['ship', 'SEA'], 'ship/HVLM': ['ship', 'AIR'], 'ship/KARA': ['ship', 'AIR'], 'ship/AIS': ['ship', 'LIVE', 'SEA'], 'ship/HAVA': ['ship', 'LIVE', 'AIR'], 'ship/DTIC': ['eco', 'BOP'], 'deriv/BSM': ['deriv', 'OVME'], 'heat/HMAP': ['equity', 'HMAP'], 'heat/TEMEL': ['equity', 'HMAP', 'TT'], 'heat/BIST': ['equity', 'HMAP', 'BIST'], 'heat/BISTX': ['equity', 'HMAP', 'BISTX'], 'heat/NDX': ['equity', 'HMAP', 'NDX'], 'heat/USX': ['equity', 'HMAP', 'USX']
+  };
+  // Logistics › LIVE: vessels or flights
+  function setLive(u) {
+    const sec = document.getElementById('ship'); if (!sec) return;
+    sec.querySelectorAll('[data-live]').forEach((d) => { d.hidden = d.dataset.live !== u; });
+    sec.querySelectorAll('[data-live-btn]').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.liveBtn === u)));
+    ['sh-ais', 'sh-ais-btn', 'fl-map', 'fl-map-btn'].forEach((n) => { try { dash.draw(n); } catch (e) { /* not registered */ } });
+  }
+  document.addEventListener('click', (e) => { const b = e.target.closest && e.target.closest('[data-live-btn]'); if (b) setLive(b.dataset.liveBtn); });
+  // heat map universe (one technical tab, four universes)
+  function setUni(u) {
+    if (u && document.querySelector('#ship [data-live="' + u + '"]') && !document.querySelector('#equity [data-uni="' + u + '"]')) return setLive(u);
+    const sec = document.getElementById('equity'); if (!sec || !u || !sec.querySelector('[data-uni="' + u + '"]')) return;
+    sec.querySelectorAll('[data-uni]').forEach((d) => { d.hidden = d.dataset.uni !== u; });
+    sec.querySelectorAll('[data-uni-btn]').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.uniBtn === u)));
+    try { localStorage.setItem('tlft-uni', u); } catch (e) { /* ignore */ }
+  }
+  const fnOf = {}; // page -> current function
+  try { Object.assign(fnOf, JSON.parse(localStorage.getItem('tlft-fns') || '{}')); } catch (e) { /* storage blocked */ }
+
   const fnsIn = (page) => Array.from(document.querySelectorAll('#' + page + ' > .fnbar button[data-fn]')).map((b) => b.dataset.fn);
-  const save = () => { try { localStorage.setItem('tlft-fns2', JSON.stringify(fnOf)); localStorage.setItem('tlft-secs', JSON.stringify(lastOf)); localStorage.setItem('tlft-page', cur); } catch (e) { /* ignore */ } };
+  const hashFor = (page) => '#' + page + (fnOf[page] && fnsIn(page).length ? '/' + fnOf[page] : '');
+  const save = () => { try { localStorage.setItem('tlft-fns', JSON.stringify(fnOf)); } catch (e) { /* ignore */ } };
+
+  function animate(root) {
+    if (!root || !TT.motion()) return;
+    root.querySelectorAll('.pn').forEach((p, i) => { if (p.offsetParent === null) return; p.classList.remove('enter'); void p.offsetWidth; p.style.animationDelay = (i * 50) + 'ms'; p.classList.add('enter'); });
+  }
+  function applyFn(page) {
+    const fns = fnsIn(page); if (!fns.length) return;
+    if (!fns.includes(fnOf[page])) { const mv = MOVED[page + '/' + fnOf[page]]; fnOf[page] = mv && mv[0] === page ? mv[1] : fns[0]; }
+    const sec = document.getElementById(page);
+    sec.querySelectorAll(':scope > .fsub').forEach((s) => { s.hidden = s.dataset.fn !== fnOf[page]; });
+    sec.querySelectorAll(':scope > .fnbar button[data-fn]').forEach((b) => b.setAttribute('aria-selected', String(b.dataset.fn === fnOf[page])));
+  }
   function render(root) {
-    if (root && TT.motion()) root.querySelectorAll('.pn').forEach((p, i) => { if (p.offsetParent === null) return; p.classList.remove('enter'); void p.offsetWidth; p.style.animationDelay = (i * 50) + 'ms'; p.classList.add('enter'); });
+    animate(root);
     TT.anim = true; if (window.TTrun) window.TTrun(); TT.anim = false;
   }
   function show(page, fn) {
-    if (!PAGES.includes(page) || !document.getElementById(page)) page = 'home';
-    cur = page; const sec = secOf(page); lastOf[sec] = page;
-    const fns = fnsIn(page);
-    if (fn && fns.includes(fn)) fnOf[page] = fn; if (fns.length && !fns.includes(fnOf[page])) fnOf[page] = fns[0];
+    const OLD = { evds: 'TCMB', bddk: 'BDDK', tbb: 'TBB', tuik: 'TUIK' }; if (OLD[page]) { fn = OLD[page]; page = 'data'; } if (page === 'heat') { const m = MOVED['heat/' + fn]; if (m) { page = m[0]; fn = m[1]; if (m[2]) setUni(m[2]); } else { page = 'equity'; fn = 'HMAP'; } }
+    if (page === 'private') { const m = MOVED['private/' + fn] || ['funds', 'ALTS']; page = m[0]; fn = m[1]; }
+    if (page === 'news') { const m = MOVED['news/' + fn]; page = m ? m[0] : 'piyasa'; fn = m ? m[1] : 'NEWS'; }
+    if (!PAGES.includes(page)) page = 'piyasa';
+    // retired functions (old links, saved state, alerts): follow them to the panel's new home
+    let uni = null; const mv = fn && MOVED[page + '/' + fn];
+    if (mv) { page = mv[0]; fn = mv[1]; uni = mv[2] || null; } else if (fn && !fnsIn(page).includes(fn) && ALIAS[fn] && ALIAS[fn][1]) { const t = ALIAS[fn]; page = t[0]; fn = t[1]; uni = t[2] || null; }
+    if (uni) setUni(uni);
+    cur = page;
+    if (fn) fnOf[page] = fn;
     document.querySelectorAll('section.page').forEach((s) => { s.hidden = s.id !== page; });
-    document.querySelectorAll('.secbar button[data-sec]').forEach((b) => b.setAttribute('aria-selected', String(b.dataset.sec === sec)));
-    document.querySelectorAll('.tabs button[data-tab]').forEach((b) => { b.hidden = secOf(b.dataset.tab) !== sec; b.setAttribute('aria-selected', String(b.dataset.tab === page)); });
-    const tabs = document.querySelector('.tabs'); if (tabs) tabs.hidden = sec === 'home';
-    const el = document.getElementById(page);
-    el.querySelectorAll(':scope > .fsub').forEach((s) => { s.hidden = s.dataset.fn !== fnOf[page]; });
-    el.querySelectorAll(':scope > .fnbar button[data-fn]').forEach((b) => b.setAttribute('aria-selected', String(b.dataset.fn === fnOf[page])));
-    document.documentElement.dataset.sec = sec;
-    try { history.replaceState(null, '', '#' + page + (fns.length ? '/' + fnOf[page] : '')); } catch (e) { /* file:// */ }
-    save(); render(el); window.scrollTo(0, 0);
+    document.querySelectorAll('.tabs button[data-tab]').forEach((b) => b.setAttribute('aria-selected', String(b.dataset.tab === page)));
+    applyFn(page); save();
+    try { history.replaceState(null, '', hashFor(page)); } catch (e) { /* file:// */ }
+    render(document.getElementById(page));
   }
-  const showSec = (sec) => show(sec === 'home' ? 'home' : (lastOf[sec] && SECTIONS[sec].includes(lastOf[sec]) ? lastOf[sec] : SECTIONS[sec][0]));
-  const setFn = (fn) => { show(cur, fn); return true; };
-  function step(d) { const f = fnsIn(cur); if (f.length) show(cur, f[(f.indexOf(fnOf[cur]) + d + f.length) % f.length]); }
+  window.TTshow = (p, f) => show(p, f);
+  function setFn(fn) {
+    const fns = fnsIn(cur); if (!fns.includes(fn)) return false;
+    fnOf[cur] = fn; applyFn(cur); save();
+    try { history.replaceState(null, '', hashFor(cur)); } catch (e) { /* file:// */ }
+    const sub = document.querySelector('#' + cur + ' > .fsub[data-fn="' + fn + '"]');
+    render(sub);
+    return true;
+  }
+  function step(dir) { const fns = fnsIn(cur); if (!fns.length) return; const i = fns.indexOf(fnOf[cur]); setFn(fns[(i + dir + fns.length) % fns.length]); }
+
+
+  // Global command line: page names, function codes and common Bloomberg aliases
+  const ALIAS = {
+    MKT: ['piyasa', 'MKT'], WATCH: ['piyasa', 'MKT'], MW: ['piyasa', 'MKT'], MARKETS: ['piyasa', 'MKT'], OV: ['piyasa', 'MKT'], RISK: ['piyasa', 'MKT'], TRMK: ['piyasa', 'MKT'], TR: ['piyasa', 'MKT'], EQ: ['equity'], EQUITY: ['equity'], WEI: ['equity', 'WEI'], WI: ['equity', 'WEI'], IMAP: ['equity', 'BIST'], BI30: ['equity', 'BIST'], BSEC: ['equity', 'BIST'], SECT: ['equity', 'BIST'], EQUITIES: ['equity'], FI: ['fixed'], FIXED: ['fixed'], GOVT: ['fixed', 'GOVT'], YCRV: ['fixed', 'GOVT'], GC: ['fixed', 'GOVT'], SRCH: ['fixed', 'YAS'], DES: ['fixed', 'YAS'], YA: ['fixed', 'YAS'], FIHZ: ['fixed', 'YAS'], IYC: ['fixed', 'WB'], WBX: ['fixed', 'WB'],
+    FX: ['fx'], FXC: ['fx', 'FXC'], WCRS: ['fx', 'WCRS'], FRD: ['fx', 'FRD'], FXFA: ['fx', 'FRD'], FXFC: ['fx', 'FRD'], CARRY: ['fx', 'FRD'], FXV: ['fx', 'FXV'], REER: ['fx', 'FXV'], RES: ['fx', 'RES'], FXIP: ['fx', 'FXC'], CMDTY: ['cmdty'], GLCO: ['cmdty', 'GLCO'], CMBQ: ['cmdty', 'GLCO'], BCOM: ['cmdty', 'GLCO'], ENGY: ['cmdty', 'ENGY'], CL1: ['cmdty', 'ENGY'], CO1: ['cmdty', 'ENGY'], CRCK: ['cmdty', 'ENGY'], NG1: ['cmdty', 'ENGY'], METL: ['cmdty', 'METL'], GC1: ['cmdty', 'METL'], XAU: ['cmdty', 'METL'], AGRI: ['cmdty', 'AGRI'], AGR: ['cmdty', 'AGRI'], DERIV: ['deriv'], VOL: ['deriv', 'VOL'], VIX: ['deriv', 'VOL'], MOVE: ['deriv', 'VOL'], FMON: ['deriv', 'FMON'], BASIS: ['deriv', 'FMON'], OIS: ['deriv', 'OIS'], SWPM: ['deriv', 'OIS'], IRSB: ['deriv', 'OIS'], FUT: ['mm', 'USMM'], CTM: ['mm', 'USMM'], VOL: ['deriv', 'VOL'],
+    MM: ['mm'], MONEY: ['mm'], BTMM: ['mm', 'BTMM'], MMR: ['mm', 'BTMM'], LIQ: ['mm', 'LIQ'], CP: ['mm', 'CP'], USMM: ['mm', 'USMM'], WIRP: ['mm', 'USMM'], FEDS: ['mm', 'USMM'],
+    ECO: ['eco', 'ECO'], ECST: ['eco', 'ECST'], ECFC: ['eco', 'ECST'], INFL: ['eco', 'INFL'], CPI: ['eco', 'INFL'], GDP: ['eco', 'GDP'], ACT: ['eco', 'ACT'], IP: ['eco', 'ACT'], BOP: ['eco', 'BOP'], CA: ['eco', 'BOP'], BUDG: ['eco', 'BOP'], ECON: ['eco'], ECFC: ['eco', 'ECO'], CAL: ['eco', 'CAL'], ECOC: ['eco', 'CAL'], CB: ['eco', 'CB'], WIR: ['eco', 'CB'], CENB: ['eco', 'CB'],
+    FUNDS: ['funds'], FUND: ['funds', 'FUND'], TEFAS: ['funds', 'FUND'], FSRC: ['funds', 'FSRT'], FSRT: ['funds', 'FSRT'], FDES: ['funds', 'FDES'], FHLD: ['funds', 'FHLD'], HOLD: ['funds', 'FHLD'], PDR: ['funds', 'FHLD'], FCAT: ['funds', 'FCAT'], KATEGORI: ['funds', 'FCAT'], ETF: ['funds', 'ETF'], BETF: ['fixed', 'UST'], ETFS: ['funds', 'ETF'], ETFR: ['funds', 'ETFR'], RRG: ['funds', 'ETFR'], CREDIT: ['credit'], TRCR: ['credit', 'TRCR'], LOANR: ['credit', 'TRCR'], LOAN: ['credit', 'LOAN'], NPLW: ['credit', 'LOAN'], CRPR: ['credit', 'CRPR'], WCDS: ['credit', 'CRPR'], SOVR: ['credit', 'CRPR'], RATC: ['credit', 'CRPR'], CDSW: ['credit', 'CRPR'], CORP: ['credit', 'CORP'], IGHY: ['credit', 'CORP'],
+    PRIVATE: ['funds', 'ALTS'], SWDF: ['deriv', 'ICVS'], BSM: ['deriv', 'OVME'], OVML: ['deriv', 'OVME'], OVSM: ['deriv', 'OVME'], OPTION: ['deriv', 'OVME'], OAS: ['fixed', 'OAS1'], CHAIN: ['deriv', 'OMON'], VOLSURF: ['deriv', 'OVDV'], RISK: ['deriv', 'MARS'], VAR: ['deriv', 'MARS'], TRANCHE: ['deriv', 'CDSW'], CONV: ['deriv', 'OVCV'], CONVERTIBLE: ['deriv', 'OVCV'], VAC: ['fixed', 'YT'], MBS: ['fixed', 'YT'], ABS: ['fixed', 'YT'], CALLABLE: ['fixed', 'OAS1'], CURVE: ['deriv', 'ICVS'], SWAP: ['deriv', 'SWPM'], SWAPTION: ['deriv', 'SWPM'], MAKRO: ['data', 'TCMB'], TCMBEVDS: ['data', 'TCMB'], EVDS: ['data', 'TCMB'], TCMB: ['data', 'TCMB'], BDDK: ['data', 'BDDK'], BANKA: ['data', 'BDDK'], TBB: ['data', 'TBB'], TUIK: ['data', 'TUIK'], UDAT: ['data', 'UDAT'], XPLR: ['data', 'UDAT'], EXPLORER: ['data', 'UDAT'], VERIGEZGINI: ['data', 'UDAT'], BROWSER: ['data', 'UDAT'], TUIKDATA: ['data', 'UDAT'], VERI: ['data', 'UDAT'], SDMX: ['data', 'UDAT'], TUIKHMB: ['data', 'TUIK'], HMB: ['data', 'TUIK'], BANKALAR: ['data', 'TBB'], SHIP: ['ship'], AIR: ['ship', 'AIR'], LIVE: ['ship', 'LIVE'], SEA: ['ship', 'SEA'], FLIGHT: ['ship', 'LIVE', 'AIR'], FLIGHTS: ['ship', 'LIVE', 'AIR'], UCUS: ['ship', 'LIVE', 'AIR'], RADAR: ['ship', 'LIVE', 'AIR'], RADR: ['ship', 'LIVE', 'AIR'], HAVA: ['ship', 'LIVE', 'AIR'], HVLM: ['ship', 'AIR'], DHMI: ['ship', 'AIR'], HAVALIMANI: ['ship', 'AIR'], HABER: ['piyasa', 'NEWS'], HEAT: ['equity', 'HMAP'], ISI: ['equity', 'HMAP'], HMAP: ['equity', 'HMAP'], NDX: ['equity', 'HMAP', 'NDX'], BISTX: ['equity', 'HMAP', 'BISTX'], TEMEL: ['equity', 'HMAP', 'TT'], FA: ['equity', 'HMAP', 'TT'], SKOR: ['equity', 'HMAP', 'TT'], TT: ['equity', 'HMAP', 'TT'], SCRN: ['equity', 'SCRN'], SCREEN: ['equity', 'SCRN'], IDEAS: ['equity', 'SCRN'], TARAMA: ['equity', 'SCRN'], TMAP: ['equity', 'TMAP'], TREEMAP: ['equity', 'TMAP'], BT: ['equity', 'BT'], BACKTEST: ['equity', 'BT'], STRAT: ['equity', 'BT'], USX: ['equity', 'HMAP', 'USX'], HACIM: ['equity', 'HMAP', 'BISTX'], NASDAQ: ['equity', 'HMAP', 'NDX'], BISTHEAT: ['equity', 'HMAP', 'BIST'], NEWSN: ['piyasa', 'NEWS'], KAP: ['equity', 'KAP'], KAPS: ['equity', 'KAP'], GNDM: ['piyasa', 'NEWS'], GUNDEM: ['piyasa', 'NEWS'], SPOR: ['piyasa', 'NEWS'], LIG: ['piyasa', 'NEWS'], NAVL: ['ship', 'NAVL'], FRGT: ['ship', 'NAVL'], BDI: ['ship', 'NAVL'], BDRY: ['ship', 'NAVL'], FLOW: ['fx', 'FLOW'], REZV: ['fx', 'REZV'], FWDP: ['fx', 'FWDP'], VIOP: ['fx', 'FWDP'], PPK: ['deriv', 'VPPK'], VPPK: ['deriv', 'VPPK'], BSM2: ['deriv', 'OVME'], TLC: ['mm', 'TLC'], KIRA: ['eco', 'HOUS'], RENT: ['eco', 'HOUS'], NPL: ['credit', 'NPL'], TAKIP: ['credit', 'NPL'], REAL: ['mm', 'REAL'], CARRY: ['mm', 'REAL'], MMPPK: ['mm', 'PPK'], MPC: ['mm', 'PPK'], VIDX: ['deriv', 'VIDX'], BAZ: ['deriv', 'VIDX'], VIDX: ['deriv', 'VIDX'], BAZ: ['deriv', 'VIDX'], KMCV: ['cmdty', 'KMCV'], CONTANGO: ['cmdty', 'KMCV'], VADE: ['cmdty', 'KMCV'], BS: ['deriv', 'BSM'], BLACK: ['deriv', 'BSM'], GREEKS: ['deriv', 'BSM'], NETREZ: ['fx', 'REZV'], SWAP: ['fx', 'REZV'], LIKT: ['mm', 'LIQ'], LIKIDITE: ['mm', 'LIQ'], KARA: ['ship', 'AIR'], KARAYOLU: ['ship', 'AIR'], FUND_FLOW: ['fx', 'FLOW'], REZERV: ['fx', 'FLOW'], AKIS: ['fx', 'FLOW'], ALERT: ['piyasa'], SHIPPING: ['ship'], GEMI: ['ship'], TRADE: ['eco', 'BOP'], PORT: ['ship', 'SEA'], PORTS: ['ship', 'SEA'], LIMAN: ['ship', 'SEA'], BOGAZ: ['ship', 'SEA'], SUEZ: ['ship', 'SEA'], HORMUZ: ['ship', 'SEA'], MAP: ['ship', 'LIVE', 'SEA'], VSL: ['ship', 'LIVE', 'SEA'], PE: ['funds', 'ALTS'], PREQ: ['funds', 'ALTS'], ALTS: ['funds', 'ALTS'], PCRD: ['credit', 'CORP'], BDC: ['credit', 'CORP'], RLAS: ['funds', 'ALTS'], REIT: ['funds', 'ALTS'], TRPM: ['eco', 'HOUS'], GYO: ['eco', 'HOUS'], HOUS: ['eco', 'HOUS'], TECH: ['equity', 'BIST'], EQS: ['equity', 'EQS'], NIM: ['fixed', 'NIM'], NEWS: ['fixed', 'NEWS'], TOP: ['fixed', 'NEWS'], UST: ['fixed', 'UST'], WB: ['fixed', 'WB'], YAS: ['fixed', 'YAS'], STRC: ['deriv', 'STRC'], MTGE: ['deriv', 'STRC']
+  };
+  // codes of merged functions keep working from the command line
+  Object.keys(ALIAS).forEach((k) => { const t = ALIAS[k]; const mv = t[1] && MOVED[t[0] + '/' + t[1]]; if (mv) ALIAS[k] = mv; });
+  Object.keys(MOVED).forEach((k) => { const c = k.split('/')[1]; if (!ALIAS[c] || MOVED[ALIAS[c][0] + '/' + ALIAS[c][1]]) ALIAS[c] = MOVED[k]; });
+  ['DCF', 'ANALIZ', 'ANALYSIS', 'VALUATION', 'DEGERLEME', 'DEĞERLEME', 'EQRV', 'WACC'].forEach((k) => { ALIAS[k] = ['analiz', 'DCF']; });
+  ALIAS.BETF = MOVED['funds/BETF']; ALIAS.CARRY = ['fx', 'FRD']; ALIAS.HMAP = ['equity', 'HMAP']; ALIAS.TOP = ['piyasa', 'NEWS'];
   function go(text) {
     const v = String(text || '').trim().toUpperCase().replace(/\s*<?GO>?$/, '');
-    let t = ALIAS[v]; if (!t) for (const p of PAGES) if (fnsIn(p).includes(v)) { t = [p, v]; break; }
-    if (!t) return false; show(t[0], t[1]); return true;
+    if (!v) return false;
+    let t = ALIAS[v];
+    if (!t) { for (const p of PAGES) if (fnsIn(p).includes(v)) { t = [p, v]; break; } }
+    if (!t) return false;
+    if (t[2]) setUni(t[2]);
+    show(t[0], t[1]);
+    return true;
   }
-  window.FIfn = setFn; window.TTshow = show; window.TTgo = go; window.TTsec = showSec;
+  document.addEventListener('click', (e) => { const a = e.target.closest && e.target.closest('[data-gofn]'); if (!a) return; e.preventDefault(); const [p, f] = a.dataset.gofn.split('/'); show(p, f); });
+  window.TTshow = show; window.TTgo = go; window.FIfn = setFn;
+
   document.addEventListener('DOMContentLoaded', () => {
-    document.querySelectorAll('.secbar button[data-sec]').forEach((b) => b.addEventListener('click', () => showSec(b.dataset.sec)));
-    document.querySelectorAll('.tabs button[data-tab]').forEach((b) => b.addEventListener('click', () => show(b.dataset.tab)));
-    document.querySelectorAll('.fnbar button[data-fn]').forEach((b) => b.addEventListener('click', () => { const pg = b.closest('section.page').id; show(pg, b.dataset.fn); }));
-    document.addEventListener('click', (e) => {
-      const a = e.target.closest('[data-go]'); if (!a) return;
-      e.preventDefault(); const [p, f] = a.dataset.go.split('/'); if (SECTIONS[p]) showSec(p); else show(p, f);
-    });
+    document.querySelectorAll('.tabs button[data-tab]').forEach((b) => b.addEventListener('click', () => { show(b.dataset.tab); }));
+    document.querySelectorAll('.fnbar button[data-fn]').forEach((b) => b.addEventListener('click', () => setFn(b.dataset.fn)));
+    document.querySelectorAll('[data-uni-btn]').forEach((b) => b.addEventListener('click', () => { setUni(b.dataset.uniBtn); render(document.getElementById('equity')); }));
+    try { const u = localStorage.getItem('tlft-uni'); if (u) setUni(u); } catch (e) { /* ignore */ }
     const cmd = document.getElementById('cmd');
     if (cmd) cmd.addEventListener('keydown', (e) => {
       if (e.key === 'Escape') { cmd.value = ''; cmd.blur(); return; }
@@ -68,20 +122,32 @@
     document.addEventListener('keydown', (e) => {
       if (e.target && /input|textarea|select/i.test(e.target.tagName)) return;
       if (e.metaKey || e.ctrlKey || e.altKey) return;
-      const k = e.key;
-      if (k === '0' || k === 'h' || k === 'H') return show('home');
-      if (k === 'e' || k === 'E') return showSec('evds');
-      if (k === 'b' || k === 'B') return showSec('bddk');
-      if (k === 't' || k === 'T') return showSec('tbb');
-      if (k === 'u' || k === 'U') return showSec('tuik');
-      if (k === 'p' || k === 'P') return showSec('pm');
-      if (/^[1-9]$/.test(k)) { const list = SECTIONS[secOf(cur)]; const p = list[+k - 1]; if (p && secOf(cur) !== 'home') return show(p); if (secOf(cur) === 'home') return showSec(['home', 'evds', 'bddk', 'tbb', 'tuik', 'pm'][+k] || 'home'); return; }
-      if (k === ']' || k === '.') return step(1);
-      if (k === '[' || k === ',') return step(-1);
-      if (k === '/' && cmd) { e.preventDefault(); cmd.focus(); }
+      if (KEYS[e.key]) { const k = KEYS[e.key]; if (Array.isArray(k)) show(k[0], k[1]); else show(k); return; }
+      if (e.key === ']' || e.key === '.') { step(1); return; }
+      if (e.key === '[' || e.key === ',') { step(-1); return; }
+      if (e.key === '/' && cmd) { e.preventDefault(); cmd.focus(); }
     });
-    const h = (location.hash || '').slice(1).split('/');
-    if (h[0] && PAGES.includes(h[0])) show(h[0], h[1] && h[1].toUpperCase());
-    else if (h[0] && go(h[0])) { /* alias */ } else show('home');
+    const h = (location.hash || '#piyasa').slice(1).split('/');
+    const legacy = { faiz: ['deriv', 'OIS'], makro: ['eco', 'ECO'], hisse: ['equity', 'EQS'], takvim: ['eco', 'CAL'], teknik: ['equity', 'BIST'] };
+    // old deep links of efeust96-star/tl-terminal (#tcmb/CBLQ, #tl/LTRD, #ue/CPI…) open the same page inside DATA
+    const MK = { TCMB: ['home', 'tcmb', 'macro', 'ext', 'fin', 'real', 'fxm', 'svy'], BDDK: ['bm', 'bw', 'bd', 'bf', 'bn', 'bk'], TBB: ['ta', 'tl', 'tr', 'tx'], TUIK: ['ue', 'ua', 'ul', 'ut', 'ui', 'uk', 'ub'] };
+    const mk = Object.keys(MK).find((k) => MK[k].includes(h[0]));
+    if (mk && h[0] !== 'home' && window.TTdata) window.TTdata(mk, h[0], h[1] && h[1].toUpperCase());
+    else if (legacy[h[0]]) show(legacy[h[0]][0], legacy[h[0]][1]); else show(h[0], h[1] && h[1].toUpperCase());
+    try { localStorage.removeItem('tlft-monitor'); } catch (e) { /* ignore */ }
   });
+})();
+
+// Function bars show only the function code; the selected function also shows its label, the others carry it as a tooltip.
+(function () {
+  const init = () => {
+    document.querySelectorAll('.fnbar button').forEach((b) => {
+      if (b.querySelector('.lb')) return;
+      const txt = [...b.childNodes].filter((n) => n.nodeType === 3 && n.textContent.trim());
+      if (!txt.length) return;
+      const s = document.createElement('span'); s.className = 'lb'; s.textContent = txt.map((n) => n.textContent).join('').trim();
+      txt.forEach((n) => n.remove()); b.appendChild(s); if (!b.title) b.title = s.textContent;
+    });
+  };
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();
 })();

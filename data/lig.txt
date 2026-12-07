@@ -1,0 +1,17 @@
+## metadata
+source: Süper Lig puan durumu (TFF), 14. hafta, ilk 10
+updated: 2026-12-04 23:23 Istanbul
+## data
+```tsv
+rank	team	played	points
+1	Galatasaray	14	35
+2	Trabzonspor	13	31
+3	Beşiktaş	13	26
+4	Amedspor	13	26
+5	Fenerbahçe	13	23
+6	Başakşehir FK	13	23
+7	Kasımpaşa	13	23
+8	Kocaelispor	13	23
+9	Rizespor	14	20
+10	Göztepe	13	18
+```

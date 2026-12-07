@@ -1,0 +1,31 @@
+## metadata
+source: yayıncıların RSS akışları (AA, NTV, BBC Türkçe, Cumhuriyet, Milliyet, Yeni Şafak, Sabah); başlık ve bağlantı yayıncınındır
+updated: 2026-12-06 23:15 Istanbul
+## data
+```tsv
+date	category	headline	source	url
+2026-12-06	Politika	Adana'da 36 kişi dağda mahsur kaldı. Kurtarma çalışması başlatıldı	NTV	https://www.ntv.com.tr/turkiye/adanada-36-kisi-dagda-mahsur-kaldi-kurtarma-calismasi-baslatildi-1754260
+2026-12-06	Politika	Yurdun birçok noktasında yoğun kar var. Araçlar mahsur kaldı, ekipler kurtardı	NTV	https://www.ntv.com.tr/turkiye/galeri-yurdun-bircok-noktasinda-yogun-kar-var-araclar-mahsur-kaldi-ekipler-kurtardi-1754254
+2026-12-06	Politika	DSP'nin 13. Olağan Kurultayı'nda Önder Aksakal yeniden Genel Başkan seçildi	Cumhuriyet	https://www.cumhuriyet.com.tr/siyaset/dsp-nin-13-olagan-kurultayi-nda-onder-aksakal-yeniden-genel-baskan-secildi-2562577
+2026-12-06	Politika	Süper Loto çekiliş sonuçları belli oldu: 25 Ağustos 2026 MPİ Süper Loto kazandıran numaraları sorgulama ekranı	NTV	https://www.ntv.com.tr/turkiye/galeri-super-loto-cekilis-sonuclari-belli-oldu-mpi-super-loto-kazandiran-numaralari-sorgulama-ekrani-1754249
+2026-12-06	Politika	Toplum Çalışmaları Enstitüsü'nden İspanya seçimleri analizi: 'Avrupa’da yeni bir siyasi dönemin habercisi olabilir'	Cumhuriyet	https://www.cumhuriyet.com.tr/siyaset/toplum-calismalari-enstitusu-nden-ispanya-secimleri-analizi-avrupa-da-yeni-bir-siyasi-donemin-habercisi-olabilir-2562550
+2026-12-06	Politika	İstanbul Valisi Davut Gül beklenen kararı açıkladı: İstanbul'da okullar tatil edildi mi?	Cumhuriyet	https://www.cumhuriyet.com.tr/siyaset/istanbul-valisi-davut-gul-beklenen-karari-acikladi-istanbul-da-okullar-tatil-edildi-mi-2562549
+2026-12-06	Ekonomi	ABD Başkanı Trump'tan Fed toplantısı öncesi faiz indirimi çağrısı	AA	https://www.aa.com.tr/tr/ekonomi/abd-baskani-trumptan-fed-toplantisi-oncesi-faiz-indirimi-cagrisi/4149715
+2026-12-06	Ekonomi	2. Palandöken Ekonomi Forumu'nda enerji güvenliği ve iklim hedefleri konuşuldu	AA	https://www.aa.com.tr/tr/ekonomi/2-palandoken-ekonomi-forumunda-enerji-guvenligi-ve-iklim-hedefleri-konusuldu/4149697
+2026-12-06	Ekonomi	2. Palandöken Ekonomi Forumu, güçlü bir diyalog ve işbirliği platformu haline geldi	AA	https://www.aa.com.tr/tr/ekonomi/2-palandoken-ekonomi-forumu-guclu-bir-diyalog-ve-isbirligi-platformu-haline-geldi/4149594
+2026-12-06	Ekonomi	Rusya'da akaryakıt piyasasında zorluklar devam ediyor	AA	https://www.aa.com.tr/tr/ekonomi/rusyada-akaryakit-piyasasinda-zorluklar-devam-ediyor/4149572
+2026-12-06	Ekonomi	Gazprom: Avrupa'da doğal gaz depolarından çekilen gaz miktarı rekor kırdı	AA	https://www.aa.com.tr/tr/ekonomi/gazprom-avrupada-dogal-gaz-depolarindan-cekilen-gaz-miktari-rekor-kirdi/4149565
+2026-12-06	Ekonomi	Türkiye'den Suriye'ye 500 megavat elektrik sağlayacak iletim hattı Halep'te açıldı	AA	https://www.aa.com.tr/tr/ekonomi/turkiyeden-suriyeye-500-megavat-elektrik-saglayacak-iletim-hatti-halepte-acildi/4149539
+2026-12-06	Dünya	Donald Trump Jr, 2028 başkanlık yarışında genç Cumhuriyetçiler arasında Vance ve Rubio'dan daha popüler	AA	https://www.aa.com.tr/tr/dunya/donald-trump-jr-2028-baskanlik-yarisinda-genc-cumhuriyetciler-arasinda-vance-ve-rubiodan-daha-populer/4149872
+2026-12-06	Dünya	KKTC'de YDP Genel Başkanı Arıklı, partiyi 45 gün içinde erken kurultaya götüreceklerini duyurdu	AA	https://www.aa.com.tr/tr/dunya/kktcde-ydp-genel-baskani-arikli-partiyi-45-gun-icinde-erken-kurultaya-gotureceklerini-duyurdu/4149844
+2026-12-06	Dünya	İsrail'de Eisenkot, Netanyahu dönemini sonlandıracak koalisyon hükümetini kurduğunu duyurdu	AA	https://www.aa.com.tr/tr/dunya/israilde-eisenkot-netanyahu-donemini-sonlandiracak-koalisyon-hukumetini-kurdugunu-duyurdu/4149834
+2026-12-06	Dünya	İran ordusu: Umman Denizi'nin batısında bir petrol tankerinde mayına çarpması sonucu yangın çıktı	AA	https://www.aa.com.tr/tr/dunya/iran-ordusu-umman-denizinin-batisinda-bir-petrol-tankerinde-mayina-carpmasi-sonucu-yangin-cikti/4149787
+2026-12-06	Dünya	Filistin topraklarını gasbeden İsraillierin Batı Şeria'da yaktığı kilisede pazar ayini yapıldı	AA	https://www.aa.com.tr/tr/dunya/filistin-topraklarini-gasbeden-israillierin-bati-seriada-yaktigi-kilisede-pazar-ayini-yapildi/4149717
+2026-12-06	Dünya	Lübnan'da hükümet karşıtı gösteriler düzenleyen Hizbullah destekçileri yolları trafiğe kapattı	AA	https://www.aa.com.tr/tr/dunya/lubnanda-hukumet-karsiti-gosteriler-duzenleyen-hizbullah-destekcileri-yollari-trafige-kapatti/4149714
+2026-12-06	Spor	Badminton Milli Takımı, Avrupa Şampiyonası finallerine yükseldi	AA	https://www.aa.com.tr/tr/spor/badminton-milli-takimi-avrupa-sampiyonasi-finallerine-yukseldi/4149813
+2026-12-06	Spor	Milli tenisçi İpek Öz, Quito Açık'ta şampiyon oldu	AA	https://www.aa.com.tr/tr/spor/milli-tenisci-ipek-oz-quito-acikta-sampiyon-oldu/4149795
+2026-12-06	Spor	EURO 2028 elemelerinin kura çekimi yapıldı	AA	https://www.aa.com.tr/tr/spor/euro-2028-elemelerinin-kura-cekimi-yapildi/4149778
+2026-12-06	Spor	Türkiye'nin EURO 2028 elemelerindeki rakipleri belli oldu	AA	https://www.aa.com.tr/tr/spor/turkiyenin-euro-2028-elemelerindeki-rakipleri-belli-oldu/4149766
+2026-12-06	Spor	Trabzonspor, zirve takibini sürdürdü	AA	https://www.aa.com.tr/tr/spor/trabzonspor-zirve-takibini-surdurdu/4149731
+2026-12-06	Spor	İngiltere Premier Ligi, Manchester City hakkındaki 958 sayfalık gerekçeli kararı yayımladı	AA	https://www.aa.com.tr/tr/spor/ingiltere-premier-ligi-manchester-city-hakkindaki-958-sayfalik-gerekceli-karari-yayimladi/4149725
+```

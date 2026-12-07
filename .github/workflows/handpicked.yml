@@ -1,0 +1,40 @@
+# Hand-compiled files (web summaries that change rarely: CDS, ratings, Türkiye ratings, the markets news list, BDDK
+# liquidity) are kept up to date in thedifference4/Terminal, the sister repository this terminal shares its code with.
+# Copy them from there every three hours; every other file in data/ is fetched by this repository's own workflows.
+name: Hand-compiled files
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '23 */3 * * *'
+concurrency:
+  group: handpicked
+  cancel-in-progress: false
+permissions:
+  contents: write
+jobs:
+  copy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Copy and rebuild
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          mkdir -p /tmp/hp
+          for id in cds ratings tr_ratings news bddk_liq; do
+            curl -fsSL --retry 3 --max-time 60 "https://raw.githubusercontent.com/thedifference4/Terminal/main/data/$id.txt" -o "/tmp/hp/$id.txt" && [ -s "/tmp/hp/$id.txt" ] || rm -f "/tmp/hp/$id.txt"
+          done
+          for i in 1 2 3 4 5; do
+            git fetch -q origin main && git reset -q --hard origin/main
+            cp /tmp/hp/*.txt data/ 2>/dev/null || exit 0
+            git add data/cds.txt data/ratings.txt data/tr_ratings.txt data/news.txt data/bddk_liq.txt
+            if git diff --cached --quiet; then echo "nothing changed"; exit 0; fi
+            python3 build.py && git add index.html
+            git commit -q -m "Hand-compiled files from thedifference4/Terminal $(TZ=Europe/Istanbul date +'%d.%m.%Y %H:%M')"
+            git push -q origin HEAD:main && exit 0
+            sleep $((i * 7))
+          done
+          exit 1

@@ -1,0 +1,72 @@
+name: KAP and VIOP feeds
+# Live quotes (scripts/quotes.py, UPDATE.md §1), KAP company disclosures (scripts/kap.py) and VİOP USD/TRY-EUR/TRY futures curve (scripts/fxfwd.py).
+# Weekdays hourly 09:20-19:20 Istanbul (06:20-16:20 UTC) plus 22:20 for evening KAP disclosures. Manual: Actions › Run workflow.
+on:
+  schedule:
+    - cron: '20 6-16 * * 1-5'
+    - cron: '20 19 * * 1-5'
+  workflow_dispatch: {}
+permissions:
+  contents: write
+concurrency:
+  group: feeds
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install
+        run: pip install --quiet requests beautifulsoup4 yfinance pandas numpy borsapy
+      - name: KAP disclosures
+        run: |
+          python3 scripts/kap.py || echo "kap.py failed"
+          python3 scripts/kapnews.py || echo "kapnews.py failed"
+      - name: VIOP forwards
+        run: python3 scripts/fxfwd.py || echo "fxfwd.py failed"
+      - name: Precious-metal futures curves
+        run: python3 scripts/metals.py || echo "metals.py failed"
+      - name: Live quotes
+        run: python3 scripts/quotes.py || echo "quotes.py failed"
+      - name: Market histories, movers, return tables
+        run: python3 scripts/market.py || echo "market.py failed"
+      - name: Agenda headlines and league table
+        run: python3 scripts/news.py || echo "news.py failed"
+      - name: Histories, BIST technicals, economic calendar
+        run: python3 scripts/autodata.py hist bist cal || echo "autodata.py failed"
+      - name: VİOP index futures
+        run: python3 scripts/viopidx.py || echo "viopidx.py failed"
+      - name: BDDK credit quality (NPL by product and sector)
+        run: python3 scripts/credit_bddk.py || echo "credit_bddk.py failed"
+      - name: New KAP financial reports → statements and TEMEL scores
+        timeout-minutes: 8
+        continue-on-error: true
+        run: |
+          before=$(md5sum data/fin_bist.txt 2>/dev/null | cut -d' ' -f1)
+          python3 scripts/kapfin.py update || echo "kapfin.py failed"
+          after=$(md5sum data/fin_bist.txt 2>/dev/null | cut -d' ' -f1)
+          if [ "$before" != "$after" ]; then python3 scripts/fundamentals.py || echo "fundamentals.py failed"; fi
+      - name: Headline stories for the ALERT band
+        run: python3 scripts/stories.py || echo "stories.py failed"
+      - name: Build page
+        run: python3 build.py
+      - name: Commit and push
+        run: |
+          git config user.name "feeds-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/*.txt data/kap_api.txt data/kap_cal.txt data/fx_fwd.txt data/fx_fwd_hist.txt data/fx_path.txt index.html 2>/dev/null || true
+          if git diff --cached --quiet; then echo "no change"; exit 0; fi
+          git commit -m "Feeds + quotes $(TZ=Europe/Istanbul date +'%d.%m.%Y %H:%M')"
+          for i in 1 2 3; do
+            git pull --rebase -X theirs origin main || { git rebase --abort; exit 1; }
+            python3 build.py
+            git add index.html
+            git diff --cached --quiet || git commit -m "Rebuild index.html after feeds update"
+            git push origin HEAD:main && exit 0
+            sleep 10
+          done
+          exit 1
