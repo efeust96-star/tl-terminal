@@ -1,9 +1,17 @@
 ## metadata
 source: KAP bildirimleri (kap.org.tr), scripts/kapnews.py; özet KAP'taki bildirim özetidir
-updated: 2026-12-07 12:44 Istanbul
+updated: 2026-12-07 14:24 Istanbul
 ## data
 ```tsv
 date	code	type	summary	source	url
+2026-12-07	TSK	Finansman	Avrupa İmar ve Kalkınma Bankası (EBRD) ile İmzalanan Kredi Sözleşmesi Hk.	KAP	https://www.kap.org.tr/tr/Bildirim/1707437
+2026-12-07	ZKBVR	Finansman	Tertip İhraç Belgesi (+1 bildirim)	KAP	https://www.kap.org.tr/tr/Bildirim/1707414
+2026-12-07	TURGG	Yönetim	Bağımsız Denetim Kuruluşu Seçiminin Tescili (+1 bildirim)	KAP	https://www.kap.org.tr/tr/Bildirim/1707387
+2026-12-07	TURGG	Sermaye	Esas Sözleşmenin Tescili (+1 bildirim)	KAP	https://www.kap.org.tr/tr/Bildirim/1707385
+2026-12-07	NTHOL	Yatırım	KKTC'de Turistik Tesis ve Güneş Enerjisi Yatırımları Kapsamında Uzun Vadeli Kira Sözleşmesi İmzalanması hk.	KAP	https://www.kap.org.tr/tr/Bildirim/1707382
+2026-12-07	ZOREN	Finansman	TRSZORN92712 ISIN Kodlu Tahvilin 3. Kupon Dönemine İlişkin Faiz Ödemesi Hakkında	KAP	https://www.kap.org.tr/tr/Bildirim/1707359
+2026-12-07	ARMGD	Yatırım	Kazakistan?da 100.000 m2 Arazi Edinimi ve Bakliyat, Hububat ve Yağlı Tohumlar Tesisi Yatırımı Hakkında	KAP	https://www.kap.org.tr/tr/Bildirim/1707346
+2026-12-07	KBORU	Özel durum	"Kuzey Rotası 2030" Stratejik Öncelikleri ve Geleceğe Yönelik Beklentileri	KAP	https://www.kap.org.tr/tr/Bildirim/1707342
 2026-12-07	MEYSU	Geri alım	04.12.2026 Tarihli Pay Alım İşlemleri hk (Düzeltme) (+1 bildirim)	KAP	https://www.kap.org.tr/tr/Bildirim/1707280
 2026-12-07	BUCIM	Yönetim	Mali İdari Genel Müdür Yardımcısının görevden ayrılması	KAP	https://www.kap.org.tr/tr/Bildirim/1707278
 2026-12-07	MRBAS	Finansman	Finansman Bonosu Kupon Ödemesi Hakkında	KAP	https://www.kap.org.tr/tr/Bildirim/1707255
@@ -65,10 +73,7 @@ date	code	type	summary	source	url
 2026-12-04	SMRFA	Finansman	TRFSUMFA2614 ISIN Kodlu Değişken Faizli Finansman Bonosunun 2.Kupon Ödemesinin Yapılması, Anapara Ödemesinin Yapılamaması Hakkında (+3 bildirim)	KAP	https://www.kap.org.tr/tr/Bildirim/1706899
 2026-12-04	MRBAS	Finansman	Finansman Bonosu Kupon Faiz Oranı Belirlenmesi Hakkında	KAP	https://www.kap.org.tr/tr/Bildirim/1706885
 2026-12-04	YKR	Finansman	Borçlanma Aracının İtfası	KAP	https://www.kap.org.tr/tr/Bildirim/1706864
-2026-12-04	BIENY	Finansman	TRSBNYPK2718 ısın Kodlu Tahvilin 1. Kupon Ödemesinin Tamamlanması	KAP	https://www.kap.org.tr/tr/Bildirim/1706842
-2026-12-04	BLKOM	Finansman	TRFBLKMA2617 ISIN Kodlu Kodlu Tahvilin 2. Kupon ve İtfa Ödemesi	KAP	https://www.kap.org.tr/tr/Bildirim/1706838
 2026-12-04	KPEKS	Yeni iş	İhale Sonucu Bildirimi	KAP	https://www.kap.org.tr/tr/Bildirim/1706826
-2026-12-04	GGBVK	Finansman	TRDGLVKA2613 Kira sertifikasının 150.000.000,00 TL kısmının geri alınması hk.	KAP	https://www.kap.org.tr/tr/Bildirim/1706816
 2026-12-04	AAGYO	Yönetim	Bağımsız Yönetim Kurulu Üyesi Ataması ve Komite Görevlendirmeleri Hakkında	KAP	https://www.kap.org.tr/tr/Bildirim/1706807
 2026-12-04	LUKSK	Birleşme	Maddi Duran Varlık Satın Alımı Hakkında	KAP	https://www.kap.org.tr/tr/Bildirim/1706805
 2026-12-04	SDTTR	Yeni iş	Yeni İş İlişkisi Hakkında (+1 bildirim)	KAP	https://www.kap.org.tr/tr/Bildirim/1706791
@@ -152,7 +157,6 @@ date	code	type	summary	source	url
 2026-12-02	VKGYO	Özel durum	Şirketimiz Maddi Duran Varlık Alımı	KAP	https://www.kap.org.tr/tr/Bildirim/1705719
 2026-12-02	HLGYO	Birleşme	Başakşehir İlçesinde Bulunan 6 Adet Parselin %25lik Kısmının Satın Alımı Hk.	KAP	https://www.kap.org.tr/tr/Bildirim/1705718
 2026-12-02	EKGYO	Özel durum	İş Birliği Protokolü	KAP	https://www.kap.org.tr/tr/Bildirim/1705709
-2026-12-02	OYAKC	Yönetim	Olağanüstü Genel Kurul Toplantısı Sonucu	KAP	https://www.kap.org.tr/tr/Bildirim/1705708
 2026-12-02	CASA	Özel durum	Vergi Davasının Şirketimiz Lehine Sonuçlanması Hakkında	KAP	https://www.kap.org.tr/tr/Bildirim/1705706
 2026-12-02	FLAP	Sermaye	Bedelsiz Sermaye Artırımı Tescili	KAP	https://www.kap.org.tr/tr/Bildirim/1705683
 2026-12-02	NETAS	Özel durum	Haber ve Söylentilere İlişkin Kamuoyu Açıklaması	KAP	https://www.kap.org.tr/tr/Bildirim/1705669
@@ -160,8 +164,4 @@ date	code	type	summary	source	url
 2026-12-02	ATSYH	Yatırım	Yatırımcı İlişkileri Bölümü Yöneticisinin Görevinden Ayrılması	KAP	https://www.kap.org.tr/tr/Bildirim/1705664
 2026-12-02	BUCIM	Halka arz	SPK Tarafından Onaylanan İzahname (+3 bildirim)	KAP	https://www.kap.org.tr/tr/Bildirim/1705662
 2026-12-02	BUCIM	Sermaye	Şirketimiz Bedelli ve Bedelsiz Sermaye Artırımına İlişkin SPK Onayı Hakkında	KAP	https://www.kap.org.tr/tr/Bildirim/1705658
-2026-12-02	IZENR	Ortak işlemi	IZMDC Paylarının Alımı Hakkında	KAP	https://www.kap.org.tr/tr/Bildirim/1705655
-2026-12-02	POLHO	Özel durum	Zorunlu Pay Alım Teklifi Sürecine İlişkin SPK Onaylı Zorunlu Pay Alım Teklifi Bilgi Formu	KAP	https://www.kap.org.tr/tr/Bildirim/1705649
-2026-12-02	YKB	Satış	Yapı Kredi Portföy Yönetimi A.Ş. paylarının satışının tamamlanması ve Azimut Portföy Yönetimi ve Yapı Kredi Portföy Yönetimi A.Ş. ile Dağıtım Sözleşmesi imzalanması	KAP	https://www.kap.org.tr/tr/Bildirim/1705648
-2026-12-02	PSDTC	Sermaye	Bedelsiz Sermaye Artırımına İlişkin SPK Onayı Hakkında	KAP	https://www.kap.org.tr/tr/Bildirim/1705618
 ```
