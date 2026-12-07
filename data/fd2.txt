@@ -1,7 +1,7 @@
 ## metadata
 market: fund
 symbols: AFT
-timestamp: 2026-12-07T07:07:39
+timestamp: 2026-12-07T12:04:53
 source: TEFAS (tefas.gov.tr)
 successful_count: 1
 failed_count: 0
@@ -12,7 +12,7 @@ category: Hisse Senedi Fonu
 company: 
 price: 0.826591
 total_assets: 13464530959.07
-investor_count: 122799
+investor_count: 122707
 daily_return: -1.9114
 weekly_return: 4.3222
 return_1m: -2.7604
@@ -22,9 +22,9 @@ return_ytd: -3.5199
 return_1y: -1.4534
 return_3y: 156.3876
 return_5y: 392.834
-category_rank: 114
+category_rank: 121
 category_fund_count: 202
-market_share: 10.62
+market_share: 9.89
 isin: TRYAKBK00144
 kap_link: https://www.kap.org.tr/tr/fon-bilgileri/genel/aft-ak-portfoy-yeni-teknolojiler-yabanci-hisse-senedi-fonu
 order_cutoff_time: 17:45

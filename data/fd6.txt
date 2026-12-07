@@ -1,7 +1,7 @@
 ## metadata
 market: fund
 symbols: ZBJ
-timestamp: 2026-12-07T07:07:39
+timestamp: 2026-12-07T12:04:53
 source: TEFAS (tefas.gov.tr)
 successful_count: 1
 failed_count: 0
@@ -12,7 +12,7 @@ category: Para Piyasası Fonu
 company: 
 price: 5.752932
 total_assets: 48534854815.34
-investor_count: 77
+investor_count: 37738
 daily_return: 0.2894
 weekly_return: 0.721
 return_1m: 2.6026
@@ -24,7 +24,7 @@ return_3y: 262.1497
 return_5y: 
 category_rank: 8
 category_fund_count: 86
-market_share: 3.28
+market_share: 3.27
 isin: TRYZIPO00394
 kap_link: https://www.kap.org.tr/tr/fon-bilgileri/genel/zbj-ziraat-portfoy-basak-para-piyasasi-tl-fonu
 order_cutoff_time: 13:30
