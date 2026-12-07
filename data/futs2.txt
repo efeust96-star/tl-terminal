@@ -1,21 +1,21 @@
 ## metadata
 market: us
 symbols: SR3Z26.CME, SR3H27.CME, SR3M27.CME, SR3U27.CME, SR3Z27.CME, SR3H28.CME, SR3M28.CME, SR3U28.CME, SR3Z28.CME, ZT=F
-timestamp: 2026-12-07T11:41:37.967782
+timestamp: 2026-12-07T12:42:41.049013
 source: yfinance
 successful_count: 10
 failed_count: 0
 ## data
 ```tsv
 symbol	name	market	currency	current_price	volume	week_52_high	week_52_low	avg_volume
-SR3Z26.CME	Three-Month SOFR Futures,Dec-20	us	USD	95.71	95507	95.7175	95.705	
-SR3H27.CME	Three-Month SOFR Futures,Mar-20	us	USD	95.43	88315	95.445	95.415	
-SR3M27.CME	Three-Month SOFR Futures,Jun-20	us	USD	95.275	85600	95.295	95.255	
-SR3U27.CME	Three-Month SOFR Futures,Sep-20	us	USD	95.25	65388	95.275	95.23	
-SR3Z27.CME	Three-Month SOFR Futures,Dec-20	us	USD	95.305	66736	95.33	95.285	
-SR3H28.CME	Three-Month SOFR Futures,Mar-20	us	USD	95.375	44719	95.4	95.355	
-SR3M28.CME	Three-Month SOFR Futures,Jun-20	us	USD	95.44	37804	95.47	95.42	
-SR3U28.CME	Three-Month SOFR Futures,Sep-20	us	USD	95.485	30625	95.51	95.465	
-SR3Z28.CME	Three-Month SOFR Futures,Dec-20	us	USD	95.515	25745	95.54	95.495	
-ZT=F	2-Year T-Note Futures,Mar-2027	us	USD	101.8086	134326	104.5391	101.5469	896255
+SR3Z26.CME	Three-Month SOFR Futures,Dec-20	us	USD	95.71	118605	95.7175	95.705	
+SR3H27.CME	Three-Month SOFR Futures,Mar-20	us	USD	95.43	102131	95.445	95.415	
+SR3M27.CME	Three-Month SOFR Futures,Jun-20	us	USD	95.285	98357	95.295	95.255	
+SR3U27.CME	Three-Month SOFR Futures,Sep-20	us	USD	95.265	78317	95.275	95.23	
+SR3Z27.CME	Three-Month SOFR Futures,Dec-20	us	USD	95.315	82286	95.33	95.285	
+SR3H28.CME	Three-Month SOFR Futures,Mar-20	us	USD	95.39	53434	95.4	95.355	
+SR3M28.CME	Three-Month SOFR Futures,Jun-20	us	USD	95.455	46824	95.47	95.42	
+SR3U28.CME	Three-Month SOFR Futures,Sep-20	us	USD	95.5	37246	95.51	95.465	
+SR3Z28.CME	Three-Month SOFR Futures,Dec-20	us	USD	95.53	30954	95.54	95.495	
+ZT=F	2-Year T-Note Futures,Mar-2027	us	USD	101.832	160850	104.5391	101.5469	910180
 ```
