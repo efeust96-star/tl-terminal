@@ -1,12 +1,12 @@
 ## metadata
-window: 2025-12-31 .. 2026-12-06
+window: 2025-12-31 .. 2026-12-07
 base_currency: USD
 ## comparison
 ```tsv
 asset	market	currency	price_basis	start_date	end_date	start_price	end_price	return_try	return_usd
 BAM	us	USD	last	2025-12-31	2026-12-04	50.3486	54.16	0.2769	0.0757
 ARES	us	USD	last	2025-12-31	2026-12-04	156.2179	137.75	0.0467	-0.1182
-APO	us	USD	last	2025-12-31	2026-12-04	142.2791	120.51	0.0054	-0.153
+APO	us	USD	last	2025-12-31	2026-12-04	142.279	120.51	0.0054	-0.153
 III.L	us	USD	last	2025-12-31	2026-12-04	3261.8127	2686	-0.0225	-0.1765
 BX	us	USD	last	2025-12-31	2026-12-04	148.0334	121.88	-0.0227	-0.1767
 TPG	us	USD	last	2025-12-31	2026-12-04	60.8019	48.65	-0.0502	-0.1999
