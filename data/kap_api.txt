@@ -1,10 +1,45 @@
 ## metadata
 source: KAP www.kap.org.tr (disclosure/members/byCriteria, BIST şirketleri)
 window: son 7 gün
-updated: 2026-12-07 14:24 Istanbul
+updated: 2026-12-07 16:42 Istanbul
 ## data
 ```tsv
 time	code	company	subject	summary	class	category	period	late	corrective	attach	index
+2026-12-07 16:42	AKSFA	AK FAKTORİNG A.Ş.	Şirket Genel Bilgi Formu		Diğer	STT	-				1707722
+2026-12-07 16:41	AKSFA	AK FAKTORİNG A.Ş.	Özel Durum Açıklaması (Genel)	Şirketimize CEO, Genel Müdür ve CFO Atanması Hakkında Bilgilendirme	Özel durum	ODA	-				1707721
+2026-12-07 16:36	KNTFA	KENT FİNANS FAKTORİNG A.Ş.	Pay Dışında Sermaye Piyasası Aracı İşlemlerine İlişkin Bildirim (Faiz İçeren)	Kupon Faiz Oranının Belirlenmesi Hk.	Özel durum	STT	-				1707713
+2026-12-07 16:36	ISMEN,IYM	İŞ YATIRIM MENKUL DEĞERLER A.Ş.	Piyasa Yapıcılığı Kapsamında Gerçekleştirilen İşlemler Bildirimi	Borsa Yatırım Fonu Piyasa Yapıcılığı İşlemleri	Diğer	ODA	-			1	1707711
+2026-12-07 16:35	ISMEN,IYM	İŞ YATIRIM MENKUL DEĞERLER A.Ş.	Piyasa Yapıcılığı Kapsamında Gerçekleştirilen İşlemler Bildirimi	Borsa Yatırım Fonu Piyasa Yapıcılığı İşlemleri	Diğer	ODA	-				1707710
+2026-12-07 16:35	AKM,AKMEN	AK YATIRIM MENKUL DEĞERLER A.Ş.	Likidite Sağlayıcılık Kapsamındaki İşlemler	KLSYN Paylarında Likidite Sağlayıcılığı Kapsamında Gerçekleştirilen İşlemler 23.11.2026 - 04.12.2026	Diğer	ODA	-				1707709
+2026-12-07 16:35	ISMEN,IYM	İŞ YATIRIM MENKUL DEĞERLER A.Ş.	Piyasa Yapıcılığı Kapsamında Gerçekleştirilen İşlemler Bildirimi	Borsa Yatırım Fonu Piyasa Yapıcılığı İşlemleri	Diğer	ODA	-			1	1707708
+2026-12-07 16:33	ISMEN,IYM	İŞ YATIRIM MENKUL DEĞERLER A.Ş.	Yatırım Kuruluşu Varant - Sertifika - Senetlerine İlişkin Bildirim	İş Yatırım Sertifika ve Varant Alım Satım İşlemleri	Özel durum	ODA	-			1	1707689
+2026-12-07 16:30	AHSGY	AHES GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.	Özel Durum Açıklaması (Genel)	Bilgi Güvenliği Sorumlusu Ataması	Özel durum	ODA	-				1707685
+2026-12-07 16:27	BINBN	BİN ULAŞIM VE AKILLI ŞEHİR TEKNOLOJİLERİ A.Ş.	Şirket Genel Bilgi Formu		Diğer	STT	-				1707683
+2026-12-07 16:27	BINBN	BİN ULAŞIM VE AKILLI ŞEHİR TEKNOLOJİLERİ A.Ş.	Özel Durum Açıklaması (Genel)	Şirketimizin Yönetim Kurulu Hakkında Kamuoyu Bilgilendirmesi	Özel durum	ODA	-				1707680
+2026-12-07 16:26	ZOREN	ZORLU ENERJİ ELEKTRİK ÜRETİM A.Ş.	Pay Dışında Sermaye Piyasası Aracı İşlemlerine İlişkin Bildirim (Faiz İçeren)	TRSZORN42717 ISIN Kodlu Tahvilin 9. Kupon Dönemine İlişkin Faiz Oranı Hakkında	Özel durum	STT	-				1707678
+2026-12-07 16:22	ISYAT	İŞ YATIRIM ORTAKLIĞI A.Ş.	Haftalık Rapor	04.12.2026 Tarihli Haftalık Rapor	Diğer	ODA	2026 48. Hafta				1707673
+2026-12-07 16:21	CAGFA	ÇAĞDAŞ FAKTORİNG A.Ş.	Pay Dışında Sermaye Piyasası Aracı İşlemlerine İlişkin Bildirim (Faiz İçeren)	TRFCGDF32716 ISIN Kodlu İhracın 3.Kupon Faiz Oranının Belirlenmesi	Özel durum	STT	-				1707672
+2026-12-07 16:14	GOODY	GOODYEAR LASTİKLERİ T.A.Ş.	Şirket Genel Bilgi Formu		Diğer	STT	-				1707656
+2026-12-07 16:10	GOODY	GOODYEAR LASTİKLERİ T.A.Ş.	Özel Durum Açıklaması (Genel)	Yatırımcı İlişkileri Personeli	Özel durum	ODA	-				1707644
+2026-12-07 16:05	SAHAR	SAHA KURUMSAL YÖNETİM VE KREDİ DERECELENDİRME HİZMETLERİ A.Ş.	Kurumsal Yönetim İlkelerine Uyum Derecelendirmesi	Kurumsal Yönetim Derecelendirme Not Bildirimi	Özel durum	ODA	-			1	1707630
+2026-12-07 16:00	PSDTC	PERGAMON STATUS DIŞ TİCARET A.Ş.	Esas Sözleşme	Esas Sözleşme	Diğer	ODA	-			1	1707628
+2026-12-07 15:52	FIN,QNBTR	QNB BANK A.Ş.	Pay Dışında Sermaye Piyasası Aracı İşlemlerine İlişkin Bildirim (Faiz İçeren)	MTN programı kapsamında yurtdışında ihraç edilen borçlanma aracının ihracı	Özel durum	STT	-				1707617
+2026-12-07 15:52	ENJSA	ENERJİSA ENERJİ A.Ş.	İhraç Belgesi	Yurtiçinde borçlanma aracı İhraç Belgesi.	Diğer	ODA	-			2	1707616
+2026-12-07 15:51	ATLFA	ATILIM FAKTORİNG A.Ş.	Özel Durum Açıklaması (Genel)	Şube Kapanışı	Özel durum	ODA	-				1707615
+2026-12-07 15:49	ENJSA	ENERJİSA ENERJİ A.Ş.	İhraç Tavanına İlişkin Bildirim	Yurtiçinde borçlanma aracı İhraç Belgesinin SPK onayı.	Özel durum	STT	-			2	1707611
+2026-12-07 15:49	ZKBVK	ZİRAAT KATILIM VARLIK KİRALAMA A.Ş.	Tertip İhraç Belgesi	Tertip İhraç Belgesi	Diğer	ODA	-			1	1707610
+2026-12-07 15:45	SMRFA	SÜMER FAKTORİNG A.Ş.	Pay Dışında Sermaye Piyasası Aracı İşlemlerine İlişkin Bildirim (Faiz İçeren)	TRFSUMFA2614 ISIN Kodlu Finansman Bonosunun Yeniden Yapılandırılması Hakkında	Özel durum	STT	-				1707607
+2026-12-07 15:33	EUKYO	EURO KAPİTAL YATIRIM ORTAKLIĞI A.Ş.	Haftalık Rapor	04.12.2026 Tarihli Haftalık Rapor	Diğer	ODA	2026 48. Hafta				1707571
+2026-12-07 15:33	EUKYO	EURO KAPİTAL YATIRIM ORTAKLIĞI A.Ş.	Özel Durum Açıklaması (Genel)	BİAŞ'da oluşan ağırlıklı ortalama fiyatın,pay başına net aktif değerin 2 katını aşması	Özel durum	ODA	-			2	1707570
+2026-12-07 15:30	ETYAT	EURO TREND YATIRIM ORTAKLIĞI A.Ş.	Haftalık Rapor	04.12.2026 Tarihli Haftalık Rapor	Diğer	ODA	2026 48. Hafta				1707558
+2026-12-07 15:30	ETYAT	EURO TREND YATIRIM ORTAKLIĞI A.Ş.	Özel Durum Açıklaması (Genel)	BİAŞ'da oluşan ağırlıklı ortalama fiyatın,pay başına net aktif değerin 2 katını aşması	Özel durum	ODA	-			2	1707557
+2026-12-07 15:28	EUYO	EURO MENKUL KIYMET YATIRIM ORTAKLIĞI A.Ş.	Haftalık Rapor	04.12.2026 Tarihli Haftalık Rapor	Diğer	ODA	2026 48. Hafta				1707552
+2026-12-07 15:22	EUYO	EURO MENKUL KIYMET YATIRIM ORTAKLIĞI A.Ş.	Özel Durum Açıklaması (Genel)	BİAŞ'da oluşan ağırlıklı ortalama fiyatın,pay başına net aktif değerin 2 katını aşması	Özel durum	ODA	-			2	1707525
+2026-12-07 14:59	VKFYO	VAKIF MENKUL KIYMET YATIRIM ORTAKLIĞI A.Ş.	Özel Durum Açıklaması (Genel)	Şirketimizin BİAŞ'da oluşan ağırlıklı ortalama fiyatın, pay başına net aktif değerin 2 katını aşması sebebiyle yapılan açıklamadır.	Özel durum	ODA	-			2	1707463
+2026-12-07 14:57	PSDTC	PERGAMON STATUS DIŞ TİCARET A.Ş.	Sermaye Artırımı - Azaltımı İşlemlerine İlişkin Bildirim	Bedelsiz Sermaye Artırımına İlişkin Şirket Esas Sözleşmesinin Tescil ve İlanı	Özel durum	STT	-			2	1707462
+2026-12-07 14:56	HALKI,HLY	HALK YATIRIM MENKUL DEĞERLER A.Ş.	Likidite Sağlayıcılık Kapsamındaki İşlemler	Emlak Konut Damlakent Projesi Gayrimenkul Sertifikalarında (DMLKT.G) Likidite Sağlayacılık Kapsamında Gerçekleştirilen İşlemler 23.11.2026-04.12.2026	Diğer	ODA	-				1707461
+2026-12-07 14:40	BINHO	1000 YATIRIMLAR HOLDİNG A.Ş.	Şirket Genel Bilgi Formu		Diğer	STT	-				1707454
+2026-12-07 14:40	BINHO	1000 YATIRIMLAR HOLDİNG A.Ş.	Özel Durum Açıklaması (Genel)	Şirketimizin Ortaklık Yapısı ve Yönetim Kurulu Hakkında Kamuoyu Bilgilendirmesi	Özel durum	ODA	-				1707453
 2026-12-07 14:16	MTRYO	METRO YATIRIM ORTAKLIĞI A.Ş.	Haftalık Rapor	Haftalık Rapor	Diğer	ODA	2026 48. Hafta				1707442
 2026-12-07 14:14	TSK,TSKB	TÜRKİYE SINAİ KALKINMA BANKASI A.Ş.	Özel Durum Açıklaması (Genel)	Avrupa İmar ve Kalkınma Bankası (EBRD) ile İmzalanan Kredi Sözleşmesi Hk.	Özel durum	ODA	-				1707437
 2026-12-07 14:00	MHRGY	MHR GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.	Kurumsal Yönetim İlkelerine Uyum Derecelendirmesi	Kurumsal Yönetim Derecelendirme Sözleşmesinin Yenilenmesi	Özel durum	ODA	-				1707415
@@ -839,145 +874,4 @@ time	code	company	subject	summary	class	category	period	late	corrective	attach	i
 2026-12-01 09:11		KAMUYU AYDINLATMA PLATFORMU	Pay Alım Satım Bildirimi	Pay Alım Satım Bildirimi	Borsa/kurum	ODA	-			1	1704054
 2026-12-01 09:10		KAMUYU AYDINLATMA PLATFORMU	Pay Alım Satım Bildirimi	Pay Alım Satım Bildirimi	Borsa/kurum	ODA	-			1	1704053
 2026-12-01 09:09	OZYSR	ÖZYAŞAR TEL VE GALVANİZLEME SANAYİ A.Ş.	Payların Geri Alınmasına İlişkin Bildirim	30 Kasım 2026 Tarihli Geri Alım İşlemi	Özel durum	STT	-				1704052
-2026-12-01 09:09		KAMUYU AYDINLATMA PLATFORMU	Pay Alım Satım Bildirimi	Pay Alım Satım Bildirimi	Borsa/kurum	ODA	-			1	1704051
-2026-12-01 09:08		KAMUYU AYDINLATMA PLATFORMU	Pay Alım Satım Bildirimi	Pay Alım Satım Bildirimi	Borsa/kurum	ODA	-			1	1704050
-2026-12-01 09:08		KAMUYU AYDINLATMA PLATFORMU	Kamuyu Aydınlatma Platformu Duyurusu	Özel Durumlar Tebliği'nin 12-(4). maddesi gereğince yapılan açıklama	Borsa/kurum	ODA	-			1	1704049
-2026-12-01 09:07	TVB,VAKBN	TÜRKİYE VAKIFLAR BANKASI T.A.O.	Özel Durum Açıklaması (Genel)	Sendikasyon Kredisi Anlaşması	Özel durum	ODA	-				1704048
-2026-12-01 09:07		KAMUYU AYDINLATMA PLATFORMU	Pay Alım Satım Bildirimi	Pay Alım Satım Bildirimi	Borsa/kurum	ODA	-			1	1704047
-2026-12-01 09:07		KAMUYU AYDINLATMA PLATFORMU	Pay Alım Satım Bildirimi	Pay Alım Satım Bildirimi	Borsa/kurum	ODA	-			1	1704045
-2026-12-01 09:06		KAMUYU AYDINLATMA PLATFORMU	Pay Alım Satım Bildirimi	Pay Alım Satım Bildirimi	Borsa/kurum	ODA	-			1	1704044
-2026-12-01 09:05		KAMUYU AYDINLATMA PLATFORMU	Pay Alım Satım Bildirimi	Pay Alım Satım Bildirimi	Borsa/kurum	ODA	-			1	1704043
-2026-12-01 09:04		KAMUYU AYDINLATMA PLATFORMU	Pay Alım Satım Bildirimi	Pay Alım Satım Bildirimi	Borsa/kurum	ODA	-			1	1704042
-2026-12-01 09:04		KAMUYU AYDINLATMA PLATFORMU	Pay Alım Satım Bildirimi	Pay Alım Satım Bildirimi	Borsa/kurum	ODA	-			1	1704041
-2026-12-01 09:03		KAMUYU AYDINLATMA PLATFORMU	Pay Alım Satım Bildirimi	Pay Alım Satım Bildirimi	Borsa/kurum	ODA	-			1	1704040
-2026-12-01 08:53	JCRAV	JCR AVRASYA DERECELENDİRME A.Ş.	Kredi Derecelendirmesi	KREDİ DERECELENDİRME İPTAL BİLDİRİMİ	Özel durum	ODA	-			1	1704039
-2026-12-01 00:00	TABGD	TAB GIDA SANAYİ VE TİCARET A.Ş.	Payların Geri Alınmasına İlişkin Bildirim	Pay Geri Alım İşlemleri	Özel durum	STT	-				1704029
-2026-11-30 23:30	METEN	METGÜN ENERJİ YATIRIMLARI A.Ş.	Payların Geri Alınmasına İlişkin Bildirim	Payların Geri Alınmasına İlişkin Bildirim	Özel durum	STT	-				1704028
-2026-11-30 23:18	VESTL	VESTEL ELEKTRONİK SANAYİ VE TİCARET A.Ş.	Özel Durum Açıklaması (Genel)	Yurt dışı tahvil (Eurobond) ihracına ilişkin SPK Onayı	Özel durum	ODA	-			2	1704027
-2026-11-30 23:18	VESTL	VESTEL ELEKTRONİK SANAYİ VE TİCARET A.Ş.	Tertip İhraç Belgesi	Yurt dışı borçlanma aracı tertip ihraç başvurusunun SPK tarafından onaylanması	Diğer	ODA	-				1704026
-2026-11-30 23:17	SMART	SMARTİKS YAZILIM A.Ş.	Yönetim Kurulu Komiteleri	Kurumsal Yönetim Tebliği Çerçevesinde Oluşturulan Komite Atamaları Hk.	Özel durum	ODA	-				1704025
-2026-11-30 23:16	SMART	SMARTİKS YAZILIM A.Ş.	Özel Durum Açıklaması (Genel)	Yönetim Kurulu Üyelerinin Seçimi ve Görev Dağılımı Hk.	Özel durum	ODA	-				1704024
-2026-11-30 23:12	GARAN,TGB	TÜRKİYE GARANTİ BANKASI A.Ş.	Payların Geri Alınmasına İlişkin Bildirim	Günlük Pay Geri Alım İşlemleri	Özel durum	STT	-				1704023
-2026-11-30 23:00	OYA,OYYAT	OYAK YATIRIM MENKUL DEĞERLER A.Ş.	Piyasa Yapıcılığı Kapsamında Gerçekleştirilen İşlemler Bildirimi	30/11/2026 TARİHLİ OYAYO PİYASA YAPICILIĞI İŞLEMLERİ	Diğer	ODA	-				1704022
-2026-11-30 22:32	TLMAN	TRABZON LİMAN İŞLETMECİLİĞİ A.Ş.	Genel Kurul İşlemlerine İlişkin Bildirim	2025 Yılı Olağan Genel Kurul Kararlarının Tescil Tarihi	Özel durum	STT	-			2	1704020
-2026-11-30 22:12	BTCIM	BATIÇİM BATI ANADOLU SANAYİ VE TİCARET A.Ş.	Sorumluluk Beyanı (Konsolide)	30.09.2026 Sorumluluk Beyanı	Finansal rapor	ODA	2026 9 Aylık				1704019
-2026-11-30 22:12	BTCIM	BATIÇİM BATI ANADOLU SANAYİ VE TİCARET A.Ş.	Faaliyet Raporu (Konsolide)	30.09.2026 Faaliyet Raporu	Finansal rapor	ODA	2026 9 Aylık			2	1704018
-2026-11-30 22:11	BTCIM	BATIÇİM BATI ANADOLU SANAYİ VE TİCARET A.Ş.	Finansal Rapor		Finansal rapor	FR	2026 9 Aylık			1	1704017
-2026-11-30 22:10	KLYPV	KALYON GÜNEŞ TEKNOLOJİLERİ ÜRETİM A.Ş.	Payların Geri Alınmasına İlişkin Bildirim	Pay Geri Alım İşlemleri	Özel durum	STT	-				1704016
-2026-11-30 21:39	AKFGY	AKFEN GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.	Yatırımcı Raporu	Aylık Yatırımcı Raporu	Diğer	ODA	-				1704015
-2026-11-30 21:20	BKRGY	BAKIRCI GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.	Şirket Genel Bilgi Formu		Diğer	STT	-				1704014
-2026-11-30 21:19	ALKLC	ALTINKILIÇ GIDA VE SÜT SANAYİ TİCARET A.Ş.	Özel Durum Açıklaması (Genel)	Üs Düzey Yönetici Hakkında,	Özel durum	ODA	-				1704013
-2026-11-30 21:07	MERKO	MERKO GIDA SANAYİ VE TİCARET A.Ş.	Payların Geri Alınmasına İlişkin Bildirim	Pay Geri Alımı Hk.	Özel durum	STT	-				1704012
-2026-11-30 20:47	BKRGY	BAKIRCI GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.	Yönetim Kurulu Komiteleri	Yönetim Kurulu Komitelerinde Değişiklik	Özel durum	ODA	-				1704011
-2026-11-30 20:45	BKRGY	BAKIRCI GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.	Özel Durum Açıklaması (Genel)	Yönetim Kurulu Üye Değişikliği	Özel durum	ODA	-				1704010
-2026-11-30 20:37	AKM,AKMEN	AK YATIRIM MENKUL DEĞERLER A.Ş.	Yatırım Kuruluşu Varant - Sertifika - Senetlerine İlişkin Bildirim	30.11.2026 Vadeli Ons Altın, Ons Gümüş, BIST30 Endeksi, BIST Spot Altın Endeksi, USDTRY Döviz Kuru ve Pay Senedi Dayanak Varlıklı Varantların İtfası	Özel durum	ODA	-			3	1704009
-2026-11-30 20:29	SOKE	SÖKE DEĞİRMENCİLİK SANAYİ VE TİCARET A.Ş.	Payların Geri Alınmasına İlişkin Bildirim	30.11.2026 Tarihli Pay Geri Alım İşlemleri Hk.	Özel durum	STT	-				1704008
-2026-11-30 20:26	EKIM	EKİM TURİZM TİCARET VE SANAYİ A.Ş.	Payların Geri Alınmasına İlişkin Bildirim	30 Kasım 2026 tarihli pay geri alım işlemleri	Özel durum	STT	-				1704007
-2026-11-30 20:20	ULUUN	ULUSOY UN SANAYİ VE TİCARET A.Ş.	Payların Geri Alınmasına İlişkin Bildirim	30.11.2026 Tarihli Pay Geri Alım İşlemleri Hk.	Özel durum	STT	-				1704006
-2026-11-30 20:14	ANELE	ANEL ELEKTRİK PROJE TAAHHÜT VE TİCARET A.Ş.	Özel Durum Açıklaması (Genel)	Finansal sektöre olan borçların yeniden yapılandırılması hakkında,	Özel durum	ODA	-				1704004
-2026-11-30 20:06	EKDMR	EKİNCİLER DEMİR VE ÇELİK SANAYİ A.Ş.	Payların Geri Alınmasına İlişkin Bildirim	30.11.2026 tarihli geri alım işlemleri	Özel durum	STT	-				1704003
-2026-11-30 20:03	HATSN	HAT-SAN GEMİ İNŞAA BAKIM ONARIM DENİZ NAKLİYAT SANAYİ VE TİCARET A.Ş.	Özel Durum Açıklaması (Genel)	Gemi Tamir, Bakım ve Onarım Projesinin Teslimi Hakkında	Özel durum	ODA	-				1704002
-2026-11-30 19:52	TCELL	TURKCELL İLETİŞİM HİZMETLERİ A.Ş.	İhale Süreci / Sonucu	TFF Süper Lig ve TFF 1. Lig Müsabakaları Yayın Hakları İhalesi Sonucu	Özel durum	ODA	-				1704001
-2026-11-30 19:42	VKING	VİKİNG KAĞIT VE SELÜLOZ A.Ş.	Sermaye Artırımı - Azaltımı İşlemlerine İlişkin Bildirim	Tahsisli Satış Yöntemi Suretiyle Yapılması Planlanan Bedelli Sermaye Arttırımı Hakkında	Özel durum	STT	-				1703997
-2026-11-30 19:38	BETAE	BETA ENERJİ VE TEKNOLOJİ A.Ş.	Payların Geri Alınmasına İlişkin Bildirim	30.11.2026 Tarihli Pay Geri Alım İşlemleri	Özel durum	STT	-				1703996
-2026-11-30 19:33	DOFER	DOFER YAPI MALZEMELERİ SANAYİ VE TİCARET A.Ş.	Payların Geri Alınmasına İlişkin Bildirim	Payların Geri Alınması İşlemi hk.	Özel durum	STT	-			1	1703995
-2026-11-30 19:31	PCILT	PC İLETİŞİM VE MEDYA HİZMETLERİ SANAYİ TİCARET A.Ş.	Payların Geri Alınmasına İlişkin Bildirim	30.11.2026 Tarihli Pay Geri Alım İşlemleri	Özel durum	STT	-				1703994
-2026-11-30 19:30	MTRYO	METRO YATIRIM ORTAKLIĞI A.Ş.	Özel Durum Açıklaması (Genel)	Müfettişin Görevinden Ayrılması Hakkında	Özel durum	ODA	-				1703993
-2026-11-30 19:29	AVGYO	AVRASYA GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.	Özel Durum Açıklaması (Genel)	Genel Müdür İstifası Hakkında	Özel durum	ODA	-				1703992
-2026-11-30 19:26	DAGI	DAGİ GİYİM SANAYİ VE TİCARET A.Ş.	Payların Geri Alınmasına İlişkin Bildirim	30 Kasım 2026 Tarihli Pay Geri Alım İşlemleri	Özel durum	STT	-			1	1703991
-2026-11-30 19:19	VESTL	VESTEL ELEKTRONİK SANAYİ VE TİCARET A.Ş.	Özel Durum Açıklaması (Genel)	Vestel Elektronik Sanayi ve Ticaret AŞ Kredi Derecelendirme Notu Hakkında	Özel durum	ODA	-			1	1703990
-2026-11-30 19:15	DKVRL	DK VARLIK KİRALAMA A.Ş.	İhraç Tavanına İlişkin Bildirim	Kira Sertifikası İhracına İlişkin Yönetim Kurulu Kararı Alınması	Özel durum	STT	-				1703989
-2026-11-30 19:15	VESBE	VESTEL BEYAZ EŞYA SANAYİ VE TİCARET A.Ş.	Kredi Derecelendirmesi	Vestel Beyaz Eşya Sanayi ve Ticaret AŞ Kredi Derecelendirme Notu Hakkında	Özel durum	ODA	-			1	1703988
-2026-11-30 19:15	HALKB,THL	TÜRKİYE HALK BANKASI A.Ş.	Kredi Derecelendirmesi	JCR Eurasia Rating Notu Hakkında	Özel durum	ODA	-				1703987
-2026-11-30 19:08	UNLUS,UNS	ÜNLÜ MENKUL DEĞERLER A.Ş.	Yatırım Kuruluşu Varant - Sertifika - Senetlerine İlişkin Bildirim	Goldman Sachs tarafından ihraç edilen 30/11/2026 vadeli Yurtiçi Paylara /Göstergelere, Döviz Kurlarına ve Emtialara dayalı varantların itfa fiyatları	Özel durum	ODA	-			1	1703985
-2026-11-30 19:01	ATATP	ATP YAZILIM VE TEKNOLOJİ A.Ş.	Payların Geri Alınmasına İlişkin Bildirim	Pay Geri Alım İşlemleri	Özel durum	STT	-				1703984
-2026-11-30 18:59	ULUUN	ULUSOY UN SANAYİ VE TİCARET A.Ş.	Kredi Derecelendirmesi	Kredi Derecelendirmesi	Özel durum	ODA	-			2	1703983
-2026-11-30 18:54	GLCVY	GELECEK VARLIK YÖNETİMİ A.Ş.	Özel Durum Açıklaması (Genel)	İhale sonrası Devir ve Temlik İşlemlerinin tamamlanması hk.	Özel durum	ODA	-				1703982
-2026-11-30 18:51	ECZYT	ECZACIBAŞI YATIRIM HOLDİNG ORTAKLIĞI A.Ş.	Şirket Genel Bilgi Formu		Diğer	STT	-				1703981
-2026-11-30 18:49	GSDDE	GSD DENİZCİLİK GAYRİMENKUL İNŞAAT SANAYİ VE TİCARET A.Ş.	Kurumsal Yönetim Bilgi Formu (Güncelleme) - Yönetim Kurulu-2	Yönetim Kurulu Komitelerinde Güncelleme	Diğer	ODA	-				1703980
-2026-11-30 18:48	GSDDE	GSD DENİZCİLİK GAYRİMENKUL İNŞAAT SANAYİ VE TİCARET A.Ş.	Şirket Genel Bilgi Formu		Diğer	STT	-				1703979
-2026-11-30 18:48	GSDDE	GSD DENİZCİLİK GAYRİMENKUL İNŞAAT SANAYİ VE TİCARET A.Ş.	Özel Durum Açıklaması (Genel)	Yatırımcı İlişkileri Bölümü Yöneticisi ve Kurumsal Yönetim Komitesi Üyesi Ataması	Özel durum	ODA	-				1703978
-2026-11-30 18:47	HFP	HEDEF PORTFÖY YÖNETİMİ A.Ş.	Genel Açıklama	Özel Durum Açıklaması	Diğer	ODA	-				1703977
-2026-11-30 18:47	HFP	HEDEF PORTFÖY YÖNETİMİ A.Ş.	Genel Açıklama	Özel Durum Açıklaması	Diğer	ODA	-				1703976
-2026-11-30 18:47	HFP	HEDEF PORTFÖY YÖNETİMİ A.Ş.	Genel Açıklama	Özel Durum Açıklaması	Diğer	ODA	-				1703975
-2026-11-30 18:46	HFP	HEDEF PORTFÖY YÖNETİMİ A.Ş.	Genel Açıklama	Özel Durum Açıklaması	Diğer	ODA	-				1703974
-2026-11-30 18:46	HFP	HEDEF PORTFÖY YÖNETİMİ A.Ş.	Genel Açıklama	Özel Durum Açıklaması	Diğer	ODA	-				1703973
-2026-11-30 18:46	SEKUR	SEKURO PLASTİK AMBALAJ SANAYİ A.Ş.	Şirket Genel Bilgi Formu		Diğer	STT	-				1703972
-2026-11-30 18:46	TSK,TSKB	TÜRKİYE SINAİ KALKINMA BANKASI A.Ş.	Şirket Genel Bilgi Formu		Diğer	STT	-				1703971
-2026-11-30 18:45	TSK,TSKB	TÜRKİYE SINAİ KALKINMA BANKASI A.Ş.	Kayıtlı Sermaye Tavanı İşlemlerine İlişkin Bildirim	Kayıtlı Sermaye Tavanı Artırımına İlişkin Yönetim Kurulu Kararı	Özel durum	STT	-			2	1703970
-2026-11-30 18:45	TSK,TSKB	TÜRKİYE SINAİ KALKINMA BANKASI A.Ş.	Yönetim Kurulu Komiteleri	Komite Üyeliklerine Atama	Özel durum	ODA	-				1703969
-2026-11-30 18:45	ISMEN,IYM	İŞ YATIRIM MENKUL DEĞERLER A.Ş.	Yatırım Kuruluşu Varant - Sertifika - Senetlerine İlişkin Bildirim	İş Yatırım Aracı Kuruluş Varantlarının İtfa Bildirimi	Özel durum	ODA	-			2	1703968
-2026-11-30 18:44	TSK,TSKB	TÜRKİYE SINAİ KALKINMA BANKASI A.Ş.	Özel Durum Açıklaması (Genel)	Danışma Komitesi Ataması Hakkında	Özel durum	ODA	-				1703967
-2026-11-30 18:44	TSK,TSKB	TÜRKİYE SINAİ KALKINMA BANKASI A.Ş.	Özel Durum Açıklaması (Genel)	Bağımsız Yönetim Kurulu Üyesi İstifası ve Ataması	Özel durum	ODA	-				1703966
-2026-11-30 18:42	KRSTL	KRİSTAL KOLA VE MEŞRUBAT SANAYİ TİCARET A.Ş.	Payların Geri Alınmasına İlişkin Bildirim	30.11.2026 Tarihli Pay Geri Alım İşlemleri Hakkında	Özel durum	STT	-				1703965
-2026-11-30 18:41	AKFIS	AKFEN İNŞAAT TURİZM VE TİCARET A.Ş.	Payların Geri Alınmasına İlişkin Bildirim	30.11.2026 Tarihli Pay Geri Alım İşlemleri Hk.	Özel durum	STT	-				1703962
-2026-11-30 18:37	SEKUR	SEKURO PLASTİK AMBALAJ SANAYİ A.Ş.	Özel Durum Açıklaması (Genel)	Yönetim Kurulu Üye Değişikliği	Özel durum	ODA	-				1703960
-2026-11-30 18:33	QUICK	QUİCK SİGORTA A.Ş.	Şirket Genel Bilgi Formu		Diğer	STT	-				1703958
-2026-11-30 18:32		BORSA İSTANBUL A.Ş.	BISTECH Pay Piyasası Alım Satım Sistemi Duyurusu	Pay Piyasasında Volatilite Bazlı Tedbir Sistemi	Borsa/kurum	ODA	-				1703956
-2026-11-30 18:32	QUICK	QUİCK SİGORTA A.Ş.	Pay Alım Satım Bildirimi	Pay Alım Bildirimi	Özel durum	ODA	-				1703955
-2026-11-30 18:32	QUICK	QUİCK SİGORTA A.Ş.	Payların Geri Alınmasına İlişkin Bildirim	Pay Geri Alım Bildirimi	Özel durum	STT	-				1703954
-2026-11-30 18:32	UFUK	UFUK YATIRIM YÖNETİM VE GAYRİMENKUL A.Ş.	Özel Durum Açıklaması (Genel)	Yönetim Kurulu Üyesi İstifası	Özel durum	ODA	-				1703953
-2026-11-30 18:31	LYDYE	LYDİA YEŞİL ENERJİ KAYNAKLARI A.Ş.	Özel Durum Açıklaması (Genel)	Yönetim Kurulu Üyesi İstifası	Özel durum	ODA	-				1703952
-2026-11-30 18:31		BORSA İSTANBUL A.Ş.	BISTECH Pay Piyasası Alım Satım Sistemi Duyurusu	Pay Piyasasında Volatilite Bazlı Tedbir Sistemi	Borsa/kurum	ODA	-				1703951
-2026-11-30 18:30	INFO,IYF	İNFO YATIRIM MENKUL DEĞERLER A.Ş.	Yatırım Kuruluşu Varant - Sertifika - Senetlerine İlişkin Bildirim	30.11.2026 Vadeli Varantların İtfası	Özel durum	ODA	-			1	1703950
-2026-11-30 18:30	LYDHO	LYDİA HOLDİNG A.Ş.	Özel Durum Açıklaması (Genel)	Yönetim Kurulu Üyesi İstifası	Özel durum	ODA	-				1703949
-2026-11-30 18:30	AEFES	ANADOLU EFES BİRACILIK VE MALT SANAYİİ A.Ş.	Şirket Genel Bilgi Formu		Diğer	STT	-				1703948
-2026-11-30 18:30	AHGAZ	AHLATCI DOĞAL GAZ DAĞITIM ENERJİ VE YATIRIM A.Ş.	Payların Geri Alınmasına İlişkin Bildirim	30.11.2026 Tarihli Pay Geri Alım İşlemleri	Özel durum	STT	-				1703947
-2026-11-30 18:30	HUNER	HUN YENİLENEBİLİR ENERJİ ÜRETİM A.Ş.	Hak Kullanım Süreç İptal Bildirimi	SPK nezdindeki mevcut bedelli sermaye artırımı başvurumuzun işlemden kaldırılması için SPK'ya iletilen talebimiz hk.	Özel durum	STT	-				1703946
-2026-11-30 18:28		BORSA İSTANBUL A.Ş.	BISTECH Pay Piyasası Alım Satım Sistemi Duyurusu	Pazar Değişikliği	Borsa/kurum	ODA	-				1703945
-2026-11-30 18:26	IZENR	İZDEMİR ENERJİ ELEKTRİK ÜRETİM A.Ş.	Pay Alım Satım Bildirimi	IZMDC Paylarının Alımı Hakkında	Özel durum	ODA	-				1703944
-2026-11-30 18:26	PENTA	PENTA TEKNOLOJİ ÜRÜNLERİ DAĞITIM TİCARET A.Ş.	Özel Durum Açıklaması (Genel)	Logitech Perfomans Ödülü	Özel durum	ODA	-				1703943
-2026-11-30 18:26	SEKUR	SEKURO PLASTİK AMBALAJ SANAYİ A.Ş.	Özel Durum Açıklaması (Genel)	Pay Satış Bilgi Formu Başvurusunun Geri Çekilmesi Hakkında	Özel durum	ODA	-				1703942
-2026-11-30 18:25	SKY,SKYMD	ŞEKER YATIRIM MENKUL DEĞERLER A.Ş.	Esas Sözleşme Tadili	Esas Sözleşmenin Sermaye başlıklı 6. maddesi ve Yönetim Kurulu başlıklı 9. maddesinin tadili hakkında SPK ya başvuru yapılması	Özel durum	ODA	-			1	1703941
-2026-11-30 18:25	SKY,SKYMD	ŞEKER YATIRIM MENKUL DEĞERLER A.Ş.	Kayıtlı Sermaye Tavanı İşlemlerine İlişkin Bildirim	Kayıtlı Sermaye Tavan Artırımı ve Süre Uzatımı Hakkında SPK ya başvuru yapılması	Özel durum	STT	-			1	1703940
-2026-11-30 18:24	BRKO	BİRKO BİRLEŞİK KOYUNLULULAR MENSUCAT TİCARET VE SANAYİ A.Ş.	Şirket Genel Bilgi Formu		Diğer	STT	-				1703939
-2026-11-30 18:24	MEKMD,MSA	MEKSA YATIRIM MENKUL DEĞERLER A.Ş.	İhraç Belgesi	Borçlanma Aracı İhracına İlişkin SPK Onayı	Diğer	ODA	-			1	1703938
-2026-11-30 18:24	BRKO	BİRKO BİRLEŞİK KOYUNLULULAR MENSUCAT TİCARET VE SANAYİ A.Ş.	Özel Durum Açıklaması (Genel)	NEVA CAPİTAL HİSSE ALIMI HAKKINDA	Özel durum	ODA	-				1703937
-2026-11-30 18:24	MEKMD,MSA	MEKSA YATIRIM MENKUL DEĞERLER A.Ş.	İhraç Tavanına İlişkin Bildirim	Borçlanma Aracı İhracına İlişkin SPK Onayı	Özel durum	STT	-			1	1703936
-2026-11-30 18:24	GEDIK	GEDİK YATIRIM MENKUL DEĞERLER A.Ş.	Payların Geri Alınmasına İlişkin Bildirim	30.11.2026 tarihli pay geri alım işlemleri	Özel durum	STT	-				1703935
-2026-11-30 18:23	GEDIK	GEDİK YATIRIM MENKUL DEĞERLER A.Ş.	Özel Durum Açıklaması (Genel)	Şube Organizasyonel Yapısında Değişiklik	Özel durum	ODA	-				1703933
-2026-11-30 18:23	MINTF	MİNT FİNANSMAN A.Ş.	Pay Dışında Sermaye Piyasası Aracı İşlemlerine İlişkin Bildirim (Faiz İçeren)	TRFMINTA2619 ISIN Kodlu Kıymetin 4. Kupon Oranının Belirlenmesi	Özel durum	STT	-				1703927
-2026-11-30 18:22	LKMNH	LOKMAN HEKİM ENGÜRÜSAĞ SAĞLIK TURİZM EĞİTİM HİZMETLERİ VE İNŞAAT TAAHHÜT A.Ş.	Payların Geri Alınmasına İlişkin Bildirim	Hisse Geri Alımı	Özel durum	STT	-				1703926
-2026-11-30 18:18	CITAS	ÇİTLEKÇİ MAĞAZACILIK GIDA A.Ş.	Payların Geri Alınmasına İlişkin Bildirim	18.09.2026 Tarihli Mevcut Geri Alım Programına İlave Yapılması Hk.	Özel durum	STT	-				1703925
-2026-11-30 18:17	DMSAS	DEMİSAŞ DÖKÜM EMAYE MAMÜLLERİ SANAYİ A.Ş.	Kredi Derecelendirmesi	Kredi Derecelendirme Notları Hakkında	Özel durum	ODA	-				1703924
-2026-11-30 18:17	BORLS	BORLEASE OTOMOTİV A.Ş.	Özel Durum Açıklaması (Genel)	Bağımsız Yönetim Kurulu Üyesi Başvurusu Hakkında	Özel durum	ODA	-			1	1703923
-2026-11-30 18:17	JCRAV	JCR AVRASYA DERECELENDİRME A.Ş.	Kredi Derecelendirmesi	KREDİ DERECELENDİRME BİLDİRİMİ	Özel durum	ODA	-			1	1703922
-2026-11-30 18:17		KAMUYU AYDINLATMA PLATFORMU	Pay Alım Satım Bildirimi	Pay Alım Satım Bildirimi	Borsa/kurum	ODA	-			1	1703921
-2026-11-30 18:17	JCRAV	JCR AVRASYA DERECELENDİRME A.Ş.	Kredi Derecelendirmesi	KREDİ DERECELENDİRME BİLDİRİMİ	Özel durum	ODA	-			1	1703920
-2026-11-30 18:16	JCRAV	JCR AVRASYA DERECELENDİRME A.Ş.	Kredi Derecelendirmesi	KREDİ DERECELENDİRME BİLDİRİMİ	Özel durum	ODA	-			1	1703919
-2026-11-30 18:16	HLVKS	HALK VARLIK KİRALAMA A.Ş.	Pay Dışında Sermaye Piyasası Aracı İşlemlerine İlişkin Bildirim (Faizsiz)	TRDHVKA32715 ISIN Kodlu Kira Sertifikası İhracının 3. Kupon Oranının Belirlenmesi Hk.	Özel durum	STT	-				1703918
-2026-11-30 18:16	JCRAV	JCR AVRASYA DERECELENDİRME A.Ş.	Kredi Derecelendirmesi	KREDİ DERECELENDİRME BİLDİRİMİ	Özel durum	ODA	-			1	1703916
-2026-11-30 18:15	LMKDC	LİMAK DOĞU ANADOLU ÇİMENTO SANAYİ VE TİCARET A.Ş.	Payların Geri Alınmasına İlişkin Bildirim	30.11.2026 Tarihli Pay Geri Alım İşlemleri	Özel durum	STT	-				1703915
-2026-11-30 18:15	JCRAV	JCR AVRASYA DERECELENDİRME A.Ş.	Kredi Derecelendirmesi	KREDİ DERECELENDİRME BİLDİRİMİ	Özel durum	ODA	-			1	1703914
-2026-11-30 18:15	JCRAV	JCR AVRASYA DERECELENDİRME A.Ş.	Kredi Derecelendirmesi	KREDİ DERECELENDİRME BİLDİRİMİ	Özel durum	ODA	-			2	1703913
-2026-11-30 18:15	KCHOL	KOÇ HOLDİNG A.Ş.	Özel Durum Açıklaması (Genel)	Üst Düzey Yönetici Değişikliği	Özel durum	ODA	-				1703912
-2026-11-30 18:14	PRDGS	PARDUS GİRİŞİM SERMAYESİ YATIRIM ORTAKLIĞI A.Ş.	Kurumsal Yönetim Bilgi Formu (Güncelleme) - Yönetim Kurulu-2	Yönetim Kurulu Komiteleri Hk.	Diğer	ODA	-				1703911
-2026-11-30 18:14	PRDGS	PARDUS GİRİŞİM SERMAYESİ YATIRIM ORTAKLIĞI A.Ş.	Şirket Genel Bilgi Formu		Diğer	STT	-				1703910
-2026-11-30 18:14	EUREN	EUROPEN ENDÜSTRİ İNŞAAT SANAYİ VE TİCARET A.Ş.	Payların Geri Alınmasına İlişkin Bildirim	30.11.2026 Pay geri alım işlemleri	Özel durum	STT	-				1703909
-2026-11-30 18:14	PRDGS	PARDUS GİRİŞİM SERMAYESİ YATIRIM ORTAKLIĞI A.Ş.	Yönetim Kurulu Komiteleri	Yönetim Kurulu Komiteleri Hk.	Özel durum	ODA	-				1703908
-2026-11-30 18:14	BNTAS	BANTAŞ BANDIRMA AMBALAJ SANAYİ VE TİCARET A.Ş.	Payların Geri Alınmasına İlişkin Bildirim	Payların Geri Alınmasına İlişkin Bildirim	Özel durum	STT	-				1703907
-2026-11-30 18:14	PRDGS	PARDUS GİRİŞİM SERMAYESİ YATIRIM ORTAKLIĞI A.Ş.	Özel Durum Açıklaması (Genel)	Bağımsız Yönetim Kurulu Üyesi Atanması Hk.	Özel durum	ODA	-				1703906
-2026-11-30 18:14	MAGEN	MARGÜN ENERJİ ÜRETİM SANAYİ VE TİCARET A.Ş.	Geri Alınan Payların Elden Çıkarılması	Geri Alınan Payların Elden Çıkarılması	Özel durum	ODA	-				1703905
-2026-11-30 18:14	BNTAS	BANTAŞ BANDIRMA AMBALAJ SANAYİ VE TİCARET A.Ş.	Özel Durum Açıklaması (Genel)	Yeniden Değerleme Yaptırılması	Özel durum	ODA	-				1703904
-2026-11-30 18:13		KAMUYU AYDINLATMA PLATFORMU	Pay Alım Satım Bildirimi	Pay Alım Satım Bildirimi	Borsa/kurum	ODA	-			1	1703903
-2026-11-30 18:13	DERHL	DERLÜKS YATIRIM HOLDİNG A.Ş.	Şirket Genel Bilgi Formu		Diğer	STT	-				1703902
-2026-11-30 18:13	DERHL	DERLÜKS YATIRIM HOLDİNG A.Ş.	Kurumsal Yönetim Bilgi Formu (Güncelleme) - Yönetim Kurulu-2	Yönetim Kurulu Komiteleri	Diğer	ODA	-				1703901
-2026-11-30 18:13	BASGZ	BAŞKENT DOĞALGAZ DAĞITIM GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.	Payların Geri Alınmasına İlişkin Bildirim	30.11.2026 Tarihinde Yapılan Pay Geri Alım İşlemleri	Özel durum	STT	-				1703900
-2026-11-30 18:13	DERHL	DERLÜKS YATIRIM HOLDİNG A.Ş.	Özel Durum Açıklaması (Genel)	Yatırımcı İlişkileri Bölüm Yöneticisinin Görevinden Ayrılması	Özel durum	ODA	-				1703899
-2026-11-30 18:12	VEYAS	TÜRKER VANGÖLÜ ENERJİ YATIRIM A.Ş.	Şirket Genel Bilgi Formu		Diğer	STT	-				1703898
-2026-11-30 18:12	SOHOE	SOHO GİYİM VE ENERJİ A.Ş.	Şirket Genel Bilgi Formu		Diğer	STT	-				1703897
-2026-11-30 18:11	VEYAS	TÜRKER VANGÖLÜ ENERJİ YATIRIM A.Ş.	Özel Durum Açıklaması (Genel)	Bağlı Ortaklıklarımızın Sermaye Artırımları	Özel durum	ODA	-				1703896
-2026-11-30 18:11	SOHOE	SOHO GİYİM VE ENERJİ A.Ş.	Kurumsal Yönetim Bilgi Formu (Güncelleme) - Yönetim Kurulu-2	Yönetim Kurulu Komiteleri	Diğer	ODA	-				1703895
-2026-11-30 18:11	MERCN	MERCAN KİMYA SANAYİ VE TİCARET A.Ş.	Payların Geri Alınmasına İlişkin Bildirim	30.11.2026 Pay Geri Alım İşlemi	Özel durum	STT	-				1703894
-2026-11-30 18:11	SOHOE	SOHO GİYİM VE ENERJİ A.Ş.	Özel Durum Açıklaması (Genel)	Yatırımcı İlişkileri Bölüm Yöneticisi Değişikliği	Özel durum	ODA	-				1703893
-2026-11-30 18:10	A1CAP,ACP	A1 CAPİTAL YATIRIM MENKUL DEĞERLER A.Ş.	Şirket Genel Bilgi Formu		Diğer	STT	-				1703892
-2026-11-30 18:10	A1CAP,ACP	A1 CAPİTAL YATIRIM MENKUL DEĞERLER A.Ş.	Kurumsal Yönetim Bilgi Formu (Güncelleme) - Yönetim Kurulu-2	Yönetim Kurulu Komiteleri Hk.	Diğer	ODA	-				1703891
-2026-11-30 18:10	KTLEV	KATILIMEVİM TASARRUF FİNANSMAN A.Ş.	Genel Kurul İşlemlerine İlişkin Bildirim	2026 Yılı Olağanüstü Genel Kurul Toplantı Daveti	Özel durum	STT	-			4	1703890
-2026-11-30 18:10	A1CAP,ACP	A1 CAPİTAL YATIRIM MENKUL DEĞERLER A.Ş.	Yönetim Kurulu Komiteleri	Yönetim Kurulu Komite Üyesinin Seçimi Hk.	Özel durum	ODA	-				1703889
-2026-11-30 18:08	SARTN	SARTEN AMBALAJ SANAYİ VE TİCARET A.Ş.	Kredi Derecelendirmesi	JCR Avrasya Rating Derecelendirmesi	Özel durum	ODA	-			1	1703888
-2026-11-30 18:08	YKB,YKBNK	YAPI VE KREDİ BANKASI A.Ş.	Pay Dışında Sermaye Piyasası Aracı İşlemlerine İlişkin Bildirim (Faiz İçeren)	Nitelikli yatırımcılara borçlanma aracı ihracı	Özel durum	STT	-				1703887
-2026-11-30 18:03	KRDMA,KRDMB,KRDMD	KARDEMİR KARABÜK DEMİR ÇELİK SANAYİ VE TİCARET A.Ş.	Şirket Genel Bilgi Formu		Diğer	STT	-				1703886
-2026-11-30 18:00	INFO,IYF	İNFO YATIRIM MENKUL DEĞERLER A.Ş.	Yatırım Kuruluşu Varant - Sertifika - Senetlerine İlişkin Bildirim	İnfo Yatırım Varantları Piyasa Yapıcı Alım Satım İşlemleri Bildirimi	Özel durum	ODA	-			1	1703884
-2026-11-30 17:59	VKFYO	VAKIF MENKUL KIYMET YATIRIM ORTAKLIĞI A.Ş.	Özel Durum Açıklaması (Genel)	Şirketimizin BİAŞ'da oluşan ağırlıklı ortalama fiyatın, pay başına net aktif değerin 2 katını aşması sebebiyle yapılan açıklamadır.	Özel durum	ODA	-			2	1703883
-2026-11-30 17:59	VKFYO	VAKIF MENKUL KIYMET YATIRIM ORTAKLIĞI A.Ş.	Haftalık Rapor	27.11.2026 Tarihli Haftalık Rapor	Diğer	ODA	2026 47. Hafta				1703882
 ```
