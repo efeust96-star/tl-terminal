@@ -1,6 +1,6 @@
 ## metadata
 source: TEFAS (tefas.gov.tr)
-timestamp: 2026-12-07T11:58:28
+timestamp: 2026-12-07T11:42:22
 fund_type: YAT
 category_filter: Değişken
 sort_by: return_1y

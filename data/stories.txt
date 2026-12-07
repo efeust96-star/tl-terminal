@@ -1,6 +1,6 @@
 ## metadata
 source: scripts/stories.py — data/*.txt ve makro/bddk bültenlerinden üretilmiş başlıklar
-updated: 2026-12-07 11:02 Istanbul
+updated: 2026-12-07 12:36 Istanbul
 ## data
 ```tsv
 id	tag	headline	src	page	fn	weight	asof
@@ -37,6 +37,6 @@ breadth_ndx	NASDAQ GENİŞLİK	Nasdaq-100'de hisselerin %47 kadarı 200 günlük
 fa_top	TEMEL+TEKNİK	Temel ve teknik analizi birleştiren skorda BIST 100'ün zirvesinde CCOLA, AHGAZ ve ALARK yer alıyor.	skor	heat	TEMEL	2	
 fa_div	TEMEL+TEKNİK	Bilançosu güçlü ama fiyatı zayıf seyreden hisseler: ANSGR, GRSEL, ANHYT, LMKDC. Bu hisselerde temel skor 100 üzerinden 80 puana kadar çıkıyor.	skor	heat	TEMEL	1	
 fa_pe	DEĞERLEME	BIST 100'de en ucuz sektör 4,7 medyan F/K ile Finans, en pahalısı 22,2 F/K ile Metal ve madencilik oldu.	skor	heat	TEMEL	1	
-funds	FONLAR	Son bir yılın en çok kazandıran fonları: hisse senedi fonlarında PTO (%69), değişken fonlarında SGT (%63), katılım fonlarında ZA2 (%58), serbest fonlarında TMH (%3.347).	tefas	funds		1	
-fmm	PARA PİYASASI FONU	Para piyasası fonlarında son bir ayın lideri %3,44 getiriyle PTP oldu; bu tempo yıllık yaklaşık %50'ye denk geliyor.	tefas	funds		1	
+funds	FONLAR	Son bir yılın en çok kazandıran fonları: hisse senedi fonlarında PTO (%69), değişken fonlarında SGT (%61), katılım fonlarında ZA2 (%58), serbest fonlarında ZCA (%158).	tefas	funds		1	
+fmm	PARA PİYASASI FONU	Para piyasası fonlarında son bir ayın lideri %3,10 getiriyle PTP oldu; bu tempo yıllık yaklaşık %44'e denk geliyor.	tefas	funds		1	
 ```

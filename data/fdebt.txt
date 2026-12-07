@@ -1,6 +1,6 @@
 ## metadata
 source: TEFAS (tefas.gov.tr)
-timestamp: 2026-12-07T11:58:28
+timestamp: 2026-12-07T11:42:22
 fund_type: YAT
 category_filter: Borçlanma Araçları
 sort_by: return_1m
@@ -8,7 +8,7 @@ sort_by: return_1m
 ```tsv
 code	name	category	daily_return	return_1m	return_3m	return_6m	return_1y	return_3y	fund_size	investor_count	weekly_return
 OGF	OYAK PORTFÖY OYAK ÜYELERI İLE ÇALIŞANLARıNA YÖNELİK BORÇLANMA ARAÇLARI ÖZEL FONU	Borçlanma Araçları Şemsiye Fonu	0.29	2.8854	9.4558	20.5284	45.3578	253.8811	167826853.86	438	0.6821
-GBL	AZİMUT PYŞ KISA VADELİ BORÇLANMA ARAÇLARI FONU	Borçlanma Araçları Şemsiye Fonu	0.309	2.7937	8.2419	19.011	43.4472	245.9819	2710894982.93	1581	nan
+GBL	AZİMUT PYŞ KISA VADELİ BORÇLANMA ARAÇLARI FONU	Borçlanma Araçları Şemsiye Fonu	0.309	2.7937	8.2419	19.011	43.4472	245.9819	2710894982.93	1581	0.7096
 TOT	TEB PORTFÖY ÖZEL SEKTÖR BORÇLANMA ARAÇLARI FONU	Borçlanma Araçları Şemsiye Fonu	0.3018	2.7593	9.1433	19.8048	44.2243	234.7099	171866616.83	641	0.7207
 OKT	OYAK PORTFÖY BİRİNCİ BORÇLANMA ARAÇLARI FONU	Borçlanma Araçları Şemsiye Fonu	0.3051	2.7404	9.2911	20.0876	44.5081	249.9461	126826061.84	837	0.7191
 GYL	INVEO PORTFÖY KISA VADELİ BORÇLANMA ARAÇLARI (TL) FONU	Borçlanma Araçları Şemsiye Fonu	0.3111	2.729	9.1298	19.9592	43.5085	223.4572	926180399.96	6780	0.7239
