@@ -1,7 +1,7 @@
 ## metadata
 market: bist
 symbols: XU100
-timestamp: 2026-12-07T13:46:55.063483
+timestamp: 2026-12-07T15:31:51.034708
 source: yfinance
 successful_count: 1
 failed_count: 0
@@ -11,6 +11,6 @@ timeframe: 1d
 ## stocks
 ```tsv
 symbol	name	close	change	volume	additional_indicators
-BINHO	BINHO	3.18	3.58	109360181	{}
+BTCIM	BTCIM	1.65	3.77	187656520	{}
 ```
 total_count: 1
