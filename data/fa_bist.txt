@@ -1,7 +1,7 @@
 ## metadata
 source: TradingView scanner (turkey); skorlar scripts/fundamentals.py
 universe: BIST 100 + BIST Tüm-100 (XTUMY)
-updated: 2026-12-06 23:16 Istanbul
+updated: 2026-12-07 06:43 Istanbul
 ## data
 ```tsv
 symbol	name	sector	mcap	pe	pb	ev_ebitda	ps	dy	roe	roa	net_margin	op_margin	rev_g	eps_g	de	cr	fcf_m	p_fcf	roic	gross_margin	piotroski	altman	peg	sec_pe	sec_pb	sec_ev	pe_rel	pb_rel	s_val	s_prof	s_growth	s_health	fscore	in100	fsrc	fper	fxpos	exp_share	net_ttm	sales_ttm	ebitda_ttm	equity	net_debt	q_net
