@@ -1,7 +1,7 @@
 ## metadata
 market: fund
 symbols: TCD
-timestamp: 2026-12-08T11:45:48
+timestamp: 2026-12-08T17:26:12
 source: TEFAS (tefas.gov.tr)
 successful_count: 1
 failed_count: 0
