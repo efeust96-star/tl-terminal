@@ -1,9 +1,15 @@
 ## metadata
 source: KAP bildirimleri (kap.org.tr), scripts/kapnews.py; özet KAP'taki bildirim özetidir
-updated: 2026-12-08 12:31 Istanbul
+updated: 2026-12-08 14:18 Istanbul
 ## data
 ```tsv
 date	code	type	summary	source	url
+2026-12-08	FBB	Finansman	İlave Ana Sermayeye Dahil Edilecek Borçlanma Aracına İlişkin 32. Kupon Faiz Oranı Bildirimi	KAP	https://www.kap.org.tr/tr/Bildirim/1708503
+2026-12-08	PSDTC	Sermaye	Bedelsiz Pay Alma Hakkı Kullanım Başlangıç Tarihi Hakkında	KAP	https://www.kap.org.tr/tr/Bildirim/1708501
+2026-12-08	METEN	Ortak işlemi	Sermaye Piyasası Kurulu'nun Seri:II, No 15.1 Sayılı Özel Durumlar Tebliği'nin 12-(4). Maddesi Gereğince Yapılan Açıklama	KAP	https://www.kap.org.tr/tr/Bildirim/1708470
+2026-12-08	HDFFL	Finansman	TRFHDAK32718 ISIN kodlu Tahvilin 3. Kupon Ödemesi	KAP	https://www.kap.org.tr/tr/Bildirim/1708436
+2026-12-08	TAVHL	Yatırım	Yatırımcı Bülteni (Kasım 2026)	KAP	https://www.kap.org.tr/tr/Bildirim/1708408
+2026-12-08	AVOD	Özel durum	Devam Eden Adli Süreç Hakkında Bilgilendirme	KAP	https://www.kap.org.tr/tr/Bildirim/1708401
 2026-12-08	KNTFA	Finansman	Finansman Bonosu ve Kupon Ödemesi Hk.	KAP	https://www.kap.org.tr/tr/Bildirim/1708380
 2026-12-08	SNICA	Yeni iş	Alt Yapı, Üst Yapı ve Tarımsal Boru, Radyatör ve Kombi Ürünleri Siparişleri Alınması	KAP	https://www.kap.org.tr/tr/Bildirim/1708372
 2026-12-08	TMKS	Finansman	TMKŞ Tarfin Birinci Varlık Finansmanı Fonu (TRPTMKTE2647) İtfa'nın Tamamlanması	KAP	https://www.kap.org.tr/tr/Bildirim/1708367
@@ -49,7 +55,6 @@ date	code	type	summary	source	url
 2026-12-07	ULUUN	Yönetim	Esas Sözleşme Değişikliğinin Tescil Edilmesi Hakkında (+4 bildirim)	KAP	https://www.kap.org.tr/tr/Bildirim/1708088
 2026-12-07	TTRAK	Yönetim	Yönetim Kurulu Üyesinin Görevinden Ayrılması	KAP	https://www.kap.org.tr/tr/Bildirim/1708087
 2026-12-07	MEYSU	Birleşme	GES Tesislerinin Bulunduğu Arsanın Satın Alınmasına İlişkin Yönetim Kurulu Kararı	KAP	https://www.kap.org.tr/tr/Bildirim/1708075
-2026-12-07	TTKOM	Finansman	Eurobond İşlemleri Hakkında Açıklama	KAP	https://www.kap.org.tr/tr/Bildirim/1708071
 2026-12-07	TEKTU	Temettü	2025 YILI KAR PAYI DAĞITIM İŞLEMLERİ HAKKINDA	KAP	https://www.kap.org.tr/tr/Bildirim/1708070
 2026-12-07	TEKTU	Yönetim	Yönetim Kurulu Başkan ve Başkan Vekili Seçimi (+2 bildirim)	KAP	https://www.kap.org.tr/tr/Bildirim/1708069
 2026-12-07	IZINV	Yönetim	Bağımsız Yönetim Kurulu Üyesi Olarak Atanan Turkay Özdemir?in Bağımsızlık Beyanı (+1 bildirim)	KAP	https://www.kap.org.tr/tr/Bildirim/1708054
@@ -59,7 +64,6 @@ date	code	type	summary	source	url
 2026-12-07	KRSTL	Ortak işlemi	Şirket Ortağı Kristal Gıda Dağ.ve Paz.San.ve Tic.A.Ş Pay Alım Bildirimi Hk	KAP	https://www.kap.org.tr/tr/Bildirim/1708042
 2026-12-07	IZENR	Ortak işlemi	IZMDC Paylarının Alımı Hakkında	KAP	https://www.kap.org.tr/tr/Bildirim/1708041
 2026-12-07	HALKB	Yönetim	Teşkilat Şeması Değişikliği ve Genel Müdür Yardımcısı Atamaları	KAP	https://www.kap.org.tr/tr/Bildirim/1708033
-2026-12-07	HALKB	Finansman	Bankamız ve Karadeniz Ticaret ve Kalkınma Bankası Arasında İmzalanan Kredi Anlaşması	KAP	https://www.kap.org.tr/tr/Bildirim/1708032
 2026-12-07	AGESA	Özel durum	01.01.2026 - 30.11.2026 Dönemine Ait Prim Üretimi Hakkında	KAP	https://www.kap.org.tr/tr/Bildirim/1708025
 2026-12-07	ANHYT	Özel durum	01.01.2026-30.11.2026 dönemine ait prim üretimi	KAP	https://www.kap.org.tr/tr/Bildirim/1708021
 2026-12-07	KRDMA	Özel durum	Cezayir'e ray tedariki için imzalanan iki sözleşme	KAP	https://www.kap.org.tr/tr/Bildirim/1708017
@@ -160,8 +164,4 @@ date	code	type	summary	source	url
 2026-12-03	BJKAS	Satış	Pay Satış Bilgi Formu SPK Başvurusu Onayı Hakkında	KAP	https://www.kap.org.tr/tr/Bildirim/1706275
 2026-12-03	INFO	Özel durum	İrtibat Bürosu Kapanışı	KAP	https://www.kap.org.tr/tr/Bildirim/1706261
 2026-12-03	EKT	Özel durum	Pay Alım Teklifinde Bulunma Zorunluluğundan Muafiyet Tanınması	KAP	https://www.kap.org.tr/tr/Bildirim/1706260
-2026-12-03	ZGYO	Özel durum	Bilgilendirme Politikasının Hakkında (+1 bildirim)	KAP	https://www.kap.org.tr/tr/Bildirim/1706257
-2026-12-03	REEDR	Özel durum	E-Ticaret Yapılanması ve Kasım 2026 Faaliyet Verileri	KAP	https://www.kap.org.tr/tr/Bildirim/1706218
-2026-12-03	PA1	Ortak işlemi	Pay Alım Satım Hk.	KAP	https://www.kap.org.tr/tr/Bildirim/1706190
-2026-12-03	HKTM	Temettü	1.01.2025-31.12.2025 hesap dönemi Olağan Genel Kurulu toplantısında onaylanan Kar Payı Dağıtım Kararı	KAP	https://www.kap.org.tr/tr/Bildirim/1706185
 ```
