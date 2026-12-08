@@ -6,15 +6,15 @@ resolved: ISGYO=bist, TRGYO=bist, ZRGYO=bist, OZKGY=bist, ISGSY=bist, GOZDE=bist
 ## comparison
 ```tsv
 asset	market	currency	price_basis	start_date	end_date	start_price	end_price	return_try	return_usd
-VERTU	bist	TRY	last	2026-11-06	2026-12-08	24.42	28.02	0.1474	0.1274
+VERTU	bist	TRY	last	2026-11-06	2026-12-08	24.42	28.68	0.1744	0.154
 ZRGYO	bist	TRY	last	2026-11-06	2026-12-08	16.49	18.06	0.0952	0.0761
+ISGSY	bist	TRY	last	2026-11-06	2026-12-08	11.49	10.54	-0.0827	-0.0987
 HDFGS	bist	TRY	last	2026-11-06	2026-12-08	1.25	1.14	-0.088	-0.1039
-ISGSY	bist	TRY	last	2026-11-06	2026-12-08	11.49	10.42	-0.0931	-0.1089
-OZKGY	bist	TRY	last	2026-11-06	2026-12-08	12.04	10.6	-0.1196	-0.1349
-TRGYO	bist	TRY	last	2026-11-06	2026-12-08	90.4	79.1	-0.125	-0.1403
+OZKGY	bist	TRY	last	2026-11-06	2026-12-08	12.04	10.66	-0.1146	-0.13
+TRGYO	bist	TRY	last	2026-11-06	2026-12-08	90.4	79.1	-0.125	-0.1402
 SNGYO	bist	TRY	last	2026-11-06	2026-12-08	2.49	2.1	-0.1566	-0.1713
-GOZDE	bist	TRY	last	2026-11-06	2026-12-08	16.3	13.72	-0.1583	-0.173
-KLGYO	bist	TRY	last	2026-11-06	2026-12-08	3.81	3.12	-0.1811	-0.1954
-ISGYO	bist	TRY	last	2026-11-06	2026-12-08	19.29	15.17	-0.2136	-0.2273
+GOZDE	bist	TRY	last	2026-11-06	2026-12-08	16.3	13.71	-0.1589	-0.1736
+KLGYO	bist	TRY	last	2026-11-06	2026-12-08	3.81	3.15	-0.1732	-0.1876
+ISGYO	bist	TRY	last	2026-11-06	2026-12-08	19.29	15.16	-0.2141	-0.2278
 ```
 > Not: Returns are PRICE returns and exclude dividends. Splits are adjusted.
