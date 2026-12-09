@@ -1,7 +1,7 @@
 ## metadata
 market: bist
 symbols: XU100
-timestamp: 2026-12-08T20:21:36.066225
+timestamp: 2026-12-09T08:17:41.747188
 source: yfinance
 successful_count: 1
 failed_count: 0
@@ -11,9 +11,10 @@ timeframe: 1d
 ## stocks
 ```tsv
 symbol	name	close	change	volume	additional_indicators
-ALARK	ALARK	102.4	-5.1	4469206	{}
-ENJSA	ENJSA	102.2	-4.93	3278927	{}
-EGGUB	EGGUB	76.3	-3.54	866767	{}
-AYGAZ	AYGAZ	232.9	-3.44	1172040	{}
+TCELL	TCELL	76.75	-5.48	6962331	{}
+ENJSA	ENJSA	102.4	-4.74	735040	{}
+ALARK	ALARK	103.1	-4.45	810447	{}
+EGGUB	EGGUB	75.85	-4.11	45243	{}
+AYGAZ	AYGAZ	231.4	-4.06	240418	{}
 ```
-total_count: 4
+total_count: 5
