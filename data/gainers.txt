@@ -1,7 +1,7 @@
 ## metadata
 market: bist
 symbols: XU100
-timestamp: 2026-12-09T12:00:14.562585
+timestamp: 2026-12-09T14:07:40.713452
 source: yfinance
 successful_count: 1
 failed_count: 0
@@ -11,6 +11,10 @@ timeframe: 1d
 ## stocks
 ```tsv
 symbol	name	close	change	volume	additional_indicators
-ISDMR	ISDMR	49.08	5.55	1185817	{}
+ISDMR	ISDMR	48.9	5.16	1452625	{}
+ECZYT	ECZYT	137.6	4.88	276732	{}
+ASELS	ASELS	344.5	3.84	29242635	{}
+BERA	BERA	9.36	3.2	2972270	{}
+OBAMS	OBAMS	2.92	3.18	8407343	{}
 ```
-total_count: 1
+total_count: 5
