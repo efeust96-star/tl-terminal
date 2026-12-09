@@ -1,7 +1,7 @@
 ## metadata
 market: fund
 symbols: IPV
-timestamp: 2026-12-09T12:25:07
+timestamp: 2026-12-09T18:01:07
 source: TEFAS (tefas.gov.tr)
 successful_count: 1
 failed_count: 0

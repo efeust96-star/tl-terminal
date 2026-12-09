@@ -1,6 +1,6 @@
 ## metadata
 source: scripts/stories.py — data/*.txt ve makro/bddk bültenlerinden üretilmiş başlıklar
-updated: 2026-12-09 17:08 Istanbul
+updated: 2026-12-09 18:01 Istanbul
 ## data
 ```tsv
 id	tag	headline	src	page	fn	weight	asof
