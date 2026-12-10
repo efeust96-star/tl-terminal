@@ -1,7 +1,7 @@
 ## metadata
 market: us
 symbols: BIL, SGOV, SHV, USFR, TFLO, MINT, JPST, ICSH, GBIL, TBLL
-timestamp: 2026-12-10T07:41:43.419880
+timestamp: 2026-12-10T08:28:23.707692
 source: yfinance
 successful_count: 10
 failed_count: 0
