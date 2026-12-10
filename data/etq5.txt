@@ -1,21 +1,21 @@
 ## metadata
 market: us
 symbols: ARKK, XBI, ITA, KRE, XHB, TAN, ICLN, URA, LIT, COPX
-timestamp: 2026-12-10T16:56:26.794899
+timestamp: 2026-12-10T18:22:07.524250
 source: yfinance
 successful_count: 10
 failed_count: 0
 ## data
 ```tsv
 symbol	name	market	currency	current_price	volume	pe_ratio	dividend_yield	week_52_high	week_52_low	avg_volume
-ARKK	ARK Innovation ETF	us	USD	70.27	1190971	37.1	0	94.82	62.685	5322806
-XBI	State Street SPDR S&P Biotech E	us	USD	158.025	3569823		0.34	169.89	118.19	9198723
-ITA	iShares U.S. Aerospace & Defens	us	USD	73.01	699455	30	0.26	85.5333	65.7867	2485865
-KRE	State Street SPDR S&P Regional 	us	USD	64.5	9209616	10.92	2.32	78.35	61.8	16850053
-XHB	State Street SPDR S&P Homebuild	us	USD	100.9	642050	19.52	1.06	123.13	91.87	2088455
-TAN	Invesco Solar ETF	us	USD	36.83	228090	14.88	0	75.6	33.15	1412425
-ICLN	iShares Global Clean Energy ETF	us	USD	14.485	1826374	18.38	1.23	23.78	13.7	5623644
-URA	Global X Uranium ETF	us	USD	29.1699	1784377	18.56	6.98	62.28	25.97	4280442
-LIT	Global X Lithium & Battery Tech	us	USD	54.63	75354	13.6	0.89	91.98	50.77	192426
-COPX	Global X Copper Miners ETF	us	USD	61.722	1065793	10.92	3.09	99.99	54.62	3080834
+ARKK	ARK Innovation ETF	us	USD	69.47	1476105	36.68	0	94.82	62.685	5322806
+XBI	State Street SPDR S&P Biotech E	us	USD	157.44	4347566		0.34	169.89	118.19	9198723
+ITA	iShares U.S. Aerospace & Defens	us	USD	72.705	2101169	29.87	0.26	85.5333	65.7867	2485865
+KRE	State Street SPDR S&P Regional 	us	USD	64.085	12761475	10.85	2.32	78.35	61.8	16850053
+XHB	State Street SPDR S&P Homebuild	us	USD	100.69	1262578	19.48	1.06	123.13	91.87	2088455
+TAN	Invesco Solar ETF	us	USD	36.34	280964	14.68	0	75.6	33.15	1412425
+ICLN	iShares Global Clean Energy ETF	us	USD	14.365	2942348	18.23	1.23	23.78	13.7	5623644
+URA	Global X Uranium ETF	us	USD	28.82	2309430	18.33	6.98	62.28	25.97	4280442
+LIT	Global X Lithium & Battery Tech	us	USD	54.295	94147	13.52	0.89	91.98	50.77	192426
+COPX	Global X Copper Miners ETF	us	USD	61.26	1343681	10.84	3.09	99.99	54.62	3080834
 ```
