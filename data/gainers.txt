@@ -1,7 +1,7 @@
 ## metadata
 market: bist
 symbols: XU100
-timestamp: 2026-12-10T16:58:08.324965
+timestamp: 2026-12-10T20:41:12.185691
 source: yfinance
 successful_count: 1
 failed_count: 0
