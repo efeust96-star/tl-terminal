@@ -1,11 +1,31 @@
 ## metadata
 source: KAP bildirimleri (kap.org.tr), scripts/kapnews.py; özet KAP'taki bildirim özetidir
-updated: 2026-12-10 16:18 Istanbul
+updated: 2026-12-10 18:09 Istanbul
 ## data
 ```tsv
 date	code	type	summary	source	url
+2026-12-10	KRGYO	Özel durum	Torun Center Ofis Kira Sözleşmesi hk	KAP	https://www.kap.org.tr/tr/Bildirim/1710079
+2026-12-10	HALKB	Finansman	Yurtiçinde Nitelikli Yatırımcılara Sermaye Benzeri Tahvil Kupon Oranı	KAP	https://www.kap.org.tr/tr/Bildirim/1710067
+2026-12-10	YKR	Yönetim	Olağanüstü Genel Kurul Bildirimi	KAP	https://www.kap.org.tr/tr/Bildirim/1710064
+2026-12-10	AKTVK	Finansman	İhraç Belgesi ve Hukuki Durum Değerlendirme Raporu Hk.	KAP	https://www.kap.org.tr/tr/Bildirim/1710063
+2026-12-10	DURDO	Yatırım	Yatırımcı İlişkileri Yöneticisi ve Kurumsal Yönetim Komitesi Üyesi Değişikliği	KAP	https://www.kap.org.tr/tr/Bildirim/1710036
+2026-12-10	NURVK	Özel durum	WorqCompany Dış Ticaret A.Ş. İşlemine İlişkin Açıklama	KAP	https://www.kap.org.tr/tr/Bildirim/1710031
+2026-12-10	BETAE	Yönetim	Üst Düzey Yönetici Ataması	KAP	https://www.kap.org.tr/tr/Bildirim/1710028
+2026-12-10	EKOS	Yeni iş	ULUDAĞ ELEKTRİK DAĞITIM A.Ş. 2026 Yılı 3. Etap Yatırım Malzemeleri Alım İhaleleri Sonucu Hakkında	KAP	https://www.kap.org.tr/tr/Bildirim/1710012
+2026-12-10	LIDFA	Finansman	TRFLDFK32743 ISIN Kodlu Bono Kupon Oranı (+1 bildirim)	KAP	https://www.kap.org.tr/tr/Bildirim/1710011
+2026-12-10	GSRAY	Yönetim	Yönetim Kurulu İstifası Hakkında (+1 bildirim)	KAP	https://www.kap.org.tr/tr/Bildirim/1710008
+2026-12-10	VKFYO	Özel durum	Şirketimizin BİAŞ'da oluşan ağırlıklı ortalama fiyatın, pay başına net aktif değerin 2 katını aşması sebebiyle yapılan açıklamadır.	KAP	https://www.kap.org.tr/tr/Bildirim/1710006
+2026-12-10	ISATR	Finansman	TLREF Türk Lirası Gecelik Referans Faiz Oranına Endeksli Finansman Bonosu kupon oranı açıklaması	KAP	https://www.kap.org.tr/tr/Bildirim/1710005
+2026-12-10	LIDER	Finansman	TRFLDRT32715 ISIN Kodlu Finansman Bonosu 1. Kupon Faiz Oranının Belirlenmesi	KAP	https://www.kap.org.tr/tr/Bildirim/1710002
+2026-12-10	TRKNT	Finansman	TRFTURKA2611 ISIN Finansman Bonosu 4. Kupon Dönemine İlişkin Faiz Oranı Hakkında (+2 bildirim)	KAP	https://www.kap.org.tr/tr/Bildirim/1710000
+2026-12-10	ENPRA	Satış	Takipteki Kredi Portföyünden Satış	KAP	https://www.kap.org.tr/tr/Bildirim/1709995
+2026-12-10	FIN	Satış	Takipteki krediler portföyünde izlenen tahsili gecikmiş bir kısım alacağın satışı hk.	KAP	https://www.kap.org.tr/tr/Bildirim/1709990
+2026-12-10	SARTN	Finansman	TRSSRTN62818 ISIN kodlu 350.000.000 TL tahvilin 2.kupon ödemesi	KAP	https://www.kap.org.tr/tr/Bildirim/1709989
+2026-12-10	DNYVA	Finansman	TRSDVYS92719 ISIN kodlu tahvilin 5.kupon oranına ilişkin açıklama	KAP	https://www.kap.org.tr/tr/Bildirim/1709987
+2026-12-10	EMVAR	Finansman	TRDEMVK62748 ISIN Kodlu Kira Sertifikası İhracının 7. Kupon Oranının Belirlenmesi Hk. (+1 bildirim)	KAP	https://www.kap.org.tr/tr/Bildirim/1709978
+2026-12-10	FONET	Yeni iş	İstanbul Kartal Koşuyolu Yüksek İhtisas Eğitim ve Araştırma Hastanesi tarafından yapılan ihale hakkında.	KAP	https://www.kap.org.tr/tr/Bildirim/1709960
+2026-12-10	TATEN	Yönetim	Bağımsız Yönetim Kurulu Üyesi Ataması ve Komite Görevlendirmeleri Hakkında	KAP	https://www.kap.org.tr/tr/Bildirim/1709958
 2026-12-10	IZMDC	Satış	Pay Satış Bilgi Formu Başvurusunun Geri Çekilmesi Hakkında	KAP	https://www.kap.org.tr/tr/Bildirim/1709946
-2026-12-10	GSRAY	Yönetim	Bağımsız Yönetim Kurulu Üye Adayının Uygunluğuna İlişkin SPK Onayı Hakkında	KAP	https://www.kap.org.tr/tr/Bildirim/1709944
 2026-12-10	AEFES	Finansman	TRFEFES62712 ISIN Kodlu Tahvilin 2. Kupon Ödemesi (+1 bildirim)	KAP	https://www.kap.org.tr/tr/Bildirim/1709942
 2026-12-10	TRYKI	Finansman	TRSTRYK92710 ISIN Kodlu Tahvilin 3.Kupon Ödemesi	KAP	https://www.kap.org.tr/tr/Bildirim/1709939
 2026-12-10	DUNYH	Yatırım	Yatırımcı İlişkileri Bölümü Yöneticisi ve Bu Göreve Bağlı Olarak Kurumsal Yönetim Komite Üyesi Ataması	KAP	https://www.kap.org.tr/tr/Bildirim/1709922
@@ -19,14 +39,8 @@ date	code	type	summary	source	url
 2026-12-10	AKBNK	Finansman	XS3092028649 ISIN Kodlu Tahvilin İtfası (+2 bildirim)	KAP	https://www.kap.org.tr/tr/Bildirim/1709843
 2026-12-10	EGEGY	Özel durum	Kekliktepe Projesi Yapı Kullanma İzin Belgesi Hk.	KAP	https://www.kap.org.tr/tr/Bildirim/1709831
 2026-12-10	MINTF	Finansman	TRFMINT32711 ISIN Kodlu Kıymetin 1. Kupon Ödemesi	KAP	https://www.kap.org.tr/tr/Bildirim/1709826
-2026-12-10	SMRTG	Finansman	TRFSMARA2614 ISIN Kodlu Finansman Bonosu Anapara ve Kupon Ödemesi (İtfa)	KAP	https://www.kap.org.tr/tr/Bildirim/1709818
-2026-12-10	KATVK	Finansman	TRDKTLMA2619 Yurtiçi Kira Sertifikası İhracının 4. Kupon ve Anapara Ödemesi Hk.	KAP	https://www.kap.org.tr/tr/Bildirim/1709816
-2026-12-10	TRKNT	Finansman	TRFTURK62718 ISIN Kodlu Finansman Bonosunun 2.Taksitli İtfa ve Kupon Ödemesi (+1 bildirim)	KAP	https://www.kap.org.tr/tr/Bildirim/1709806
-2026-12-10	BLS	Finansman	TRFBLLYA2646 ISIN Kodlu Finansman Bonosu Anapara ve Kupon Ödemesi/İtfası Gerçekleştirilememesi	KAP	https://www.kap.org.tr/tr/Bildirim/1709802
 2026-12-10	BAHKM	Geri alım	Şirket Payların Geri Alınmasına İlişkin Bildirim	KAP	https://www.kap.org.tr/tr/Bildirim/1709770
 2026-12-10	REEDR	Yönetim	Esas Sözleşme Tadil Maddesi SPK Başvurusu	KAP	https://www.kap.org.tr/tr/Bildirim/1709769
-2026-12-10	ZOREN	Finansman	TRSZORNA2613 ISIN Kodlu Tahvilin 4. Kupon Dönemine İlişkin Faiz Ödemesi ve Anapara Ödemesi Hakkında (+1 bildirim)	KAP	https://www.kap.org.tr/tr/Bildirim/1709768
-2026-12-10	HDFFL	Finansman	TRFHDAK32726 ISIN kodlu finansman bonosunun 2. Kupon Ödemesi (+2 bildirim)	KAP	https://www.kap.org.tr/tr/Bildirim/1709762
 2026-12-10	DOFRB	Ortak işlemi	Yönetim Kurulu Başkanı Mustafa Mertcan'ın Pay Alım işlemi	KAP	https://www.kap.org.tr/tr/Bildirim/1709749
 2026-12-10	OYAYO	Özel durum	Paylarının BİAŞ'ta oluşan ağırlıklı ortalama fiyatının, pay başına net aktif değerinin 2 katını aşması hakkında.	KAP	https://www.kap.org.tr/tr/Bildirim/1709741
 2026-12-10	JANTS	Sermaye	Kayıtı Sermaye Tavanı Artışı ve Süre Uzatımı	KAP	https://www.kap.org.tr/tr/Bildirim/1709730
@@ -35,12 +49,10 @@ date	code	type	summary	source	url
 2026-12-10	GRNYO	Özel durum	Paylarının BİAŞ'ta oluşan ağırlıklı ortalama fiyatının, pay başına net aktif değerinin 2 katını aşması hakkında.	KAP	https://www.kap.org.tr/tr/Bildirim/1709640
 2026-12-10	PAHOL	Özel durum	Bağlı Ortaklığımız ADEN Pellet?in İtalyan Bir Şirket ile Uzun Dönemli Pellet Tedarik Anlaşması İmzalaması	KAP	https://www.kap.org.tr/tr/Bildirim/1709639
 2026-12-10	BLUME	Geri alım	Payların Geri Alınmasına İlişkin Bildirim	KAP	https://www.kap.org.tr/tr/Bildirim/1709638
-2026-12-10	MPARK	Finansman	TRSMLPCA2814 ISIN Kodlu 4.000.000.000 TL Tutarında Özel Sektör Tahvili İhracı Hakkında Bildirim	KAP	https://www.kap.org.tr/tr/Bildirim/1709637
 2026-12-10	DCTTR	Özel durum	Bağlı Ortaklık Tedarik Sözleşmesi Yenilemesi Hakkında	KAP	https://www.kap.org.tr/tr/Bildirim/1709633
 2026-12-10	BETAE	Yeni iş	Yeni İş İlişkisi	KAP	https://www.kap.org.tr/tr/Bildirim/1709632
 2026-12-10	ARDYZ	Geri alım	09.12.2026 Tarihli Hisse Geri Alım İşlemleri	KAP	https://www.kap.org.tr/tr/Bildirim/1709628
 2026-12-10	AVOD	Özel durum	Basında Yer Alan Haber ve İddialara İlişkin Açıklama	KAP	https://www.kap.org.tr/tr/Bildirim/1709615
-2026-12-10	LIDFA	Finansman	TRFLDFK42718 ISIN Kodlu Bono Kupon Ödemesi	KAP	https://www.kap.org.tr/tr/Bildirim/1709613
 2026-12-10	ZERGY	Geri alım	Geri alınan payların elden çıkartılması hakkında	KAP	https://www.kap.org.tr/tr/Bildirim/1709607
 2026-12-10	DGATE	Geri alım	Geri Alım Kararı Kapsamında Pay Alımı.	KAP	https://www.kap.org.tr/tr/Bildirim/1709606
 2026-12-10	SUNTK	Geri alım	09.12.2026 Tarihli Pay Geri Alım İşlemleri	KAP	https://www.kap.org.tr/tr/Bildirim/1709605
@@ -51,7 +63,6 @@ date	code	type	summary	source	url
 2026-12-09	TOASO	Yeni iş	Stellantis Europe S.P.A ile araç üretimine ilişkin sözleşmenin imzalanması	KAP	https://www.kap.org.tr/tr/Bildirim/1709597
 2026-12-09	DENGE	Sermaye	Tahsisli sermaye artırımına katılacak kişi değişikliği hk.	KAP	https://www.kap.org.tr/tr/Bildirim/1709596
 2026-12-09	AAGYO	Geri alım	Payların Geri Alınmasına İlişkin Bildirim	KAP	https://www.kap.org.tr/tr/Bildirim/1709595
-2026-12-09	SMRTG	Finansman	TRFSMARA2614 ISIN Kodlu Finansman Bonosu İkinci Kupon Ödemesi Faiz Oranı	KAP	https://www.kap.org.tr/tr/Bildirim/1709594
 2026-12-09	LMKDC	Özel durum	2026 Yılı Yaygın ve Süreklilik Arz Eden İlişkili Taraf İşlemleri Rapor Sonucu	KAP	https://www.kap.org.tr/tr/Bildirim/1709593
 2026-12-09	EKIM	Geri alım	9 Aralık 2026 tarihli pay geri alım işlemleri	KAP	https://www.kap.org.tr/tr/Bildirim/1709592
 2026-12-09	SSAAT	Özel durum	Bağlı ortaklığımızın esas sözleşme değişikliğinin tescil edilmesi	KAP	https://www.kap.org.tr/tr/Bildirim/1709591
@@ -153,15 +164,4 @@ date	code	type	summary	source	url
 2026-12-08	YGGYO	Sermaye	Bağlı Ortaklık Sermaye Artırımına İştirak Edilmesi	KAP	https://www.kap.org.tr/tr/Bildirim/1708159
 2026-12-08	CLEBI	Yatırım	Şirketimizin Hindistan yatırımlarına ilişkin Uluslararası Yatırım Tahkimi Süreci	KAP	https://www.kap.org.tr/tr/Bildirim/1708130
 2026-12-08	ONCSM	Sermaye	Bedelsiz Pay Alma Hakkı Kullanım Başlangıç Tarihinin Belirlenmesi Hk.	KAP	https://www.kap.org.tr/tr/Bildirim/1708129
-2026-12-08	GENTS	Özel durum	Bağlı Ortaklıktan Maddi Duran Varlık Alımı	KAP	https://www.kap.org.tr/tr/Bildirim/1708106
-2026-12-08	KLYPV	Yeni iş	Yeni İş İlişkisi	KAP	https://www.kap.org.tr/tr/Bildirim/1708104
-2026-12-07	KLYPV	Yatırım	Amerika Birleşik Devletleri'nde İştirak Şirket Kuruluşu hk.	KAP	https://www.kap.org.tr/tr/Bildirim/1708100
-2026-12-07	YYAPI	Yönetim	Bağımsız Denetim Kuruluşu Seçiminin Tescil ve İlanı Hakkında (+1 bildirim)	KAP	https://www.kap.org.tr/tr/Bildirim/1708098
-2026-12-07	EBEBK	Özel durum	Kasım 2026 Operasyonel Veriler	KAP	https://www.kap.org.tr/tr/Bildirim/1708096
-2026-12-07	OZKGY	Özel durum	Maddi Duran Varlık Satımı	KAP	https://www.kap.org.tr/tr/Bildirim/1708090
-2026-12-07	ULUUN	Yönetim	Esas Sözleşme Değişikliğinin Tescil Edilmesi Hakkında (+4 bildirim)	KAP	https://www.kap.org.tr/tr/Bildirim/1708088
-2026-12-07	TTRAK	Yönetim	Yönetim Kurulu Üyesinin Görevinden Ayrılması	KAP	https://www.kap.org.tr/tr/Bildirim/1708087
-2026-12-07	MEYSU	Birleşme	GES Tesislerinin Bulunduğu Arsanın Satın Alınmasına İlişkin Yönetim Kurulu Kararı	KAP	https://www.kap.org.tr/tr/Bildirim/1708075
-2026-12-07	TEKTU	Temettü	2025 YILI KAR PAYI DAĞITIM İŞLEMLERİ HAKKINDA	KAP	https://www.kap.org.tr/tr/Bildirim/1708070
-2026-12-07	TEKTU	Yönetim	Yönetim Kurulu Başkan ve Başkan Vekili Seçimi (+2 bildirim)	KAP	https://www.kap.org.tr/tr/Bildirim/1708069
 ```
