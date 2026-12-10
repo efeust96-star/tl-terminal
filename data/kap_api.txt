@@ -1,10 +1,22 @@
 ## metadata
 source: KAP www.kap.org.tr (disclosure/members/byCriteria, BIST şirketleri)
 window: son 7 gün
-updated: 2026-12-10 15:50 Istanbul
+updated: 2026-12-10 16:18 Istanbul
 ## data
 ```tsv
 time	code	company	subject	summary	class	category	period	late	corrective	attach	index
+2026-12-10 16:13	CEMTS	ÇEMTAŞ ÇELİK MAKİNA SANAYİ VE TİCARET A.Ş.	Şirket Genel Bilgi Formu		Diğer	STT	-				1709948
+2026-12-10 16:11	IZMDC	İZMİR DEMİR ÇELİK SANAYİ A.Ş.	Pay Satış Bilgi Formu	Pay Satış Bilgi Formu Başvurusunun Geri Çekilmesi Hakkında	Diğer	ODA	-				1709946
+2026-12-10 16:08	GSRAY	GALATASARAY SPORTİF SINAİ VE TİCARİ YATIRIMLAR A.Ş.	Özel Durum Açıklaması (Genel)	Bağımsız Yönetim Kurulu Üye Adayının Uygunluğuna İlişkin SPK Onayı Hakkında	Özel durum	ODA	-			2	1709944
+2026-12-10 16:07		KAMUYU AYDINLATMA PLATFORMU	Pay Alım Satım Bildirimi	Pay Alım Satım Bildirimi	Borsa/kurum	ODA	-			1	1709943
+2026-12-10 16:06	AEFES	ANADOLU EFES BİRACILIK VE MALT SANAYİİ A.Ş.	Pay Dışında Sermaye Piyasası Aracı İşlemlerine İlişkin Bildirim (Faiz İçeren)	TRFEFES62712 ISIN Kodlu Tahvilin 2. Kupon Ödemesi	Özel durum	STT	-				1709942
+2026-12-10 16:04	TRYKI	TİRYAKİ AGRO GIDA SANAYİ VE TİCARET A.Ş.	Pay Dışında Sermaye Piyasası Aracı İşlemlerine İlişkin Bildirim (Faiz İçeren)	TRSTRYK92710 ISIN Kodlu Tahvilin 3.Kupon Ödemesi	Özel durum	STT	-				1709939
+2026-12-10 16:04	ISATR,ISBTR,ISCTR,ISKUR,TIB	TÜRKİYE İŞ BANKASI A.Ş.	İhraç Tavanına İlişkin Bildirim	Yurt Dışında İpotek Teminatlı Menkul Kıymet İhracı için SPK Başvurusu Hakkında	Özel durum	STT	-				1709938
+2026-12-10 16:04	ISATR,ISBTR,ISCTR,ISKUR,TIB	TÜRKİYE İŞ BANKASI A.Ş.	İhraç Tavanına İlişkin Bildirim	Yurt Dışında Yeşil/Sürdürülebilir/Sosyal Tahvil ve/veya Finansman Bonosu Türünden Borçlanma Aracı İhracı için SPK Başvurusu Hakkında	Özel durum	STT	-				1709937
+2026-12-10 16:03	ISATR,ISBTR,ISCTR,ISKUR,TIB	TÜRKİYE İŞ BANKASI A.Ş.	İhraç Tavanına İlişkin Bildirim	Yurt Dışında Tahvil veya Bono İhracı için SPK Başvurusu Hakkında	Özel durum	STT	-				1709936
+2026-12-10 15:52	DUNYH	DÜNYA HOLDİNG A.Ş.	Kurumsal Yönetim Bilgi Formu (Güncelleme) - Yönetim Kurulu-2	Yönetim Kurulu Komitelerinde Değişiklik Hk.	Diğer	ODA	-				1709927
+2026-12-10 15:52	DUNYH	DÜNYA HOLDİNG A.Ş.	Şirket Genel Bilgi Formu		Diğer	STT	-				1709923
+2026-12-10 15:51	DUNYH	DÜNYA HOLDİNG A.Ş.	Özel Durum Açıklaması (Genel)	Yatırımcı İlişkileri Bölümü Yöneticisi ve Bu Göreve Bağlı Olarak Kurumsal Yönetim Komite Üyesi Ataması	Özel durum	ODA	-				1709922
 2026-12-10 15:47	DTRND	DOĞAN TREND OTOMOTİV TİCARET HİZMET VE TEKNOLOJİ A.Ş.	Pay Dışında Sermaye Piyasası Aracı İşlemlerine İlişkin Bildirim (Faiz İçeren)	TRFDGTR32715 ISIN Kodlu Finansman Bonosunun 1. Kupon Dönemi İçin Kupon Ödemesi	Özel durum	STT	-				1709917
 2026-12-10 15:47	EUKYO	EURO KAPİTAL YATIRIM ORTAKLIĞI A.Ş.	Özel Durum Açıklaması (Genel)	BİAŞ'da oluşan ağırlıklı ortalama fiyatın,pay başına net aktif değerin 2 katını aşması	Özel durum	ODA	-			2	1709915
 2026-12-10 15:45	ETYAT	EURO TREND YATIRIM ORTAKLIĞI A.Ş.	Özel Durum Açıklaması (Genel)	BİAŞ'da oluşan ağırlıklı ortalama fiyatın,pay başına net aktif değerin 2 katını aşması	Özel durum	ODA	-			2	1709914
@@ -912,24 +924,4 @@ time	code	company	subject	summary	class	category	period	late	corrective	attach	i
 2026-12-04 10:21	HUZFA	HUZUR FAKTORİNG A.Ş.	Kredi Derecelendirmesi	Kredi Derecelendirmesi	Özel durum	ODA	-			1	1706503
 2026-12-04 10:09	SDTTR	SDT UZAY VE SAVUNMA TEKNOLOJİLERİ A.Ş.	Yeni İş İlişkisi	Yeni İş İlişkisi Hakkında	Özel durum	ODA	-				1706494
 2026-12-04 10:07	TRATE	İSTANBUL ULUSLARARASI DERECELENDİRME HİZMETLERİ A.Ş.	Kredi Derecelendirmesi	Kredi Derecelendirmesi	Özel durum	ODA	-			1	1706486
-2026-12-04 09:56	MEYSU	MEYSU GIDA SANAYİ VE TİCARET A.Ş.	Payların Geri Alınmasına İlişkin Bildirim	03.12.2026 Tarihli Pay Alım İşlemleri hk	Özel durum	STT	-				1706471
-2026-12-04 09:55	AFB,AKTIF	AKTİF YATIRIM BANKASI A.Ş.	Pay Dışında Sermaye Piyasası Aracı İşlemlerine İlişkin Bildirim (Faiz İçeren)	Kupon Ödemesi	Özel durum	STT	-				1706470
-2026-12-04 09:45	MIATK	MİA TEKNOLOJİ A.Ş.	Özel Durum Açıklaması (Genel)	Tripy Mobility ile CalmCar Arasında Münhasırlık (Exclusivity) Sözleşmesi İmzalanması Hak.	Özel durum	ODA	-				1706469
-2026-12-04 09:44	OBASE	OBASE BİLGİSAYAR VE DANIŞMANLIK HİZMETLERİ TİCARET A.Ş.	Yeni İş İlişkisi	Bir teknoloji hizmetleri şirketi ile sözleşme imzalanması hakkında	Özel durum	ODA	-				1706468
-2026-12-04 09:41		KAMUYU AYDINLATMA PLATFORMU	Pay Alım Satım Bildirimi	Pay Alım Satım Bildirimi	Borsa/kurum	ODA	-			1	1706467
-2026-12-04 09:30	OTKAR	OTOKAR OTOMOTİV VE SAVUNMA SANAYİ A.Ş.	Pay Dışında Sermaye Piyasası Aracı İşlemlerine İlişkin Bildirim (Faiz İçeren)	TRSOTKR62714 ISIN Kodlu Tahvilin 2.Kupon Faiz Oranının Belirlenmesi	Özel durum	STT	-				1706466
-2026-12-04 09:27	TBY,TEBYT	TEB YATIRIM MENKUL DEĞERLER A.Ş.	Yatırım Kuruluşu Varant - Sertifika - Senetlerine İlişkin Bildirim	GUNLUK VARANT ALIM SATIM	Özel durum	ODA	-			1	1706465
-2026-12-04 09:23	UNLUS,UNS	ÜNLÜ MENKUL DEĞERLER A.Ş.	Yatırım Kuruluşu Varant - Sertifika - Senetlerine İlişkin Bildirim	Goldman Sachs International Varant Alım Satım İşlem Bildirimi	Özel durum	ODA	-			1	1706464
-2026-12-04 09:03		KAMUYU AYDINLATMA PLATFORMU	Kamuyu Aydınlatma Platformu Duyurusu	Özel Durumlar Tebliği'nin 12-(4). maddesi gereğince yapılan açıklama	Borsa/kurum	ODA	-			1	1706461
-2026-12-04 08:55		KAMUYU AYDINLATMA PLATFORMU	Pay Alım Satım Bildirimi	Pay Alım Satım Bildirimi	Borsa/kurum	ODA	-			1	1706460
-2026-12-04 08:55		KAMUYU AYDINLATMA PLATFORMU	Pay Alım Satım Bildirimi	Pay Alım Satım Bildirimi	Borsa/kurum	ODA	-			1	1706459
-2026-12-04 08:55		KAMUYU AYDINLATMA PLATFORMU	Pay Alım Satım Bildirimi	Pay Alım Satım Bildirimi	Borsa/kurum	ODA	-			1	1706458
-2026-12-04 08:55		KAMUYU AYDINLATMA PLATFORMU	Pay Alım Satım Bildirimi	Pay Alım Satım Bildirimi	Borsa/kurum	ODA	-			2	1706457
-2026-12-04 08:54		KAMUYU AYDINLATMA PLATFORMU	Pay Alım Satım Bildirimi	Pay Alım Satım Bildirimi	Borsa/kurum	ODA	-			1	1706456
-2026-12-04 08:54		KAMUYU AYDINLATMA PLATFORMU	Pay Alım Satım Bildirimi	Pay Alım Satım Bildirimi	Borsa/kurum	ODA	-			1	1706455
-2026-12-04 08:54		KAMUYU AYDINLATMA PLATFORMU	Pay Alım Satım Bildirimi	Pay Alım Satım Bildirimi	Borsa/kurum	ODA	-			1	1706454
-2026-12-04 08:54		KAMUYU AYDINLATMA PLATFORMU	Pay Alım Satım Bildirimi	Pay Alım Satım Bildirimi	Borsa/kurum	ODA	-			1	1706453
-2026-12-04 08:54		KAMUYU AYDINLATMA PLATFORMU	Pay Alım Satım Bildirimi	Pay Alım Satım Bildirimi	Borsa/kurum	ODA	-			1	1706452
-2026-12-04 08:53		KAMUYU AYDINLATMA PLATFORMU	Pay Alım Satım Bildirimi	Pay Alım Satım Bildirimi	Borsa/kurum	ODA	-			1	1706451
-2026-12-04 08:53		KAMUYU AYDINLATMA PLATFORMU	Pay Alım Satım Bildirimi	Pay Alım Satım Bildirimi	Borsa/kurum	ODA	-			1	1706450
 ```
