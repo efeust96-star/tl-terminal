@@ -1,7 +1,7 @@
 ## metadata
 market: bist
 symbols: XU100
-timestamp: 2026-12-10T08:29:10.309705
+timestamp: 2026-12-10T11:03:12.979172
 source: yfinance
 successful_count: 1
 failed_count: 0
@@ -11,15 +11,9 @@ timeframe: 1d
 ## stocks
 ```tsv
 symbol	name	close	change	volume	additional_indicators
-ECZYT	ECZYT	143.4	9.3	146298	{}
-ISDMR	ISDMR	50.05	7.63	975634	{}
-BRYAT	BRYAT	1186	7.43	48244	{}
-TOASO	TOASO	267.75	6.25	2959392	{}
-ECILC	ECILC	46.76	4.94	706301	{}
-ASELS	ASELS	344.5	3.84	9316411	{}
-EREGL	EREGL	30.82	3.7	16837765	{}
-ISMEN	ISMEN	24.56	3.54	687068	{}
-TRENJ	TRENJ	73.05	3.25	179103	{}
-KRDMD	KRDMD	35.18	3.11	4134879	{}
+TOASO	TOASO	273.5	7.15	5652070	{}
+BRYAT	BRYAT	1174	5.48	67859	{}
+ECZYT	ECZYT	143.3	3.84	285399	{}
+TCELL	TCELL	78.6	3.15	13926736	{}
 ```
-total_count: 10
+total_count: 4
