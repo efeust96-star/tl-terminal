@@ -1,27 +1,27 @@
 ## metadata
 source: yayıncıların RSS akışları (AA, NTV, BBC Türkçe, Cumhuriyet, Milliyet, Yeni Şafak, Sabah); başlık ve bağlantı yayıncınındır
-updated: 2026-12-10 18:17 Istanbul
+updated: 2026-12-10 19:58 Istanbul
 ## data
 ```tsv
 date	category	headline	source	url
-2026-12-10	Politika	Trump: Türkiye'nin ve Erdoğan'ın büyük hayranıyım	NTV	https://www.ntv.com.tr/turkiye/trump-turkiyenin-ve-erdoganin-buyuk-hayraniyim-1754893
+2026-12-10	Politika	Ankara'da beklenen kar yağışı nedeniyle okullar tatil edildi	NTV	https://www.ntv.com.tr/turkiye/ankarada-beklenen-kar-yagisi-nedeniyle-okullar-tatil-edildi-1754900
+2026-12-10	Politika	'İktidar çoktan karar vermiş' dedi, rakamı da paylaştı: Yalçın Karatepe'den asgari ücret açıklaması	Cumhuriyet	https://www.cumhuriyet.com.tr/siyaset/iktidar-coktan-karar-vermis-dedi-rakami-da-paylasti-yalcin-karatepe-den-asgari-ucret-aciklamasi-2563836
+2026-12-10	Politika	Umut-Sen Örgütlenme Koordinatörü Başaran Aksu tutuklandı	NTV	https://www.ntv.com.tr/turkiye/umut-sen-orgutlenme-koordinatoru-basaran-aksu-tutuklandi-1754895
+2026-12-10	Politika	Cumhurbaşkanı Erdoğan'dan Dünya İnsan Hakları Günü mesajı	NTV	https://www.ntv.com.tr/turkiye/cumhurbaskani-erdogandan-dunya-insan-haklari-gunu-mesaji-1754897
+2026-12-10	Politika	CHP'li vekil bütçe görüşmelerinde yaptığı konuşmanın ardından kalp krizi geçirdi	Cumhuriyet	https://www.cumhuriyet.com.tr/siyaset/chp-li-vekil-butce-gorusmelerinde-yaptigi-konusmanin-ardindan-kalp-krizi-gecirdi-2563831
 2026-12-10	Politika	Ahmet Türk ve Sofya Alağaş göreve iade edildi: DEM Parti'den ilk açıklama	Cumhuriyet	https://www.cumhuriyet.com.tr/siyaset/ahmet-turk-ve-sofya-alagas-goreve-iade-edildi-dem-parti-den-ilk-aciklama-2563826
-2026-12-10	Politika	Son Dakika... Özgür Özel'den çok sert sözler: 'Belediye başkanlarını finans kapısı olarak görenlerden değiliz!'	Cumhuriyet	https://www.cumhuriyet.com.tr/siyaset/son-dakika-ozgur-ozel-den-cok-sert-sozler-belediye-baskanlarini-finans-kapisi-olarak-gorenlerden-degiliz-2563809
-2026-12-10	Politika	Ahmet Türk göreve iade edildi	NTV	https://www.ntv.com.tr/turkiye/ahmet-turk-goreve-iade-edildi-1754892
-2026-12-10	Politika	Cumhurbaşkanı Erdoğan'ın Türk dünyasına katkıları ve çalışmaları kitaplaştırıldı	NTV	https://www.ntv.com.tr/turkiye/cumhurbaskani-erdoganin-turk-dunyasina-katkilari-ve-calismalari-kitaplastirildi-1754856
-2026-12-10	Politika	Yaşar Tüzün'den Besim Dutlulu'ya yanıt: 'YENİ Parti birileri ile çökmez'	Cumhuriyet	https://www.cumhuriyet.com.tr/siyaset/yasar-tuzun-den-besim-dutlulu-ya-yanit-yeni-parti-birileri-ile-cokmez-2563653
+2026-12-10	Ekonomi	Borsa günü yükselişle tamamladı	AA	https://www.aa.com.tr/tr/ekonomi/borsa-gunu-yukselisle-tamamladi/4154804
 2026-12-10	Ekonomi	Avro Grubu Başkanı Pierrakakis, dijital avroyu "hayati" görüyor	AA	https://www.aa.com.tr/tr/ekonomi/avro-grubu-baskani-pierrakakis-dijital-avroyu-hayati-goruyor/4154775
 2026-12-10	Ekonomi	6. Finansın Geleceği Zirvesi'nde bankacılığın geleceği ele alındı	AA	https://www.aa.com.tr/tr/ekonomi/6-finansin-gelecegi-zirvesinde-bankaciligin-gelecegi-ele-alindi/4154688
 2026-12-10	Ekonomi	Türkiye ve Avrupa'dan iş dünyası temsilcileri 10. İstanbul Ekonomi Zirvesi'nde buluştu	AA	https://www.aa.com.tr/tr/ekonomi/turkiye-ve-avrupadan-is-dunyasi-temsilcileri-10-istanbul-ekonomi-zirvesinde-bulustu/4154658
 2026-12-10	Ekonomi	AB'nin uzun vadeli bütçe görüşmeleri ocak ayına ertelendi	AA	https://www.aa.com.tr/tr/ekonomi/abnin-uzun-vadeli-butce-gorusmeleri-ocak-ayina-ertelendi/4154613
 2026-12-10	Ekonomi	ABD'de enflasyon kasımda beklentilere paralel gerçekleşti	AA	https://www.aa.com.tr/tr/ekonomi/abdde-enflasyon-kasimda-beklentilere-paralel-gerceklesti/4154606
-2026-12-10	Ekonomi	Uzmanlar, Merkez Bankasının faiz kararını değerlendirdi	AA	https://www.aa.com.tr/tr/ekonomi/uzmanlar-merkez-bankasinin-faiz-kararini-degerlendirdi/4154589
-2026-12-10	Dünya	İngiltere, geri gönderdiği vatandaşlarını kabul etmeyen Eritre'nin tamamına vize yasağı uygulayacak	AA	https://www.aa.com.tr/tr/dunya/ingiltere-geri-gonderdigi-vatandaslarini-kabul-etmeyen-eritrenin-tamamina-vize-yasagi-uygulayacak/4154764
-2026-12-10	Dünya	ABD Başkanı Trump, Cumhurbaşkanı Erdoğan ile Miami'de görüşeceğini belirtti	AA	https://www.aa.com.tr/tr/dunya/abd-baskani-trump-cumhurbaskani-erdogan-ile-miamide-gorusecegini-belirtti/4154724
-2026-12-10	Dünya	Filistinli iki kurum: İsrail, esirlere yönelik baskı uygulamalarını kalıcı kurallara dönüştürüyor	AA	https://www.aa.com.tr/tr/dunya/filistinli-iki-kurum-israil-esirlere-yonelik-baski-uygulamalarini-kalici-kurallara-donusturuyor/4154712
-2026-12-10	Dünya	İtalya Başbakanı Meloni, AB bütçesine ilişkin anlaşmadan uzak olduklarını söyledi	AA	https://www.aa.com.tr/tr/dunya/italya-basbakani-meloni-ab-butcesine-iliskin-anlasmadan-uzak-olduklarini-soyledi/4154664
-2026-12-10	Dünya	NATO, 22 müttefik ülkeden 140 yenilikçi şirketi savunma teknolojileri programına seçti	AA	https://www.aa.com.tr/tr/dunya/nato-22-muttefik-ulkeden-140-yenilikci-sirketi-savunma-teknolojileri-programina-secti/4154651
-2026-12-10	Dünya	İsrail'in Eisenkot liderliğindeki yeni koalisyonunun güvenlik kabinesi açıklandı	AA	https://www.aa.com.tr/tr/dunya/israilin-eisenkot-liderligindeki-yeni-koalisyonunun-guvenlik-kabinesi-aciklandi/4154647
+2026-12-10	Dünya	UCM'ye taraf devletler, ABD yaptırımlarını müzakere için Temas Grubu kurdu	AA	https://www.aa.com.tr/tr/dunya/ucmye-taraf-devletler-abd-yaptirimlarini-muzakere-icin-temas-grubu-kurdu-/4154927
+2026-12-10	Dünya	İsrail Meclisi'nde Eisenkot hükümeti için yapılan güvenoyu oturumu gergin başladı	AA	https://www.aa.com.tr/tr/dunya/israil-meclisinde-eisenkot-hukumeti-icin-yapilan-guvenoyu-oturumu-gergin-basladi/4154926
+2026-12-10	Dünya	BM: Afganistan'da 19 milyondan fazla kişi ciddi gıda güvensizliğiyle karşı karşıya kalabilir	AA	https://www.aa.com.tr/tr/dunya/bm-afganistanda-19-milyondan-fazla-kisi-ciddi-gida-guvensizligiyle-karsi-karsiya-kalabilir/4154921
+2026-12-10	Dünya	Yunanistan ve Ermenistan 2027 için Askeri İşbirliği Programı'nı imzaladı	AA	https://www.aa.com.tr/tr/dunya/yunanistan-ve-ermenistan-2027-icin-askeri-isbirligi-programini-imzaladi/4154917
+2026-12-10	Dünya	Lübnan'daki aşiretler, devletin yanında yer alacaklarını ve fitneye taraf olmayacaklarını açıkladı	AA	https://www.aa.com.tr/tr/dunya/lubnandaki-asiretler-devletin-yaninda-yer-alacaklarini-ve-fitneye-taraf-olmayacaklarini-acikladi/4154901
+2026-12-10	Dünya	AB mahkemesi, Meta'nın rekabet soruşturmalarında belge taleplerine itirazını reddetti	AA	https://www.aa.com.tr/tr/dunya/ab-mahkemesi-metanin-rekabet-sorusturmalarinda-belge-taleplerine-itirazini-reddetti/4154883
 2026-12-10	Spor	FIBA Genel Sekreteri Zagklis, NBA Avrupa Ligi'nin 2027-2028 sezonunda başlayacağını yineledi	AA	https://www.aa.com.tr/tr/dunyadan-spor/fiba-genel-sekreteri-zagklis-nba-avrupa-liginin-2027-2028-sezonunda-baslayacagini-yineledi/4154754
 2026-12-10	Spor	Trendyol Süper Lig'de 17, 18 ve 19. hafta programları açıklandı	AA	https://www.aa.com.tr/tr/spor/trendyol-super-ligde-17-18-ve-19-hafta-programlari-aciklandi/4154708
 2026-12-10	Spor	Milli tekvandocular, Grand Slam Challenge Turnuvası'nın ikinci gününde 2 madalya aldı	AA	https://www.aa.com.tr/tr/spor/milli-tekvandocular-grand-slam-challenge-turnuvasinin-ikinci-gununde-2-madalya-aldi/4154616
