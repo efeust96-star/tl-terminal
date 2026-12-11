@@ -1,21 +1,21 @@
 ## metadata
 market: us
 symbols: XLRE, SMH, IBIT, GLD, SLV, USO, VUG, VTV, SCHD, MTUM
-timestamp: 2026-12-11T15:54:25.459266
+timestamp: 2026-12-11T16:16:38.443375
 source: yfinance
 successful_count: 10
 failed_count: 0
 ## data
 ```tsv
 symbol	name	market	currency	current_price	volume	pe_ratio	pb_ratio	dividend_yield	week_52_high	week_52_low	avg_volume
-XLRE	State Street Real Estate Select	us	USD	43.91	3114191	30.67		3.3	46.455	39.725	7451211
-SMH	VanEck Semiconductor ETF	us	USD	421.46	2043230	27.4		0.25	671.83	338.06	9920439
-IBIT	iShares Bitcoin Trust ETF	us	USD	26.48	23821264			0	55.6	25.8109	56805530
-GLD	SPDR Gold Shares	us	USD	338.53	3126584		1.99	0	509.7	313.96	9422188
-SLV	iShares Silver Trust	us	USD	38.71	8442479		1.81	0	109.83	34.48	19924384
-USO	United States Oil Fund	us	USD	128.62	3108996	38.92	1.86	0	171.82	65.99	4724817
-VUG	Vanguard Morningstar Growth ETF	us	USD	78.06	2273832	26.29	0.36	0.42	93	69.6333	7430933
-VTV	Vanguard Morningstar Value ETF	us	USD	219.15	669374	18.69	2.89	1.87	231.99	190.47	2960725
-SCHD	Schwab US Dividend Equity ETF	us	USD	34.2764	9439863	18.49		2.98	36.38	27.28	24741490
-MTUM	iShares MSCI USA Momentum Facto	us	USD	64.15	728314	23.71		0.71	86.3975	57.355	5026179
+XLRE	State Street Real Estate Select	us	USD	43.9701	3274898	30.71		3.3	46.455	39.725	7451211
+SMH	VanEck Semiconductor ETF	us	USD	423.33	2600847	27.52		0.25	671.83	338.06	9920439
+IBIT	iShares Bitcoin Trust ETF	us	USD	26.405	26641641			0	55.6	25.8109	56805530
+GLD	SPDR Gold Shares	us	USD	339.61	3497731		2	0	509.7	313.96	9422188
+SLV	iShares Silver Trust	us	USD	38.9	9071461		1.82	0	109.83	34.48	19924384
+USO	United States Oil Fund	us	USD	128.48	3277797	38.87	1.86	0	171.82	65.99	4724817
+VUG	Vanguard Morningstar Growth ETF	us	USD	78.1601	3074611	26.32	0.36	0.42	93	69.6333	7430933
+VTV	Vanguard Morningstar Value ETF	us	USD	219.23	908874	18.7	2.89	1.87	231.99	190.47	2960725
+SCHD	Schwab US Dividend Equity ETF	us	USD	34.2776	13350076	18.49		2.98	36.38	27.28	24741490
+MTUM	iShares MSCI USA Momentum Facto	us	USD	64.32	1357562	23.78		0.71	86.3975	57.355	5026179
 ```

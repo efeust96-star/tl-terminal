@@ -1,9 +1,16 @@
 ## metadata
 source: KAP bildirimleri (kap.org.tr), scripts/kapnews.py; özet KAP'taki bildirim özetidir
-updated: 2026-12-11 18:53 Istanbul
+updated: 2026-12-11 19:19 Istanbul
 ## data
 ```tsv
 date	code	type	summary	source	url
+2026-12-11	HURGZ	Yönetim	Esas Sözleşme Tadili	KAP	https://www.kap.org.tr/tr/Bildirim/1710705
+2026-12-11	DAGI	Geri alım	11 Aralık 2026 Tarihli Pay Geri Alım İşlemleri	KAP	https://www.kap.org.tr/tr/Bildirim/1710704
+2026-12-11	GRSEL	Geri alım	11.12.2026 tarihindeki pay geri alım işlemleri.	KAP	https://www.kap.org.tr/tr/Bildirim/1710703
+2026-12-11	GARAN	Geri alım	Günlük Pay Geri Alım İşlemleri	KAP	https://www.kap.org.tr/tr/Bildirim/1710702
+2026-12-11	TKNSA	Sermaye	Tahsisli Sermaye Artırımına İlişkin SPK Başvurusu	KAP	https://www.kap.org.tr/tr/Bildirim/1710701
+2026-12-11	TTKOM	Geri alım	Pay Geri Alım İşlemleri	KAP	https://www.kap.org.tr/tr/Bildirim/1710700
+2026-12-11	GLYHO	Geri alım	11.12.2026 Tarihli Pay Geri Alım İşlemleri	KAP	https://www.kap.org.tr/tr/Bildirim/1710699
 2026-12-11	KRVGD	Geri alım	11.12.2026 Tarihli Pay Geri Alım İşlemleri (+1 bildirim)	KAP	https://www.kap.org.tr/tr/Bildirim/1710697
 2026-12-11	INVEO	Sermaye	Bağlı Ortaklığımız Inveo Portföy Yönetimi AŞ Sermaye Artırımı Tescili Hk.	KAP	https://www.kap.org.tr/tr/Bildirim/1710696
 2026-12-11	KZGYO	Geri alım	11.12.2026 tarihli pay geri alım işlemleri	KAP	https://www.kap.org.tr/tr/Bildirim/1710695
@@ -17,15 +24,10 @@ date	code	type	summary	source	url
 2026-12-11	MAVI	Geri alım	11.12.2026 Tarihli Pay Geri Alım İşlemleri	KAP	https://www.kap.org.tr/tr/Bildirim/1710685
 2026-12-11	KRSTL	Ortak işlemi	Şirket Ortağı Kristal Gıda Dağ.ve Paz.San.ve Tic.A.Ş Pay Alım Bildirimi Hk	KAP	https://www.kap.org.tr/tr/Bildirim/1710683
 2026-12-11	AHGAZ	Geri alım	11.12.2026 Tarihli Pay Geri Alım İşlemleri	KAP	https://www.kap.org.tr/tr/Bildirim/1710678
-2026-12-11	ENERY	Geri alım	11.12.2026 Tarihli Pay Geri Alım İşlemleri	KAP	https://www.kap.org.tr/tr/Bildirim/1710677
-2026-12-11	KPEKS	Geri alım	Payların Geri Alınmasına İlişkin Bildirim	KAP	https://www.kap.org.tr/tr/Bildirim/1710676
 2026-12-11	ANELE	Özel durum	Tahkim kararına ilişkin Şirketimiz aleyhine açılan tanıma ve tenfiz davası hakkında	KAP	https://www.kap.org.tr/tr/Bildirim/1710674
-2026-12-11	ULUFA	Geri alım	Pay Geri Alım İşlemleri	KAP	https://www.kap.org.tr/tr/Bildirim/1710672
 2026-12-11	ADEL	Yönetim	Bağımsız Yönetim Kurulu Üyesinin Atanması ve Komitelere Yapılan Atamalar Hakkında	KAP	https://www.kap.org.tr/tr/Bildirim/1710670
 2026-12-11	SEK	Finansman	TRSSKBK52818 ISIN kodlu sermaye benzeri tahvilin yüz üçüncü kupon ödemesi yapılmıştır. (+1 bildirim)	KAP	https://www.kap.org.tr/tr/Bildirim/1710669
-2026-12-11	ARSAN	Geri alım	11 Aralık 2026 Tarihli Pay Geri Alım İşlemleri	KAP	https://www.kap.org.tr/tr/Bildirim/1710667
 2026-12-11	RNPOL	Yatırım	İLİŞKİLİ TARAF ŞİRKET DEVİR ALINMASI	KAP	https://www.kap.org.tr/tr/Bildirim/1710666
-2026-12-11	RNPOL	Geri alım	Pay Geri Alım38	KAP	https://www.kap.org.tr/tr/Bildirim/1710665
 2026-12-11	KARCL	Özel durum	Kar Dağıtım Politikası (+1 bildirim)	KAP	https://www.kap.org.tr/tr/Bildirim/1710664
 2026-12-11	KARCL	Yönetim	Esas Sözleşme (+1 bildirim)	KAP	https://www.kap.org.tr/tr/Bildirim/1710662
 2026-12-11	INM	Halka arz	Zeray Gayrimenkul Yatırım Ortaklığı A.Ş.- Fiyat Tespit Raporuna İlişkin 2. Değerlendirme Raporu	KAP	https://www.kap.org.tr/tr/Bildirim/1710657
@@ -116,7 +118,6 @@ date	code	type	summary	source	url
 2026-12-10	YKR	Yönetim	Olağanüstü Genel Kurul Bildirimi	KAP	https://www.kap.org.tr/tr/Bildirim/1710064
 2026-12-10	DURDO	Yatırım	Yatırımcı İlişkileri Yöneticisi ve Kurumsal Yönetim Komitesi Üyesi Değişikliği	KAP	https://www.kap.org.tr/tr/Bildirim/1710036
 2026-12-10	NURVK	Özel durum	WorqCompany Dış Ticaret A.Ş. İşlemine İlişkin Açıklama	KAP	https://www.kap.org.tr/tr/Bildirim/1710031
-2026-12-10	BETAE	Yönetim	Üst Düzey Yönetici Ataması	KAP	https://www.kap.org.tr/tr/Bildirim/1710028
 2026-12-10	EKOS	Yeni iş	ULUDAĞ ELEKTRİK DAĞITIM A.Ş. 2026 Yılı 3. Etap Yatırım Malzemeleri Alım İhaleleri Sonucu Hakkında	KAP	https://www.kap.org.tr/tr/Bildirim/1710012
 2026-12-10	VKFYO	Özel durum	Şirketimizin BİAŞ'da oluşan ağırlıklı ortalama fiyatın, pay başına net aktif değerin 2 katını aşması sebebiyle yapılan açıklamadır.	KAP	https://www.kap.org.tr/tr/Bildirim/1710006
 2026-12-10	ENPRA	Satış	Takipteki Kredi Portföyünden Satış	KAP	https://www.kap.org.tr/tr/Bildirim/1709995
@@ -163,5 +164,4 @@ date	code	type	summary	source	url
 2026-12-09	CITAS	Özel durum	Sakarya Serdivan Şubesi Açılışı Hakkında	KAP	https://www.kap.org.tr/tr/Bildirim/1709498
 2026-12-09	MTRKS	Özel durum	Revize Hakkında	KAP	https://www.kap.org.tr/tr/Bildirim/1709480
 2026-12-09	AHGAZ	Özel durum	Bağlı Ortaklık Lisans Genişlemesi Hk.	KAP	https://www.kap.org.tr/tr/Bildirim/1709450
-2026-12-09	ENERY	Özel durum	Bağlı Ortaklık Lisans Genişlemesi Hk.	KAP	https://www.kap.org.tr/tr/Bildirim/1709449
 ```
