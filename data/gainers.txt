@@ -1,7 +1,7 @@
 ## metadata
 market: bist
 symbols: XU100
-timestamp: 2026-12-11T08:15:07.452126
+timestamp: 2026-12-11T10:06:43.294340
 source: yfinance
 successful_count: 1
 failed_count: 0
@@ -11,12 +11,8 @@ timeframe: 1d
 ## stocks
 ```tsv
 symbol	name	close	change	volume	additional_indicators
-TOASO	TOASO	276	8.13	2160746	{}
-BRYAT	BRYAT	1162	4.4	14278	{}
-PGSUS	PGSUS	152.4	4.24	3527012	{}
-ISDMR	ISDMR	53.3	4.2	679900	{}
-THYAO	THYAO	321.75	3.96	8170856	{}
-AEFES	AEFES	15.39	3.92	3762933	{}
-ECZYT	ECZYT	143.4	3.91	108382	{}
+PGSUS	PGSUS	155.8	4.28	7924345	{}
+OBAMS	OBAMS	2.99	3.46	10584697	{}
+THYAO	THYAO	324.5	3.34	18546890	{}
 ```
-total_count: 7
+total_count: 3
