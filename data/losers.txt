@@ -1,7 +1,7 @@
 ## metadata
 market: bist
 symbols: XU100
-timestamp: 2026-12-11T10:06:43.294721
+timestamp: 2026-12-11T11:54:30.215586
 source: yfinance
 successful_count: 1
 failed_count: 0
@@ -11,14 +11,11 @@ timeframe: 1d
 ## stocks
 ```tsv
 symbol	name	close	change	volume	additional_indicators
-AYGAZ	AYGAZ	223	-4.7	559587	{}
-MAVI	MAVI	26.52	-4.4	10152380	{}
-PAHOL	PAHOL	0.67	-4.29	80577317	{}
-TUPRS	TUPRS	319.25	-3.91	10824696	{}
-KCAER	KCAER	9.41	-3.68	4061195	{}
-ULKER	ULKER	58.8	-3.29	2141074	{}
-ANSGR	ANSGR	20.22	-3.07	1396723	{}
-FROTO	FROTO	60.6	-3.04	9209296	{}
-BRYAT	BRYAT	1161	-3.01	20256	{}
+MAVI	MAVI	26.38	-4.9	13205679	{}
+PAHOL	PAHOL	0.67	-4.29	98496775	{}
+AYGAZ	AYGAZ	224.3	-4.15	834898	{}
+ULKER	ULKER	58.65	-3.54	3121037	{}
+TUPRS	TUPRS	321	-3.39	15583218	{}
+KCAER	KCAER	9.45	-3.28	5589268	{}
 ```
-total_count: 9
+total_count: 6
