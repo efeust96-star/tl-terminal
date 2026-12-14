@@ -6,21 +6,21 @@ bdmk vys: tables [] from 2008
 daily: home failed
 monthly t8 TL: 0 months
 monthly t1 TL: 0 months
+monthly t4 TL: 0 months
+monthly t3 TL: 0 months
 monthly t2 TL: 0 months
 monthly t7 TL: 0 months
-monthly t3 TL: 0 months
 monthly t9 TL: 0 months
-monthly t4 TL: 0 months
 monthly t12 TL: 0 months
 weekly: home failed
 weekly: home failed
 weekly: home failed
 weekly: home failed
 weekly: home failed
-weekly: home failed
-monthly t14 TL: 0 months
-monthly t17 TL: 0 months
 monthly t16 TL: 0 months
+monthly t17 TL: 0 months
+monthly t14 TL: 0 months
+weekly: home failed
 weekly: home failed
 monthly t1 USD: 0 months
 weekly: home failed
@@ -45,47 +45,48 @@ weekly: home failed
 weekly: home failed
 weekly: home failed
 weekly: home failed
+weekly: home failed
+weekly: home failed
+weekly: home failed
+weekly: home failed
+weekly: home failed
+weekly: home failed
+checkpoint: 0 files, {'req': 0, 'err': 502}
+weekly: home failed
+weekly: home failed
+weekly: home failed
+weekly: home failed
+weekly: home failed
+weekly: home failed
+weekly: home failed
+weekly: home failed
+weekly: home failed
+weekly: home failed
+weekly: home failed
+weekly: home failed
+weekly: home failed
+weekly: home failed
+weekly: home failed
+weekly: home failed
+weekly: home failed
+weekly: home failed
+weekly: home failed
+weekly: home failed
+weekly: home failed
+weekly: home failed
+weekly: home failed
+weekly: home failed
+weekly: home failed
+weekly: home failed
+weekly: home failed
 monthly t13 TL: 0 months
 weekly: home failed
 weekly: home failed
-weekly: home failed
-weekly: home failed
-weekly: home failed
-weekly: home failed
-weekly: home failed
-weekly: home failed
-weekly: home failed
-weekly: home failed
-weekly: home failed
-weekly: home failed
-weekly: home failed
-weekly: home failed
-checkpoint: 0 files, {'req': 0, 'err': 549}
-weekly: home failed
-weekly: home failed
-weekly: home failed
-weekly: home failed
-weekly: home failed
-weekly: home failed
-weekly: home failed
-weekly: home failed
-weekly: home failed
-weekly: home failed
-weekly: home failed
-weekly: home failed
-weekly: home failed
-weekly: home failed
-weekly: home failed
-weekly: home failed
-weekly: home failed
-weekly: home failed
-weekly: home failed
-weekly: home failed
-weekly: home failed
+checkpoint: 0 files, {'req': 0, 'err': 741}
 monthly t5 TL: 0 months
-checkpoint: 0 files, {'req': 0, 'err': 759}
 monthly t10 TL: 0 months
-checkpoint: 0 files, {'req': 0, 'err': 845}
-monthly t6 TL: 0 months
+checkpoint: 0 files, {'req': 0, 'err': 831}
+checkpoint: 0 files, {'req': 0, 'err': 888}
 monthly t11 TL: 0 months
-done: 0 files written, {'req': 0, 'err': 909}, 1270s
+monthly t6 TL: 0 months
+done: 0 files written, {'req': 0, 'err': 909}, 1440s
