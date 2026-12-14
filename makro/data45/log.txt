@@ -1,4 +1,4 @@
-14.12.2026 10:23
+14.12.2026 17:23
 bie_pbpanal1: 13 rows fetched, 202 stored
 bie_pbpanal2: 13 rows fetched, 202 stored
 bie_pbtablo2: 13 rows fetched, 202 stored
@@ -162,7 +162,7 @@ bie_akonutsat4: 13 rows fetched, 166 stored
 bie_inypkl2: 12 rows fetched, 201 stored
 bie_inyprh2: 12 rows fetched, 201 stored
 bie_ackap2: 13 rows fetched, 202 stored
-bie_elektuketim: 33 rows fetched, 3993 stored
+bie_elektuketim: 40 rows fetched, 4000 stored
 bie_tsanay2021: 13 rows fetched, 262 stored
 bie_tsanaymt2021: 13 rows fetched, 262 stored
 bie_tsanaytkvm2021: 13 rows fetched, 262 stored
@@ -259,7 +259,7 @@ bie_ursaat21: 8 rows fetched, 71 stored
 bie_isgucgrd: FAILED HTTPError: HTTP Error 400: Bad Request
 bie_isgucgrdmtea: FAILED HTTPError: HTTP Error 400: Bad Request
 bie_isgucgrdtea: FAILED HTTPError: HTTP Error 400: Bad Request
-bie_abanlbil: 27 rows fetched, 2747 stored
+bie_abanlbil: 28 rows fetched, 2748 stored
 bie_apifon: 28 rows fetched, 2748 stored
 bie_bisttlref: 28 rows fetched, 1971 stored
 bie_fxswap: 0 rows fetched, 547 stored
