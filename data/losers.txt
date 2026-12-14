@@ -1,7 +1,7 @@
 ## metadata
 market: bist
 symbols: XU100
-timestamp: 2026-12-14T11:19:20.406060
+timestamp: 2026-12-14T13:05:08.515013
 source: yfinance
 successful_count: 1
 failed_count: 0
@@ -11,7 +11,6 @@ timeframe: 1d
 ## stocks
 ```tsv
 symbol	name	close	change	volume	additional_indicators
-TRMET	TRMET	100.5	-3.83	3953203	{}
-AKSEN	AKSEN	60.95	-3.41	5010240	{}
+
 ```
-total_count: 2
+total_count: 0
