@@ -1,6 +1,6 @@
 ## metadata
 source: scripts/stories.py — data/*.txt ve makro/bddk bültenlerinden üretilmiş başlıklar
-updated: 2026-12-14 11:55 Istanbul
+updated: 2026-12-14 13:30 Istanbul
 ## data
 ```tsv
 id	tag	headline	src	page	fn	weight	asof
@@ -14,7 +14,7 @@ gdp	BÜYÜME	Türkiye ekonomisi 2026 yılının 3. çeyreğinde yıllık %2,2 b�
 ca	CARİ DENGE	Cari işlemler hesabı Ekim'de 1,04 milyar dolar fazla verdi. Yıllıklandırılmış cari açık 38,6 milyar dolar oldu.	evds	eco	BOP	2	2026-10
 res	TCMB REZERV	TCMB brüt rezervleri 4 Aralık ile biten haftada 3,6 milyar dolar artarak 140,2 milyar dolara çıktı. Son dört haftadaki değişim −20,8 milyar dolar.	evds	fx	REZV	2	2026-12-04
 nonres	YABANCI	Yurt dışı yerleşikler 4 Aralık ile biten haftada devlet tahvillerinde 635 milyon dolarlık net satış yaptı. Son dört haftada net çıkış 2.185 milyon dolar.	evds	fx	FLOW	2	2026-12-04
-tlref	PARA PİYASASI	Gecelik referans faiz TLREF bir haftada 0 baz puan düşerek %38,99'a geriledi. Piyasa faizi %36,00 olan politika faizinin 299 baz puan üzerinde oluşuyor.	evds	mm		2	2026-12-10
+tlref	PARA PİYASASI	Gecelik referans faiz TLREF bir haftada 0 baz puan düşerek %38,99'a geriledi. Piyasa faizi %36,00 olan politika faizinin 299 baz puan üzerinde oluşuyor.	evds	mm		2	2026-12-11
 real	REEL FAİZ	Politika faizi %36,00, yıllık enflasyon %30,08 ile reel faiz %4,5 seviyesinde pozitif bölgede.	evds	fixed		2	2026-10
 cb	MERKEZ BANKALARI	Küresel politika faizlerinde son tablo: Fed %3,88, ECB %2,50, İngiltere Merkez Bankası %3,75, Brezilya %13,75, Meksika %6,50.	evds	eco	CB	1	2026-10
 lrates	KREDİ FAİZİ	Bankaların ihtiyaç kredisi faizi son dört haftada 1,87 puan düşerek %60,42'ye geriledi. Ticari kredide faiz %52,89, TL mevduatta %43,31.	evds	credit		2	2026-12-04
@@ -37,6 +37,6 @@ breadth_ndx	NASDAQ GENİŞLİK	Nasdaq-100'de hisselerin %45 kadarı 200 günlük
 fa_top	TEMEL+TEKNİK	Temel ve teknik analizi birleştiren skorda BIST 100'ün zirvesinde THYAO, AHGAZ ve TOASO yer alıyor.	skor	heat	TEMEL	2	
 fa_div	TEMEL+TEKNİK	Bilançosu güçlü ama fiyatı zayıf seyreden hisseler: GUBRF, LMKDC, EGGUB, AYGAZ. Bu hisselerde temel skor 100 üzerinden 72 puana kadar çıkıyor.	skor	heat	TEMEL	1	
 fa_pe	DEĞERLEME	BIST 100'de en ucuz sektör 4,7 medyan F/K ile Finans, en pahalısı 22,7 F/K ile Metal ve madencilik oldu.	skor	heat	TEMEL	1	
-funds	FONLAR	Son bir yılın en çok kazandıran fonları: hisse senedi fonlarında PTO (%67), değişken fonlarında SGT (%59), katılım fonlarında ZA2 (%58), serbest fonlarında ZCA (%158).	tefas	funds		1	
-fmm	PARA PİYASASI FONU	Para piyasası fonlarında son bir ayın lideri %3,24 getiriyle PTP oldu; bu tempo yıllık yaklaşık %47'ye denk geliyor.	tefas	funds		1	
+funds	FONLAR	Son bir yılın en çok kazandıran fonları: hisse senedi fonlarında PTO (%63), değişken fonlarında SGT (%55), katılım fonlarında ZA2 (%57), serbest fonlarında ZCA (%158).	tefas	funds		1	
+fmm	PARA PİYASASI FONU	Para piyasası fonlarında son bir ayın lideri %4,25 getiriyle KIE oldu; bu tempo yıllık yaklaşık %65'e denk geliyor.	tefas	funds		1	
 ```
