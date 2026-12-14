@@ -1,7 +1,7 @@
 ## metadata
 market: bist
 symbols: XU100
-timestamp: 2026-12-11T20:40:34.433529
+timestamp: 2026-12-14T08:54:45.183155
 source: yfinance
 successful_count: 1
 failed_count: 0
@@ -11,8 +11,12 @@ timeframe: 1d
 ## stocks
 ```tsv
 symbol	name	close	change	volume	additional_indicators
-THYAO	THYAO	334	6.37	46986641	{}
-PGSUS	PGSUS	158.9	6.36	18309625	{}
-TAVHL	TAVHL	291.25	3.1	4159602	{}
+BINHO	BINHO	3.15	7.14	12919457	{}
+PAHOL	PAHOL	0.7	6.06	61458166	{}
+ALTNY	ALTNY	10.69	4.5	8454257	{}
+KATMR	KATMR	1.18	4.42	51549157	{}
+BTCIM	BTCIM	1.71	4.27	66745295	{}
+RYSAS	RYSAS	23.64	4.05	1702064	{}
+GLYHO	GLYHO	14.06	3.69	1763163	{}
 ```
-total_count: 3
+total_count: 7
