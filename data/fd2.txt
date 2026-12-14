@@ -1,7 +1,7 @@
 ## metadata
 market: fund
 symbols: AFT
-timestamp: 2026-12-14T12:56:51
+timestamp: 2026-12-14T18:00:47
 source: TEFAS (tefas.gov.tr)
 successful_count: 1
 failed_count: 0
