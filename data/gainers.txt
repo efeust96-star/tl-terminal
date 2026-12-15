@@ -1,7 +1,7 @@
 ## metadata
 market: bist
 symbols: XU100
-timestamp: 2026-12-15T17:49:02.953157
+timestamp: 2026-12-15T20:36:11.654789
 source: yfinance
 successful_count: 1
 failed_count: 0
@@ -11,7 +11,7 @@ timeframe: 1d
 ## stocks
 ```tsv
 symbol	name	close	change	volume	additional_indicators
-DOHOL	DOHOL	16.65	9.97	2375777	{}
+DOHOL	DOHOL	16.65	9.97	2375778	{}
 OYAKC	OYAKC	17.62	4.14	13740457	{}
 PGSUS	PGSUS	165.4	3.89	13812976	{}
 GWIND	GWIND	17.7	3.87	5409276	{}

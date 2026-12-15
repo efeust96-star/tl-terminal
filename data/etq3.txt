@@ -1,21 +1,21 @@
 ## metadata
 market: us
 symbols: XLRE, SMH, IBIT, GLD, SLV, USO, VUG, VTV, SCHD, MTUM
-timestamp: 2026-12-15T19:15:05.960365
+timestamp: 2026-12-15T20:34:18.583542
 source: yfinance
 successful_count: 10
 failed_count: 0
 ## data
 ```tsv
 symbol	name	market	currency	current_price	volume	pe_ratio	pb_ratio	dividend_yield	week_52_high	week_52_low	avg_volume
-XLRE	State Street Real Estate Select	us	USD	43.735	4155630	30.55		3.3	46.455	39.725	7532250
-SMH	VanEck Semiconductor ETF	us	USD	415.93	4466311	27.04		0.25	671.83	338.06	10024971
-IBIT	iShares Bitcoin Trust ETF	us	USD	25.7	46949389			0	55.6	25.2242	56448222
-GLD	SPDR Gold Shares	us	USD	340.2999	4829776		2	0	509.7	313.96	9418766
-SLV	iShares Silver Trust	us	USD	38.8901	13064688		1.82	0	109.83	34.48	20125050
-USO	United States Oil Fund	us	USD	127.81	1402107	38.67	1.85	0	171.82	65.99	4615257
-VUG	Vanguard Morningstar Growth ETF	us	USD	76.865	6496435	25.89	0.36	0.42	93	69.6333	7578015
-VTV	Vanguard Morningstar Value ETF	us	USD	213.57	3004066	18.21	2.82	1.87	231.99	190.47	3019226
-SCHD	Schwab US Dividend Equity ETF	us	USD	33.19	25706370	17.9		2.98	36.38	27.28	25277276
-MTUM	iShares MSCI USA Momentum Facto	us	USD	63.065	2230943	23.31		0.71	86.3975	57.355	5066176
+XLRE	State Street Real Estate Select	us	USD	43.64	5134423	30.48		3.3	46.455	39.725	7532250
+SMH	VanEck Semiconductor ETF	us	USD	414.79	5356132	26.97		0.25	671.83	338.06	10024971
+IBIT	iShares Bitcoin Trust ETF	us	USD	25.6501	53779251			0	55.6	25.2242	56448222
+GLD	SPDR Gold Shares	us	USD	339.7325	5495296		2	0	509.7	313.96	9418766
+SLV	iShares Silver Trust	us	USD	38.765	14778282		1.82	0	109.83	34.48	20125050
+USO	United States Oil Fund	us	USD	127.77	1969118	38.66	1.85	0	171.82	65.99	4615257
+VUG	Vanguard Morningstar Growth ETF	us	USD	76.8499	9172530	25.88	0.36	0.42	93	69.6333	7578015
+VTV	Vanguard Morningstar Value ETF	us	USD	213.31	4008781	18.19	2.81	1.87	231.99	190.47	3019226
+SCHD	Schwab US Dividend Equity ETF	us	USD	33.155	32271669	17.88		2.98	36.38	27.28	25277276
+MTUM	iShares MSCI USA Momentum Facto	us	USD	62.97	3339014	23.28		0.71	86.3975	57.355	5066176
 ```
