@@ -1,7 +1,7 @@
 ## metadata
 market: bist
 symbols: XU100
-timestamp: 2026-12-14T20:41:15.002323
+timestamp: 2026-12-15T08:23:09.799628
 source: yfinance
 successful_count: 1
 failed_count: 0
@@ -11,9 +11,11 @@ timeframe: 1d
 ## stocks
 ```tsv
 symbol	name	close	change	volume	additional_indicators
-CVKMD	CVKMD	11.28	-3.42	24900094	{}
-TRMET	TRMET	101	-3.35	6978083	{}
-TRALT	TRALT	34.66	-3.24	69377314	{}
-GRSEL	GRSEL	206.1	-3.1	278368	{}
+GRSEL	GRSEL	202.3	-4.89	63495	{}
+CVKMD	CVKMD	11.22	-3.94	7079858	{}
+TURSG	TURSG	2.61	-3.33	304853752	{}
+CWENE	CWENE	16.37	-3.25	5344276	{}
+TRALT	TRALT	34.7	-3.13	32997062	{}
+GUBRF	GUBRF	269	-3.06	541722	{}
 ```
-total_count: 4
+total_count: 6
