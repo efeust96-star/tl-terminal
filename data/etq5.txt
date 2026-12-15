@@ -1,21 +1,21 @@
 ## metadata
 market: us
 symbols: ARKK, XBI, ITA, KRE, XHB, TAN, ICLN, URA, LIT, COPX
-timestamp: 2026-12-15T15:57:23.181755
+timestamp: 2026-12-15T16:31:24.344945
 source: yfinance
 successful_count: 10
 failed_count: 0
 ## data
 ```tsv
 symbol	name	market	currency	current_price	volume	pe_ratio	dividend_yield	week_52_high	week_52_low	avg_volume
-ARKK	ARK Innovation ETF	us	USD	69.86	672506	36.89	0	94.82	62.685	5280374
-XBI	State Street SPDR S&P Biotech E	us	USD	155.645	2656342		0.34	169.89	118.19	9120147
-ITA	iShares U.S. Aerospace & Defens	us	USD	72.64	278594	29.85	0.26	85.5333	65.7867	2452701
-KRE	State Street SPDR S&P Regional 	us	USD	60.93	9739860	10.31	2.32	78.35	60.87	17509071
-XHB	State Street SPDR S&P Homebuild	us	USD	97.3001	456913	18.82	1.06	123.13	91.87	2083307
-TAN	Invesco Solar ETF	us	USD	37.215	257625	15.03	0	75.6	33.15	1377212
-ICLN	iShares Global Clean Energy ETF	us	USD	14.485	740468	18.38	1.23	23.78	13.7	5530058
-URA	Global X Uranium ETF	us	USD	28.7	998208	18.26	6.98	62.28	25.97	4306795
-LIT	Global X Lithium & Battery Tech	us	USD	54.1406	74121	13.48	0.89	91.98	50.77	190455
-COPX	Global X Copper Miners ETF	us	USD	58.83	816178	10.41	3.09	99.99	54.62	3061119
+ARKK	ARK Innovation ETF	us	USD	70.29	975699	45.37	0	94.82	62.685	5280374
+XBI	State Street SPDR S&P Biotech E	us	USD	156.22	3143761		0.34	169.89	118.19	9120147
+ITA	iShares U.S. Aerospace & Defens	us	USD	72.28	375321	29.7	0.26	85.5333	65.7867	2452701
+KRE	State Street SPDR S&P Regional 	us	USD	60.855	11982703	10.3	2.32	78.35	60.775	17509071
+XHB	State Street SPDR S&P Homebuild	us	USD	97.41	572382	18.84	1.06	123.13	91.87	2083307
+TAN	Invesco Solar ETF	us	USD	37.18	384640	15.02	0	75.6	33.15	1377212
+ICLN	iShares Global Clean Energy ETF	us	USD	14.4712	1155264	18.36	1.23	23.78	13.7	5530058
+URA	Global X Uranium ETF	us	USD	28.87	1237617	18.37	6.98	62.28	25.97	4306795
+LIT	Global X Lithium & Battery Tech	us	USD	54.11	97716	13.47	0.89	91.98	50.77	190455
+COPX	Global X Copper Miners ETF	us	USD	58.97	947925	10.43	3.09	99.99	54.62	3061119
 ```
