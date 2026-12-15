@@ -1,7 +1,7 @@
 ## metadata
 market: us
 symbols: 2YY=F, ZT=F, ZN=F, ZB=F, TUR, CEW
-timestamp: 2026-12-14T20:39:48.876652
+timestamp: 2026-12-15T07:40:36.987467
 source: yfinance
 successful_count: 6
 failed_count: 0
@@ -9,9 +9,9 @@ failed_count: 0
 ```tsv
 symbol	name	market	currency	current_price	volume	week_52_high	week_52_low
 2YY=F	2YY=F	us	USD	4.82	1	4.82	4.82
-ZT=F	ZT=F	us	USD	101.9883	630257	104.5391	101.5469
-ZN=F	ZN=F	us	USD	106.9219	1362419	114.375	103.8906
-ZB=F	ZB=F	us	USD	108.2812	275291	119.5938	101.1562
-TUR	TUR	us	USD	29.01	114365	43.98	28.5
-CEW	CEW	us	USD	19.1472	42098	20.56	17.8
+ZT=F	ZT=F	us	USD	102	101277	104.5391	101.5469
+ZN=F	ZN=F	us	USD	106.8594	169640	114.375	103.8906
+ZB=F	ZB=F	us	USD	108.125	37171	119.5938	101.1562
+TUR	TUR	us	USD	28.98	187800	43.98	28.5
+CEW	CEW	us	USD	19.08	42200	20.56	17.8
 ```

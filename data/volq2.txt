@@ -1,16 +1,16 @@
 ## metadata
 market: us
 symbols: ^OVX, ^GVZ, ^VXEEM, ^VXTLT, ^VXSLV
-timestamp: 2026-12-14T20:40:43.648730
+timestamp: 2026-12-15T07:41:27.233018
 source: yfinance
 successful_count: 5
 failed_count: 0
 ## data
 ```tsv
 symbol	name	market	currency	current_price	week_52_high	week_52_low
-^OVX	^OVX	us	USD	40.05	125.99	28.4
-^GVZ	^GVZ	us	USD	30.49	48.68	19.98
-^VXEEM	^VXEEM	us	USD	31.54	42.81	28.87
-^VXTLT	^VXTLT	us	USD	12.42	19.17	9
-^VXSLV	^VXSLV	us	USD	56.33	124.37	34.96
+^OVX	^OVX	us	USD	40.11	125.99	28.4
+^GVZ	^GVZ	us	USD	30.58	48.68	19.98
+^VXEEM	^VXEEM	us	USD	30.71	42.81	28.87
+^VXTLT	^VXTLT	us	USD	12.5	19.17	9
+^VXSLV	^VXSLV	us	USD	56.49	124.37	34.96
 ```
