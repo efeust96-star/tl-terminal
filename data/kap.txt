@@ -1,9 +1,12 @@
 ## metadata
 source: KAP bildirimleri (kap.org.tr), scripts/kapnews.py; özet KAP'taki bildirim özetidir
-updated: 2026-12-15 20:45 Istanbul
+updated: 2026-12-15 22:17 Istanbul
 ## data
 ```tsv
 date	code	type	summary	source	url
+2026-12-15	SISE	Birleşme	Şirketimizin kolaylaştırılmış usulde iştirak modeliyle kısmi bölünme işlemi hk.	KAP	https://www.kap.org.tr/tr/Bildirim/1712033
+2026-12-15	SISE	Yatırım	Diğer metal tuzları ve temel inorganik kimyasalların imalatı hk.	KAP	https://www.kap.org.tr/tr/Bildirim/1712032
+2026-12-15	TNZTP	Geri alım	15.12.2026 tarihli pay geri alım işlemleri (+1 bildirim)	KAP	https://www.kap.org.tr/tr/Bildirim/1712030
 2026-12-15	AYES	Geri alım	15.12.2026 Tarihli Pay Geri Alım İşlemleri	KAP	https://www.kap.org.tr/tr/Bildirim/1712028
 2026-12-15	DOFRB	Ortak işlemi	Yönetim Kurulu Başkanı Mustafa Mertcan'ın Pay Alım işlemi	KAP	https://www.kap.org.tr/tr/Bildirim/1712027
 2026-12-15	DOFRB	Geri alım	15.12.2026 Tarihli Pay Geri Alım İşlemleri	KAP	https://www.kap.org.tr/tr/Bildirim/1712026
@@ -33,7 +36,6 @@ date	code	type	summary	source	url
 2026-12-15	KZGYO	Geri alım	15.12.2026 tarihli pay geri alım işlemleri	KAP	https://www.kap.org.tr/tr/Bildirim/1711992
 2026-12-15	KATVK	Finansman	TRDKTLMA2635 Yurtiçi Kira Sertifikası İhracının İtfa ve Kupon Ödemesi	KAP	https://www.kap.org.tr/tr/Bildirim/1711991
 2026-12-15	ORGE	Özel durum	Bilişim Vadisi Şubesi kapanışı	KAP	https://www.kap.org.tr/tr/Bildirim/1711989
-2026-12-15	DAGI	Geri alım	15 Aralık 2026 Tarihli Pay Geri Alım İşlemleri	KAP	https://www.kap.org.tr/tr/Bildirim/1711988
 2026-12-15	DZY	Özel durum	Polisan Holding A.Ş. Zorunlu Pay Alım Teklifine İlişkin olarak 15.12.2026 tarihindeki Günlük Pay Alım Teklifleri	KAP	https://www.kap.org.tr/tr/Bildirim/1711987
 2026-12-15	GOODY	Finansman	Grup şirketinden kredi kullanılması	KAP	https://www.kap.org.tr/tr/Bildirim/1711975
 2026-12-15	TTKOM	Finansman	Eurobond İşlemleri Hakkında Açıklama	KAP	https://www.kap.org.tr/tr/Bildirim/1711970
@@ -162,6 +164,4 @@ date	code	type	summary	source	url
 2026-12-11	TSPOR	Temettü	01.06.2025- 31.05.2026 Dönemi Kar Dağıtımı Yapılmaması Hakkında	KAP	https://www.kap.org.tr/tr/Bildirim/1710516
 2026-12-11	BIGEN	Özel durum	Olağandışı Fiyat ve Miktar Hareketlerine İlişkin Açıklama Hk.	KAP	https://www.kap.org.tr/tr/Bildirim/1710515
 2026-12-11	LILAK	Özel durum	Organizasyonel Değişiklik Hk.	KAP	https://www.kap.org.tr/tr/Bildirim/1710493
-2026-12-11	CVKMD	Yatırım	Yenipazar Polimetalik Maden İşletmesi Projesi Cevher Hazırlama ve Zenginleştirme Tesisi İnşaat ve Montaj İşleri Sözleşmesi	KAP	https://www.kap.org.tr/tr/Bildirim/1710479
-2026-12-11	MOPAS	Yatırım	Yatırımcı İlişkileri Bölüm Yöneticisi Ataması Hakkında	KAP	https://www.kap.org.tr/tr/Bildirim/1710476
 ```
