@@ -1,7 +1,7 @@
 ## metadata
 market: bist
 symbols: XU100
-timestamp: 2026-12-15T10:21:29.190667
+timestamp: 2026-12-15T12:01:20.391841
 source: yfinance
 successful_count: 1
 failed_count: 0
@@ -11,9 +11,12 @@ timeframe: 1d
 ## stocks
 ```tsv
 symbol	name	close	change	volume	additional_indicators
-DOHOL	DOHOL	16.65	9.97	1961340	{}
-GWIND	GWIND	17.86	4.81	2966069	{}
-ANSGR	ANSGR	20.82	4.15	4135785	{}
-OYAKC	OYAKC	17.48	3.31	5577274	{}
+DOHOL	DOHOL	16.65	9.97	1982688	{}
+GWIND	GWIND	17.96	5.4	3364979	{}
+ANSGR	ANSGR	20.9	4.55	4962686	{}
+OYAKC	OYAKC	17.62	4.14	8832367	{}
+TOASO	TOASO	280	3.99	3011676	{}
+FROTO	FROTO	62.8	3.29	13776319	{}
+ENKAI	ENKAI	77.35	3.13	7212005	{}
 ```
-total_count: 4
+total_count: 7
