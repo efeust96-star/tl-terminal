@@ -1,21 +1,21 @@
 ## metadata
 market: us
 symbols: XLRE, SMH, IBIT, GLD, SLV, USO, VUG, VTV, SCHD, MTUM
-timestamp: 2026-12-16T16:21:38.125733
+timestamp: 2026-12-16T16:59:41.375392
 source: yfinance
 successful_count: 10
 failed_count: 0
 ## data
 ```tsv
 symbol	name	market	currency	current_price	volume	pe_ratio	pb_ratio	dividend_yield	week_52_high	week_52_low	avg_volume
-XLRE	State Street Real Estate Select	us	USD	43.3601	3421732	30.29		3.3	46.455	39.725	7568077
-SMH	VanEck Semiconductor ETF	us	USD	422.72	3974838	27.48		0.25	671.83	338.06	10091129
-IBIT	iShares Bitcoin Trust ETF	us	USD	24.225	31599032			0	55.6	24.1	56573266
-GLD	SPDR Gold Shares	us	USD	331.6685	2928358		1.95	0	509.7	313.96	9318009
-SLV	iShares Silver Trust	us	USD	37.515	7060443		1.76	0	109.83	34.48	20115930
-USO	United States Oil Fund	us	USD	130.69	533683	39.54	1.89	0	171.82	66.83	4596864
-VUG	Vanguard Morningstar Growth ETF	us	USD	76.565	3015004	25.78	0.35	0.42	93	69.6333	7595722
-VTV	Vanguard Morningstar Value ETF	us	USD	212.94	1201993	18.16	2.81	1.87	231.99	190.47	3022201
-SCHD	Schwab US Dividend Equity ETF	us	USD	33.025	12328315	17.81		2.98	36.38	27.28	25299988
-MTUM	iShares MSCI USA Momentum Facto	us	USD	63.5	703107	23.47		0.71	86.3975	57.355	5107837
+XLRE	State Street Real Estate Select	us	USD	43.56	3815676	30.43		3.3	46.455	39.725	7568077
+SMH	VanEck Semiconductor ETF	us	USD	423.86	4642874	27.56		0.25	671.83	338.06	10091129
+IBIT	iShares Bitcoin Trust ETF	us	USD	24.2017	36195578			0	55.6	24.03	56573266
+GLD	SPDR Gold Shares	us	USD	331.92	3550237		1.95	0	509.7	313.96	9318009
+SLV	iShares Silver Trust	us	USD	37.605	8087835		1.76	0	109.83	34.48	20115930
+USO	United States Oil Fund	us	USD	130.95	610529	39.62	1.9	0	171.82	66.83	4596864
+VUG	Vanguard Morningstar Growth ETF	us	USD	76.815	4290054	25.87	0.36	0.42	93	69.6333	7595722
+VTV	Vanguard Morningstar Value ETF	us	USD	213.305	1701824	18.19	2.81	1.87	231.99	190.47	3022201
+SCHD	Schwab US Dividend Equity ETF	us	USD	33.09	17606432	17.85		2.98	36.38	27.28	25299988
+MTUM	iShares MSCI USA Momentum Facto	us	USD	63.735	961519	23.56		0.71	86.3975	57.355	5107837
 ```
