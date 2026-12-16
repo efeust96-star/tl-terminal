@@ -1,6 +1,6 @@
 ## metadata
 source: scripts/stories.py — data/*.txt ve makro/bddk bültenlerinden üretilmiş başlıklar
-updated: 2026-12-16 16:20 Istanbul
+updated: 2026-12-16 17:00 Istanbul
 ## data
 ```tsv
 id	tag	headline	src	page	fn	weight	asof
@@ -15,8 +15,8 @@ ca	CARİ DENGE	Cari işlemler hesabı Ekim'de 1,04 milyar dolar fazla verdi. Yı
 res	TCMB REZERV	TCMB brüt rezervleri 4 Aralık ile biten haftada 3,6 milyar dolar artarak 140,2 milyar dolara çıktı. Son dört haftadaki değişim −20,8 milyar dolar.	evds	fx	REZV	2	2026-12-04
 nonres	YABANCI	Yurt dışı yerleşikler 4 Aralık ile biten haftada devlet tahvillerinde 635 milyon dolarlık net satış yaptı. Son dört haftada net çıkış 2.185 milyon dolar.	evds	fx	FLOW	2	2026-12-04
 tlref	PARA PİYASASI	Gecelik referans faiz TLREF bir haftada 0 baz puan düşerek %38,99'a geriledi. Piyasa faizi %36,00 olan politika faizinin 299 baz puan üzerinde oluşuyor.	evds	mm		2	2026-12-15
-real	REEL FAİZ	Politika faizi %36,00, yıllık enflasyon %30,08 ile reel faiz %4,5 seviyesinde pozitif bölgede.	evds	fixed		2	2026-10
-cb	MERKEZ BANKALARI	Küresel politika faizlerinde son tablo: Fed %3,88, ECB %2,50, İngiltere Merkez Bankası %3,75, Brezilya %13,75, Meksika %6,50.	evds	eco	CB	1	2026-10
+real	REEL FAİZ	Politika faizi %36,00, yıllık enflasyon %30,08 ile reel faiz %4,5 seviyesinde pozitif bölgede.	evds	fixed		2	2026-11
+cb	MERKEZ BANKALARI	Küresel politika faizlerinde son tablo: Fed %3,88, ECB %2,50, İngiltere Merkez Bankası %4,00, Brezilya %13,75, Meksika %6,25.	evds	eco	CB	1	2026-11
 lrates	KREDİ FAİZİ	Bankaların ihtiyaç kredisi faizi son dört haftada 1,87 puan düşerek %60,42'ye geriledi. Ticari kredide faiz %52,89, TL mevduatta %43,31.	evds	credit		2	2026-12-04
 lgrow	KREDİ HACMİ	Toplam kredi hacmi bir yılda %34,4 büyüdü. Bireysel kredi kartı borçlarındaki artış %50,3'e ulaştı.	evds	credit		2	2026-12-04
 house	KONUT	Konut satışları Ekim'de geçen yılın aynı ayına göre %23,3 azalarak 131.072 adet oldu. İpotekli satışların payı %17,8.	evds	eco	HOUS	1	2026-10

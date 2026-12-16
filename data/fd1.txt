@@ -1,7 +1,7 @@
 ## metadata
 market: fund
 symbols: TI2
-timestamp: 2026-12-16T11:22:33
+timestamp: 2026-12-16T17:00:10
 source: TEFAS (tefas.gov.tr)
 successful_count: 1
 failed_count: 0

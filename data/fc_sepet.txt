@@ -1,6 +1,6 @@
 ## metadata
 source: TEFAS (tefas.gov.tr)
-timestamp: 2026-12-16T10:54:54
+timestamp: 2026-12-16T16:52:56
 fund_type: YAT
 category_filter: Fon Sepeti
 sort_by: return_1y
