@@ -1,7 +1,7 @@
 ## metadata
 market: us
 symbols: ^IRX, ^FVX, ^TNX, ^TYX, TLT, IEF, SHY, EMB, EMLC, HYG
-timestamp: 2026-12-16T12:13:28.470365
+timestamp: 2026-12-16T13:07:10.838323
 source: yfinance
 successful_count: 10
 failed_count: 0
