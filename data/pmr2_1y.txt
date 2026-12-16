@@ -6,7 +6,7 @@ resolved: ARCC=us, OBDC=us, BXSL=us, FSK=us, MAIN=us, HTGC=us, GBDC=us, PSEC=us,
 ## comparison
 ```tsv
 asset	market	currency	price_basis	start_date	end_date	start_price	end_price	return_try	return_usd
-MAIN	us	USD	last	2025-12-16	2026-12-14	55.9823	57.25	0.2264	0.0226
+MAIN	us	USD	last	2025-12-16	2026-12-14	55.9824	57.25	0.2264	0.0226
 ARCC	us	USD	last	2025-12-16	2026-12-14	18.653	18.54	0.192	-0.0061
 GBDC	us	USD	last	2025-12-16	2026-12-14	12.2311	11.75	0.1521	-0.0393
 HTGC	us	USD	last	2025-12-16	2026-12-14	16.6166	15.34	0.1071	-0.0768

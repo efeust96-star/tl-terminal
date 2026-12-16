@@ -1,31 +1,31 @@
 ## metadata
 source: yayıncıların RSS akışları (AA, NTV, BBC Türkçe, Cumhuriyet, Milliyet, Yeni Şafak, Sabah); başlık ve bağlantı yayıncınındır
-updated: 2026-12-16 10:23 Istanbul
+updated: 2026-12-16 11:55 Istanbul
 ## data
 ```tsv
 date	category	headline	source	url
-2026-12-16	Politika	Lahananın içinde altın buldu, yol kenarında sebze satarken fark etti	NTV	https://www.ntv.com.tr/turkiye/lahananin-icinde-altin-buldu-yol-kenarinda-sebze-satarken-fark-etti-1755771
+2026-12-16	Politika	Küba Devlet Başkanı Diaz-Canel: Kolombiya hükümetinin adımı haksız ve düşmanca	Cumhuriyet	https://www.cumhuriyet.com.tr/siyaset/kuba-devlet-baskani-diaz-canel-kolombiya-hukumetinin-adimi-haksiz-ve-dusmanca-2565382
+2026-12-16	Politika	Son dakika deprem mi oldu? Az önce deprem nerede oldu? İstanbul, Ankara, İzmir ve il il AFAD son depremler 16 Aralık 2026	NTV	https://www.ntv.com.tr/turkiye/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-izmir-ve-il-il-afad-son-depremler-16-aralik-2026-1755708
+2026-12-16	Politika	Hrant Dink cinayetinde flaş gelişme... Aile savcılığa rapor sundu: 'Ogün Samast’ın tek başına yapmadığını tespit ettik'	Cumhuriyet	https://www.cumhuriyet.com.tr/siyaset/hrant-dink-cinayetinde-flas-gelisme-aile-savciliga-rapor-sundu-ogun-samast-in-tek-basina-yapmadigini-tespit-ettik-2565375
+2026-12-16	Politika	Saadet Partisi’nden 'imza kampanyası' sonrası yeni hamle: Mitingler başlıyor	Cumhuriyet	https://www.cumhuriyet.com.tr/siyaset/saadet-partisi-nden-imza-kampanyasi-sonrasi-yeni-hamle-mitingler-basliyor-2565372
 2026-12-16	Politika	Kaşif Kozinoğlu soruşturması. Oyuncu Erdem Ergüney ve Adnan Erdoğan gözaltına alındı	NTV	https://www.ntv.com.tr/turkiye/galeri-kasif-kozinoglu-sorusturmasi-oyuncu-erdem-erguney-ve-adnan-erdogan-gozaltina-alindi-1755762
-2026-12-16	Politika	Türkiye'nin en soğuk yeri oldu	NTV	https://www.ntv.com.tr/turkiye/turkiyenin-en-soguk-yeri-oldu-1755769
-2026-12-16	Politika	Son dakika... Kaşif Kozinoğlu soruşturmasında yeni gelişme: Kurtlar Vadisi Pusu oyuncuları Erdem Ergüney ve Adnan Erdoğan gözaltına alındı	Cumhuriyet	https://www.cumhuriyet.com.tr/siyaset/son-dakika-kasif-kozinoglu-sorusturmasinda-yeni-gelisme-kurtlar-vadisi-pusu-oyunculari-erdem-erguney-ve-adnan-erdogan-gozaltina-alindi-2565327
-2026-12-16	Politika	Ekrem İmamoğlu'ndan 'Made in Europe' tepkisi: 'Bu tablonun başlıca siyasi sorumlusu Erdoğan’dır'	Cumhuriyet	https://www.cumhuriyet.com.tr/siyaset/ekrem-imamoglu-ndan-made-in-europe-tepkisi-bu-tablonun-baslica-siyasi-sorumlusu-erdogan-dir-2565307
-2026-12-15	Politika	Bakan Bak'ın hızlı bütçe sunumu gündem oldu: 'Olimpiyatlarda hızlı okuma yarışması olsaydı siz madalya getirirdiniz'	Cumhuriyet	https://www.cumhuriyet.com.tr/siyaset/bakan-bak-in-hizli-butce-sunumu-gundem-oldu-olimpiyatlarda-hizli-okuma-yarismasi-olsaydi-siz-madalya-getirirdiniz-2565291
-2026-12-16	Ekonomi	Türkiye 11 ayda 199 milyon dolarlık domates salçası ihraç etti	AA	https://www.aa.com.tr/tr/ekonomi/turkiye-11-ayda-199-milyon-dolarlik-domates-salcasi-ihrac-etti/4160824
-2026-12-16	Ekonomi	Borsa güne yükselişle başladı	AA	https://www.aa.com.tr/tr/ekonomi/borsa-gune-yukselisle-basladi/4160812
-2026-12-16	Ekonomi	SEDDK, finansal raporlama yönetmeliğindeki bazı maddelerin yürürlük tarihini güncelledi	AA	https://www.aa.com.tr/tr/ekonomi/seddk-finansal-raporlama-yonetmeligindeki-bazi-maddelerin-yururluk-tarihini-guncelledi/4160801
-2026-12-16	Ekonomi	SPK'den Yatırım Fonlarına İlişkin Rehber'de yeni düzenleme	AA	https://www.aa.com.tr/tr/ekonomi/spkden-yatirim-fonlarina-iliskin-rehberde-yeni-duzenleme/4160800
-2026-12-16	Ekonomi	Dış finansman temini kapsamında imzalanan bazı ticari sözleşmelere para birimi istisnası	AA	https://www.aa.com.tr/tr/ekonomi/dis-finansman-temini-kapsaminda-imzalanan-bazi-ticari-sozlesmelere-para-birimi-istisnasi/4160790
-2026-12-16	Ekonomi	Küresel piyasalar dünya genelinde açıklanacak PMI verilerine odaklandı	AA	https://www.aa.com.tr/tr/ekonomi/kuresel-piyasalar-dunya-genelinde-aciklanacak-pmi-verilerine-odaklandi/4160769
-2026-12-16	Dünya	ABD'de fırtına, New York ve Washington bölgelerindeki büyük havalimanlarında uçuşları aksattı	AA	https://www.aa.com.tr/tr/dunya/abdde-firtina-new-york-ve-washington-bolgelerindeki-buyuk-havalimanlarinda-ucuslari-aksatti-/4160827
-2026-12-16	Dünya	Japonya Başbakanı Takaiçi'den Trump'a, Rusya'da tutuklu Japon gazeteci için işbirliği talebi	AA	https://www.aa.com.tr/tr/dunya/japonya-basbakani-takaiciden-trumpa-rusyada-tutuklu-japon-gazeteci-icin-isbirligi-talebi/4160819
-2026-12-16	Dünya	İran: Hürmüz Boğazı'nda deniz mayınına çarpan petrol tankerinde patlama meydana geldi	AA	https://www.aa.com.tr/tr/dunya/iran-hurmuz-bogazinda-deniz-mayinina-carpan-petrol-tankerinde-patlama-meydana-geldi/4160810
-2026-12-16	Dünya	ABD Dışişleri Bakanı, Ukrayna'daki savaşı sona erdirmek için Rusya ile görüşmeleri gerektiğini belirtti	AA	https://www.aa.com.tr/tr/dunya/abd-disisleri-bakani-ukraynadaki-savasi-sona-erdirmek-icin-rusya-ile-gorusmeleri-gerektigini-belirtti/4160776
-2026-12-16	Dünya	Çin Devlet Başkanı Şi'den yapay zekanın insan odaklı ve kontrol edilebilir olması çağrısı	AA	https://www.aa.com.tr/tr/dunya/cin-devlet-baskani-siden-yapay-zekanin-insan-odakli-ve-kontrol-edilebilir-olmasi-cagrisi/4160745
-2026-12-16	Dünya	ABD Başkanı Trump, Çin Devlet Başkanı Şi ile Miami'de görüştü	AA	https://www.aa.com.tr/tr/dunya/abd-baskani-trump-cin-devlet-baskani-si-ile-miamide-gorustu/4160744
-2026-12-16	Spor	Zerenspor, CEV Kupası 8'li Finaller Turu'nda yarın Emalsa Gran Canaria'ya konuk olacak	AA	https://www.aa.com.tr/tr/spor/zerenspor-cev-kupasi-8li-finaller-turunda-yarin-emalsa-gran-canariaya-konuk-olacak/4160793
-2026-12-16	Spor	FIDE Dünya Hızlı ve Yıldırım Satranç Şampiyonası'nın başlamasına 10 gün kaldı	AA	https://www.aa.com.tr/tr/spor/fide-dunya-hizli-ve-yildirim-satranc-sampiyonasinin-baslamasina-10-gun-kaldi/4160780
-2026-12-16	Spor	Trabzonspor, UEFA Konferans Ligi'nde yarın Kızılyıldız ile karşılaşacak	AA	https://www.aa.com.tr/tr/spor/trabzonspor-uefa-konferans-liginde-yarin-kizilyildiz-ile-karsilasacak/4160777
-2026-12-16	Spor	Fenerbahçe Tarfin, Münih'te Hapoel Tel Aviv'i mağlup etti	AA	https://www.aa.com.tr/tr/spor/fenerbahce-tarfin-munihte-hapoel-tel-avivi-maglup-etti/4160609
-2026-12-16	Spor	Satrançta milli takım belirleme kriterleri yenilendi	AA	https://www.aa.com.tr/tr/spor/satrancta-milli-takim-belirleme-kriterleri-yenilendi/4160567
-2026-12-15	Spor	Anadolu Efes, Sırbistan temsilcisi Partizan'ı 89-76 yendi	AA	https://www.aa.com.tr/tr/spor/anadolu-efes-sirbistan-temsilcisi-partizani-89-76-yendi/4160446
+2026-12-16	Politika	İstanbul'da 29 yıl sonra bir ilk: Ömerli Barajı'nda kapaklar açıldı	NTV	https://www.ntv.com.tr/turkiye/video-istanbulda-29-yil-sonra-bir-ilk-omerli-barajinda-kapaklar-acildi-1755783
+2026-12-16	Ekonomi	Esnafın dijital dönüşümü için yeni yol haritası çiziliyor	AA	https://www.aa.com.tr/tr/ekonomi/esnafin-dijital-donusumu-icin-yeni-yol-haritasi-ciziliyor/4160949
+2026-12-16	Ekonomi	Japonya Merkez Bankasının faiz artırımlarının küresel likidite dengelerini değiştirmesi bekleniyor	AA	https://www.aa.com.tr/tr/ekonomi/japonya-merkez-bankasinin-faiz-artirimlarinin-kuresel-likidite-dengelerini-degistirmesi-bekleniyor-/4160946
+2026-12-16	Ekonomi	Yeni nesil ödeme kaydedici cihazlarda işlemler dijitalleşiyor	AA	https://www.aa.com.tr/tr/ekonomi/yeni-nesil-odeme-kaydedici-cihazlarda-islemler-dijitallesiyor/4160934
+2026-12-16	Ekonomi	İSO Başkanı Dalgakıran, iç talep ve yatırımlarda iyileşme için 2027'nin ikinci yarısına işaret etti	AA	https://www.aa.com.tr/tr/ekonomi/iso-baskani-dalgakiran-ic-talep-ve-yatirimlarda-iyilesme-icin-2027nin-ikinci-yarisina-isaret-etti/4160916
+2026-12-16	Ekonomi	Perakende ticaretteki ihlaller için 2027'de uygulanacak idari para cezaları belirlendi	AA	https://www.aa.com.tr/tr/ekonomi/perakende-ticaretteki-ihlaller-icin-2027de-uygulanacak-idari-para-cezalari-belirlendi/4160913
+2026-12-16	Ekonomi	10 soruda "doğal gazda kademeli tarife"	AA	https://www.aa.com.tr/tr/ekonomi/10-soruda-dogal-gazda-kademeli-tarife/4160912
+2026-12-16	Dünya	Hindistan'ın doğusundaki kömür madenindeki patlamada hayatını kaybedenlerin sayısı 18'e çıktı	AA	https://www.aa.com.tr/tr/dunya/hindistanin-dogusundaki-komur-madenindeki-patlamada-hayatini-kaybedenlerin-sayisi-18e-cikti/4160932
+2026-12-16	Dünya	Küba Devlet Başkanı Diaz-Canel, Kolombiya'nın diplomatik ilişkileri kesme kararını reddetti	AA	https://www.aa.com.tr/tr/dunya/kuba-devlet-baskani-diaz-canel-kolombiyanin-diplomatik-iliskileri-kesme-kararini-reddetti/4160920
+2026-12-16	Dünya	Eski İsrailli Bakan Saar'dan, evinin önünde protesto edilen Bakan Lazimi'ye "Siz de bize yapmıştınız" yanıtı	AA	https://www.aa.com.tr/tr/dunya/eski-israilli-bakan-saardan-evinin-onunde-protesto-edilen-bakan-lazimiye-siz-de-bize-yapmistiniz-yaniti/4160900
+2026-12-16	Dünya	Sudan'da ordunun ilerleyişi ve HDK'den ayrılmalar savaşın seyrini değiştiriyor	AA	https://www.aa.com.tr/tr/dunya/sudanda-ordunun-ilerleyisi-ve-hdkden-ayrilmalar-savasin-seyrini-degistiriyor/4160889
+2026-12-16	Dünya	Almanya, Filistin gösterilerini görüntüleyen gazeteciyi "kamu tehdidi" gerekçesiyle sınır dışı ediyor	AA	https://www.aa.com.tr/tr/dunya/almanya-filistin-gosterilerini-goruntuleyen-gazeteciyi-kamu-tehdidi-gerekcesiyle-sinir-disi-ediyor/4160887
+2026-12-16	Dünya	Belçika'da başörtüsü nedeniyle ayrımcılığa uğrayan sanatçının 3 yıllık hukuk mücadelesi zaferle sonuçlandı	AA	https://www.aa.com.tr/tr/dunya/belcikada-basortusu-nedeniyle-ayrimciliga-ugrayan-sanatcinin-3-yillik-hukuk-mucadelesi-zaferle-sonuclandi/4160886
+2026-12-16	Spor	Fenerbahçe Medicana, CEV Şampiyonlar Ligi'nde yarın Numia Vero Volley'e konuk olacak	AA	https://www.aa.com.tr/tr/spor/fenerbahce-medicana-cev-sampiyonlar-liginde-yarin-numia-vero-volleye-konuk-olacak/4160971
+2026-12-16	Spor	Milli atlet İsmail Nezir'e göre Avrupa Oyunları'nda başarı için destek önemli	AA	https://www.aa.com.tr/tr/spor/milli-atlet-ismail-nezire-gore-avrupa-oyunlarinda-basari-icin-destek-onemli/4160899
+2026-12-16	Spor	Premier Lig'e kümede kalma hedefiyle başlayan Hull City üst sıraları zorluyor	AA	https://www.aa.com.tr/tr/spor/premier-lige-kumede-kalma-hedefiyle-baslayan-hull-city-ust-siralari-zorluyor-/4160897
+2026-12-16	Spor	Trabzonspor, Avrupa kupalarında 163. maçına çıkacak	AA	https://www.aa.com.tr/tr/spor/trabzonspor-avrupa-kupalarinda-163-macina-cikacak/4160891
+2026-12-16	Spor	VakıfBank, CEV Kadınlar Şampiyonlar Ligi'nde yarın Polonya ekibi Uni Opole'yi ağırlayacak	AA	https://www.aa.com.tr/tr/spor/vakifbank-cev-kadinlar-sampiyonlar-liginde-yarin-polonya-ekibi-uni-opoleyi-agirlayacak/4160884
+2026-12-16	Spor	UEFA Konferans Ligi'nde 6. hafta maçları yarın yapılacak	AA	https://www.aa.com.tr/tr/spor/uefa-konferans-liginde-6-hafta-maclari-yarin-yapilacak/4160872
 ```
