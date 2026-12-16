@@ -1,7 +1,7 @@
 ## metadata
 market: bist
 symbols: XU100
-timestamp: 2026-12-15T20:36:11.655201
+timestamp: 2026-12-16T07:23:20.419838
 source: yfinance
 successful_count: 1
 failed_count: 0
@@ -11,12 +11,11 @@ timeframe: 1d
 ## stocks
 ```tsv
 symbol	name	close	change	volume	additional_indicators
-BINHO	BINHO	3.03	-5.9	23429862	{}
-MAVI	MAVI	26.28	-5.26	9629450	{}
-VAKBN	VAKBN	27.24	-3.88	78513420	{}
-TCKRC	TCKRC	107.7	-3.84	1711901	{}
-CVKMD	CVKMD	10.85	-3.81	30981719	{}
-CWENE	CWENE	16.22	-3.8	18106761	{}
-HALKB	HALKB	35.9	-3.44	20605825	{}
+BINHO	BINHO	3.04	-5.59	1095564	{}
+CWENE	CWENE	15.97	-5.28	1734862	{}
+MAVI	MAVI	26.44	-4.69	326127	{}
+CVKMD	CVKMD	10.8	-4.26	1175147	{}
+VAKBN	VAKBN	27.42	-3.25	2879198	{}
+TCKRC	TCKRC	108.5	-3.12	52585	{}
 ```
-total_count: 7
+total_count: 6
