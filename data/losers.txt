@@ -1,7 +1,7 @@
 ## metadata
 market: bist
 symbols: XU100
-timestamp: 2026-12-16T13:20:17.337573
+timestamp: 2026-12-16T14:15:38.605680
 source: yfinance
 successful_count: 1
 failed_count: 0
@@ -11,8 +11,14 @@ timeframe: 1d
 ## stocks
 ```tsv
 symbol	name	close	change	volume	additional_indicators
-TCKRC	TCKRC	103.2	-4.18	1601690	{}
-BIMAS	BIMAS	383	-3.22	6431690	{}
-DOAS	DOAS	106	-3.02	464299	{}
+TCKRC	TCKRC	102.5	-4.83	1807594	{}
+CANTE	CANTE	0.78	-3.7	115332380	{}
+BIMAS	BIMAS	381.25	-3.66	7014416	{}
+DOAS	DOAS	105.4	-3.57	525873	{}
+VESTL	VESTL	12.01	-3.53	2758576	{}
+ZOREN	ZOREN	1.15	-3.36	18660160	{}
+KARSN	KARSN	6.15	-3.3	5809441	{}
+EGGUB	EGGUB	71.8	-3.17	395378	{}
+ASTOR	ASTOR	150.5	-3.03	19630340	{}
 ```
-total_count: 3
+total_count: 9

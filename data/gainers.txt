@@ -1,7 +1,7 @@
 ## metadata
 market: bist
 symbols: XU100
-timestamp: 2026-12-16T13:20:17.337375
+timestamp: 2026-12-16T14:15:38.605215
 source: yfinance
 successful_count: 1
 failed_count: 0
@@ -11,10 +11,8 @@ timeframe: 1d
 ## stocks
 ```tsv
 symbol	name	close	change	volume	additional_indicators
-DOHOL	DOHOL	18.31	9.97	38917904	{}
-ALTNY	ALTNY	11	6.08	29295000	{}
-CWENE	CWENE	17.04	5.06	37408299	{}
-TTRAK	TTRAK	333.25	4.14	504165	{}
-ANSGR	ANSGR	21.2	3.11	2171316	{}
+DOHOL	DOHOL	18.31	9.97	39292583	{}
+ALTNY	ALTNY	10.91	5.21	30550543	{}
+TTRAK	TTRAK	333.25	4.14	526025	{}
 ```
-total_count: 5
+total_count: 3
