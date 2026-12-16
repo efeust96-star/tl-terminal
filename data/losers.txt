@@ -1,7 +1,7 @@
 ## metadata
 market: bist
 symbols: XU100
-timestamp: 2026-12-16T10:13:48.483973
+timestamp: 2026-12-16T11:06:10.795951
 source: yfinance
 successful_count: 1
 failed_count: 0
@@ -11,6 +11,10 @@ timeframe: 1d
 ## stocks
 ```tsv
 symbol	name	close	change	volume	additional_indicators
-CWENE	CWENE	15.55	-4.13	11430516	{}
+HEKTS	HEKTS	1.39	-3.47	45911752	{}
+ODAS	ODAS	3.49	-3.32	6639524	{}
+KARSN	KARSN	6.15	-3.3	3826004	{}
+DOAS	DOAS	105.8	-3.2	319728	{}
+GUBRF	GUBRF	257.75	-3.1	1192672	{}
 ```
-total_count: 1
+total_count: 5
