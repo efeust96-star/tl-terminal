@@ -1,7 +1,7 @@
 ## metadata
 market: bist
 symbols: XU100
-timestamp: 2026-12-16T08:54:43.625819
+timestamp: 2026-12-16T09:21:07.165291
 source: yfinance
 successful_count: 1
 failed_count: 0
@@ -11,7 +11,7 @@ timeframe: 1d
 ## stocks
 ```tsv
 symbol	name	close	change	volume	additional_indicators
-CWENE	CWENE	15.6	-3.82	9026588	{}
-CVKMD	CVKMD	10.51	-3.13	7955944	{}
+CWENE	CWENE	15.55	-4.13	9873727	{}
+ASTOR	ASTOR	150	-3.35	11535641	{}
 ```
 total_count: 2

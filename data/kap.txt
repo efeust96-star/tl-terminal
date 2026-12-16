@@ -1,10 +1,10 @@
 ## metadata
 source: KAP bildirimleri (kap.org.tr), scripts/kapnews.py; özet KAP'taki bildirim özetidir
-updated: 2026-12-16 11:50 Istanbul
+updated: 2026-12-16 12:18 Istanbul
 ## data
 ```tsv
 date	code	type	summary	source	url
-2026-12-16	DYBNK	Finansman	TRFDBNK62711 ISIN Kodlu Değişken Faizli Borçlanma Aracımızın Kupon Ödemesine İlişkin Açıklama	KAP	https://www.kap.org.tr/tr/Bildirim/1712233
+2026-12-16	DYBNK	Finansman	TRFDBNK62711 ISIN Kodlu Değişken Faizli Borçlanma Aracımızın Kupon Ödemesine İlişkin Açıklama (+1 bildirim)	KAP	https://www.kap.org.tr/tr/Bildirim/1712240
 2026-12-16	TMKS	Finansman	TMKŞ Tarfin Birinci Varlık Finansmanı Fonu (TRPTMKTK2615) Kısmi Ödeme Bildirimi	KAP	https://www.kap.org.tr/tr/Bildirim/1712221
 2026-12-16	ISMEN	Finansman	16.12.2026 Vadeli Borçlanma Aracının İtfası	KAP	https://www.kap.org.tr/tr/Bildirim/1712216
 2026-12-16	REEDR	Yönetim	Esas Sözleşme Tadil Maddesi SPK Başvurusu	KAP	https://www.kap.org.tr/tr/Bildirim/1712208

@@ -1,10 +1,11 @@
 ## metadata
 source: KAP www.kap.org.tr (disclosure/members/byCriteria, BIST şirketleri)
 window: son 7 gün
-updated: 2026-12-16 11:50 Istanbul
+updated: 2026-12-16 12:17 Istanbul
 ## data
 ```tsv
 time	code	company	subject	summary	class	category	period	late	corrective	attach	index
+2026-12-16 11:55	DYBNK	D YATIRIM BANKASI A.Ş.	Pay Dışında Sermaye Piyasası Aracı İşlemlerine İlişkin Bildirim (Faiz İçeren)	TRFDBNK62711 ISIN Kodlu Değişken Faizli Borçlanma Aracımızın Kupon Ödemesine İlişkin Açıklama	Özel durum	STT	-				1712240
 2026-12-16 11:48	DYBNK	D YATIRIM BANKASI A.Ş.	Pay Dışında Sermaye Piyasası Aracı İşlemlerine İlişkin Bildirim (Faiz İçeren)	TRFDBNK62711 ISIN Kodlu Değişken Faizli Borçlanma Aracımızın Kupon Ödemesine İlişkin Açıklama	Özel durum	STT	-				1712233
 2026-12-16 11:44	TMKS	BİRLEŞİK İPOTEK FİNANSMANI A.Ş.	Pay Dışında Sermaye Piyasası Aracı İşlemlerine İlişkin Bildirim (Faiz İçeren)	TMKŞ Tarfin Birinci Varlık Finansmanı Fonu (TRPTMKTK2615) Kısmi Ödeme Bildirimi	Özel durum	STT	-			1	1712221
 2026-12-16 11:41	ISMEN,IYM	İŞ YATIRIM MENKUL DEĞERLER A.Ş.	Pay Dışında Sermaye Piyasası Aracı İşlemlerine İlişkin Bildirim (Faiz İçeren)	16.12.2026 Vadeli Borçlanma Aracının İtfası	Özel durum	STT	-				1712216
@@ -1024,9 +1025,4 @@ time	code	company	subject	summary	class	category	period	late	corrective	attach	i
 2026-12-09 14:00	VKFYO	VAKIF MENKUL KIYMET YATIRIM ORTAKLIĞI A.Ş.	Özel Durum Açıklaması (Genel)	Şirketimizin BİAŞ'da oluşan ağırlıklı ortalama fiyatın, pay başına net aktif değerin 2 katını aşması sebebiyle yapılan açıklamadır.	Özel durum	ODA	-			2	1709225
 2026-12-09 13:16	OTOSR	OTOSOR OTOMOTİV A.Ş.	Pay Dışında Sermaye Piyasası Aracı İşlemlerine İlişkin Bildirim (Faiz İçeren)	TRSOTSRA2715 ISIN Kodlu Tahvilin 4.Kupon Ödemesinin Gerçekleştirilmesi	Özel durum	STT	-				1709203
 2026-12-09 13:10	CEMTS	ÇEMTAŞ ÇELİK MAKİNA SANAYİ VE TİCARET A.Ş.	Şirket Genel Bilgi Formu		Diğer	STT	-				1709202
-2026-12-09 12:35	DOFRB	DOF ROBOTİK SANAYİ A.Ş.	Şirket Genel Bilgi Formu		Diğer	STT	-				1709192
-2026-12-09 12:32		KAMUYU AYDINLATMA PLATFORMU	Pay Alım Satım Bildirimi	Pay Alım Satım Bildirimi	Borsa/kurum	ODA	-			1	1709191
-2026-12-09 12:24		KATILIM EMEKLİLİK VE HAYAT A.Ş	Pay Alım Satım Bildirimi	Pay Sahipliği Hakkında	Özel durum	ODA	-				1709186
-2026-12-09 12:14	FBB,FBBNK	FİBABANKA A.Ş.	Pay Dışında Sermaye Piyasası Aracı İşlemlerine İlişkin Bildirim (Faiz İçeren)	İlave Ana Sermayeye Dahil Edilecek Borçlanma Aracına İlişkin 31. Kupon Faiz Ödemesi	Özel durum	STT	-				1709184
-2026-12-09 11:59	TMKS	BİRLEŞİK İPOTEK FİNANSMANI A.Ş.	Pay Dışında Sermaye Piyasası Aracı İşlemlerine İlişkin Bildirim (Faiz İçeren)	TMKŞ Fair Finansman İkinci Varlık Finansmanı Fonu'nun TRPTMF2A2622 ISIN kodlu ihracının derecelendirme notu "kısmi temerrüt (FD)" olarak güncellenmiştir.	Özel durum	STT	-				1709178
 ```

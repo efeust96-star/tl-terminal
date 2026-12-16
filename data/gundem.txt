@@ -1,31 +1,25 @@
 ## metadata
 source: yayıncıların RSS akışları (AA, NTV, BBC Türkçe, Cumhuriyet, Milliyet, Yeni Şafak, Sabah); başlık ve bağlantı yayıncınındır
-updated: 2026-12-16 11:55 Istanbul
+updated: 2026-12-16 12:21 Istanbul
 ## data
 ```tsv
 date	category	headline	source	url
-2026-12-16	Politika	Küba Devlet Başkanı Diaz-Canel: Kolombiya hükümetinin adımı haksız ve düşmanca	Cumhuriyet	https://www.cumhuriyet.com.tr/siyaset/kuba-devlet-baskani-diaz-canel-kolombiya-hukumetinin-adimi-haksiz-ve-dusmanca-2565382
+2026-12-16	Politika	Danıştay'dan emekli askerler lehine kritik karar: 'Orduevi' yasağının dayanağı iptal edildi	Cumhuriyet	https://www.cumhuriyet.com.tr/siyaset/danistay-dan-emekli-askerler-lehine-kritik-karar-orduevi-yasaginin-dayanagi-iptal-edildi-2565394
+2026-12-16	Politika	Beş kişi hayatını kaybetmişti. Maltepe'deki bina faciasında istenen ceza belli oldu	NTV	https://www.ntv.com.tr/turkiye/galeri-bes-kisi-hayatini-kaybetmisti-maltepedeki-bina-faciasinda-istenen-ceza-belli-oldu-1755798
 2026-12-16	Politika	Son dakika deprem mi oldu? Az önce deprem nerede oldu? İstanbul, Ankara, İzmir ve il il AFAD son depremler 16 Aralık 2026	NTV	https://www.ntv.com.tr/turkiye/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-izmir-ve-il-il-afad-son-depremler-16-aralik-2026-1755708
+2026-12-16	Politika	Küba Devlet Başkanı Diaz-Canel: Kolombiya hükümetinin adımı haksız ve düşmanca	Cumhuriyet	https://www.cumhuriyet.com.tr/siyaset/kuba-devlet-baskani-diaz-canel-kolombiya-hukumetinin-adimi-haksiz-ve-dusmanca-2565382
 2026-12-16	Politika	Hrant Dink cinayetinde flaş gelişme... Aile savcılığa rapor sundu: 'Ogün Samast’ın tek başına yapmadığını tespit ettik'	Cumhuriyet	https://www.cumhuriyet.com.tr/siyaset/hrant-dink-cinayetinde-flas-gelisme-aile-savciliga-rapor-sundu-ogun-samast-in-tek-basina-yapmadigini-tespit-ettik-2565375
-2026-12-16	Politika	Saadet Partisi’nden 'imza kampanyası' sonrası yeni hamle: Mitingler başlıyor	Cumhuriyet	https://www.cumhuriyet.com.tr/siyaset/saadet-partisi-nden-imza-kampanyasi-sonrasi-yeni-hamle-mitingler-basliyor-2565372
 2026-12-16	Politika	Kaşif Kozinoğlu soruşturması. Oyuncu Erdem Ergüney ve Adnan Erdoğan gözaltına alındı	NTV	https://www.ntv.com.tr/turkiye/galeri-kasif-kozinoglu-sorusturmasi-oyuncu-erdem-erguney-ve-adnan-erdogan-gozaltina-alindi-1755762
-2026-12-16	Politika	İstanbul'da 29 yıl sonra bir ilk: Ömerli Barajı'nda kapaklar açıldı	NTV	https://www.ntv.com.tr/turkiye/video-istanbulda-29-yil-sonra-bir-ilk-omerli-barajinda-kapaklar-acildi-1755783
-2026-12-16	Ekonomi	Esnafın dijital dönüşümü için yeni yol haritası çiziliyor	AA	https://www.aa.com.tr/tr/ekonomi/esnafin-dijital-donusumu-icin-yeni-yol-haritasi-ciziliyor/4160949
-2026-12-16	Ekonomi	Japonya Merkez Bankasının faiz artırımlarının küresel likidite dengelerini değiştirmesi bekleniyor	AA	https://www.aa.com.tr/tr/ekonomi/japonya-merkez-bankasinin-faiz-artirimlarinin-kuresel-likidite-dengelerini-degistirmesi-bekleniyor-/4160946
-2026-12-16	Ekonomi	Yeni nesil ödeme kaydedici cihazlarda işlemler dijitalleşiyor	AA	https://www.aa.com.tr/tr/ekonomi/yeni-nesil-odeme-kaydedici-cihazlarda-islemler-dijitallesiyor/4160934
-2026-12-16	Ekonomi	İSO Başkanı Dalgakıran, iç talep ve yatırımlarda iyileşme için 2027'nin ikinci yarısına işaret etti	AA	https://www.aa.com.tr/tr/ekonomi/iso-baskani-dalgakiran-ic-talep-ve-yatirimlarda-iyilesme-icin-2027nin-ikinci-yarisina-isaret-etti/4160916
-2026-12-16	Ekonomi	Perakende ticaretteki ihlaller için 2027'de uygulanacak idari para cezaları belirlendi	AA	https://www.aa.com.tr/tr/ekonomi/perakende-ticaretteki-ihlaller-icin-2027de-uygulanacak-idari-para-cezalari-belirlendi/4160913
-2026-12-16	Ekonomi	10 soruda "doğal gazda kademeli tarife"	AA	https://www.aa.com.tr/tr/ekonomi/10-soruda-dogal-gazda-kademeli-tarife/4160912
+2026-12-16	Dünya	İsrail basını: Netanyahu askeri yetkilileri siyasi nedenlerle İran'a saldırmayı reddetmekle suçladı	AA	https://www.aa.com.tr/tr/dunya/israil-basini-netanyahu-askeri-yetkilileri-siyasi-nedenlerle-irana-saldirmayi-reddetmekle-sucladi/4160981
+2026-12-16	Dünya	ABD'de seçmenlerin yüzde 62'si, İran'a saldırıların soruşturulmasını istiyor	AA	https://www.aa.com.tr/tr/dunya/abdde-secmenlerin-yuzde-62si-irana-saldirilarin-sorusturulmasini-istiyor/4160980
+2026-12-16	Dünya	Suriye ve Suudi Arabistan arasında karşılıklı askeri eğitimler başlayacak	AA	https://www.aa.com.tr/tr/dunya/suriye-ve-suudi-arabistan-arasinda-karsilikli-askeri-egitimler-baslayacak/4160976
 2026-12-16	Dünya	Hindistan'ın doğusundaki kömür madenindeki patlamada hayatını kaybedenlerin sayısı 18'e çıktı	AA	https://www.aa.com.tr/tr/dunya/hindistanin-dogusundaki-komur-madenindeki-patlamada-hayatini-kaybedenlerin-sayisi-18e-cikti/4160932
 2026-12-16	Dünya	Küba Devlet Başkanı Diaz-Canel, Kolombiya'nın diplomatik ilişkileri kesme kararını reddetti	AA	https://www.aa.com.tr/tr/dunya/kuba-devlet-baskani-diaz-canel-kolombiyanin-diplomatik-iliskileri-kesme-kararini-reddetti/4160920
 2026-12-16	Dünya	Eski İsrailli Bakan Saar'dan, evinin önünde protesto edilen Bakan Lazimi'ye "Siz de bize yapmıştınız" yanıtı	AA	https://www.aa.com.tr/tr/dunya/eski-israilli-bakan-saardan-evinin-onunde-protesto-edilen-bakan-lazimiye-siz-de-bize-yapmistiniz-yaniti/4160900
-2026-12-16	Dünya	Sudan'da ordunun ilerleyişi ve HDK'den ayrılmalar savaşın seyrini değiştiriyor	AA	https://www.aa.com.tr/tr/dunya/sudanda-ordunun-ilerleyisi-ve-hdkden-ayrilmalar-savasin-seyrini-degistiriyor/4160889
-2026-12-16	Dünya	Almanya, Filistin gösterilerini görüntüleyen gazeteciyi "kamu tehdidi" gerekçesiyle sınır dışı ediyor	AA	https://www.aa.com.tr/tr/dunya/almanya-filistin-gosterilerini-goruntuleyen-gazeteciyi-kamu-tehdidi-gerekcesiyle-sinir-disi-ediyor/4160887
-2026-12-16	Dünya	Belçika'da başörtüsü nedeniyle ayrımcılığa uğrayan sanatçının 3 yıllık hukuk mücadelesi zaferle sonuçlandı	AA	https://www.aa.com.tr/tr/dunya/belcikada-basortusu-nedeniyle-ayrimciliga-ugrayan-sanatcinin-3-yillik-hukuk-mucadelesi-zaferle-sonuclandi/4160886
+2026-12-16	Spor	Fenerbahçe Tarfin, Almanya'nın Münih kentinde yarın Maccabi Tel Aviv'i ağırlayacak	AA	https://www.aa.com.tr/tr/spor/fenerbahce-tarfin-almanyanin-munih-kentinde-yarin-maccabi-tel-avivi-agirlayacak/4161011
 2026-12-16	Spor	Fenerbahçe Medicana, CEV Şampiyonlar Ligi'nde yarın Numia Vero Volley'e konuk olacak	AA	https://www.aa.com.tr/tr/spor/fenerbahce-medicana-cev-sampiyonlar-liginde-yarin-numia-vero-volleye-konuk-olacak/4160971
 2026-12-16	Spor	Milli atlet İsmail Nezir'e göre Avrupa Oyunları'nda başarı için destek önemli	AA	https://www.aa.com.tr/tr/spor/milli-atlet-ismail-nezire-gore-avrupa-oyunlarinda-basari-icin-destek-onemli/4160899
 2026-12-16	Spor	Premier Lig'e kümede kalma hedefiyle başlayan Hull City üst sıraları zorluyor	AA	https://www.aa.com.tr/tr/spor/premier-lige-kumede-kalma-hedefiyle-baslayan-hull-city-ust-siralari-zorluyor-/4160897
 2026-12-16	Spor	Trabzonspor, Avrupa kupalarında 163. maçına çıkacak	AA	https://www.aa.com.tr/tr/spor/trabzonspor-avrupa-kupalarinda-163-macina-cikacak/4160891
 2026-12-16	Spor	VakıfBank, CEV Kadınlar Şampiyonlar Ligi'nde yarın Polonya ekibi Uni Opole'yi ağırlayacak	AA	https://www.aa.com.tr/tr/spor/vakifbank-cev-kadinlar-sampiyonlar-liginde-yarin-polonya-ekibi-uni-opoleyi-agirlayacak/4160884
-2026-12-16	Spor	UEFA Konferans Ligi'nde 6. hafta maçları yarın yapılacak	AA	https://www.aa.com.tr/tr/spor/uefa-konferans-liginde-6-hafta-maclari-yarin-yapilacak/4160872
 ```
