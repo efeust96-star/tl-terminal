@@ -1,10 +1,10 @@
 ## metadata
 source: KAP bildirimleri (kap.org.tr), scripts/kapnews.py; özet KAP'taki bildirim özetidir
-updated: 2026-12-17 11:50 Istanbul
+updated: 2026-12-17 12:07 Istanbul
 ## data
 ```tsv
 date	code	type	summary	source	url
-2026-12-17	VAKVK	Finansman	TRDVVRK32751 ISIN Kodlu Yurtiçi Kira Sertifikası İhracının Satışının Tamamlanması (+1 bildirim)	KAP	https://www.kap.org.tr/tr/Bildirim/1713029
+2026-12-17	VAKVK	Finansman	TRDVVRK32744 ISIN Kodlu Yurtiçi Kira Sertifikası İhracının Satışının Tamamlanması (+2 bildirim)	KAP	https://www.kap.org.tr/tr/Bildirim/1713032
 2026-12-17	KLVKS	Finansman	TRDKLVK92710 ISIN Kodlu Yurtiçi Kira Sertifikalarının Kupon Ödemesinin Gerçekleştirilmesi (+1 bildirim)	KAP	https://www.kap.org.tr/tr/Bildirim/1713021
 2026-12-17	TEBFA	Finansman	Nitelikli Yatırımcıya Borçlanma Aracı İhracı	KAP	https://www.kap.org.tr/tr/Bildirim/1713016
 2026-12-17	ICUGS	Yönetim	Esas Sözleşme	KAP	https://www.kap.org.tr/tr/Bildirim/1713014
