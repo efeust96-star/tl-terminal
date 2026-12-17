@@ -1,21 +1,21 @@
 ## metadata
 market: us
 symbols: ARKK, XBI, ITA, KRE, XHB, TAN, ICLN, URA, LIT, COPX
-timestamp: 2026-12-17T16:59:55.330562
+timestamp: 2026-12-17T17:27:46.410748
 source: yfinance
 successful_count: 10
 failed_count: 0
 ## data
 ```tsv
 symbol	name	market	currency	current_price	volume	pe_ratio	dividend_yield	week_52_high	week_52_low	avg_volume
-ARKK	ARK Innovation ETF	us	USD	74.2	1995388	39.18	0	94.82	62.685	5174996
-XBI	State Street SPDR S&P Biotech E	us	USD	161.475	2907936		0.34	169.89	118.19	9101511
-ITA	iShares U.S. Aerospace & Defens	us	USD	71.202	804059	29.26	0.26	85.5333	65.7867	2425947
-KRE	State Street SPDR S&P Regional 	us	USD	61.515	17076808	10.41	2.32	78.35	59.88	18320492
-XHB	State Street SPDR S&P Homebuild	us	USD	95.765	770635	18.52	1.06	123.13	91.87	2083773
-TAN	Invesco Solar ETF	us	USD	38.35	252512	15.49	0	75.6	33.15	1382704
-ICLN	iShares Global Clean Energy ETF	us	USD	14.89	2080609	18.89	1.23	23.78	13.7	5548052
-URA	Global X Uranium ETF	us	USD	29.435	1407099	18.72	6.98	62.28	25.97	4313360
-LIT	Global X Lithium & Battery Tech	us	USD	55.68	39557	13.86	0.89	91.98	50.77	192106
-COPX	Global X Copper Miners ETF	us	USD	60.77	2210946	10.75	3.09	99.99	54.62	3065307
+ARKK	ARK Innovation ETF	us	USD	74.21	2305175	39.18	0	94.82	62.685	5174996
+XBI	State Street SPDR S&P Biotech E	us	USD	161.53	3212031		0.34	169.89	118.19	9101511
+ITA	iShares U.S. Aerospace & Defens	us	USD	71.01	898437	29.18	0.26	85.5333	65.7867	2425947
+KRE	State Street SPDR S&P Regional 	us	USD	61.55	18071032	10.42	2.32	78.35	59.88	18320492
+XHB	State Street SPDR S&P Homebuild	us	USD	95.85	895531	18.54	1.06	123.13	91.87	2083773
+TAN	Invesco Solar ETF	us	USD	38.1325	265781	15.4	0	75.6	33.15	1382704
+ICLN	iShares Global Clean Energy ETF	us	USD	14.84	2548790	18.83	1.23	23.78	13.7	5548052
+URA	Global X Uranium ETF	us	USD	29.47	1518596	18.75	6.98	62.28	25.97	4313360
+LIT	Global X Lithium & Battery Tech	us	USD	55.61	60888	13.84	0.89	91.98	50.77	192106
+COPX	Global X Copper Miners ETF	us	USD	61.12	2663743	10.81	3.09	99.99	54.62	3065307
 ```
