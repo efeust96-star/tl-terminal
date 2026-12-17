@@ -1,18 +1,18 @@
 ## metadata
 market: fx
 symbols: USD, EUR, GBP, CHF, JPY, gram-altin, BRENT
-timestamp: 2026-12-17T09:32:02.337784
+timestamp: 2026-12-17T10:03:05.711805
 source: yfinance
 successful_count: 7
 failed_count: 0
 ## data
 ```tsv
 symbol	name	last	as_of
-USD	USD	51.225	2026-12-17
-EUR	EUR	55.0498	2026-12-17
-GBP	GBP	65.6093	2026-12-17
-CHF	CHF	59.0144	2026-12-17
+USD	USD	51.3026	2026-12-17
+EUR	EUR	55.0234	2026-12-17
+GBP	GBP	65.5857	2026-12-17
+CHF	CHF	59.0357	2026-12-17
 JPY	JPY	0.3167	2026-12-17
-gram-altin	gram-altin	6091.3011	2026-12-17
-BRENT	BRENT	85.95	2026-12-17
+gram-altin	gram-altin	6101.0235	2026-12-17
+BRENT	BRENT	85.87	2026-12-17
 ```

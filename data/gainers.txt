@@ -1,7 +1,7 @@
 ## metadata
 market: bist
 symbols: XU100
-timestamp: 2026-12-17T09:10:49.803122
+timestamp: 2026-12-17T10:04:25.435202
 source: yfinance
 successful_count: 1
 failed_count: 0
@@ -11,9 +11,17 @@ timeframe: 1d
 ## stocks
 ```tsv
 symbol	name	close	change	volume	additional_indicators
-BRYAT	BRYAT	1233	5.47	50188	{}
-KORDS	KORDS	2.26	5.12	7800777	{}
-SASA	SASA	1.26	3.28	216859849	{}
-TUPRS	TUPRS	334.75	3.08	8337204	{}
+KORDS	KORDS	2.27	5.58	12691077	{}
+CWENE	CWENE	15.72	4.8	16686118	{}
+BRYAT	BRYAT	1220	4.36	62764	{}
+TRMET	TRMET	102.1	3.71	1368625	{}
+TUPRS	TUPRS	336	3.46	9953484	{}
+GUBRF	GUBRF	265.25	3.41	937450	{}
+TOASO	TOASO	288.25	3.41	1750987	{}
+TRENJ	TRENJ	71.1	3.34	396004	{}
+ASTOR	ASTOR	153.4	3.3	13759250	{}
+SASA	SASA	1.26	3.28	242211182	{}
+FROTO	FROTO	62.3	3.15	9055040	{}
+OBAMS	OBAMS	3.01	3.08	3356967	{}
 ```
-total_count: 4
+total_count: 12
