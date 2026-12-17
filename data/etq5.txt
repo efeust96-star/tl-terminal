@@ -1,21 +1,21 @@
 ## metadata
 market: us
 symbols: ARKK, XBI, ITA, KRE, XHB, TAN, ICLN, URA, LIT, COPX
-timestamp: 2026-12-17T15:18:01.485453
+timestamp: 2026-12-17T15:57:51.328682
 source: yfinance
 successful_count: 10
 failed_count: 0
 ## data
 ```tsv
 symbol	name	market	currency	current_price	volume	pe_ratio	dividend_yield	week_52_high	week_52_low	avg_volume
-ARKK	ARK Innovation ETF	us	USD	74.29	1259474	39.22	0	94.82	62.685	5174996
-XBI	State Street SPDR S&P Biotech E	us	USD	161.09	1449261		0.34	169.89	118.19	9101511
-ITA	iShares U.S. Aerospace & Defens	us	USD	71.18	201010	29.25	0.26	85.5333	65.7867	2425947
-KRE	State Street SPDR S&P Regional 	us	USD	61.245	10977825	10.37	2.32	78.35	59.88	18320492
-XHB	State Street SPDR S&P Homebuild	us	USD	95.405	375637	18.45	1.06	123.13	91.87	2083773
-TAN	Invesco Solar ETF	us	USD	38.05	122441	15.37	0	75.6	33.15	1382704
-ICLN	iShares Global Clean Energy ETF	us	USD	14.8	338777	18.78	1.23	23.78	13.7	5548052
-URA	Global X Uranium ETF	us	USD	29.57	782296	18.81	6.98	62.28	25.97	4313360
-LIT	Global X Lithium & Battery Tech	us	USD	55.245	13422	13.75	0.89	91.98	50.77	192106
-COPX	Global X Copper Miners ETF	us	USD	60.6764	1097637	10.73	3.09	99.99	54.62	3065307
+ARKK	ARK Innovation ETF	us	USD	73.8	1657397	38.97	0	94.82	62.685	5174996
+XBI	State Street SPDR S&P Biotech E	us	USD	160.49	2174963		0.34	169.89	118.19	9101511
+ITA	iShares U.S. Aerospace & Defens	us	USD	70.935	391503	29.15	0.26	85.5333	65.7867	2425947
+KRE	State Street SPDR S&P Regional 	us	USD	61.42	14158571	10.4	2.32	78.35	59.88	18320492
+XHB	State Street SPDR S&P Homebuild	us	USD	95.15	595288	18.4	1.06	123.13	91.87	2083773
+TAN	Invesco Solar ETF	us	USD	38.13	183075	15.4	0	75.6	33.15	1382704
+ICLN	iShares Global Clean Energy ETF	us	USD	14.835	591430	18.82	1.23	23.78	13.7	5548052
+URA	Global X Uranium ETF	us	USD	29.465	1032975	18.74	6.98	62.28	25.97	4313360
+LIT	Global X Lithium & Battery Tech	us	USD	55.425	19427	13.8	0.89	91.98	50.77	192106
+COPX	Global X Copper Miners ETF	us	USD	60.775	1517741	10.75	3.09	99.99	54.62	3065307
 ```
