@@ -1,7 +1,7 @@
 ## metadata
 market: bist
 symbols: XU100
-timestamp: 2026-12-18T13:16:41.112529
+timestamp: 2026-12-18T14:08:59.289831
 source: yfinance
 successful_count: 1
 failed_count: 0
@@ -11,9 +11,9 @@ timeframe: 1d
 ## stocks
 ```tsv
 symbol	name	close	change	volume	additional_indicators
-TUPRS	TUPRS	342.25	4.27	14588322	{}
-HEKTS	HEKTS	1.48	4.23	105706818	{}
-TTRAK	TTRAK	354.75	3.65	299970	{}
-SASA	SASA	1.29	3.2	1536829250	{}
+HEKTS	HEKTS	1.49	4.93	138819156	{}
+TUPRS	TUPRS	343	4.49	17641480	{}
+SASA	SASA	1.3	4	1685615386	{}
+FROTO	FROTO	63.5	3	30476855	{}
 ```
 total_count: 4
