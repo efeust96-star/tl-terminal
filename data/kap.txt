@@ -1,9 +1,10 @@
 ## metadata
 source: KAP bildirimleri (kap.org.tr), scripts/kapnews.py; özet KAP'taki bildirim özetidir
-updated: 2026-12-18 19:54 Istanbul
+updated: 2026-12-18 20:10 Istanbul
 ## data
 ```tsv
 date	code	type	summary	source	url
+2026-12-18	ATATP	Özel durum	Ata Temiz Enerji?nin Nuclean ve BA Steel?de %51 Oranında Pay Sahibi Olmasına İlişkin İşlemlerin Tamamlanması	KAP	https://www.kap.org.tr/tr/Bildirim/1713917
 2026-12-18	VERTU	Yönetim	Şirketimiz Yönetim Kurulu Üyeleri Hakkında	KAP	https://www.kap.org.tr/tr/Bildirim/1713911
 2026-12-18	VERUS	Yönetim	Şirketimiz Yönetim Kurulu Üyeleri Hakkında	KAP	https://www.kap.org.tr/tr/Bildirim/1713910
 2026-12-18	PAMEL	Yönetim	Şirketimiz Yönetim Kurulu Üyeleri Hakkında	KAP	https://www.kap.org.tr/tr/Bildirim/1713908
@@ -163,5 +164,4 @@ date	code	type	summary	source	url
 2026-12-16	TGSAS	Ortak işlemi	Yönetim Kurulu Başkanımız Ve Şirket Ortağımız Sayın Serkan LEKE - Pay Alım İşlemi	KAP	https://www.kap.org.tr/tr/Bildirim/1712658
 2026-12-16	YYAPI	Yatırım	Finansal Duran Varlık Edinimi Hakkında	KAP	https://www.kap.org.tr/tr/Bildirim/1712645
 2026-12-16	TEZOL	Yatırım	Güneş Enerjisi Santrali (GES) Yatırımı	KAP	https://www.kap.org.tr/tr/Bildirim/1712642
-2026-12-16	BJKAS	Temettü	01.06.2025 - 31.05.2026 Dönemi Kar Dağıtımı Yapılmaması Hakkında	KAP	https://www.kap.org.tr/tr/Bildirim/1712602
 ```
