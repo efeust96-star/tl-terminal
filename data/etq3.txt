@@ -1,21 +1,21 @@
 ## metadata
 market: us
 symbols: XLRE, SMH, IBIT, GLD, SLV, USO, VUG, VTV, SCHD, MTUM
-timestamp: 2026-12-18T15:12:15.963524
+timestamp: 2026-12-18T15:47:50.152526
 source: yfinance
 successful_count: 10
 failed_count: 0
 ## data
 ```tsv
 symbol	name	market	currency	current_price	volume	pe_ratio	pb_ratio	dividend_yield	week_52_high	week_52_low	avg_volume
-XLRE	State Street Real Estate Select	us	USD	44.575	1666230	31.14		3.3	46.455	39.725	7601131
-SMH	VanEck Semiconductor ETF	us	USD	455.41	1646243	29.61		0.25	671.83	350.31	10257665
-IBIT	iShares Bitcoin Trust ETF	us	USD	25.3941	18880331			0	55.6	24.02	56967711
-GLD	SPDR Gold Shares	us	USD	333.125	2091131		1.96	0	509.7	313.96	9251401
-SLV	iShares Silver Trust	us	USD	38.2899	4318118		1.79	0	109.83	34.48	20116273
-USO	United States Oil Fund	us	USD	136.9	304616	41.42	1.98	0	171.82	67.35	4481230
-VUG	Vanguard Morningstar Growth ETF	us	USD	81.095	1191265	26.33	0.38	0.42	93	69.6333	7868049
-VTV	Vanguard Morningstar Value ETF	us	USD	218.8611	352048	18.41	2.89	1.87	231.99	190.47	3100023
-SCHD	Schwab US Dividend Equity ETF	us	USD	33.9884	4131305	18.33		2.98	36.38	27.28	25806046
-MTUM	iShares MSCI USA Momentum Facto	us	USD	66.48	233182	24.57		0.71	86.3975	57.355	5155307
+XLRE	State Street Real Estate Select	us	USD	44.685	2434969	31.21		3.3	46.455	39.725	7601131
+SMH	VanEck Semiconductor ETF	us	USD	462.14	2671236	30.05		0.25	671.83	350.31	10257665
+IBIT	iShares Bitcoin Trust ETF	us	USD	25.4799	22376229			0	55.6	24.02	56967711
+GLD	SPDR Gold Shares	us	USD	332.93	2951028		1.96	0	509.7	313.96	9251401
+SLV	iShares Silver Trust	us	USD	38.26	5359276		1.79	0	109.83	34.48	20116273
+USO	United States Oil Fund	us	USD	137.4501	540412	41.59	1.99	0	171.82	67.35	4481230
+VUG	Vanguard Morningstar Growth ETF	us	USD	81.74	1840431	26.54	0.38	0.42	93	69.6333	7868049
+VTV	Vanguard Morningstar Value ETF	us	USD	219.635	579107	18.47	2.9	1.87	231.99	190.47	3100023
+SCHD	Schwab US Dividend Equity ETF	us	USD	34.105	6749301	18.39		2.98	36.38	27.28	25806046
+MTUM	iShares MSCI USA Momentum Facto	us	USD	66.98	483689	24.76		0.71	86.3975	57.355	5155307
 ```
