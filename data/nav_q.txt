@@ -1,18 +1,18 @@
 ## metadata
 market: us
 symbols: BDRY, BWET, ZIM, MATX, DAC, SBLK, FRO
-timestamp: 2026-12-18T15:04:08.989166
+timestamp: 2026-12-18T15:13:56.463138
 source: yfinance
 successful_count: 7
 failed_count: 0
 ## data
 ```tsv
 symbol	name	market	currency	current_price	volume	market_cap	pe_ratio	pb_ratio	dividend_yield	week_52_high	week_52_low	avg_volume
-BDRY	Breakwave Dry Bulk Shipping ETF	us	USD	14.94	38104		11.99		0	16.71	8.45	65996
-BWET	Breakwave Tanker Shipping ETF	us	USD	653.89	10200		6.71		0	1051.939	18.33	88820
-ZIM	ZIM Integrated Shipping Service	us	USD	32.675	80581	3942208256	4.66	0.84	9.8	32.91	19	1476869
-MATX	Matson, Inc.	us	USD	195.245	34786	5786334208	11.13	1.98	0.78	240.87	122.13	324158
-DAC	Danaos Corporation	us	USD	143.26	20712	2607848448	4.47	0.62	2.79	172.76	92.02	161057
-SBLK	Star Bulk Carriers Corp.	us	USD	27.465	220388	3187900672	7.5	1.19	6.91	32.88	18.01	1508661
-FRO	Frontline Plc	us	USD	45.72	340978	10178319360	4.88	3.35	16.79	59.75	20.47	3800911
+BDRY	Breakwave Dry Bulk Shipping ETF	us	USD	14.94	38184		9.97		0	16.71	8.45	65996
+BWET	Breakwave Tanker Shipping ETF	us	USD	652	12489		6.69		0	1051.939	18.33	88820
+ZIM	ZIM Integrated Shipping Service	us	USD	32.67	85958	3941604864	4.66	0.84	9.8	32.91	19	1476869
+MATX	Matson, Inc.	us	USD	195.245	35716	5786334208	11.13	1.98	0.78	240.87	122.13	324158
+DAC	Danaos Corporation	us	USD	143.26	21657	2607848448	4.47	0.62	2.79	172.76	92.02	161057
+SBLK	Star Bulk Carriers Corp.	us	USD	27.545	264111	3197186304	7.61	1.19	6.91	32.88	18.01	1508661
+FRO	Frontline Plc	us	USD	45.78	387631	10191676416	4.89	3.36	16.79	59.75	20.47	3800911
 ```
