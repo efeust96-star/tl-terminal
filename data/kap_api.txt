@@ -1,10 +1,35 @@
 ## metadata
 source: KAP www.kap.org.tr (disclosure/members/byCriteria, BIST şirketleri)
 window: son 7 gün
-updated: 2026-12-18 18:53 Istanbul
+updated: 2026-12-18 19:53 Istanbul
 ## data
 ```tsv
 time	code	company	subject	summary	class	category	period	late	corrective	attach	index
+2026-12-18 19:46	MARMR	MARMARA HOLDİNG A.Ş.	Kurumsal Yönetim Bilgi Formu (Güncelleme) - Yönetim Kurulu-2	Güncelleme	Diğer	ODA	-				1713916
+2026-12-18 19:41	VERUS	VERUSA HOLDİNG A.Ş.	Şirket Genel Bilgi Formu		Diğer	STT	-				1713915
+2026-12-18 19:41	GPY	GARANTİ PORTFÖY YÖNETİMİ A.Ş.	Fon Kurucusu Tarafından Yapılan Pay Alım Satım Bildirimi	PAY ALIM / SATIM İŞLEMLERİNE İLİŞKİN ÖZEL DURUM AÇIKLAMA FORMU	Özel durum	ODA	-				1713914
+2026-12-18 19:39	MARMR	MARMARA HOLDİNG A.Ş.	Şirket Genel Bilgi Formu		Diğer	STT	-				1713913
+2026-12-18 19:38	VERTU	VERUSATURK GİRİŞİM SERMAYESİ YATIRIM ORTAKLIĞI A.Ş.	Şirket Genel Bilgi Formu		Diğer	STT	-				1713912
+2026-12-18 19:38	VERTU	VERUSATURK GİRİŞİM SERMAYESİ YATIRIM ORTAKLIĞI A.Ş.	Özel Durum Açıklaması (Genel)	Şirketimiz Yönetim Kurulu Üyeleri Hakkında	Özel durum	ODA	-				1713911
+2026-12-18 19:32	VERUS	VERUSA HOLDİNG A.Ş.	Özel Durum Açıklaması (Genel)	Şirketimiz Yönetim Kurulu Üyeleri Hakkında	Özel durum	ODA	-				1713910
+2026-12-18 19:30	PAMEL	PAMEL YENİLENEBİLİR ELEKTRİK ÜRETİM A.Ş.	Şirket Genel Bilgi Formu		Diğer	STT	-				1713909
+2026-12-18 19:29	PAMEL	PAMEL YENİLENEBİLİR ELEKTRİK ÜRETİM A.Ş.	Özel Durum Açıklaması (Genel)	Şirketimiz Yönetim Kurulu Üyeleri Hakkında	Özel durum	ODA	-				1713908
+2026-12-18 19:25	INVES	INVESTCO HOLDİNG A.Ş.	Şirket Genel Bilgi Formu		Diğer	STT	-				1713907
+2026-12-18 19:24	KVY	KUVEYT TÜRK YATIRIM MENKUL DEĞERLER A.Ş.	Fiyat Tespit Raporuna İlişkin Analist Raporu (Halka Arza Aracılık Eden Kuruluş Dışında Farklı bir Kuruluş Tarafından Hazırlanan)	Üçay Mühendislik Enerji ve İklimlendirme Teknolojileri A.Ş. Halka Arz Fiyat Tespit Raporuna İlişkin Değerlendirme Raporu 2	Diğer	ODA	-			1	1713906
+2026-12-18 19:24	INVES	INVESTCO HOLDİNG A.Ş.	Özel Durum Açıklaması (Genel)	Şirketimiz Yönetim Kurulu Üyeleri Hakkında	Özel durum	ODA	-				1713905
+2026-12-18 19:19	MARMR	MARMARA HOLDİNG A.Ş.	Özel Durum Açıklaması (Genel)	Yatırımcı İlişkileri Birimi	Özel durum	ODA	-				1713904
+2026-12-18 19:19	MERKO	MERKO GIDA SANAYİ VE TİCARET A.Ş.	Payların Geri Alınmasına İlişkin Bildirim	Pay Geri Alım Hk.	Özel durum	STT	-				1713903
+2026-12-18 19:17	INTEK	İNNOSA TEKNOLOJİ A.Ş.	Şirket Genel Bilgi Formu		Diğer	STT	-				1713902
+2026-12-18 19:17	INTEK	İNNOSA TEKNOLOJİ A.Ş.	Özel Durum Açıklaması (Genel)	Şirketimiz Yönetim Kurulu Üyeleri Hakkında	Özel durum	ODA	-				1713901
+2026-12-18 19:14	DAGI	DAGİ GİYİM SANAYİ VE TİCARET A.Ş.	Payların Geri Alınmasına İlişkin Bildirim	18 Aralık 2026 Tarihli Pay Geri Alım İşlemleri	Özel durum	STT	-			1	1713899
+2026-12-18 19:07	METEN	METGÜN ENERJİ YATIRIMLARI A.Ş.	Payların Geri Alınmasına İlişkin Bildirim	Payların Geri Alınmasına İlişkin Bildirim	Özel durum	STT	-				1713898
+2026-12-18 19:06	DZY,DZYMK	DENİZ YATIRIM MENKUL KIYMETLER A.Ş.	Pay Alım Teklifi Yoluyla Pay Toplanmasına İlişkin Bildirim	Polisan Holding A.Ş. Zorunlu Pay Alım Teklifine İlişkin olarak 18.12.2026 tarihindeki Günlük Pay Alım Teklifleri	Özel durum	STT	-			3	1713897
+2026-12-18 19:03	SELEC	SELÇUK ECZA DEPOSU TİCARET VE SANAYİ A.Ş.	Şirket Genel Bilgi Formu		Diğer	STT	-				1713896
+2026-12-18 19:02	DOFER	DOFER YAPI MALZEMELERİ SANAYİ VE TİCARET A.Ş.	Payların Geri Alınmasına İlişkin Bildirim	Payların Geri Alınması İşlemi hk.	Özel durum	STT	-			1	1713895
+2026-12-18 18:58	ADEL	ADEL KALEMCİLİK TİCARET VE SANAYİ A.Ş.	İhraç Tavanına İlişkin Bildirim	Borçlanma Aracına İlişkin SPK onayı ve İhraç Belgesi hk.	Özel durum	STT	-			2	1713894
+2026-12-18 18:58	ADEL	ADEL KALEMCİLİK TİCARET VE SANAYİ A.Ş.	İhraç Belgesi	Borçlanma Aracına İlişkin SPK onayı ve İhraç Belgesi hk.	Diğer	ODA	-			2	1713893
+2026-12-18 18:56	EGPRO	EGE PROFİL TİCARET VE SANAYİ A.Ş.	Payların Geri Alınmasına İlişkin Bildirim	18.12.2026 Tarihli Pay Geri Alım İşlemleri Hk.	Özel durum	STT	-				1713892
+2026-12-18 18:54	GARAN,TGB	TÜRKİYE GARANTİ BANKASI A.Ş.	Payların Geri Alınmasına İlişkin Bildirim	Günlük Pay Geri Alım İşlemleri	Özel durum	STT	-				1713891
 2026-12-18 18:52	ACSEL	ACISELSAN ACIPAYAM SELÜLOZ SANAYİ VE TİCARET A.Ş.	Şirket Genel Bilgi Formu		Diğer	STT	-				1713890
 2026-12-18 18:52	ACSEL	ACISELSAN ACIPAYAM SELÜLOZ SANAYİ VE TİCARET A.Ş.	Özel Durum Açıklaması (Genel)	Şirketimiz Yönetim Kurulu Üyeleri Hakkında	Özel durum	ODA	-				1713889
 2026-12-18 18:49	GLYHO	GLOBAL YATIRIM HOLDİNG A.Ş.	Payların Geri Alınmasına İlişkin Bildirim	18.12.2026 Tarihli Pay Geri Alım İşlemleri	Özel durum	STT	-				1713888
@@ -941,5 +966,4 @@ time	code	company	subject	summary	class	category	period	late	corrective	attach	i
 2026-12-14 10:33	AKM,AKMEN	AK YATIRIM MENKUL DEĞERLER A.Ş.	Likidite Sağlayıcılık Kapsamındaki İşlemler	ENJSA Paylarında Likidite Sağlayıcılığı Kapsamında Gerçekleştirilen İşlemler 30.11.2026-11.12.2026	Diğer	ODA	-			1	1710867
 2026-12-14 10:28	DVRLK	D VARLIK KİRALAMA A.Ş.	İhraç Tavanına İlişkin Bildirim	Kira Sertifikası İhraç Tavan Onayı Hk.	Özel durum	STT	-			2	1710861
 2026-12-14 10:20	ISATR,ISBTR,ISCTR,ISKUR,TIB	TÜRKİYE İŞ BANKASI A.Ş.	Pay Dışında Sermaye Piyasası Aracı İşlemlerine İlişkin Bildirim (Faiz İçeren)	Yurtdışı Piyasalara Tahvil İhracı	Özel durum	STT	-				1710854
-2026-12-14 10:07	KTSVK	KT SUKUK VARLIK KİRALAMA A.Ş.	Pay Dışında Sermaye Piyasası Aracı İşlemlerine İlişkin Bildirim (Faizsiz)	TRDKTSK62811 ISIN Kodlu İhraç 2. Kupon Oranı Belirlenmesi	Özel durum	STT	-				1710812
 ```
