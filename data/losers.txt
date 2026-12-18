@@ -1,7 +1,7 @@
 ## metadata
 market: bist
 symbols: XU100
-timestamp: 2026-12-18T11:00:24.107410
+timestamp: 2026-12-18T11:58:31.269376
 source: yfinance
 successful_count: 1
 failed_count: 0
@@ -11,6 +11,6 @@ timeframe: 1d
 ## stocks
 ```tsv
 symbol	name	close	change	volume	additional_indicators
-
+CVKMD	CVKMD	10.14	-3.15	13196946	{}
 ```
-total_count: 0
+total_count: 1
