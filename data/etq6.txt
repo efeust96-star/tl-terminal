@@ -1,7 +1,7 @@
 ## metadata
 market: us
 symbols: EWT, EWA, EWC, EWL, EWP, EWI, KSA, EZA, EPOL, VNM
-timestamp: 2026-12-18T10:17:17.008506
+timestamp: 2026-12-18T10:59:07.944768
 source: yfinance
 successful_count: 10
 failed_count: 0
