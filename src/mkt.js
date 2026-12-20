@@ -5,6 +5,7 @@
 (function () {
   const P = window.TTparse;
   dash.loader('watch', { description: '', fn: P.tsv });
+  dash.loader('refrates', { description: '', fn: P.tsv });
   const L = d3.formatLocale({ decimal: '.', thousands: ',', grouping: [3], currency: ['', ''] });
   const N = (v, d) => typeof v === 'number' && isFinite(v) ? L.format(',.' + (d == null ? 2 : d) + 'f')(v) : '—';
   const isN = (v) => typeof v === 'number' && isFinite(v);
@@ -17,8 +18,8 @@
   // where a row leads when clicked
   const GO = { tr: ['equity'], us: ['equity', 'WEI'], eu: ['equity', 'WEI'], as: ['equity', 'WEI'], rt: ['fixed', 'WB'], fx: ['fx', 'WCRS'], cm: ['cmdty', 'GLCO'], vo: ['deriv', 'VOL'], cr: ['fx'] };
   const GO_LAB = { 'USD/TRY': ['fx', 'FXC'], 'EUR/TRY': ['fx', 'FXC'], 'Gram gold, TRY': ['cmdty', 'METL'], 'Türkiye 2Y': ['fixed', 'GOVT'], 'Türkiye 10Y': ['fixed', 'GOVT'],
-    'TLREF O/N': ['mm', 'BTMM'], 'Türkiye 5Y CDS': ['credit', 'WCDS'], 'Bund 10Y': ['fixed', 'WB'], 'Gilt 10Y': ['fixed', 'WB'], 'JGB 10Y': ['fixed', 'WB'] };
-  const SEC = [['tr', 'Türkiye'], ['us', 'US equities'], ['eu', 'Europe'], ['as', 'Asia & EM'], ['rt', 'Rates · yields %, changes bp'], ['fx', 'FX'], ['cm', 'Commodities · front month'], ['vo', 'Volatility'], ['cr', 'Crypto · USD']];
+    'TLREF O/N': ['mm', 'BTMM'], 'Türkiye 5Y CDS': ['credit', 'CRPR'], 'Bund 10Y': ['fixed', 'WB'], 'Gilt 10Y': ['fixed', 'WB'], 'JGB 10Y': ['fixed', 'WB'] };
+  const SEC = [['tr', 'Türkiye'], ['us', 'US equities'], ['eu', 'Europe'], ['as', 'Asia & EM'], ['rt', 'Rates · yields %, changes bp'], ['fx', 'FX'], ['cm', 'Commodities · front month'], ['vo', 'Volatility'], ['cr', 'Crypto · USD'], ['ir', 'Money market · reference rates %, changes bp']];
 
   // rows from the rest of the terminal, in the same shape as watch rows
   function extra() {
@@ -31,6 +32,8 @@
     });
     const tl = rows('rates').filter((r) => isN(r.tlref)).sort((a, b) => a.tarih < b.tarih ? -1 : 1);
     if (tl.length) { const s = tl.map((r) => r.tlref), l = s[s.length - 1], b = (n) => s.length > n ? (l - s[s.length - 1 - n]) * 100 : null; out.push({ grp: 'tr', label: 'TLREF O/N', kind: 'y', dec: 2, last: l, d1: b(1), w1: b(5), spark: s.slice(-66) }); }
+    rows('refrates').filter((r) => /^(SOFR|EFFR|€STR|SONIA)$/.test(String(r.label))).forEach((r) => { /* full table in MONEY MKTS › USMM 2 */ const sp = String(r.spark || '').split(',').map(Number).filter(isFinite);
+      out.push({ grp: 'ir', label: String(r.label), kind: 'y', dec: /EURIBOR|€STR|SONIA/.test(r.label) ? 3 : 2, last: r.last, d1: isN(r.d1) ? r.d1 : null, w1: isN(r.w1) ? r.w1 : null, ytd: null, spark: sp, note: (r.note || '') + (r.date ? ' · ' + r.date : '') }); });
     const cds = rows('cds').find((r) => /^Turkey|^Türkiye/.test(String(r.country)));
     if (cds && isN(cds.cds5y)) out.push({ grp: 'tr', label: 'Türkiye 5Y CDS', kind: 'c', dec: 0, last: cds.cds5y, d1: null, w1: null, ytd: null, note: 'bp · weekly source, 1M change ' + PC(cds.var1m) + ' · as of ' + (cds.date || '') });
     const wb = rows('wb');
@@ -67,7 +70,8 @@
         const c0 = tr.insertCell(); c0.textContent = r.label; c0.className = 'mk-n';
         const c1 = tr.insertCell(); c1.className = 'r mk-l'; c1.textContent = N(r.last, isN(r.dec) ? Math.min(+r.dec, 4) : 2);
         [['d1', 'mk-d'], ['w1', ''], ['ytd', '']].forEach(([k, cl]) => { const td = tr.insertCell(); td.className = 'r ' + cl; const v = r[k]; td.textContent = y ? BP(v) : c ? '—' : PC(v); tone(td, v, inv); });
-        const s = tr.insertCell(); s.className = 'r'; const sp = (r.spark || []).filter(isN); spark(s, sp, sp.length > 1 ? ((sp[sp.length - 1] >= sp[0]) !== inv) : true);
+        const s = tr.insertCell(); s.className = 'r'; const sp = (r.spark || []).filter(isN); const upS = sp.length > 1 ? ((sp[sp.length - 1] >= sp[0]) !== inv) : true; spark(s, sp, upS);
+        if (sp.length > 4) { s.style.cursor = 'zoom-in'; s.title = 'Tıkla: büyüt'; s.addEventListener('click', (e) => { e.stopPropagation(); bigChart(r.label, r, sp, y, inv, upS); }); }
       });
       sec.appendChild(t); el.appendChild(sec);
     });
@@ -105,6 +109,25 @@
   movers('mk-mv-bist', 'heat_bist', ['heat', 'BIST']);
   movers('mk-mv-ndx', 'heat_ndx', ['heat', 'NDX']);
 
+  // enlarged view of a key chart (click on a small chart)
+  let big = null;
+  function bigChart(lab, r, s, y, inv, up) {
+    if (!big) {
+      big = document.createElement('div'); big.className = 'fu-card mk-big';
+      big.addEventListener('click', (e) => { if (e.target === big || e.target.closest('.fu-x')) big.hidden = true; });
+      document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && big) big.hidden = true; });
+      (document.querySelector('.bt') || document.body).appendChild(big);
+    }
+    big.innerHTML = '<div class="fu-in"><button class="fu-x" title="Kapat (Esc)">✕</button><div class="fu-h"><b>' + lab.replace(/</g, '') + '</b></div><div class="tt-chart" style="min-height:440px"></div></div>';
+    big.hidden = false;
+    const c = big.querySelector('.tt-chart');
+    // dates: from the row when it has them, otherwise business days back from today
+    let xs = r.sparkD && r.sparkD.length === s.length ? r.sparkD.map((d) => TT.parseD(d)) : null;
+    if (!xs) { xs = []; const d = new Date(); d.setHours(0, 0, 0, 0); while (xs.length < s.length) { if (d.getDay() % 6) xs.unshift(new Date(d)); d.setDate(d.getDate() - 1); } }
+    TT.chart(c, [{ name: lab, color: up ? '#2ee66b' : '#ff4545', width: 2, area: true, values: s.map((v, i) => ({ x: xs[i], y: v })) }],
+      { height: 440, legend: false, yFmt: (v) => N(v, Math.abs(v) >= 1000 ? 0 : 2), tipFmt: (v) => N(v, Math.abs(v) >= 1000 ? 0 : 3) });
+  }
+
   // key charts: 3 months of daily closes
   const CH = [['BIST 100', 'tr'], ['USD/TRY', 'tr'], ['Gram gold, TRY', 'tr'], ['S&P 500', 'us'], ['UST 10Y', 'rt'], ['Dollar index', 'fx'], ['Brent', 'cm'], ['Gold', 'cm']];
   dash.draw('mk-charts', (el) => {
@@ -119,6 +142,8 @@
       const c = document.createElement('div'); c.className = 'tt-chart'; c.style.minHeight = '120px';
       box.append(h, c); el.appendChild(box);
       const up = (s[s.length - 1] >= s[0]) !== inv;
+      box.style.cursor = 'zoom-in'; box.title = 'Tıkla: büyüt';
+      box.addEventListener('click', (e) => { if (e.target.closest('button,a')) return; bigChart(lab, r, s, y, inv, up); });
       TT.chart(c, [{ name: lab, color: up ? '#2ee66b' : '#ff4545', width: 1.6, area: true, values: s.map((v, i) => ({ x: TT.parseD(r.sparkD[i]), y: v })) }],
         { height: 120, legend: false, yFmt: (v) => N(v, Math.abs(v) >= 1000 ? 0 : 2), tipFmt: (v) => N(v, Math.abs(v) >= 1000 ? 0 : 3) });
     });

@@ -86,13 +86,22 @@ def write_json(path, obj):
     return True
 
 
+USALL_MAX = int(os.environ.get('USALL_MAX', '100000'))   # optional cap on 'other US' companies in the DCF/VCR universe (default: all)
+
+
 def universe():
-    """[(sym, name, market)] for BIST (uni_bist + uni_bistx) and US (uni_ndx + uni_usx)."""
+    """[(sym, name, market)] for BIST (uni_bist + uni_bistx) and US (uni_ndx + uni_usx + every other US common stock / ADR
+    with a market cap of $50 mn or more in uni_usall, scripts/usall.py)."""
     out, seen = [], set()
-    for f, mkt in (('uni_bist.txt', 'BIST'), ('uni_bistx.txt', 'BIST'), ('uni_ndx.txt', 'US'), ('uni_usx.txt', 'US')):
+    for f, mkt in (('uni_bist.txt', 'BIST'), ('uni_bistx.txt', 'BIST'), ('uni_ndx.txt', 'US'), ('uni_usx.txt', 'US'), ('uni_usall.txt', 'US')):
+        extra = 0
         for r in tsv(f):
             s = (r.get('symbol') or '').strip()
             if s and (s, mkt) not in seen:
+                if f == 'uni_usall.txt':           # other US: only the largest USALL_MAX (list is in market-cap order)
+                    if extra >= USALL_MAX:
+                        break
+                    extra += 1
                 seen.add((s, mkt))
                 out.append((s, r.get('name') or s, mkt, f))
     return out
@@ -274,30 +283,81 @@ YF_BAL = {'cash': 'CashAndCashEquivalents', 'sti': 'OtherShortTermInvestments', 
           'cl': 'CurrentLiabilities', 'assets': 'TotalAssets', 'shares': 'OrdinarySharesNumber', 'ppe': 'NetPPE', 'intang': 'GoodwillAndOtherIntangibleAssets'}
 
 
-def yf_one(sym):
-    types = [f'annual{t}' for t in list(YF_FLOW.values()) + list(YF_BAL.values())] + [f'trailing{t}' for t in YF_FLOW.values()] + [f'quarterly{t}' for t in YF_BAL.values()]
-    url = (f'https://query2.finance.yahoo.com/ws/fundamentals-timeseries/v1/finance/timeseries/{sym}?symbol={sym}&type={",".join(types)}'
-           f'&period1={int(dt.datetime(NOW.year - 7, 1, 1).timestamp())}&period2={int(NOW.timestamp())}')
-    for a in range(3):
+_YF = None
+_YF_EMPTY = [0]
+
+
+def _yf_get(url):
+    """GET through yfinance's session (cookie + crumb, which Yahoo now needs) when yfinance is installed, else plain requests."""
+    global _YF
+    if _YF is None:
         try:
-            r = requests.get(url, headers={'User-Agent': H['User-Agent']}, timeout=30)
-            if r.status_code == 200:
-                return r.json().get('timeseries', {}).get('result') or []
-            log(f'  yahoo fundamentals {sym}: HTTP {r.status_code}')
+            from yfinance.data import YfData
+            _YF = YfData()
         except Exception as e:  # noqa: BLE001
-            log(f'  yahoo fundamentals {sym}: {e}')
-        time.sleep(2 * (a + 1))
-    return None
+            log(f'  yfinance session unavailable ({e}); plain requests')
+            _YF = False
+    if _YF:
+        return _YF.get(url, timeout=30)
+    return requests.get(url, headers={'User-Agent': H['User-Agent']}, timeout=30)
+
+
+def yf_one(sym):
+    """Annual, trailing and quarterly statement lines for one US stock; types are sent in chunks (one long URL can come
+    back empty), the results merged."""
+    types = [f'annual{t}' for t in list(YF_FLOW.values()) + list(YF_BAL.values())] + [f'trailing{t}' for t in YF_FLOW.values()] + [f'quarterly{t}' for t in YF_BAL.values()] \
+        + [f'quarterly{t}' for t in YF_FLOW.values()] + ['annualOperatingRevenue', 'trailingOperatingRevenue', 'quarterlyOperatingRevenue']
+    base = (f'https://query2.finance.yahoo.com/ws/fundamentals-timeseries/v1/finance/timeseries/{sym}?symbol={sym}'
+            f'&period1={int(dt.datetime(NOW.year - 7, 1, 1).timestamp())}&period2={int(NOW.timestamp())}&type=')
+    out, failed = [], 0
+    for k in range(0, len(types), 20):
+        url = base + ','.join(types[k:k + 20])
+        for a in range(3):
+            try:
+                r = _yf_get(url)
+                if r.status_code == 200:
+                    res = r.json().get('timeseries', {}).get('result') or []
+                    if not res and _YF_EMPTY[0] < 3:
+                        _YF_EMPTY[0] += 1
+                        log(f'  yahoo fundamentals {sym}: empty answer: {r.text[:200]}')
+                    out += res
+                    break
+                log(f'  yahoo fundamentals {sym}: HTTP {r.status_code}')
+            except Exception as e:  # noqa: BLE001
+                log(f'  yahoo fundamentals {sym}: {e}')
+            time.sleep(2 * (a + 1))
+        else:
+            failed += 1
+    return out if out or not failed else None
+
+
+US_BUDGET = float(os.environ.get('US_BUDGET_MIN', '40')) * 60  # seconds per run for Yahoo statements
 
 
 def us_yahoo(syms):
+    """Statements per stock from Yahoo; with ~4,500 US stocks one run cannot do them all, so stocks without a file come
+    first, then the oldest files, and the run stops after US_BUDGET (the rest continues on the next run)."""
+    def age(s):
+        p = OUT / 'us' / f'{s}.json'
+        return p.stat().st_mtime if p.exists() else 0
+    syms = sorted(syms, key=age)
+    nd_p = OUT / 'us_nodata.json'
+    try:
+        nodata = json.loads(nd_p.read_text())
+    except Exception:  # noqa: BLE001
+        nodata = {}
     n = ok = 0
     t0 = time.time()
     for s in syms:
+        if time.time() - t0 > US_BUDGET:
+            log(f'US (Yahoo): time budget reached after {n} stocks; the rest next run')
+            break
         res = yf_one(s.replace('.', '-'))
         n += 1
         time.sleep(0.3)
         if not res:
+            if res is not None:
+                nodata[s] = NOW.strftime('%Y-%m-%d')
             continue
         ser = {}
         for blk in res:
@@ -305,17 +365,43 @@ def us_yahoo(syms):
             pts = [x for x in (blk.get(t) or []) if x and x.get('reportedValue')]
             if t:
                 ser[t] = {x['asOfDate']: x['reportedValue'].get('raw') for x in pts}
+        # revenue: Yahoo stopped filling TotalRevenue (Dec 2026); fall back to OperatingRevenue, then gross profit + cost of revenue
+        for sc in ('annual', 'trailing', 'quarterly'):
+            if not ser.get(sc + 'TotalRevenue'):
+                alt = dict(ser.get(sc + 'OperatingRevenue') or {})
+                g, c = ser.get(sc + 'GrossProfit') or {}, ser.get(sc + 'CostOfRevenue') or {}
+                for d in set(g) & set(c):
+                    if d not in alt and g[d] is not None and c[d] is not None:
+                        alt[d] = g[d] + c[d]
+                if alt:
+                    ser[sc + 'TotalRevenue'] = alt
         ann = sorted({d for k, v in ser.items() if k.startswith('annual') for d in v})
+        if not ann or not ser.get('annualTotalRevenue'):
+            if _YF_EMPTY[0] < 3:
+                _YF_EMPTY[0] += 1
+                log(f'  {s}: no annual revenue from Yahoo; filled {sorted(k for k, v in ser.items() if v)[:12]}')
         if not ann:
+            nodata[s] = NOW.strftime('%Y-%m-%d')
             continue
         items = {}
         for k, t in list(YF_FLOW.items()) + list(YF_BAL.items()):
             items[k] = [ser.get('annual' + t, {}).get(d) for d in ann]
         periods = [d[:7] for d in ann]
-        # LTM: trailing twelve months for flows, latest quarter for the balance sheet
+        # LTM: trailing twelve months for flows (or the sum of the last four quarters when Yahoo leaves trailing empty),
+        # latest quarter for the balance sheet
         tr = {k: ser.get('trailing' + t, {}) for k, t in YF_FLOW.items()}
         qd = sorted({d for k, t in YF_BAL.items() for d in ser.get('quarterly' + t, {})})
         lt = max((d for v in tr.values() for d in v), default=None)
+        if not lt:
+            qf = sorted({d for t in YF_FLOW.values() for d in ser.get('quarterly' + t, {})})
+            if len(qf) >= 4:
+                last4 = qf[-4:]
+                tr = {}
+                for k, t in YF_FLOW.items():
+                    q = ser.get('quarterly' + t, {})
+                    vals = [q.get(d) for d in last4]
+                    tr[k] = {last4[-1]: sum(vals)} if all(v is not None for v in vals) else {}
+                lt = last4[-1]
         if lt and lt > ann[-1] and qd:
             q = qd[-1]
             for k in YF_FLOW:
@@ -327,10 +413,11 @@ def us_yahoo(syms):
                'fetched': NOW.strftime('%Y-%m-%d %H:%M')}
         if obj['items'].get('rev'):
             ok += write_json(OUT / 'us' / f'{s}.json', obj) or 1
-        if time.time() - t0 > 25 * 60:
-            log('  US time budget reached')
-            break
+            nodata.pop(s, None)
+        else:
+            nodata[s] = NOW.strftime('%Y-%m-%d')
     log(f'US (Yahoo): {n} requested, {ok} with statements')
+    nd_p.write_text(json.dumps(dict(sorted(nodata.items())), separators=(',', ':')))
 
 
 # ------------------------------------------------------------------ list, beta, market inputs
@@ -470,6 +557,21 @@ def market_inputs():
     m['erp_mature'] = 4.23        # Damodaran implied ERP over US T-bond, start of 2026
     m['erp_src'] = 'Damodaran, implied ERP for the S&P 500 at the start of 2026'
     m['crp_mult'] = 1.5           # equity / government-bond volatility ratio used to scale the CDS spread
+    # Damodaran's current country-risk workbook (scripts/academic.py → data/acad/ref.json) replaces the defaults when present
+    p = ROOT / 'data' / 'acad' / 'ref.json'
+    if p.exists():
+        try:
+            ref = json.loads(p.read_text(encoding='utf-8'))
+            if ref.get('mature_erp'):
+                m['erp_mature'] = round(ref['mature_erp'] * 100, 2)
+                m['erp_src'] = 'Damodaran mature-market ERP (' + (ref.get('ctry_title') or 'country risk premiums').split('(')[-1].rstrip(')') + ')'
+            if ref.get('mult'):
+                m['crp_mult'] = round(ref['mult'], 3)
+            tr = (ref.get('country') or {}).get('Turkey')
+            if tr:
+                m['dam_tr'] = {k: tr.get(k) for k in ('rating', 'spread', 'crp', 'erp', 'cds', 'crp_cds')}
+        except Exception as e:  # noqa: BLE001
+            log(f'ref.json: {e}')
     m['us_infl_lr'] = 2.3         # long-run US inflation (10Y breakeven area)
     m['tax_tr'] = 25.0
     m['tax_us'] = 23.0            # 21% federal + typical state
@@ -492,7 +594,7 @@ def lists():
         tv = (tvb if mkt == 'BIST' else tvu).get(s if mkt == 'BIST' else s.replace('-', '.'), {})
         f = fa.get(s, {})
         b, r2 = beta_of(px_file(s), xu if mkt == 'BIST' else spx) if (D / 'px' / f'{s}.tsv').exists() else (None, None)
-        row = {'s': s, 'n': tv.get('name') or f.get('name') or name, 'm': mkt, 'u': {'uni_bist.txt': 'BIST100', 'uni_bistx.txt': 'BISTX', 'uni_ndx.txt': 'NDX', 'uni_usx.txt': 'USX'}[src],
+        row = {'s': s, 'n': tv.get('name') or f.get('name') or name, 'm': mkt, 'u': {'uni_bist.txt': 'BIST100', 'uni_bistx.txt': 'BISTX', 'uni_ndx.txt': 'NDX', 'uni_usx.txt': 'USX', 'uni_usall.txt': 'USALL'}[src],
                'sec': tv.get('sector') or f.get('sector'), 'ind': tv.get('industry'), 'px': tv.get('close'), 'mc': tv.get('mcap') or fnum(f.get('mcap')),
                'sh': tv.get('shares'), 'hi': tv.get('hi52'), 'lo': tv.get('lo52'), 'bt': b, 'r2': r2, 'btv': tv.get('beta'), 'emp': tv.get('emp'),
                'dy': tv.get('dy'), 'pe': fnum(f.get('pe')), 'pb': fnum(f.get('pb')), 'eve': fnum(f.get('ev_ebitda')), 'grp': (fin.get(s) or {}).get('grp') if mkt == 'BIST' else 'US',
@@ -511,11 +613,27 @@ def main():
     if mode in ('full', 'update'):
         bist(mode, only)
         usyms = [s for s, _, mkt, _ in universe() if mkt == 'US']
-        if mode == 'full' or not (OUT / 'us').exists() or NOW.weekday() == 5:
-            if os.environ.get('SEC_USER_AGENT'):
-                us(usyms)
-            else:
-                us_yahoo(usyms)
+        if os.environ.get('SEC_USER_AGENT') and (mode == 'full' or not (OUT / 'us').exists() or NOW.weekday() == 5):
+            us(usyms)  # SEC frames: every company in a few dozen requests
+        elif not os.environ.get('SEC_USER_AGENT'):
+            # Yahoo: missing files every run (time budget), all files on full runs and Saturdays
+            have = {p.stem for p in (OUT / 'us').glob('*.json')} if (OUT / 'us').exists() else set()
+            todo = usyms if (mode == 'full' or NOW.weekday() == 5) else [s for s in usyms if s not in have]
+            if todo:
+                us_yahoo(todo)
+    elif mode == 'usnew':
+        # sync with the live US screen (uni_usall, refreshed just before by usall.py --uni): statements only for companies
+        # without a file; ones Yahoo had nothing for are retried after 7 days
+        have = {p.stem for p in (OUT / 'us').glob('*.json')} if (OUT / 'us').exists() else set()
+        try:
+            nodata = json.loads((OUT / 'us_nodata.json').read_text())
+        except Exception:  # noqa: BLE001
+            nodata = {}
+        cut = (NOW - dt.timedelta(days=7)).strftime('%Y-%m-%d')
+        todo = [s for s, _, mkt, _ in universe() if mkt == 'US' and s not in have and nodata.get(s, '0') < cut]
+        log(f'usnew: {len(todo)} US companies without statements')
+        if todo:
+            us_yahoo(todo)
     elif mode == 'us':
         us_yahoo([s for s, _, mkt, _ in universe() if mkt == 'US' and (not only or s in only)])
     lists()

@@ -6,7 +6,7 @@ resolved: ^STOXX50E=us, ^GDAXI=us, ^FTSE=us, ^FCHI=us, ^IBEX=us, FTSEMIB.MI=us, 
 ## comparison
 ```tsv
 asset	market	currency	price_basis	start_date	end_date	start_price	end_price	return_try	return_usd
-^AEX	us	USD	last	2025-12-31	2026-12-18	951.29	1116.6899	0.4052	0.1739
+^AEX	us	USD	last	2025-12-31	2026-12-18	951.29	1116.6899	0.4051	0.1739
 ^SSMI	us	USD	last	2025-12-30	2026-12-18	13267.4805	14810.3203	0.3367	0.1163
 FTSEMIB.MI	us	USD	last	2025-12-30	2026-12-18	44945	49773.7695	0.3261	0.1074
 ^IBEX	us	USD	last	2025-12-31	2026-12-18	17307.8008	19003.5	0.3143	0.098

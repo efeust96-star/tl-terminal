@@ -16,6 +16,8 @@
   };
 
   // Generic line chart. series: [{name, color, dash, step, values:[{x:Date,y}]}]
+  // extra height handed to a chart by the layout filler (src/fill.js) so it closes the gap under a shorter column
+  window.TT.fillOf = (el) => { el.__ttc = true; const f = +(el.dataset && el.dataset.fillh); return isFinite(f) && f > 0 ? f : 0; };
   window.TT.chart = function (el, series, o) {
     o = o || {};
     d3.select(el).selectAll('*').remove();
@@ -23,26 +25,29 @@
     if (!all.length) { const p = document.createElement('div'); p.className = 'tt-empty'; p.textContent = o.empty || 'No data.'; el.appendChild(p); return; }
     const lg = d3.select(el).append('div').attr('class', 'tt-legend');
     series.forEach((s) => lg.append('span').attr('class', s.dash ? 'dash' : null).style('--sw', s.color).text(s.name));
-    const W = Math.max(260, el.clientWidth), H = o.height || 240;
+    const W = Math.max(260, el.clientWidth), H = (o.height || 240) + TT.fillOf(el);
     const yExt = d3.extent(all.concat((o.refs || []).map((r) => ({ y: r.y }))), (d) => d.y);
     const pad = Math.max(0.25, (yExt[1] - yExt[0]) * 0.08);
-    const y = d3.scaleLinear().domain([yExt[0] - pad, yExt[1] + pad]).nice();
+    const y = o.log && yExt[0] > 0 ? d3.scaleLog().domain([yExt[0] / 1.08, yExt[1] * 1.08]) : d3.scaleLinear().domain([yExt[0] - pad, yExt[1] + pad]).nice();
     const x = d3.scaleUtc().domain(o.xDomain || d3.extent(all, (d) => d.x));
     const svg = d3.select(el).append('svg').attr('width', W).attr('height', H).attr('role', 'img').attr('aria-label', el.getAttribute('aria-label') || 'Chart');
     const ticksY = H < 200 ? 4 : 5;
     const yFmt = o.yFmt || ((v) => TT.f0(v) + '%');
+    const logT = () => { const [a, b] = y.domain(); const out = []; const dec = Math.log10(b / a); for (let e = Math.floor(Math.log10(a)); e <= Math.ceil(Math.log10(b)); e++) (dec < 2 ? [1, 2, 5] : dec < 3.5 ? [1, 3] : [1]).forEach((k) => { const v = k * Math.pow(10, e); if (v >= a && v <= b) out.push(v); }); return out; };
+    const yAx = () => (o.log && y.base ? d3.axisLeft(y).tickValues(logT()) : d3.axisLeft(y).ticks(ticksY));
     const gy = svg.append('g').attr('class', 'axis');
-    gy.call(d3.axisLeft(y).ticks(ticksY).tickFormat(yFmt).tickSizeOuter(0));
+    gy.call(yAx().tickFormat(yFmt).tickSizeOuter(0));
     let ml = 0; gy.selectAll('text').each(function () { ml = Math.max(ml, this.getComputedTextLength()); });
     const m = { t: 8, r: 14, b: 24, l: Math.ceil(ml) + 12 };
     const iw = W - m.l - m.r, ih = H - m.t - m.b;
     y.range([m.t + ih, m.t]); x.range([m.l, m.l + iw]);
-    gy.attr('transform', `translate(${m.l},0)`).call(d3.axisLeft(y).ticks(ticksY).tickFormat(yFmt).tickSizeOuter(0));
-    svg.insert('g', ':first-child').attr('class', 'grid').attr('transform', `translate(${m.l},0)`).call(d3.axisLeft(y).ticks(ticksY).tickSize(-iw).tickFormat(''));
+    gy.attr('transform', `translate(${m.l},0)`).call(yAx().tickFormat(yFmt).tickSizeOuter(0));
+    svg.insert('g', ':first-child').attr('class', 'grid').attr('transform', `translate(${m.l},0)`).call(yAx().tickSize(-iw).tickFormat(''));
+    (o.bands || []).forEach((b) => { const a = Math.max(m.l, x(b.x0)), z = Math.min(m.l + iw, x(b.x1)); if (z > a) svg.insert('rect', ':first-child').attr('x', a).attr('width', z - a).attr('y', m.t).attr('height', ih).attr('fill', b.color || 'rgba(255,255,255,0.08)'); });
     const nx = Math.max(2, Math.min(7, Math.floor(iw / 80)));
     const span = x.domain()[1] - x.domain()[0];
     const xFmt = span > 100 * 864e5 ? TT.mShort : TT.dShort;
-    svg.append('g').attr('class', 'axis').attr('transform', `translate(0,${m.t + ih})`).call(d3.axisBottom(x).ticks(nx).tickFormat(xFmt).tickSizeOuter(0));
+    svg.append('g').attr('class', 'axis').attr('transform', `translate(0,${m.t + ih})`).call((o.xTicks ? d3.axisBottom(x).tickValues(o.xTicks) : d3.axisBottom(x).ticks(nx)).tickFormat(o.xTickFmt || xFmt).tickSizeOuter(0));
     (o.refs || []).forEach((r) => {
       svg.append('line').attr('x1', m.l).attr('x2', m.l + iw).attr('y1', y(r.y)).attr('y2', y(r.y)).style('stroke', '#5a5a5a').style('stroke-dasharray', '4 3');
       svg.append('text').attr('x', m.l + iw).attr('y', y(r.y) - 4).attr('text-anchor', 'end').style('fill', '#8a8a8a').style('font-size', '10.5px').text(r.label);
@@ -91,7 +96,7 @@
     if (!data.length) return;
     const lg = d3.select(el).append('div').attr('class', 'tt-legend');
     lg.append('span').style('--sw', o.color).text(o.label || '');
-    const W = Math.max(260, el.clientWidth), H = o.height || 110;
+    const W = Math.max(260, el.clientWidth), H = (o.height || 110) + TT.fillOf(el);
     const yF = o.yFmt || ((v) => TT.f1(v) + '%'), tF = o.tipFmt || ((v) => TT.f2(v) + '%');
     const spanD = data.length > 1 ? Math.abs(data[data.length - 1].x - data[0].x) / 864e5 : 0; const xF = spanD > 0 && spanD < 150 ? TT.dShort : TT.mShort;
     const m = { t: 6, r: 14, b: 22, l: 40 };
@@ -123,7 +128,7 @@
     if (!all.length) return;
     const lg = d3.select(el).append('div').attr('class', 'tt-legend');
     series.forEach((s) => lg.append('span').attr('class', s.dash ? 'dash' : null).style('--sw', s.color).text(s.name));
-    const W = Math.max(280, el.clientWidth), H = o.height || 260, m = { t: 8, r: 16, b: 24, l: 44 };
+    const W = Math.max(280, el.clientWidth), H = (o.height || 260) + TT.fillOf(el), m = { t: 8, r: 16, b: 24, l: 44 };
     // x starts at 0 for maturity curves; series with negative x or o.xFit use their own extent
     const xe = d3.extent(all, (d) => d.x), xFit = o.xFit || xe[0] < 0;
     const x = d3.scaleLinear().domain(xFit ? [xe[0], xe[1]] : [0, xe[1] * 1.03]).range([m.l, W - m.r]);

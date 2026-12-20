@@ -168,6 +168,17 @@ window.FI = (function () {
       const last = s[s.length - 1]; const back = (n) => s.length > n ? s[s.length - 1 - n].v : null;
       return { code, country: COUNTRY[code] || code, rate: last.v, as_of: last.d, chg_3m: back(3) == null ? null : Math.round((last.v - back(3)) * 100), chg_12m: back(12) == null ? null : Math.round((last.v - back(12)) * 100), spark: s.map((x) => x.v) };
     }).filter(Boolean).map((r) => {
+      // BIS daily policy rates (scripts/mmdesk.py, WS_CBPOL D) replace the monthly reading when newer, so a decision taken
+      // after the last month-end shows up (e.g. a Bank of England move in the current month)
+      let d = null; try { d = JSON.parse((window.TT_RAW || {}).mmdesk || 'null'); } catch (e) { d = null; }
+      const A2 = { USA: 'US', GBR: 'GB', XM: 'XM', JPN: 'JP', CAN: 'CA', AUS: 'AU', CHE: 'CH', SWE: 'SE', NOR: 'NO', NZL: 'NZ', TUR: 'TR', BRA: 'BR', MEX: 'MX', ZAF: 'ZA', IND: 'IN', KOR: 'KR', POL: 'PL', CZE: 'CZ', HUN: 'HU', IDN: 'ID', CHL: 'CL', COL: 'CO' };
+      const x = d && d.us && d.us.policy && A2[r.code] ? d.us.policy[A2[r.code]] : null;
+      if (x && typeof x.rate === 'number' && String(x.asof) >= String(r.as_of)) {
+        const moved = x.rate !== r.rate; Object.assign(r, { rate: x.rate, as_of: x.asof, src: 'BIS daily' });
+        if (moved && x.since) r.note = 'changed ' + x.since + (typeof x.prev === 'number' ? ' from ' + x.prev + '%' : '') + ' (BIS daily)';
+      }
+      return r;
+    }).map((r) => {
       // BIS reports China's 1-year loan prime rate (3.00%); the PBoC's policy rate is the 7-day reverse repo, 1.40% since 8 May 2025
       if (r.code !== 'CHN') return r;
       const v = 1.40, since = '2025-05-08';
@@ -313,7 +324,7 @@ window.FI = (function () {
   function draw(el) {
     const data = scenario().sort((a, b) => a.years - b.years);
     if (!data.length) return fail(el, 'No bonds.');
-    const W = Math.max(300, el.clientWidth), bh = 15, H = data.length * (bh + 5) + 34, ml = 112, mr = 120;
+    const W = Math.max(300, el.clientWidth), pitch = Math.min(36, 20 + TT.fillOf(el) / Math.max(1, data.length)), bh = Math.min(22, pitch - 5), H = data.length * pitch + 34, ml = 112, mr = 120;
     let svg = d3.select(el).select('svg');
     if (svg.empty()) { d3.select(el).selectAll('*').remove(); svg = d3.select(el).append('svg').attr('role', 'img').attr('aria-label', 'Scenario total returns'); }
     svg.attr('width', W).attr('height', H);
@@ -322,7 +333,7 @@ window.FI = (function () {
     svg.selectAll('g.ax').data([0]).join('g').attr('class', 'axis ax').attr('transform', `translate(0,${H - 18})`).call(d3.axisBottom(x).ticks(6).tickFormat((v) => v + '%').tickSizeOuter(0));
     svg.selectAll('line.zero').data([0]).join('line').attr('class', 'zero').attr('x1', x(0)).attr('x2', x(0)).attr('y1', 4).attr('y2', H - 18).style('stroke', '#5a5a5a');
     const g = svg.selectAll('g.row').data(data, (d) => d.isin).join((en) => { const gg = en.append('g').attr('class', 'row'); gg.append('text').attr('class', 'nm'); gg.append('rect').attr('class', 'tot'); gg.append('rect').attr('class', 'ins'); gg.append('text').attr('class', 'vl'); return gg; });
-    g.attr('transform', (d, i) => `translate(0,${i * (bh + 5) + 6})`);
+    g.attr('transform', (d, i) => `translate(0,${i * pitch + 6})`);
     g.select('text.nm').attr('x', 0).attr('y', bh - 3).style('fill', '#ffa028').style('font-size', '10.5px').text((d) => d.isin + ' ' + N(d.years, 1) + 'Y');
     const T = (s) => TT.motion() ? s.transition().duration(350).ease(d3.easeCubicOut) : s;
     T(g.select('rect.tot')).attr('x', (d) => x(Math.min(0, d.total))).attr('width', (d) => Math.abs(x(d.total) - x(0))).attr('y', 0).attr('height', bh).style('fill', (d) => d.total >= 0 ? '#22d160' : '#ff3b3b');
