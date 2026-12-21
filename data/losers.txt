@@ -1,7 +1,7 @@
 ## metadata
 market: bist
 symbols: XU100
-timestamp: 2026-12-21T11:15:55.314484
+timestamp: 2026-12-21T12:03:09.416800
 source: yfinance
 successful_count: 1
 failed_count: 0
@@ -11,10 +11,10 @@ timeframe: 1d
 ## stocks
 ```tsv
 symbol	name	close	change	volume	additional_indicators
-ASTOR	ASTOR	145.9	-9.99	37643259	{}
-BTCIM	BTCIM	1.67	-7.22	86165702	{}
-OTKAR	OTKAR	300.25	-3.61	292629	{}
-VESTL	VESTL	11.96	-3.55	4593597	{}
-CVKMD	CVKMD	9.54	-3.44	23508807	{}
+ASTOR	ASTOR	145.9	-9.99	38418720	{}
+BTCIM	BTCIM	1.66	-7.78	88477914	{}
+VESTL	VESTL	11.94	-3.71	4844570	{}
+OTKAR	OTKAR	301	-3.37	303361	{}
+CVKMD	CVKMD	9.58	-3.04	25037246	{}
 ```
 total_count: 5
