@@ -1,21 +1,21 @@
 ## metadata
 market: us
 symbols: CL=F, BZ=F, NG=F, RB=F, HO=F, GC=F, SI=F, HG=F, PL=F, PA=F
-timestamp: 2026-12-21T07:02:44.080801
+timestamp: 2026-12-21T07:45:25.471069
 source: yfinance
 successful_count: 10
 failed_count: 0
 ## data
 ```tsv
 symbol	name	market	currency	current_price	volume	week_52_high	week_52_low	avg_volume
-CL=F	Crude Oil Feb 27	us	USD	80.75	14072	119.48	55.76	260627
-BZ=F	Brent Crude Oil Last Day Financ	us	USD	87.83	2220	126.1	59.45	32820
-NG=F	Natural Gas Jan 27	us	USD	3.448	8451	7.827	2.483	186116
-RB=F	RBOB Gasoline Feb 27	us	USD	2.4551	554	3.8232	1.6656	40912
-HO=F	Heating Oil Feb 27	us	USD	3.347	1086	5.4275	2.0469	39722
-GC=F	Gold Feb 27	us	USD	3670.6	21891	5586.2	3425.2	164166
-SI=F	Silver Mar 27	us	USD	43.075	9763	121.3	40.052	1802
-HG=F	Copper Mar 27	us	USD	5.516	8749	6.83	5.191	2147
-PL=F	Platinum Jan 27	us	USD	1324.6	4731	2852.4	1241.4	13
-PA=F	Palladium Mar 27	us	USD	924.5	1353	2169.9	831.1	157
+CL=F	Crude Oil Feb 27	us	USD	80.56	16609	119.48	55.76	260627
+BZ=F	Brent Crude Oil Last Day Financ	us	USD	87.58	2894	126.1	59.45	32820
+NG=F	Natural Gas Jan 27	us	USD	3.487	10770	7.827	2.483	186116
+RB=F	RBOB Gasoline Feb 27	us	USD	2.4526	765	3.8232	1.6656	40912
+HO=F	Heating Oil Feb 27	us	USD	3.3421	1473	5.4275	2.0469	39722
+GC=F	Gold Feb 27	us	USD	3671.5	23315	5586.2	3425.2	164166
+SI=F	Silver Mar 27	us	USD	43.075	10464	121.3	40.052	1802
+HG=F	Copper Mar 27	us	USD	5.5145	9552	6.83	5.191	2147
+PL=F	Platinum Jan 27	us	USD	1326.6	5309	2852.4	1241.4	13
+PA=F	Palladium Mar 27	us	USD	925.5	1518	2169.9	831.1	157
 ```
