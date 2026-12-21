@@ -1,6 +1,6 @@
 ## metadata
 source: TEFAS (tefas.gov.tr)
-timestamp: 2026-12-21T11:32:34
+timestamp: 2026-12-21T16:58:16
 fund_type: YAT
 category_filter: Borçlanma Araçları
 sort_by: return_1m
@@ -8,7 +8,7 @@ sort_by: return_1m
 ```tsv
 code	name	category	daily_return	return_1m	return_3m	return_6m	return_1y	return_3y	fund_size	investor_count	weekly_return
 IST	İSTANBUL PORTFÖY KISA VADELİ BORÇLANMA ARAÇLARI (TL) FONU	Borçlanma Araçları Şemsiye Fonu	0.3323	3.166	-4.3315	5.5354	27.9804	211.5012	300619014.91	2391	0.7812
-AZF	AK PORTFÖY PY ÖZEL SEKTÖR BORÇLANMA ARAÇLARI (TL) ÖZEL FONU	Borçlanma Araçları Şemsiye Fonu	0.324	3.0651	9.4392	20.7829	47.108	264.3758	698142483.3	4	0.7573
+AZF	AK PORTFÖY PY ÖZEL SEKTÖR BORÇLANMA ARAÇLARI (TL) ÖZEL FONU	Borçlanma Araçları Şemsiye Fonu	0.324	3.0651	9.4392	20.7829	47.108	264.3758	698142483.3	4	nan
 TPO	İŞ PORTFÖY PY ÖZEL SEKTÖR BORÇLANMA ARAÇLARI (TL) ÖZEL FONU	Borçlanma Araçları Şemsiye Fonu	0.279	2.9658	7.6991	18.7281	40.6824	239.8973	117863801.4	3	0.6863
 FYO	QNB PORTFÖY ÖZEL SEKTÖR BORÇLANMA ARAÇLARI FONU	Borçlanma Araçları Şemsiye Fonu	0.3079	2.9394	7.3599	17.9914	42.3779	233.875	1669394479.23	1559	0.7265
 TBV	İŞ PORTFÖY ÖZEL SEKTÖR BORÇLANMA ARAÇLARI (TL) FONU	Borçlanma Araçları Şemsiye Fonu	0.3087	2.937	8.6772	19.4885	43.7803	239.3197	1325045174.47	8116	0.7271
