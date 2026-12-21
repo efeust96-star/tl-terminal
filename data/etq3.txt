@@ -1,21 +1,21 @@
 ## metadata
 market: us
 symbols: XLRE, SMH, IBIT, GLD, SLV, USO, VUG, VTV, SCHD, MTUM
-timestamp: 2026-12-21T19:21:58.326070
+timestamp: 2026-12-21T19:54:53.592384
 source: yfinance
 successful_count: 10
 failed_count: 0
 ## data
 ```tsv
 symbol	name	market	currency	current_price	volume	pe_ratio	pb_ratio	dividend_yield	week_52_high	week_52_low	avg_volume
-XLRE	State Street Real Estate Select	us	USD	44.0199	4135577	30.75		3.3	46.455	39.725	7700966
-SMH	VanEck Semiconductor ETF	us	USD	461.44	5865356	30		0.25	671.83	357.77	10263852
-IBIT	iShares Bitcoin Trust ETF	us	USD	25.32	48414504			0	55.6	24.02	56629115
-GLD	SPDR Gold Shares	us	USD	331.52	4053897		1.95	0	509.7	313.96	9305957
-SLV	iShares Silver Trust	us	USD	37.985	12011025		1.78	0	109.83	34.48	20285804
-USO	United States Oil Fund	us	USD	137.37	931850	41.56	1.99	0	171.82	67.35	4418657
-VUG	Vanguard Morningstar Growth ETF	us	USD	82.905	10294233	26.92	0.38	0.42	93	69.6333	7912373
-VTV	Vanguard Morningstar Value ETF	us	USD	220.52	2815588	18.55	2.91	1.87	231.99	190.47	3107398
-SCHD	Schwab US Dividend Equity ETF	us	USD	34.1783	22919259	18.43		2.98	36.38	27.28	25879033
-MTUM	iShares MSCI USA Momentum Facto	us	USD	67.06	1229039	24.79		0.71	86.3975	57.355	5162200
+XLRE	State Street Real Estate Select	us	USD	44.095	4659139	30.8		3.3	46.455	39.725	7700966
+SMH	VanEck Semiconductor ETF	us	USD	461.08	6118814	29.98		0.25	671.83	357.77	10263852
+IBIT	iShares Bitcoin Trust ETF	us	USD	25.32	50197336			0	55.6	24.02	56629115
+GLD	SPDR Gold Shares	us	USD	331.47	4510714		1.95	0	509.7	313.96	9305957
+SLV	iShares Silver Trust	us	USD	37.955	12472914		1.78	0	109.83	34.48	20285804
+USO	United States Oil Fund	us	USD	137.675	1004116	41.66	1.99	0	171.82	67.35	4418657
+VUG	Vanguard Morningstar Growth ETF	us	USD	82.845	10899070	26.9	0.38	0.42	93	69.6333	7912373
+VTV	Vanguard Morningstar Value ETF	us	USD	220.719	3021819	18.56	2.91	1.87	231.99	190.47	3107398
+SCHD	Schwab US Dividend Equity ETF	us	USD	34.2174	24735216	18.45		2.98	36.38	27.28	25879033
+MTUM	iShares MSCI USA Momentum Facto	us	USD	67.135	1449791	24.82		0.71	86.3975	57.355	5162200
 ```

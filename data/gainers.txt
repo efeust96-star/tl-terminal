@@ -1,7 +1,7 @@
 ## metadata
 market: bist
 symbols: XU100
-timestamp: 2026-12-21T17:07:44.974190
+timestamp: 2026-12-21T19:58:42.359046
 source: yfinance
 successful_count: 1
 failed_count: 0
@@ -11,7 +11,7 @@ timeframe: 1d
 ## stocks
 ```tsv
 symbol	name	close	change	volume	additional_indicators
-GLYHO	GLYHO	14.91	8.2	12017283	{}
+GLYHO	GLYHO	14.91	8.2	12015452	{}
 AHGAZ	AHGAZ	46.64	6.1	6875798	{}
 ENERY	ENERY	15.81	5.4	44414327	{}
 ALBRK	ALBRK	6.9	4.23	18140656	{}
