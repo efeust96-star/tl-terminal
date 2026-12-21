@@ -1,21 +1,21 @@
 ## metadata
 market: us
 symbols: ARKK, XBI, ITA, KRE, XHB, TAN, ICLN, URA, LIT, COPX
-timestamp: 2026-12-21T18:19:14.565911
+timestamp: 2026-12-21T19:22:06.655206
 source: yfinance
 successful_count: 10
 failed_count: 0
 ## data
 ```tsv
 symbol	name	market	currency	current_price	volume	pe_ratio	dividend_yield	week_52_high	week_52_low	avg_volume
-ARKK	ARK Innovation ETF	us	USD	77.44	1488579	49.98	0	94.82	62.685	5153788
-XBI	State Street SPDR S&P Biotech E	us	USD	158.84	3458834		0.34	169.89	118.19	9119620
-ITA	iShares U.S. Aerospace & Defens	us	USD	74.47	971070	30.6	0.26	85.5333	65.7867	2402895
-KRE	State Street SPDR S&P Regional 	us	USD	60.725	12558822	10.28	2.32	78.35	59.88	18778442
-XHB	State Street SPDR S&P Homebuild	us	USD	95.05	1140449	18.39	1.06	123.13	91.87	2088038
-TAN	Invesco Solar ETF	us	USD	38.325	476868	15.48	0	75.6	33.15	1379734
-ICLN	iShares Global Clean Energy ETF	us	USD	14.8536	1788219	18.85	1.23	23.78	13.7	5491612
-URA	Global X Uranium ETF	us	USD	30.32	3069558	19.29	6.98	62.28	25.97	4329444
-LIT	Global X Lithium & Battery Tech	us	USD	56.1899	140668	13.99	0.89	91.98	50.77	193406
-COPX	Global X Copper Miners ETF	us	USD	60.705	1277976	10.74	3.09	99.99	54.62	3133157
+ARKK	ARK Innovation ETF	us	USD	77.3403	1701569	40.84	0	94.82	62.685	5153788
+XBI	State Street SPDR S&P Biotech E	us	USD	158.165	4023327		0.34	169.89	118.19	9119620
+ITA	iShares U.S. Aerospace & Defens	us	USD	74.47	1076599	30.6	0.26	85.5333	65.7867	2402895
+KRE	State Street SPDR S&P Regional 	us	USD	60.755	14216282	10.28	2.32	78.35	59.88	18778442
+XHB	State Street SPDR S&P Homebuild	us	USD	95.025	1357493	18.38	1.06	123.13	91.87	2088038
+TAN	Invesco Solar ETF	us	USD	38.65	634386	15.61	0	75.6	33.15	1379734
+ICLN	iShares Global Clean Energy ETF	us	USD	14.915	2204347	18.93	1.23	23.78	13.7	5491612
+URA	Global X Uranium ETF	us	USD	30.205	3396781	19.21	6.98	62.28	25.97	4329444
+LIT	Global X Lithium & Battery Tech	us	USD	56.14	160077	13.98	0.89	91.98	50.77	193406
+COPX	Global X Copper Miners ETF	us	USD	60.815	1424554	10.76	3.09	99.99	54.62	3133157
 ```
