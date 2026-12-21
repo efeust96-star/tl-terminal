@@ -1,9 +1,12 @@
 ## metadata
 source: KAP bildirimleri (kap.org.tr), scripts/kapnews.py; özet KAP'taki bildirim özetidir
-updated: 2026-12-21 16:19 Istanbul
+updated: 2026-12-21 16:23 Istanbul
 ## data
 ```tsv
 date	code	type	summary	source	url
+2026-12-21	EUKYO	Özel durum	BİAŞ'da oluşan ağırlıklı ortalama fiyatın,pay başına net aktif değerin 2 katını aşması	KAP	https://www.kap.org.tr/tr/Bildirim/1714369
+2026-12-21	EKGYO	Özel durum	Muğla Bodrum Turgutreis 1. Oturum Sonucu	KAP	https://www.kap.org.tr/tr/Bildirim/1714368
+2026-12-21	ETYAT	Özel durum	BİAŞ'da oluşan ağırlıklı ortalama fiyatın,pay başına net aktif değerin 2 katını aşması	KAP	https://www.kap.org.tr/tr/Bildirim/1714366
 2026-12-21	EUYO	Özel durum	BİAŞ'da oluşan ağırlıklı ortalama fiyatın,pay başına net aktif değerin 2 katını aşması	KAP	https://www.kap.org.tr/tr/Bildirim/1714362
 2026-12-21	PBT	Finansman	Bono Satışının Tamamlanması (+1 bildirim)	KAP	https://www.kap.org.tr/tr/Bildirim/1714360
 2026-12-21	BAGFS	Yönetim	56. Olağan Genel Kurul Toplantı İlanı	KAP	https://www.kap.org.tr/tr/Bildirim/1714331
@@ -161,7 +164,4 @@ date	code	type	summary	source	url
 2026-12-17	CEMAS	Sermaye	Bedelli Sermaye Artırımına İlişkin SPK Başvurusu Hk.	KAP	https://www.kap.org.tr/tr/Bildirim/1712963
 2026-12-17	IEYHO	Özel durum	Sahte İnternet Sitesi Hk.da	KAP	https://www.kap.org.tr/tr/Bildirim/1712886
 2026-12-17	ISSEN	Özel durum	Kepsut GES Bilgilendirme	KAP	https://www.kap.org.tr/tr/Bildirim/1712884
-2026-12-17	ISMEN	Birleşme	Futurance Kripto Varlık Alım Satım Platformu Anonim Şirketi Paylarının Satın Alınmasına İlişkin SPK Onayı.	KAP	https://www.kap.org.tr/tr/Bildirim/1712882
-2026-12-17	GRNYO	Özel durum	Paylarının BİAŞ'ta oluşan ağırlıklı ortalama fiyatının, pay başına net aktif değerinin 2 katını aşması hakkında.	KAP	https://www.kap.org.tr/tr/Bildirim/1712881
-2026-12-17	EFOR	Özel durum	Kira sertifikası (sukuk) ihraç ve itfalarına ilişkin bilgilendirme hk.	KAP	https://www.kap.org.tr/tr/Bildirim/1712879
 ```
