@@ -1,7 +1,7 @@
 ## metadata
 market: bist
 symbols: XU100, THYAO, GARAN, AKBNK, YKBNK, ASELS, KCHOL, BIMAS, TUPRS, SISE
-timestamp: 2026-12-22T19:11:26
+timestamp: 2026-12-22T20:12:42
 source: mixed
 successful_count: 10
 failed_count: 0
@@ -9,7 +9,7 @@ tickers: XU100, THYAO, GARAN, AKBNK, YKBNK, ASELS, KCHOL, BIMAS, TUPRS, SISE
 ## data
 ```tsv
 symbol	timeframe	current_price	moving_averages	indicators	signals
-XU100	1d	11098.0	{"sma_20": 10881.15498046875, "ema_20": 10975.910891248075, "ema_50": 11405.458655670913}	{"rsi_14": 51.337296309509426, "macd": -119.94589928969071, "macd_signal": -176.15295853896322, "macd_histogram": 56.207059249272504}	{"trend": "yatay", "rsi_signal": "NÖTR", "macd_signal": "AL"}
+XU100	1d	10929.5898	{"sma_20": 10879.339453125, "ema_20": 10971.499362914927, "ema_50": 11386.797133634798}	{"rsi_14": 46.448119649983205, "macd": -110.5044250796891, "macd_signal": -163.0232518471084, "macd_histogram": 52.51882676741931}	{"trend": "düşüş", "rsi_signal": "NÖTR", "macd_signal": "AL"}
 THYAO	1d	333.5	{"sma_20": 322.05, "ema_20": 324.3104646166511, "ema_50": 312.16176729912235}	{"rsi_14": 60.359057470376705, "macd": 8.078503667814516, "macd_signal": 7.354838592445447, "macd_histogram": 0.7236650753690688}	{"trend": "yükseliş", "rsi_signal": "NÖTR", "macd_signal": "AL"}
 GARAN	1d	140.0	{"sma_20": 138.82500152587892, "ema_20": 139.37976164967682, "ema_50": 138.37402605409352}	{"rsi_14": 51.48115625248324, "macd": -0.29971420054229725, "macd_signal": -0.39368314304968016, "macd_histogram": 0.09396894250738291}	{"trend": "yükseliş", "rsi_signal": "NÖTR", "macd_signal": "AL"}
 AKBNK	1d	57.65	{"sma_20": 57.85500011444092, "ema_20": 58.64705701942453, "ema_50": 62.1886606850667}	{"rsi_14": 41.635506153065954, "macd": -1.9684469660292478, "macd_signal": -2.377619670995842, "macd_histogram": 0.4091727049665943}	{"trend": "düşüş", "rsi_signal": "NÖTR", "macd_signal": "AL"}
