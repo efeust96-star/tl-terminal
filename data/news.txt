@@ -1,6 +1,6 @@
 ## metadata
 source: Google News RSS searches (scripts/finews.py), titles and links only
-fetched: 2026-12-22 19:28 Istanbul
+fetched: 2026-12-22 19:27 Istanbul
 ## data
 ```tsv
 date	title	source	url	tag

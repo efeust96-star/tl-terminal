@@ -1,6 +1,6 @@
 ## metadata
 source: Investing.com sovereign CDS (5Y, USD) · scripts/cds.py · 20 of 29 countries quoted this run; the rest keep their last quote and date
-updated: 2026-12-22 19:27 Istanbul
+updated: 2026-12-22 16:40 Istanbul
 ## data
 ```tsv
 country	sp	cds5y	var1m	var6m	pd	date
@@ -32,5 +32,5 @@ Indonesia	BBB	104.98	1.87		1.75	21 Dec
 South Africa	BB	141.31			2.36	18 Dec
 Brazil	BB	141.63	-17.32		2.36	21 Dec
 Turkey	BB-	283.34			4.72	18 Dec
-Egypt	B	342.09	-8.84		5.70	21 Dec
+Egypt	B	353.11			5.89	18 Dec
 ```
