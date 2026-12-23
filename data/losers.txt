@@ -1,7 +1,7 @@
 ## metadata
 market: bist
 symbols: XU100
-timestamp: 2026-12-23T13:23:57.179739
+timestamp: 2026-12-23T14:58:02.766806
 source: yfinance
 successful_count: 1
 failed_count: 0
@@ -11,7 +11,12 @@ timeframe: 1d
 ## stocks
 ```tsv
 symbol	name	close	change	volume	additional_indicators
-VESTL	VESTL	10.43	-5.18	6530332	{}
-AKSA	AKSA	9.39	-3.2	10512797	{}
+VESTL	VESTL	10.37	-5.73	8188388	{}
+ASTOR	ASTOR	125.9	-4.19	120737427	{}
+CIMSA	CIMSA	38.4	-3.76	3122170	{}
+OYAKC	OYAKC	16.38	-3.65	7970980	{}
+KCAER	KCAER	8.82	-3.29	7747937	{}
+PAHOL	PAHOL	0.6	-3.23	76091796	{}
+TKFEN	TKFEN	168.8	-3.21	2210137	{}
 ```
-total_count: 2
+total_count: 7
