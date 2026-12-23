@@ -1,10 +1,18 @@
 ## metadata
 source: KAP www.kap.org.tr (disclosure/members/byCriteria, BIST şirketleri)
 window: son 7 gün
-updated: 2026-12-23 20:03 Istanbul
+updated: 2026-12-23 21:10 Istanbul
 ## data
 ```tsv
 time	code	company	subject	summary	class	category	period	late	corrective	attach	index
+2026-12-23 21:04	RGYAS	RÖNESANS GAYRİMENKUL YATIRIM A.Ş.	Finansal Duran Varlık Edinimi	Burgazada İnşaat Yatırım Sanayi ve Ticaret A.Ş. Paylarının Alımı Hk	Özel durum	ODA	-				1716240
+2026-12-23 20:23	EKIM	EKİM TURİZM TİCARET VE SANAYİ A.Ş.	Payların Geri Alınmasına İlişkin Bildirim	23 Aralık 2026 tarihli pay geri alım işlemleri	Özel durum	STT	-				1716239
+2026-12-23 20:18	MERKO	MERKO GIDA SANAYİ VE TİCARET A.Ş.	Payların Geri Alınmasına İlişkin Bildirim	Pay Geri Alım Hk.	Özel durum	STT	-				1716238
+2026-12-23 20:17	ECZYT	ECZACIBAŞI YATIRIM HOLDİNG ORTAKLIĞI A.Ş.	Şirket Genel Bilgi Formu		Diğer	STT	-				1716237
+2026-12-23 20:09	GUBRF	GÜBRE FABRİKALARI T.A.Ş.	Payların Geri Alınmasına İlişkin Bildirim	Payların Geri Alınmasına İlişkin Bildirim	Özel durum	STT	-				1716228
+2026-12-23 20:09	SARKY	SARKUYSAN ELEKTROLİTİK BAKIR SANAYİ VE TİCARET A.Ş.	Finansal Rapor		Finansal rapor	FR	2026 9 Aylık			1	1716227
+2026-12-23 20:04	EYGYO	EYG GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.	Kredi Derecelendirmesi	EYG GYO Kredi Derecelendirme Bildirimi	Özel durum	ODA	-			1	1716226
+2026-12-23 20:03	TNZTP	TAPDİ OKSİJEN ÖZEL SAĞLIK VE EĞİTİM HİZMETLERİ SANAYİ TİCARET A.Ş.	Payların Geri Alınmasına İlişkin Bildirim	23.12.2026 tarihli pay geri alım işlemleri	Özel durum	STT	-				1716225
 2026-12-23 20:01	TATGD	TAT GIDA SANAYİ A.Ş.	Kredi Derecelendirmesi	Kredi Derecelendirme Notu	Özel durum	ODA	-			2	1716224
 2026-12-23 20:00	MEYSU	MEYSU GIDA SANAYİ VE TİCARET A.Ş.	Özel Durum Açıklaması	Taşınmaz Alımına İlişkin Tapu Devrinin Tamamlanması	Özel durum	ODA	-				1716223
 2026-12-23 19:58	AAGYO	AĞAOĞLU AVRASYA GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.	Payların Geri Alınmasına İlişkin Bildirim	Payların Geri Alınmasına İlişkin Bildirim	Özel durum	STT	-				1716222
@@ -955,5 +963,4 @@ time	code	company	subject	summary	class	category	period	late	corrective	attach	i
 2026-12-17 18:10	BNTAS	BANTAŞ BANDIRMA AMBALAJ SANAYİ VE TİCARET A.Ş.	Payların Geri Alınmasına İlişkin Bildirim	Payların Geri Alınmasına İlişkin Bildirim	Özel durum	STT	-				1713339
 2026-12-17 18:09		KAMUYU AYDINLATMA PLATFORMU	Pay Alım Satım Bildirimi	Pay Alım Satım Bildirimi	Borsa/kurum	ODA	-			1	1713338
 2026-12-17 18:08	OYLUM	OYLUM SINAİ YATIRIMLAR A.Ş.	Payların Geri Alınmasına İlişkin Bildirim	Payların Geri Alınmasına İlişkin Bildirim	Özel durum	STT	-				1713337
-2026-12-17 17:50	OPET	OPET PETROLCÜLÜK A.Ş.	Özel Durum Açıklaması	Şirketimize yönelik Avrupa Birliği nezdindeki gelişmeler hakkında açıklama	Özel durum	ODA	-				1713316
 ```
