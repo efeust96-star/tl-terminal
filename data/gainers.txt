@@ -1,7 +1,7 @@
 ## metadata
 market: bist
 symbols: XU100
-timestamp: 2026-12-23T07:34:06.826574
+timestamp: 2026-12-23T09:09:39.484263
 source: yfinance
 successful_count: 1
 failed_count: 0
@@ -11,9 +11,10 @@ timeframe: 1d
 ## stocks
 ```tsv
 symbol	name	close	change	volume	additional_indicators
-ISCTR	ISCTR	11.93	4.47	213153304	{}
-AHGAZ	AHGAZ	48.38	3.73	475157	{}
-ENERY	ENERY	16.38	3.61	5901134	{}
-HALKB	HALKB	37.48	3.42	4524039	{}
+ISCTR	ISCTR	12.16	8.28	501142282	{}
+CVKMD	CVKMD	10.06	6.57	26375158	{}
+TSKB	TSKB	8.44	4.33	50168688	{}
+ISMEN	ISMEN	25.82	4.11	3083414	{}
+GLYHO	GLYHO	15.14	3.27	1992303	{}
 ```
-total_count: 4
+total_count: 5

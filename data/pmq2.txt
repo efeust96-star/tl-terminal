@@ -1,7 +1,7 @@
 ## metadata
 market: us
 symbols: ARCC, OBDC, BXSL, FSK, MAIN, HTGC, GBDC, PSEC, BIZD, PSP
-timestamp: 2026-12-23T08:50:47.281118
+timestamp: 2026-12-23T09:07:48.003452
 source: yfinance
 successful_count: 10
 failed_count: 0
