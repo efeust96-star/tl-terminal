@@ -1,9 +1,18 @@
 ## metadata
 source: KAP bildirimleri (kap.org.tr), scripts/kapnews.py; özet KAP'taki bildirim özetidir
-updated: 2026-12-23 17:52 Istanbul
+updated: 2026-12-23 18:12 Istanbul
 ## data
 ```tsv
 date	code	type	summary	source	url
+2026-12-23	KOCMT	Geri alım	23.12.2026 Tarihli Pay Geri Alım İşlemleri Hk.	KAP	https://www.kap.org.tr/tr/Bildirim/1716104
+2026-12-23	GLCVY	Özel durum	İhale sonrası Devir ve Temlik İşlemlerinin tamamlanması hk. (+1 bildirim)	KAP	https://www.kap.org.tr/tr/Bildirim/1716101
+2026-12-23	BNTAS	Geri alım	Payların Geri Alınmasına İlişkin Bildirim	KAP	https://www.kap.org.tr/tr/Bildirim/1716096
+2026-12-23	MTRKS	Finansman	TRFMTRK62715 ISIN Kodlu Finansman Bonosunun 2. Kupon Faiz Oranının Belirlenmesi	KAP	https://www.kap.org.tr/tr/Bildirim/1716095
+2026-12-23	SARKY	Özel durum	Revize Hakkında	KAP	https://www.kap.org.tr/tr/Bildirim/1716094
+2026-12-23	YYLGD	Geri alım	Pay Geri Alım İşlemleri	KAP	https://www.kap.org.tr/tr/Bildirim/1716093
+2026-12-23	DKVRL	Finansman	Tertip İhraç Belgeleri	KAP	https://www.kap.org.tr/tr/Bildirim/1716092
+2026-12-23	OYLUM	Geri alım	Payların Geri Alınmasına İlişkin Bildirim	KAP	https://www.kap.org.tr/tr/Bildirim/1716089
+2026-12-23	TNZTP	Yönetim	Bağımsız Yönetim Kurulu Üyeliği hk	KAP	https://www.kap.org.tr/tr/Bildirim/1716055
 2026-12-23	NETGL	Yönetim	Yönetim Kurulu Üyesi Ataması Hakkında	KAP	https://www.kap.org.tr/tr/Bildirim/1716045
 2026-12-23	PNSUT	Finansman	TRFPNST32713 ISIN Kodlu Finansman Bonosunun 1. Kupon Ödemesi	KAP	https://www.kap.org.tr/tr/Bildirim/1716010
 2026-12-23	YIGIT	Özel durum	Şube Kapatılması Hakkında	KAP	https://www.kap.org.tr/tr/Bildirim/1715991
@@ -43,11 +52,9 @@ date	code	type	summary	source	url
 2026-12-23	HDFFL	Finansman	TRSHDAK42710 ISIN kodlu Tahvilin 4. Kupon Ödemesi	KAP	https://www.kap.org.tr/tr/Bildirim/1715759
 2026-12-23	BULGS	Yönetim	Yönetim Kurulu Üye Değişikliği Hakkında	KAP	https://www.kap.org.tr/tr/Bildirim/1715754
 2026-12-23	FIN	Finansman	MTN programı kapsamında yurtdışında ihraç edilen borçlanma aracının ihracı	KAP	https://www.kap.org.tr/tr/Bildirim/1715753
-2026-12-23	BIENY	Finansman	TRFBNYPA2616 Finansman Bonosu İtfa ve Kupon Ödemesi	KAP	https://www.kap.org.tr/tr/Bildirim/1715743
 2026-12-23	EGSER	Özel durum	Toplu İş Sözleşmesi Görüşmelerine Başlanması	KAP	https://www.kap.org.tr/tr/Bildirim/1715721
 2026-12-23	DCTTR	Yatırım	Bağlı Ortaklık GES Yatırımı Hakkında	KAP	https://www.kap.org.tr/tr/Bildirim/1715716
 2026-12-23	OTKAR	Sermaye	Tahsisli Sermaye Artırımına İlişkin Borsa İstanbul A.Ş. Başvurusu Hakkında (+1 bildirim)	KAP	https://www.kap.org.tr/tr/Bildirim/1715714
-2026-12-23	ISMEN	Finansman	Borçlanma Aracı İhracı-Satışın Tamamlanması	KAP	https://www.kap.org.tr/tr/Bildirim/1715702
 2026-12-23	CRDFA	Özel durum	Şube Kapanması Hakkında	KAP	https://www.kap.org.tr/tr/Bildirim/1715683
 2026-12-23	CANTE	Yönetim	Olağan Genel Kurul Toplantısı Tescili	KAP	https://www.kap.org.tr/tr/Bildirim/1715631
 2026-12-23	ATAGY	Özel durum	Kilis Ata Corner Projesi İnşaat Süreci Hakkında	KAP	https://www.kap.org.tr/tr/Bildirim/1715621
@@ -77,14 +84,10 @@ date	code	type	summary	source	url
 2026-12-22	PGSUS	Geri alım	Günlük Pay Geri Alım İşlemleri	KAP	https://www.kap.org.tr/tr/Bildirim/1715447
 2026-12-22	AKSGY	Geri alım	Hisse geri alım programı hk.	KAP	https://www.kap.org.tr/tr/Bildirim/1715441
 2026-12-22	ISATR	Geri alım	Pay Geri Alım Programı Başlatılması	KAP	https://www.kap.org.tr/tr/Bildirim/1715440
-2026-12-22	EKIM	Geri alım	22 Aralık 2026 tarihli pay geri alım işlemleri	KAP	https://www.kap.org.tr/tr/Bildirim/1715439
-2026-12-22	AAGYO	Geri alım	Payların Geri Alınmasına İlişkin Bildirim	KAP	https://www.kap.org.tr/tr/Bildirim/1715438
 2026-12-22	ASTOR	Özel durum	BIST Pay Endeksleri Dönemsel Değişikliklerine İlişkin Başvurumuz Hk.	KAP	https://www.kap.org.tr/tr/Bildirim/1715437
 2026-12-22	SMRTG	Yatırım	Yatırımcı İlişkileri Bölümü (Atama)	KAP	https://www.kap.org.tr/tr/Bildirim/1715433
-2026-12-22	GUBRF	Geri alım	Payların Geri Alınmasına İlişkin Bildirim	KAP	https://www.kap.org.tr/tr/Bildirim/1715432
 2026-12-22	TSK	Yönetim	Yönetim Kurulu Üyesi Ataması	KAP	https://www.kap.org.tr/tr/Bildirim/1715429
 2026-12-22	DZY	Özel durum	Polisan Holding A.Ş. Zorunlu Pay Alım Teklifine İlişkin 22.12.2026 tarihindeki Günlük Pay Alım Teklifleri ve sona eren Pay Alım Teklifi toplam sonuçları	KAP	https://www.kap.org.tr/tr/Bildirim/1715428
-2026-12-22	DAGI	Geri alım	22 Aralık 2026 Tarihli Pay Geri Alım İşlemleri	KAP	https://www.kap.org.tr/tr/Bildirim/1715426
 2026-12-22	HEKTS	Özel durum	Şirketimizin HEKTAŞ Markasının TURQUALITY/Marka Destek Programı Kapsamına Alınması	KAP	https://www.kap.org.tr/tr/Bildirim/1715423
 2026-12-22	COSMO	Yönetim	Bağımsız Denetim Şirketi Önerisi Genel Kurul Toplantısında Kabul Edilmiştir. (+1 bildirim)	KAP	https://www.kap.org.tr/tr/Bildirim/1715420
 2026-12-22	ALARK	Satış	Sınırlı Hisse Edindirme Prim Planı Çerçevesinde Hisse Devri.	KAP	https://www.kap.org.tr/tr/Bildirim/1715419
@@ -161,7 +164,4 @@ date	code	type	summary	source	url
 2026-12-21	BAGFS	Özel durum	Sürdürülebilirlik Denetçisi Seçimi	KAP	https://www.kap.org.tr/tr/Bildirim/1714456
 2026-12-21	VKFYO	Özel durum	Şirketimizin BİAŞ'da oluşan ağırlıklı ortalama fiyatın, pay başına net aktif değerin 2 katını aşması sebebiyle yapılan açıklamadır.	KAP	https://www.kap.org.tr/tr/Bildirim/1714444
 2026-12-21	BAGFS	Temettü	Kar Payı Dağıtım İşlemlerine İlişkin Bildirim	KAP	https://www.kap.org.tr/tr/Bildirim/1714429
-2026-12-21	BAGFS	Yönetim	Bağımsız Denetim Kuruluşunun Belirlenmesi (+1 bildirim)	KAP	https://www.kap.org.tr/tr/Bildirim/1714416
-2026-12-21	CANTE	Yönetim	Bağımsız Yönetim Kurulu Üyesi Ataması Hakkında	KAP	https://www.kap.org.tr/tr/Bildirim/1714413
-2026-12-21	AYGAZ	Temettü	Kar Dağıtım Önerisi'nin Olağanüstü Genel Kurul Toplantısında Onaylanması	KAP	https://www.kap.org.tr/tr/Bildirim/1714406
 ```
