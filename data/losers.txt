@@ -1,7 +1,7 @@
 ## metadata
 market: bist
 symbols: XU100
-timestamp: 2026-12-23T09:09:39.484679
+timestamp: 2026-12-23T10:09:56.990203
 source: yfinance
 successful_count: 1
 failed_count: 0
@@ -11,8 +11,7 @@ timeframe: 1d
 ## stocks
 ```tsv
 symbol	name	close	change	volume	additional_indicators
-ASTOR	ASTOR	122	-7.15	55871213	{}
-VESTL	VESTL	10.57	-3.91	2683166	{}
-AYGAZ	AYGAZ	233.6	-3.55	245833	{}
+AYGAZ	AYGAZ	232.9	-3.84	365128	{}
+VESTL	VESTL	10.6	-3.64	3863856	{}
 ```
-total_count: 3
+total_count: 2
