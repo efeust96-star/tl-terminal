@@ -1,7 +1,7 @@
 ## metadata
 market: us
 symbols: ^N225, ^HSI, 000001.SS, ^KS11, ^TWII, ^BSESN, ^AXJO, ^JKSE
-timestamp: 2026-12-23T11:03:03.868190
+timestamp: 2026-12-23T11:19:40.497034
 source: yfinance
 successful_count: 8
 failed_count: 0
