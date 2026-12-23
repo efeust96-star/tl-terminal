@@ -1,21 +1,21 @@
 ## metadata
 market: us
 symbols: ARKK, XBI, ITA, KRE, XHB, TAN, ICLN, URA, LIT, COPX
-timestamp: 2026-12-23T15:31:14.856789
+timestamp: 2026-12-23T16:04:35.867951
 source: yfinance
 successful_count: 10
 failed_count: 0
 ## data
 ```tsv
 symbol	name	market	currency	current_price	volume	pe_ratio	dividend_yield	week_52_high	week_52_low	avg_volume
-ARKK	ARK Innovation ETF	us	USD	75.68	451419	39.96	0	94.82	62.685	5137375
-XBI	State Street SPDR S&P Biotech E	us	USD	155.2	1439030		0.34	169.89	118.19	9037911
-ITA	iShares U.S. Aerospace & Defens	us	USD	74.735	205246	30.71	0.26	85.5333	65.7867	2371025
-KRE	State Street SPDR S&P Regional 	us	USD	60.67	2219092	10.27	2.32	78.35	59.88	18860882
-XHB	State Street SPDR S&P Homebuild	us	USD	94.93	262159	18.36	1.06	123.13	91.87	2101453
-TAN	Invesco Solar ETF	us	USD	37.95	84513	15.33	0	75.6	33.15	1392945
-ICLN	iShares Global Clean Energy ETF	us	USD	14.7567	387655	18.73	1.23	23.78	13.7	5439253
-URA	Global X Uranium ETF	us	USD	30.125	1233701	19.16	6.98	62.28	25.97	4416924
-LIT	Global X Lithium & Battery Tech	us	USD	55.345	26867	13.78	0.89	91.98	50.77	196896
-COPX	Global X Copper Miners ETF	us	USD	60.2	306645	10.65	3.09	99.99	54.62	3144501
+ARKK	ARK Innovation ETF	us	USD	75.78	588894	48.91	0	94.82	62.685	5137375
+XBI	State Street SPDR S&P Biotech E	us	USD	154.48	2341982		0.34	169.89	118.19	9037911
+ITA	iShares U.S. Aerospace & Defens	us	USD	74.73	289471	30.71	0.26	85.5333	65.7867	2371025
+KRE	State Street SPDR S&P Regional 	us	USD	60.57	2697301	10.25	2.32	78.35	59.88	18860882
+XHB	State Street SPDR S&P Homebuild	us	USD	94.61	340804	18.3	1.06	123.13	91.87	2101453
+TAN	Invesco Solar ETF	us	USD	37.75	124141	15.25	0	75.6	33.15	1392945
+ICLN	iShares Global Clean Energy ETF	us	USD	14.7246	589492	18.68	1.23	23.78	13.7	5439253
+URA	Global X Uranium ETF	us	USD	30.28	1397718	19.26	6.98	62.28	25.97	4416924
+LIT	Global X Lithium & Battery Tech	us	USD	55.335	29614	13.77	0.89	91.98	50.77	196896
+COPX	Global X Copper Miners ETF	us	USD	60.13	384431	10.64	3.09	99.99	54.62	3144501
 ```
