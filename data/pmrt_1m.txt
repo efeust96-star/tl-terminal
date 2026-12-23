@@ -7,7 +7,7 @@ resolved: ISGYO=bist, TRGYO=bist, ZRGYO=bist, OZKGY=bist, ISGSY=bist, GOZDE=bist
 ```tsv
 asset	market	currency	price_basis	start_date	end_date	start_price	end_price	return_try	return_usd
 GOZDE	bist	TRY	last	2026-11-23	2026-12-23	15.09	16.51	0.0941	0.0749
-VERTU	bist	TRY	last	2026-11-23	2026-12-23	24.26	25.04	0.0322	0.014
+VERTU	bist	TRY	last	2026-11-23	2026-12-23	24.26	25.04	0.0322	0.0141
 HDFGS	bist	TRY	last	2026-11-23	2026-12-23	1.11	1.12	0.009	-0.0087
 TRGYO	bist	TRY	last	2026-11-23	2026-12-23	80.85	78.95	-0.0235	-0.0406
 ISGSY	bist	TRY	last	2026-11-23	2026-12-23	11.08	10.21	-0.0785	-0.0947
