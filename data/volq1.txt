@@ -1,7 +1,7 @@
 ## metadata
 market: us
 symbols: ^VIX9D, ^VIX, ^VIX3M, ^VIX6M, ^VIX1Y, ^VVIX, ^SKEW, ^MOVE, ^VXN, ^VXD
-timestamp: 2026-12-23T12:00:26.679679
+timestamp: 2026-12-23T11:59:36.261745
 source: yfinance
 successful_count: 10
 failed_count: 0

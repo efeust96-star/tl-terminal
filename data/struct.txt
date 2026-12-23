@@ -1,7 +1,7 @@
 ## metadata
 market: us
 symbols: ZQ=F, SR3=F, ZF=F, UB=F, MBB, VMBS, JAAA, CMBS, BKLN, FLOT
-timestamp: 2026-12-23T12:00:12.538288
+timestamp: 2026-12-23T11:59:23.253654
 source: yfinance
 successful_count: 10
 failed_count: 0

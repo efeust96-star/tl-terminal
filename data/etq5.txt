@@ -1,7 +1,7 @@
 ## metadata
 market: us
 symbols: ARKK, XBI, ITA, KRE, XHB, TAN, ICLN, URA, LIT, COPX
-timestamp: 2026-12-23T11:59:00.876256
+timestamp: 2026-12-23T11:58:17.468930
 source: yfinance
 successful_count: 10
 failed_count: 0
