@@ -1,7 +1,7 @@
 ## metadata
 market: us
 symbols: EWJ, EWG, EWU, FXI, INDA, EWZ, EWW, TUR, EWY, EZU
-timestamp: 2026-12-24T09:44:43.939953
+timestamp: 2026-12-24T10:06:05.206516
 source: yfinance
 successful_count: 10
 failed_count: 0
