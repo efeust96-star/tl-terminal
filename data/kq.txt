@@ -1,7 +1,7 @@
 ## metadata
 market: bist
 symbols: FENER, GSRAY, BJKAS, TSPOR
-timestamp: 2026-12-24T18:35:14.932300
+timestamp: 2026-12-24T19:54:43.968003
 source: yfinance
 successful_count: 4
 failed_count: 0
