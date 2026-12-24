@@ -1,10 +1,55 @@
 ## metadata
 source: KAP www.kap.org.tr (disclosure/members/byCriteria, BIST şirketleri)
 window: son 7 gün
-updated: 2026-12-23 22:53 Istanbul
+updated: 2026-12-24 10:28 Istanbul
 ## data
 ```tsv
 time	code	company	subject	summary	class	category	period	late	corrective	attach	index
+2026-12-24 10:07	OYAYO	OYAK YATIRIM ORTAKLIĞI A.Ş.	Özel Durum Açıklaması	Paylarının BİAŞ'ta oluşan ağırlıklı ortalama fiyatının, pay başına net aktif değerinin 2 katını aşması hakkında.	Özel durum	ODA	-			2	1716331
+2026-12-24 10:06	EUPWR	EUROPOWER ENERJİ VE OTOMASYON TEKNOLOJİLERİ SANAYİ TİCARET A.Ş.	İhale Süreci / Sonucu	İhale Süreci Hakkında	Özel durum	ODA	-				1716328
+2026-12-24 10:02	EKTVK	EMLAK KATILIM VARLIK KİRALAMA A.Ş.	Pay Dışında Sermaye Piyasası Aracı İşlemlerine İlişkin Bildirim (Faizsiz)	TRDEVKS42721 ISIN Kodlu Kira Sertifikası İhracının Nitelikli Yatırımcıya Satışının Tamamlanması Hk	Özel durum	STT	-				1716316
+2026-12-24 10:01	GRNYO	GARANTİ YATIRIM ORTAKLIĞI A.Ş.	Özel Durum Açıklaması	Paylarının BİAŞ'ta oluşan ağırlıklı ortalama fiyatının, pay başına net aktif değerinin 2 katını aşması hakkında.	Özel durum	ODA	-			2	1716313
+2026-12-24 10:01		KAMUYU AYDINLATMA PLATFORMU	Pay Alım Satım Bildirimi	Pay Alım Satım Bildirimi	Borsa/kurum	ODA	-			1	1716310
+2026-12-24 09:58	AEFES	ANADOLU EFES BİRACILIK VE MALT SANAYİİ A.Ş.	Şirket Genel Bilgi Formu		Diğer	STT	-				1716299
+2026-12-24 09:56	AEFES	ANADOLU EFES BİRACILIK VE MALT SANAYİİ A.Ş.	Şirket Genel Bilgi Formu		Diğer	STT	-				1716293
+2026-12-24 09:53	ENDAE	ENDA ENERJİ HOLDİNG A.Ş.	Özel Durum Açıklaması	Yönetici Sorumluluk Sigortası	Özel durum	ODA	-				1716290
+2026-12-24 09:49	KTKVK	KT KİRA SERTİFİKALARI VARLIK KİRALAMA A.Ş.	Şirket Genel Bilgi Formu		Diğer	STT	-				1716289
+2026-12-24 09:48	KTSVK	KT SUKUK VARLIK KİRALAMA A.Ş.	Şirket Genel Bilgi Formu		Diğer	STT	-				1716288
+2026-12-24 09:46	PRFFK	PARAFİNANS FAKTORİNG A.Ş.	Pay Dışında Sermaye Piyasası Aracı İşlemlerine İlişkin Bildirim (Faiz İçeren)	TRFPRFN32714 SIN kodlu bononun 1. kupon ödemesi	Özel durum	STT	-				1716287
+2026-12-24 09:45	EKGYO	EMLAK KONUT GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.	Özel Durum Açıklaması	Muğla Bodrum Turgutreis İhalesi 2. Oturum Tarihi	Özel durum	ODA	-				1716286
+2026-12-24 09:45	EKGYO	EMLAK KONUT GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.	Özel Durum Açıklaması	Van Edremit Eminpaşa 1. Oturum Sonucu	Özel durum	ODA	-			1	1716285
+2026-12-24 09:45	EKGYO	EMLAK KONUT GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.	Özel Durum Açıklaması	İstanbul Esenler Atışalanı Kuzey 1. Etap İhalesi 2. Oturum Tarihi	Özel durum	ODA	-				1716284
+2026-12-24 09:42	AEFES	ANADOLU EFES BİRACILIK VE MALT SANAYİİ A.Ş.	Pay Dışında Sermaye Piyasası Aracı İşlemlerine İlişkin Bildirim (Faiz İçeren)	Yurt İçinde Borçlanma Aracı İhracı Hk.	Özel durum	STT	-				1716283
+2026-12-24 09:23		KAMUYU AYDINLATMA PLATFORMU	Pay Alım Satım Bildirimi	Pay Alım Satım Bildirimi	Borsa/kurum	ODA	-			1	1716282
+2026-12-24 09:22	MEYSU	MEYSU GIDA SANAYİ VE TİCARET A.Ş.	Özel Durum Açıklaması	Bağlı ortaklığımız Meybuz Gıda Enerji Sanayi ve Ticaret A.Ş.?nin depo adresinin 01.01.2027 tarihi itibarıyla değiştirilmesi hakkında.	Özel durum	ODA	-				1716281
+2026-12-24 09:21	OTKAR	OTOKAR OTOMOTİV VE SAVUNMA SANAYİ A.Ş.	Sermaye Artırımı - Azaltımı İşlemlerine İlişkin Bildirim	Tahsisli Sermaye Artırımında Satış Fiyatının Belirlenmesi ile İhraç Belgesinin Onaylanması için SPK'ya Başvurulması	Özel durum	STT	-				1716280
+2026-12-24 09:20	BLUME	BLUME METAL KİMYA A.Ş.	Payların Geri Alınmasına İlişkin Bildirim	Payların Geri Alınmasına İlişkin Bildirim	Özel durum	STT	-				1716279
+2026-12-24 09:17	OZYSR	ÖZYAŞAR TEL VE GALVANİZLEME SANAYİ A.Ş.	Payların Geri Alınmasına İlişkin Bildirim	23 Aralık 2026 Tarihli Geri Alım İşlemi	Özel durum	STT	-				1716278
+2026-12-24 09:17		BORSA İSTANBUL A.Ş.	BISTECH Pay Piyasası Alım Satım Sistemi Duyurusu	Varant Sıralarının Geçici Olarak İşleme Kapatılması	Borsa/kurum	ODA	-				1716277
+2026-12-24 09:10	ISATR,ISBTR,ISCTR,ISKUR,TIB	TÜRKİYE İŞ BANKASI A.Ş.	Pay Dışında Sermaye Piyasası Aracı İşlemlerine İlişkin Bildirim (Faiz İçeren)	Nitelikli Yatırımcılara Özel Sektör Tahvili Satışının Tamamlanması	Özel durum	STT	-				1716276
+2026-12-24 09:03	ENDAE	ENDA ENERJİ HOLDİNG A.Ş.	Payların Geri Alınmasına İlişkin Bildirim	Pay Geri Alım İşlemleri	Özel durum	STT	-				1716275
+2026-12-24 08:59	TBY,TEBYT	TEB YATIRIM MENKUL DEĞERLER A.Ş.	Yatırım Kuruluşu Varant - Sertifika - Senetlerine İlişkin Bildirim	GUNLUK VARANT ALIM SATIM	Özel durum	ODA	-			1	1716274
+2026-12-24 08:57		KAMUYU AYDINLATMA PLATFORMU	Pay Alım Satım Bildirimi	Pay Alım Satım Bildirimi	Borsa/kurum	ODA	-			1	1716273
+2026-12-24 08:56		KAMUYU AYDINLATMA PLATFORMU	Pay Alım Satım Bildirimi	Pay Alım Satım Bildirimi	Borsa/kurum	ODA	-			1	1716272
+2026-12-24 08:56		KAMUYU AYDINLATMA PLATFORMU	Pay Alım Satım Bildirimi	Pay Alım Satım Bildirimi	Borsa/kurum	ODA	-			1	1716271
+2026-12-24 08:56		KAMUYU AYDINLATMA PLATFORMU	Pay Alım Satım Bildirimi	Pay Alım Satım Bildirimi	Borsa/kurum	ODA	-			1	1716270
+2026-12-24 08:56		KAMUYU AYDINLATMA PLATFORMU	Pay Alım Satım Bildirimi	Pay Alım Satım Bildirimi	Borsa/kurum	ODA	-			1	1716269
+2026-12-24 08:56		KAMUYU AYDINLATMA PLATFORMU	Pay Alım Satım Bildirimi	Pay Alım Satım Bildirimi	Borsa/kurum	ODA	-			1	1716268
+2026-12-24 08:56		KAMUYU AYDINLATMA PLATFORMU	Pay Alım Satım Bildirimi	Pay Alım Satım Bildirimi	Borsa/kurum	ODA	-			1	1716267
+2026-12-24 08:55		KAMUYU AYDINLATMA PLATFORMU	Pay Alım Satım Bildirimi	Pay Alım Satım Bildirimi	Borsa/kurum	ODA	-			1	1716266
+2026-12-24 08:55		KAMUYU AYDINLATMA PLATFORMU	Pay Alım Satım Bildirimi	Pay Alım Satım Bildirimi	Borsa/kurum	ODA	-			1	1716265
+2026-12-24 08:55		KAMUYU AYDINLATMA PLATFORMU	Pay Alım Satım Bildirimi	Pay Alım Satım Bildirimi	Borsa/kurum	ODA	-			1	1716264
+2026-12-24 08:55		KAMUYU AYDINLATMA PLATFORMU	Pay Alım Satım Bildirimi	Pay Alım Satım Bildirimi	Borsa/kurum	ODA	-			1	1716263
+2026-12-24 08:55		KAMUYU AYDINLATMA PLATFORMU	Pay Alım Satım Bildirimi	Pay Alım Satım Bildirimi	Borsa/kurum	ODA	-			1	1716262
+2026-12-24 08:55		KAMUYU AYDINLATMA PLATFORMU	Pay Alım Satım Bildirimi	Pay Alım Satım Bildirimi	Borsa/kurum	ODA	-			1	1716261
+2026-12-24 08:54		KAMUYU AYDINLATMA PLATFORMU	Pay Alım Satım Bildirimi	Pay Alım Satım Bildirimi	Borsa/kurum	ODA	-			1	1716260
+2026-12-24 08:54		KAMUYU AYDINLATMA PLATFORMU	Pay Alım Satım Bildirimi	Pay Alım Satım Bildirimi	Borsa/kurum	ODA	-			1	1716259
+2026-12-24 08:54		KAMUYU AYDINLATMA PLATFORMU	Pay Alım Satım Bildirimi	Pay Alım Satım Bildirimi	Borsa/kurum	ODA	-			1	1716258
+2026-12-24 08:54		KAMUYU AYDINLATMA PLATFORMU	Kamuyu Aydınlatma Platformu Duyurusu	Özel Durumlar Tebliği'nin 12-(4). maddesi gereğince yapılan açıklama	Borsa/kurum	ODA	-			1	1716256
+2026-12-24 08:47	FORTE	FORTE BİLGİ İLETİŞİM TEKNOLOJİLERİ VE SAVUNMA SANAYİ A.Ş.	İhale Süreci / Sonucu	Devlet Malzeme Ofisi ile Sözleşme İmzalanması	Özel durum	ODA	-				1716255
+2026-12-24 08:32	DGATE	DATAGATE BİLGİSAYAR MALZEMELERİ TİCARET A.Ş.	Payların Geri Alınmasına İlişkin Bildirim	Geri Alım Kararı Kapsamında Pay Alımı.	Özel durum	STT	-				1716254
+2026-12-24 08:13	TEZOL	EUROPAP TEZOL KAĞIT SANAYİ VE TİCARET A.Ş.	Payların Geri Alınmasına İlişkin Bildirim	Pay Geri Alım İşlemleri	Özel durum	STT	-				1716253
+2026-12-24 07:41	GARAN,TGB	TÜRKİYE GARANTİ BANKASI A.Ş.	Pay Dışında Sermaye Piyasası Aracı İşlemlerine İlişkin Bildirim (Faiz İçeren)	Nitelikli Yatırımcı Tahvili Dağıtım Sonucu	Özel durum	STT	-				1716252
 2026-12-23 22:42	DMRGD	DMR UNLU MAMULLER ÜRETİM GIDA TOPTAN PERAKENDE İHRACAT A.Ş.	Finansal Duran Varlık Edinimi	Alta Gıda Sanayi Turizm ve Ticaret Ltd.Şti.nin şirketimize devri hakkında	Özel durum	ODA	-			1	1716251
 2026-12-23 22:39	BALAT	BALATACILAR BALATACILIK SANAYİ VE TİCARET A.Ş.	Kar Payı Dağıtım İşlemlerine İlişkin Bildirim	2025 Yılı Kar Dağıtım Önerisi Hakkında	Özel durum	STT	-				1716250
 2026-12-23 22:32	BULGS	BULLS GİRİŞİM SERMAYESİ YATIRIM ORTAKLIĞI A.Ş.	Payların Geri Alınmasına İlişkin Bildirim	Pay Geri Alım İşlemleri	Özel durum	STT	-				1716249
@@ -878,95 +923,4 @@ time	code	company	subject	summary	class	category	period	late	corrective	attach	i
 2026-12-18 09:03		BORSA İSTANBUL A.Ş.	BISTECH Pay Piyasası Alım Satım Sistemi Duyurusu	Devam Eden Yeni Pay Alma Hakkı	Borsa/kurum	ODA	-				1713456
 2026-12-18 09:02	DKVRL	DK VARLIK KİRALAMA A.Ş.	Pay Dışında Sermaye Piyasası Aracı İşlemlerine İlişkin Bildirim (Faizsiz)	TRDDKVR32734 ISIN Kodlu Kira Sertifikası İhracının Nitelikli Yatırımcıya Satışının Tamamlanması Hk.	Özel durum	STT	-				1713455
 2026-12-18 09:01	DGRVK	DEĞER VARLIK KİRALAMA A.Ş.	Pay Dışında Sermaye Piyasası Aracı İşlemlerine İlişkin Bildirim (Faizsiz)	TRDDGER52710 Kodlu EBEBEK Mağazacılık Yurtiçi Kira Sertifikası İhracının Satışının Tamamlanması Hk.	Özel durum	STT	-				1713454
-2026-12-18 09:01		KAMUYU AYDINLATMA PLATFORMU	Pay Alım Satım Bildirimi	Pay Alım Satım Bildirimi	Borsa/kurum	ODA	-			1	1713453
-2026-12-18 09:01	YEOTK	YEO TEKNOLOJİ ENERJİ VE ENDÜSTRİ A.Ş.	Özel Durum Açıklaması	Hisse Devir Sözleşmesi İmzalanması hk.	Özel durum	ODA	-				1713452
-2026-12-18 09:00		KAMUYU AYDINLATMA PLATFORMU	Pay Alım Satım Bildirimi	Pay Alım Satım Bildirimi	Borsa/kurum	ODA	-			1	1713451
-2026-12-18 09:00	ENDAE	ENDA ENERJİ HOLDİNG A.Ş.	Finansal Duran Varlık Edinimi	Hisse Satın Alma Sözleşmesi Hakkında	Özel durum	ODA	-				1713450
-2026-12-18 08:59		KAMUYU AYDINLATMA PLATFORMU	Pay Alım Satım Bildirimi	Pay Alım Satım Bildirimi	Borsa/kurum	ODA	-			1	1713448
-2026-12-18 08:58		KAMUYU AYDINLATMA PLATFORMU	Pay Alım Satım Bildirimi	Pay Alım Satım Bildirimi	Borsa/kurum	ODA	-			1	1713447
-2026-12-18 08:57		KAMUYU AYDINLATMA PLATFORMU	Pay Alım Satım Bildirimi	Pay Alım Satım Bildirimi	Borsa/kurum	ODA	-			1	1713446
-2026-12-18 08:57		KAMUYU AYDINLATMA PLATFORMU	Pay Alım Satım Bildirimi	Pay Alım Satım Bildirimi	Borsa/kurum	ODA	-			1	1713444
-2026-12-18 08:56		KAMUYU AYDINLATMA PLATFORMU	Pay Alım Satım Bildirimi	Pay Alım Satım Bildirimi	Borsa/kurum	ODA	-			1	1713443
-2026-12-18 08:56		KAMUYU AYDINLATMA PLATFORMU	Pay Alım Satım Bildirimi	Pay Alım Satım Bildirimi	Borsa/kurum	ODA	-			1	1713441
-2026-12-18 08:56		KAMUYU AYDINLATMA PLATFORMU	Pay Alım Satım Bildirimi	Pay Alım Satım Bildirimi	Borsa/kurum	ODA	-			1	1713440
-2026-12-18 08:55		KAMUYU AYDINLATMA PLATFORMU	Pay Alım Satım Bildirimi	Pay Alım Satım Bildirimi	Borsa/kurum	ODA	-			1	1713439
-2026-12-18 08:54		KAMUYU AYDINLATMA PLATFORMU	Pay Alım Satım Bildirimi	Pay Alım Satım Bildirimi	Borsa/kurum	ODA	-			1	1713436
-2026-12-18 08:52		KAMUYU AYDINLATMA PLATFORMU	Pay Alım Satım Bildirimi	Pay Alım Satım Bildirimi	Borsa/kurum	ODA	-			1	1713432
-2026-12-18 08:52		KAMUYU AYDINLATMA PLATFORMU	Pay Alım Satım Bildirimi	Pay Alım Satım Bildirimi	Borsa/kurum	ODA	-			1	1713431
-2026-12-18 08:51	BRKT	BEREKET VARLIK KİRALAMA A.Ş.	Pay Dışında Sermaye Piyasası Aracı İşlemlerine İlişkin Bildirim (Faizsiz)	TRDBRKT32716 ISIN Kodlu Yurt İçi Kira Sertifikası Satışının Tamamlanması Hk.	Özel durum	STT	-				1713429
-2026-12-18 08:50		KAMUYU AYDINLATMA PLATFORMU	Pay Alım Satım Bildirimi	Pay Alım Satım Bildirimi	Borsa/kurum	ODA	-			1	1713426
-2026-12-18 08:49		KAMUYU AYDINLATMA PLATFORMU	Kamuyu Aydınlatma Platformu Duyurusu	Özel Durumlar Tebliği'nin 12-(4). maddesi gereğince yapılan açıklama	Borsa/kurum	ODA	-			1	1713424
-2026-12-18 08:46	BIOEN	BİOTREND ÇEVRE VE ENERJİ YATIRIMLARI A.Ş.	Birleşme İşlemlerine İlişkin Bildirim	Kantur ? Akdaş İnşaat Gıda Pazarlama Sanayi ve Ticaret A.Ş.'nin ("ITC") Şirketimiz Tarafından Devralınması Suretiyle Birleşme İşlemleri Rekabet Kurulu Onayı Hakkında	Özel durum	STT	-				1713423
-2026-12-18 08:37	DGATE	DATAGATE BİLGİSAYAR MALZEMELERİ TİCARET A.Ş.	Payların Geri Alınmasına İlişkin Bildirim	Geri Alım Kararı Kapsamında Pay Alımı	Özel durum	STT	-				1713422
-2026-12-18 08:34	MNDRS	MENDERES TEKSTİL SANAYİ VE TİCARET A.Ş.	Payların Geri Alınmasına İlişkin Bildirim	17 Aralık 2026 Tarihli Pay Geri Alım İşlemleri Hk.	Özel durum	STT	-				1713421
-2026-12-18 08:30	BRKT	BEREKET VARLIK KİRALAMA A.Ş.	Pay Dışında Sermaye Piyasası Aracı İşlemlerine İlişkin Bildirim (Faizsiz)	TRDBRKT32724 ISIN Kodlu Yurt İçi Kira Sertifikası Satışının Tamamlanması Hk.	Özel durum	STT	-				1713420
-2026-12-18 08:30	FORTE	FORTE BİLGİ İLETİŞİM TEKNOLOJİLERİ VE SAVUNMA SANAYİ A.Ş.	Yeni İş İlişkisi	Bağlı Ortaklığımız MilSOFT'un Yeni Sözleşme İmzalaması	Özel durum	ODA	-				1713419
-2026-12-18 01:41	BAYRK	BAYRAK EBT TABAN SANAYİ VE TİCARET A.Ş.	İhraç Tavanına İlişkin Bildirim	Borçlanma Aracı (Tahvil ve/veya Finansman Bonosu) İhracı Hakkında	Özel durum	STT	-				1713418
-2026-12-17 23:19	METEN	METGÜN ENERJİ YATIRIMLARI A.Ş.	Payların Geri Alınmasına İlişkin Bildirim	Payların Geri Alınmasına İlişkin Bildirim	Özel durum	STT	-				1713417
-2026-12-17 23:02	KLYPV	KALYON GÜNEŞ TEKNOLOJİLERİ ÜRETİM A.Ş.	Payların Geri Alınmasına İlişkin Bildirim	Pay Geri Alım İşlemleri	Özel durum	STT	-				1713416
-2026-12-17 22:47	AYES	AYES ÇELİK HASIR VE ÇİT SANAYİ A.Ş.	Payların Geri Alınmasına İlişkin Bildirim	17.12.2026 Tarihli Pay Geri Alım İşlemleri	Özel durum	STT	-				1713415
-2026-12-17 21:42	EKIM	EKİM TURİZM TİCARET VE SANAYİ A.Ş.	Payların Geri Alınmasına İlişkin Bildirim	17 Aralık 2026 tarihli pay geri alım işlemleri	Özel durum	STT	-				1713414
-2026-12-17 20:45	GATEG	GATE GROUP TEKNOLOJİ MEDYA VE SİBER GÜVENLİK HİZMETLERİ A.Ş.	Özel Durum Açıklaması	Üst Düzey Yönetici Değişikliği Hakkında	Özel durum	ODA	-				1713413
-2026-12-17 20:43	OZGYO	ÖZDERİCİ GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.	Payların Geri Alınmasına İlişkin Bildirim	17.12.2026 Tarihli Pay Geri Alım İşlemleri	Özel durum	STT	-				1713412
-2026-12-17 20:41	KARTN	KARTONSAN KARTON SANAYİ VE TİCARET A.Ş.	Özel Durum Açıklaması	Yetkili İşçi Sendikası İle Yürütülen Toplu İş Sözleşmesi Görüşmeleri	Özel durum	ODA	-				1713411
-2026-12-17 20:29	CWENE	CW ENERJİ MÜHENDİSLİK TİCARET VE SANAYİ A.Ş.	Özel Durum Açıklaması	CW Solar Cell Enerji A.Ş. Kayıtlı Sermaye Sistemine Geçiş Başvurusu Hakkında	Özel durum	ODA	-				1713410
-2026-12-17 20:00	INTET	İNTETRA TEKNOLOJİ VE BİLİŞİM HİZMETLERİ A.Ş.	Şirket Genel Bilgi Formu		Diğer	STT	-				1713409
-2026-12-17 19:39	MARTI	MARTI OTEL İŞLETMELERİ A.Ş.	Finansal Duran Varlık Edinimi	Yeni Bağlı Ortaklık Kuruluşu ve Tescili	Özel durum	ODA	-				1713408
-2026-12-17 19:36	MERKO	MERKO GIDA SANAYİ VE TİCARET A.Ş.	Payların Geri Alınmasına İlişkin Bildirim	Pay Geri Alım Hk.	Özel durum	STT	-				1713407
-2026-12-17 19:30	BETAE	BETA ENERJİ VE TEKNOLOJİ A.Ş.	Payların Geri Alınmasına İlişkin Bildirim	17.12.2026 Tarihli Pay Geri Alım İşlemleri	Özel durum	STT	-				1713406
-2026-12-17 19:29	IZINV	İZ YATIRIM HOLDİNG A.Ş.	Şirket Genel Bilgi Formu		Diğer	STT	-				1713405
-2026-12-17 19:28	IZINV	İZ YATIRIM HOLDİNG A.Ş.	Yönetim Kurulu Komiteleri	Komite Görevlendirme Değişikliği	Özel durum	ODA	-				1713404
-2026-12-17 19:28	IZINV	İZ YATIRIM HOLDİNG A.Ş.	Özel Durum Açıklaması	Yönetim Kurulu Üyesi İstifası ve Yeni Görevlendirme	Özel durum	ODA	-				1713403
-2026-12-17 19:22	DAGI	DAGİ GİYİM SANAYİ VE TİCARET A.Ş.	Payların Geri Alınmasına İlişkin Bildirim	17 Aralık 2026 Tarihli Pay Geri Alım İşlemleri	Özel durum	STT	-			1	1713402
-2026-12-17 19:17	ORGE	ORGE ENERJİ ELEKTRİK TAAHHÜT A.Ş.	Payların Geri Alınmasına İlişkin Bildirim	17.12.2026 Tarihli Pay Geri Alım İşlemi	Özel durum	STT	-				1713401
-2026-12-17 19:15	GARAN,TGB	TÜRKİYE GARANTİ BANKASI A.Ş.	Payların Geri Alınmasına İlişkin Bildirim	Günlük Pay Geri Alım İşlemleri	Özel durum	STT	-				1713400
-2026-12-17 19:12	MCARD	METROPAL KURUMSAL HİZMETLER A.Ş.	Payların Geri Alınmasına İlişkin Bildirim	Payların Geri Alınmasına İlişkin Bildirim	Özel durum	STT	-				1713399
-2026-12-17 19:03	FLAP	FLAP KONGRE TOPLANTI HİZMETLERİ OTOMOTİV VE TURİZM A.Ş.	Genel Kurul İşlemlerine İlişkin Bildirim	A GRUBU İMTİYAZLI PAYLAR OLAĞANÜSTÜ ÖZEL KURUL SONUÇLARI	Özel durum	STT	-			2	1713396
-2026-12-17 19:02	GENTS	GENTAŞ DEKORATİF YÜZEYLER SANAYİ VE TİCARET A.Ş.	Payların Geri Alınmasına İlişkin Bildirim	17.12.2026 Tarihli Pay Geri Alım İşlemleri	Özel durum	STT	-				1713395
-2026-12-17 19:01	FLAP	FLAP KONGRE TOPLANTI HİZMETLERİ OTOMOTİV VE TURİZM A.Ş.	Genel Kurul İşlemlerine İlişkin Bildirim	OLAĞANÜSTÜ GENEL KURUL SONUÇLARI	Özel durum	STT	-			2	1713394
-2026-12-17 18:59	PCILT	PC İLETİŞİM VE MEDYA HİZMETLERİ SANAYİ TİCARET A.Ş.	Payların Geri Alınmasına İlişkin Bildirim	17.12.2026 Tarihli Pay Geri Alım İşlemleri	Özel durum	STT	-				1713393
-2026-12-17 18:58	DOFER	DOFER YAPI MALZEMELERİ SANAYİ VE TİCARET A.Ş.	Payların Geri Alınmasına İlişkin Bildirim	Payların Geri Alınması İşlemi hk.	Özel durum	STT	-			1	1713392
-2026-12-17 18:53	JANTS	JANTSA JANT SANAYİ VE TİCARET A.Ş.	Payların Geri Alınmasına İlişkin Bildirim	17.12.2026 Tarihli Pay Geri Alım İşlemleri	Özel durum	STT	-				1713390
-2026-12-17 18:50	BEYAZ	BEYAZ FİLO OTO KİRALAMA A.Ş.	Genel Kurul İşlemlerine İlişkin Bildirim	A GRUBU İMTİYAZLI PAYLAR OLAĞANÜSTÜ ÖZEL KURUL SONUÇLARI	Özel durum	STT	-			2	1713389
-2026-12-17 18:49	BEYAZ	BEYAZ FİLO OTO KİRALAMA A.Ş.	Genel Kurul İşlemlerine İlişkin Bildirim	OLAĞANÜSTÜ GENEL KURUL SONUÇLARI	Özel durum	STT	-			2	1713388
-2026-12-17 18:49	IMASM	İMAŞ MAKİNA SANAYİ A.Ş.	Sermaye Artırımından Elde Edilecek - Edilen Fonun Kullanımına İlişkin Rapor	Sermaye Artırımından Elde Edilecek Fonun Kullanım Yerlerine İlişkin Güncelleme Hk.	Diğer	ODA	-			1	1713387
-2026-12-17 18:48	ATATP	ATP YAZILIM VE TEKNOLOJİ A.Ş.	Payların Geri Alınmasına İlişkin Bildirim	Pay Geri Alım İşlemleri	Özel durum	STT	-				1713386
-2026-12-17 18:47	EMIRV	EMİR VARLIK YÖNETİM A.Ş.	İhraç Tavanına İlişkin Bildirim	Borçlanma Aracı İhracı için SPK'ya Başvuru Yapılması	Özel durum	STT	-				1713385
-2026-12-17 18:45	KZGYO	KUZUGRUP GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.	Payların Geri Alınmasına İlişkin Bildirim	17.12.2026 tarihli pay geri alım işlemleri	Özel durum	STT	-				1713384
-2026-12-17 18:42	ECZYT	ECZACIBAŞI YATIRIM HOLDİNG ORTAKLIĞI A.Ş.	Pay Alım Satım Bildirimi	EİS Eczacıbaşı İlaç, Sınai ve Finansal Yatırımlar Sanayi ve Ticaret A.Ş Pay Alımı Hakkında	Özel durum	ODA	-				1713383
-2026-12-17 18:38	GWIND	GALATA WIND ENERJİ A.Ş.	Kar Payı Dağıtım İşlemlerine İlişkin Bildirim	Nakit Kar Payı Ödeme Tarihi	Özel durum	STT	-			2	1713382
-2026-12-17 18:36	KPEKS	KAPEKS KİMYA SANAYİ A.Ş.	Payların Geri Alınmasına İlişkin Bildirim	Payların Geri Alınmasına İlişkin Bildirim	Özel durum	STT	-				1713381
-2026-12-17 18:33	OYA,OYYAT	OYAK YATIRIM MENKUL DEĞERLER A.Ş.	Piyasa Yapıcılığı Kapsamında Gerçekleştirilen İşlemler Bildirimi	17/12/2026 TARİHLİ OYAYO PİYASA YAPICILIĞI İŞLEMLERİ	Diğer	ODA	-				1713380
-2026-12-17 18:31	GARAN,TGB	TÜRKİYE GARANTİ BANKASI A.Ş.	Pay Dışında Sermaye Piyasası Aracı İşlemlerine İlişkin Bildirim (Faiz İçeren)	Yurtdışı Piyasalara Tahvil İhracı SPK Onayı	Özel durum	STT	-				1713379
-2026-12-17 18:31	GARAN,TGB	TÜRKİYE GARANTİ BANKASI A.Ş.	Pay Dışında Sermaye Piyasası Aracı İşlemlerine İlişkin Bildirim (Faiz İçeren)	Yurtdışı Piyasalara Tahvil İhracı SPK Onayı	Özel durum	STT	-				1713378
-2026-12-17 18:31	TGSAS	TGS DIŞ TİCARET A.Ş.	Pay Alım Satım Bildirimi	Yönetim Kurulu Başkanımız Ve Şirket Ortağımız Sayın Serkan LEKE - Pay Alım İşlemi	Özel durum	ODA	-				1713377
-2026-12-17 18:31	ENERY	ENERYA ENERJİ A.Ş.	Payların Geri Alınmasına İlişkin Bildirim	17.12.2026 Tarihli Pay Geri Alım İşlemleri	Özel durum	STT	-				1713376
-2026-12-17 18:30	AHGAZ	AHLATCI DOĞAL GAZ DAĞITIM ENERJİ VE YATIRIM A.Ş.	Payların Geri Alınmasına İlişkin Bildirim	17.12.2026 Tarihli Pay Geri Alım İşlemleri	Özel durum	STT	-				1713375
-2026-12-17 18:28	DZY,DZYMK	DENİZ YATIRIM MENKUL KIYMETLER A.Ş.	Pay Alım Teklifi Yoluyla Pay Toplanmasına İlişkin Bildirim	Polisan Holding A.Ş. Zorunlu Pay Alım Teklifine İlişkin olarak 17.12.2026 tarihindeki Günlük Pay Alım Teklifleri	Özel durum	STT	-			3	1713374
-2026-12-17 18:26	BESTE	BEST BRANDS GRUP ENERJİ YATIRIM A.Ş.	Payların Geri Alınmasına İlişkin Bildirim	17.12.2026 tarihi Pay Geri Alım İşlemleri	Özel durum	STT	-				1713370
-2026-12-17 18:26	ULUFA	ULUSAL FAKTORİNG A.Ş.	Payların Geri Alınmasına İlişkin Bildirim	Pay Geri Alım İşlemleri	Özel durum	STT	-				1713367
-2026-12-17 18:25	KRSTL	KRİSTAL KOLA VE MEŞRUBAT SANAYİ TİCARET A.Ş.	Pay Alım Satım Bildirimi	Şirket Ortağı Kristal Gıda Dağ.ve Paz.San.ve Tic.A.Ş Pay Alım Bildirimi Hk	Özel durum	ODA	-				1713366
-2026-12-17 18:24	TUKAS	TUKAŞ GIDA SANAYİ VE TİCARET A.Ş.	Payların Geri Alınmasına İlişkin Bildirim	Payların Geri Alınmasına İlişkin Bildirim	Özel durum	STT	-			1	1713365
-2026-12-17 18:24	ULUFA	ULUSAL FAKTORİNG A.Ş.	Pay Dışında Sermaye Piyasası Aracı İşlemlerine İlişkin Bildirim (Faiz İçeren)	Şirketimiz TRSULFK92728 ISIN Kodlu Değişken Faizli Borçlanma Aracımızın Kupon Oranına İlişkin Açıklama	Özel durum	STT	-				1713364
-2026-12-17 18:23	TCKRC	KIRAÇ GALVANİZ TELEKOMİNİKASYON METAL MAKİNE İNŞAAT ELEKTRİK SANAYİ VE TİCARET A.Ş.	Payların Geri Alınmasına İlişkin Bildirim	Payların Geri Alınmasına İlişkin Bildirim	Özel durum	STT	-				1713363
-2026-12-17 18:23		BORSA İSTANBUL A.Ş.	BISTECH Pay Piyasası Alım Satım Sistemi Duyurusu	Pay Piyasasında Volatilite Bazlı Tedbir Sistemi	Borsa/kurum	ODA	-				1713362
-2026-12-17 18:22	ADGYO	ADRA GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.	Özel Durum Açıklaması	Bağımsız Yönetim Kurulu Üyesinin Tescil ve İlanı ile Komite Görevlendirmeleri Hakkında	Özel durum	ODA	-				1713361
-2026-12-17 18:22		BORSA İSTANBUL A.Ş.	BISTECH Pay Piyasası Alım Satım Sistemi Duyurusu	Pay Piyasasında Volatilite Bazlı Tedbir Sistemi	Borsa/kurum	ODA	-				1713360
-2026-12-17 18:22	SANKO	SANKO PAZARLAMA İTHALAT İHRACAT A.Ş.	Payların Geri Alınmasına İlişkin Bildirim	17.12.2026 Tarihli Pay Geri Alım İşlemleri	Özel durum	STT	-				1713359
-2026-12-17 18:22	BULGS	BULLS GİRİŞİM SERMAYESİ YATIRIM ORTAKLIĞI A.Ş.	Özel Durum Açıklaması	Şirketimiz Portföyünde Bulunan Finansman Bonosunun Tahsilinin Gerçekleştirilememesi Hakkında	Özel durum	ODA	-				1713358
-2026-12-17 18:21	KOCMT	KOÇ METALURJİ A.Ş.	Payların Geri Alınmasına İlişkin Bildirim	17.12.2026 Tarihli Pay Geri Alım İşlemleri Hk.	Özel durum	STT	-				1713357
-2026-12-17 18:20	UMPAS	UMPAŞ HOLDİNG A.Ş.	Sorumluluk Beyanı (Konsolide)	Sorumluluk Beyanı	Finansal rapor	ODA	2026 6 Aylık	geç			1713356
-2026-12-17 18:20	GEREL	GERSAN ELEKTRİK TİCARET VE SANAYİ A.Ş.	Özel Durum Açıklaması	Sponsorlu ADR Programı ve SEC Form F-6 Başvurusu Hakkında	Özel durum	ODA	-				1713355
-2026-12-17 18:20	UMPAS	UMPAŞ HOLDİNG A.Ş.	Faaliyet Raporu (Konsolide)	Faaliyet Raporu	Finansal rapor	ODA	2026 6 Aylık			1	1713354
-2026-12-17 18:19	UMPAS	UMPAŞ HOLDİNG A.Ş.	Finansal Rapor		Finansal rapor	FR	2026 6 Aylık	geç		1	1713353
-2026-12-17 18:18		KAMUYU AYDINLATMA PLATFORMU	Pay Alım Satım Bildirimi	Pay Alım Satım Bildirimi	Borsa/kurum	ODA	-			1	1713352
-2026-12-17 18:16	GLYHO	GLOBAL YATIRIM HOLDİNG A.Ş.	Özel Durum Açıklaması	Yolcu İstatistikleri	Özel durum	ODA	-				1713351
-2026-12-17 18:15	AKFIS	AKFEN İNŞAAT TURİZM VE TİCARET A.Ş.	Payların Geri Alınmasına İlişkin Bildirim	Pay Geri Alım Programının Sonlandırılması Hk.	Özel durum	STT	-				1713350
-2026-12-17 18:15	BAHKM	BAHADIR KİMYA SANAYİ VE TİCARET A.Ş.	Payların Geri Alınmasına İlişkin Bildirim	17 Aralık 2026 Tarihinde Geri Alınan Paylar Hk.	Özel durum	STT	-				1713349
-2026-12-17 18:15	TVB,VAKBN	TÜRKİYE VAKIFLAR BANKASI T.A.O.	Şirket Genel Bilgi Formu		Diğer	STT	-				1713348
-2026-12-17 18:15		KAMUYU AYDINLATMA PLATFORMU	Pay Alım Satım Bildirimi	Pay Alım Satım Bildirimi	Borsa/kurum	ODA	-			1	1713347
-2026-12-17 18:14	HALKB,THL	TÜRKİYE HALK BANKASI A.Ş.	Şirket Genel Bilgi Formu		Diğer	STT	-				1713346
-2026-12-17 18:14	HALKB,THL	TÜRKİYE HALK BANKASI A.Ş.	Özel Durum Açıklaması	Yatırımcı İlişkileri Bölümü Yöneticisi	Özel durum	ODA	-				1713345
-2026-12-17 18:14	OBASE	OBASE BİLGİSAYAR VE DANIŞMANLIK HİZMETLERİ TİCARET A.Ş.	Kayıtlı Sermaye Tavanı İşlemlerine İlişkin Bildirim	Kayıtlı Sermaye Tavan Süre Uzatımı için SPK Onayı Hakkında	Özel durum	STT	-			2	1713344
-2026-12-17 18:13	TRALT	TÜRK ALTIN İŞLETMELERİ A.Ş.	Maddi Duran Varlık Alımı	Öz Tüketime Yönelik Güneş Enerjisi Santrallerinin Devir ve Bağlantı Anlaşmaları Hk.	Özel durum	ODA	-				1713343
 ```
