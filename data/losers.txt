@@ -1,7 +1,7 @@
 ## metadata
 market: bist
 symbols: XU100
-timestamp: 2026-12-24T07:33:11.463959
+timestamp: 2026-12-24T09:11:16.520314
 source: yfinance
 successful_count: 1
 failed_count: 0
@@ -11,8 +11,6 @@ timeframe: 1d
 ## stocks
 ```tsv
 symbol	name	close	change	volume	additional_indicators
-VESTL	VESTL	10.54	-4.18	917508	{}
-CIMSA	CIMSA	38.26	-4.11	668780	{}
-OYAKC	OYAKC	16.36	-3.76	2349785	{}
+
 ```
-total_count: 3
+total_count: 0
