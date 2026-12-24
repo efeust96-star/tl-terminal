@@ -1,21 +1,21 @@
 ## metadata
 market: us
 symbols: XLRE, SMH, IBIT, GLD, SLV, USO, VUG, VTV, SCHD, MTUM
-timestamp: 2026-12-24T14:51:06.065039
+timestamp: 2026-12-24T15:00:36.515722
 source: yfinance
 successful_count: 10
 failed_count: 0
 ## data
 ```tsv
 symbol	name	market	currency	current_price	volume	pe_ratio	pb_ratio	dividend_yield	week_52_high	week_52_low	avg_volume
-XLRE	State Street Real Estate Select	us	USD	44.775	773112	31.28		3.3	46.455	39.9	7683188
-SMH	VanEck Semiconductor ETF	us	USD	453.04	455963	29.46		0.25	671.83	359.86	10363593
-IBIT	iShares Bitcoin Trust ETF	us	USD	27.645	16521523			0	55.6	24.02	57777080
-GLD	SPDR Gold Shares	us	USD	332.9551	659450		1.96	0	509.7	313.96	9278309
-SLV	iShares Silver Trust	us	USD	38.3446	2449688		1.8	0	109.83	34.48	20279985
-USO	United States Oil Fund	us	USD	136.115	537783	41.18	1.97	0	171.82	67.35	4143369
-VUG	Vanguard Morningstar Growth ETF	us	USD	83.55	966738	27.13	0.39	0.42	93	69.6333	8095626
-VTV	Vanguard Morningstar Value ETF	us	USD	222.61	391178	18.72	2.94	1.87	231.99	190.47	3150844
-SCHD	Schwab US Dividend Equity ETF	us	USD	34.68	2434789	18.7		2.98	36.38	27.28	26142082
-MTUM	iShares MSCI USA Momentum Facto	us	USD	67.58	582548	24.98		0.71	86.3975	57.355	4148623
+XLRE	State Street Real Estate Select	us	USD	44.815	840409	29.93		3.3	46.455	39.9	7683188
+SMH	VanEck Semiconductor ETF	us	USD	453.99	564007	24.51		0.25	671.83	359.86	10363593
+IBIT	iShares Bitcoin Trust ETF	us	USD	27.775	20603995			0	55.6	24.02	57777080
+GLD	SPDR Gold Shares	us	USD	333.4	818649		1.96	0	509.7	313.96	9278309
+SLV	iShares Silver Trust	us	USD	38.425	2832099			0	109.83	34.48	20279985
+USO	United States Oil Fund	us	USD	136.07	567952			0	171.82	67.35	4143369
+VUG	Vanguard Morningstar Growth ETF	us	USD	83.535	1246754	27.13		0.42	93	69.6333	8095626
+VTV	Vanguard Morningstar Value ETF	us	USD	222.66	500400	18.73	2.94	1.87	231.99	190.47	3150844
+SCHD	Schwab US Dividend Equity ETF	us	USD	34.705	2879809	18.67		2.98	36.38	27.28	26142082
+MTUM	iShares MSCI USA Momentum Facto	us	USD	67.64	617417	25.07		0.71	86.3975	57.355	4148623
 ```
