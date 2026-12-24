@@ -1,7 +1,7 @@
 ## metadata
 market: fund
 symbols: ZBJ
-timestamp: 2026-12-24T11:28:09
+timestamp: 2026-12-24T17:16:22
 source: TEFAS (tefas.gov.tr)
 successful_count: 1
 failed_count: 0
@@ -15,12 +15,12 @@ total_assets: 50360595133.23
 investor_count: 38389
 daily_return: 0.0971
 weekly_return: 0.7211
-return_1m: 2.8965
-return_3m: 9.235
-return_6m: 20.397
-return_ytd: 44.4908
-return_1y: 45.8396
-return_3y: 261.864
+return_1m: 
+return_3m: 
+return_6m: 
+return_ytd: 
+return_1y: 
+return_3y: 
 return_5y: 
 category_rank: 8
 category_fund_count: 86
