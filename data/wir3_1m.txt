@@ -6,7 +6,7 @@ resolved: ^N225=us, ^HSI=us, 000001.SS=us, ^KS11=us, ^TWII=us, ^BSESN=us, ^AXJO=
 ## comparison
 ```tsv
 asset	market	currency	price_basis	start_date	end_date	start_price	end_price	return_try	return_usd
-^KS11	us	USD	last	2026-11-24	2026-12-24	5006.0298	5246.4302	0.0693	0.048
+^KS11	us	USD	last	2026-11-24	2026-12-24	5006.0298	5246.4302	0.0692	0.048
 ^AXJO	us	USD	last	2026-11-24	2026-12-24	8726.4004	9026.9004	0.0554	0.0344
 ^N225	us	USD	last	2026-11-24	2026-12-24	58644.6289	60615.3906	0.0545	0.0336
 ^HSI	us	USD	last	2026-11-24	2026-12-24	22219.6504	22697.4102	0.0422	0.0215

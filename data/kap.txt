@@ -1,9 +1,14 @@
 ## metadata
 source: KAP bildirimleri (kap.org.tr), scripts/kapnews.py; özet KAP'taki bildirim özetidir
-updated: 2026-12-24 17:13 Istanbul
+updated: 2026-12-24 17:49 Istanbul
 ## data
 ```tsv
 date	code	type	summary	source	url
+2026-12-24	CWENE	Yeni iş	Bayi ve Satış Noktaları ile 2027 Yılı Alımlarına İlişkin Sözleşme İmzalanması Hakkında	KAP	https://www.kap.org.tr/tr/Bildirim/1716812
+2026-12-24	EUPWR	Yeni iş	İhale Sonucu Hakkında (+1 bildirim)	KAP	https://www.kap.org.tr/tr/Bildirim/1716809
+2026-12-24	ERGLI	Finansman	TRFERTTA2612 ISIN kodlu finansman bonosunun kupon oranına ilişkin açıklama	KAP	https://www.kap.org.tr/tr/Bildirim/1716785
+2026-12-24	HDFYB	Finansman	TRFHYBAA2629 ISIN Kodlu Bononun 2.Kupon Ödemesi Faiz Oranı	KAP	https://www.kap.org.tr/tr/Bildirim/1716784
+2026-12-24	FIN	Satış	Takipteki Kredi Portföyünden Satış	KAP	https://www.kap.org.tr/tr/Bildirim/1716777
 2026-12-24	KARSN	Yatırım	Yatırımcı İlişkileri Bölümü Hakkında	KAP	https://www.kap.org.tr/tr/Bildirim/1716771
 2026-12-24	AFB	Halka arz	Özet Hk. (+1 bildirim)	KAP	https://www.kap.org.tr/tr/Bildirim/1716768
 2026-12-24	YONGA	Özel durum	Yaygın ve Süreklilik Arz Eden İlişkili Taraf İşlemleri	KAP	https://www.kap.org.tr/tr/Bildirim/1716740
@@ -51,10 +56,7 @@ date	code	type	summary	source	url
 2026-12-24	ENDAE	Yatırım	Yatırımcı Sunumu	KAP	https://www.kap.org.tr/tr/Bildirim/1716433
 2026-12-24	HALKB	Finansman	Yurtiçinde Nitelikli Yatırımcılara Sermaye Benzeri Tahvil Kupon İtfası	KAP	https://www.kap.org.tr/tr/Bildirim/1716424
 2026-12-24	KGYO	Yönetim	Yönetim Kurulu Görev Değişikliği Hk.	KAP	https://www.kap.org.tr/tr/Bildirim/1716412
-2026-12-24	ZOREN	Finansman	TRSZORN82713 ISIN Kodlu Tahvilin 5. Kupon Dönemine İlişkin Faiz Ödemesi Hakkında (+1 bildirim)	KAP	https://www.kap.org.tr/tr/Bildirim/1716408
-2026-12-24	ATAVK	Finansman	TRDATAV32711 ISIN Kodlu Kira Sertifikasının 1.Dönemsel Getiri Ödemesi Hk.	KAP	https://www.kap.org.tr/tr/Bildirim/1716407
 2026-12-24	OYAYO	Özel durum	Paylarının BİAŞ'ta oluşan ağırlıklı ortalama fiyatının, pay başına net aktif değerinin 2 katını aşması hakkında.	KAP	https://www.kap.org.tr/tr/Bildirim/1716331
-2026-12-24	EUPWR	Yeni iş	İhale Süreci Hakkında	KAP	https://www.kap.org.tr/tr/Bildirim/1716328
 2026-12-24	GRNYO	Özel durum	Paylarının BİAŞ'ta oluşan ağırlıklı ortalama fiyatının, pay başına net aktif değerinin 2 katını aşması hakkında.	KAP	https://www.kap.org.tr/tr/Bildirim/1716313
 2026-12-24	ENDAE	Özel durum	Yönetici Sorumluluk Sigortası	KAP	https://www.kap.org.tr/tr/Bildirim/1716290
 2026-12-24	EKGYO	Özel durum	Muğla Bodrum Turgutreis İhalesi 2. Oturum Tarihi (+2 bildirim)	KAP	https://www.kap.org.tr/tr/Bildirim/1716286
@@ -162,6 +164,4 @@ date	code	type	summary	source	url
 2026-12-22	COSMO	Temettü	Temettü Ödenmemesi Kararlaştırılmıştır.	KAP	https://www.kap.org.tr/tr/Bildirim/1715414
 2026-12-22	NUGYO	Özel durum	Büyükçekmece'de Yeni Proje Geliştirilmesine Yönelik Arsa Payı Karşılığı İnşaat Sözleşmesi İmzalanması	KAP	https://www.kap.org.tr/tr/Bildirim/1715398
 2026-12-22	ECZYT	Ortak işlemi	EİS Eczacıbaşı İlaç, Sınai ve Finansal Yatırımlar Sanayi ve Ticaret A.Ş Pay Alımı Hakkında	KAP	https://www.kap.org.tr/tr/Bildirim/1715397
-2026-12-22	ALKA	Sermaye	Fon Kullanım Yeri Raporu (+1 bildirim)	KAP	https://www.kap.org.tr/tr/Bildirim/1715385
-2026-12-22	ALKA	Halka arz	İzahname (SPK Onayına Sunulan)	KAP	https://www.kap.org.tr/tr/Bildirim/1715384
 ```

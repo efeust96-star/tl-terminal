@@ -12,7 +12,7 @@ asset	market	currency	price_basis	start_date	end_date	start_price	end_price	retu
 FTSEMIB.MI	us	USD	last	2026-12-17	2026-12-23	49244	51193	0.0442	0.0396
 ^FTSE	us	USD	last	2026-12-17	2026-12-24	10596.2998	10946.3203	0.0405	0.033
 ^AEX	us	USD	last	2026-12-17	2026-12-24	1102	1137.76	0.0399	0.0325
-^STOXX50E	us	USD	last	2026-12-17	2026-12-24	6051.2798	6241.5	0.0389	0.0314
+^STOXX50E	us	USD	last	2026-12-17	2026-12-24	6051.2798	6241.5	0.0388	0.0314
 ^SSMI	us	USD	last	2026-12-17	2026-12-23	14667.9297	15090.8398	0.0334	0.0288
 ```
 > Not: Returns are PRICE returns and exclude dividends. Splits are adjusted.
