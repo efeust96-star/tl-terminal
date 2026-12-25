@@ -1,7 +1,7 @@
 ## metadata
 market: us
 symbols: LQD, BWX, BNDX, TIP, AGG, IGOV, JNK, VWOB, DX-Y.NYB, ^VIX
-timestamp: 2026-12-25T11:56:32.808261
+timestamp: 2026-12-25T12:38:28.337213
 source: yfinance
 successful_count: 10
 failed_count: 0
