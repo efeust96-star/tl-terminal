@@ -1,7 +1,7 @@
 ## metadata
 market: bist
 symbols: XU100
-timestamp: 2026-12-25T11:57:55.188336
+timestamp: 2026-12-25T13:16:41.076197
 source: yfinance
 successful_count: 1
 failed_count: 0
@@ -11,13 +11,12 @@ timeframe: 1d
 ## stocks
 ```tsv
 symbol	name	close	change	volume	additional_indicators
-KCAER	KCAER	9.87	9.91	19296382	{}
-ECILC	ECILC	48.68	9.25	12853108	{}
-ECZYT	ECZYT	150	7.99	1076859	{}
-OBAMS	OBAMS	3.19	4.25	12304584	{}
-GLRMK	GLRMK	124	4.2	1464337	{}
-ALTNY	ALTNY	11.62	4.12	14306683	{}
-MPARK	MPARK	454.25	3.59	689850	{}
-ISCTR	ISCTR	13.37	3	457228861	{}
+KCAER	KCAER	9.87	9.91	19391599	{}
+ECILC	ECILC	48.36	8.53	16484510	{}
+ECZYT	ECZYT	148.7	7.06	1180218	{}
+ALTNY	ALTNY	11.84	6.09	16802060	{}
+OBAMS	OBAMS	3.22	5.23	17958043	{}
+GLRMK	GLRMK	124.8	4.87	1820694	{}
+MPARK	MPARK	452.25	3.14	726331	{}
 ```
-total_count: 8
+total_count: 7
