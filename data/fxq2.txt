@@ -1,7 +1,7 @@
 ## metadata
 market: us
 symbols: USDMXN=X, USDZAR=X, USDINR=X, USDPLN=X, USDHUF=X, USDCZK=X, USDKRW=X, USDIDR=X, USDCLP=X, USDCOP=X
-timestamp: 2026-12-25T15:56:18.615711
+timestamp: 2026-12-25T16:00:17.461744
 source: yfinance
 successful_count: 10
 failed_count: 0
@@ -9,7 +9,7 @@ failed_count: 0
 ```tsv
 symbol	name	market	currency	current_price	week_52_high	week_52_low
 USDMXN=X	USD/MXN	us	MXN	19.844	20.1411	16.8487
-USDZAR=X	USD/ZAR	us	ZAR	17.7337	17.8662	15.6297
+USDZAR=X	USD/ZAR	us	ZAR	17.7335	17.8662	15.6297
 USDINR=X	USD/INR	us	INR	92.93	97.0541	85.8629
 USDPLN=X	USD/PLN	us	PLN	4.1227	4.1917	3.4886
 USDHUF=X	USD/HUF	us	HUF	341.68	346.842	300.08

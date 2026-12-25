@@ -1,7 +1,7 @@
 ## metadata
 market: us
 symbols: ^GSPC, ^IXIC, ^DJI, ^RUT, ^GSPTSE, ^BVSP, ^MXX, XU100.IS
-timestamp: 2026-12-25T15:57:28.026155
+timestamp: 2026-12-25T16:01:37.907478
 source: yfinance
 successful_count: 8
 failed_count: 0

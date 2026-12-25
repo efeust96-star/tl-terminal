@@ -1,7 +1,7 @@
 ## metadata
 market: us
 symbols: 2YY=F, ZT=F, ZN=F, ZB=F, TUR, CEW
-timestamp: 2026-12-25T15:56:33.769950
+timestamp: 2026-12-25T16:00:35.433126
 source: yfinance
 successful_count: 6
 failed_count: 0
