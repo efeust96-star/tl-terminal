@@ -1,10 +1,28 @@
 ## metadata
 source: KAP www.kap.org.tr (disclosure/members/byCriteria, BIST şirketleri)
 window: son 7 gün
-updated: 2026-12-25 17:57 Istanbul
+updated: 2026-12-25 18:15 Istanbul
 ## data
 ```tsv
 time	code	company	subject	summary	class	category	period	late	corrective	attach	index
+2026-12-25 18:15	OMD,OSMEN	OSMANLI YATIRIM MENKUL DEĞERLER A.Ş.	Payların Geri Alınmasına İlişkin Bildirim	25.12.2026 Pay Geri Alım İşlemleri	Özel durum	STT	-				1717444
+2026-12-25 18:15	FROTO	FORD OTOMOTİV SANAYİ A.Ş.	Özel Durum Açıklaması	Üst Düzey Yönetici Değişikliği	Özel durum	ODA	-				1717443
+2026-12-25 18:14		KAMUYU AYDINLATMA PLATFORMU	Pay Alım Satım Bildirimi	Pay Alım Satım Bildirimi	Borsa/kurum	ODA	-			1	1717442
+2026-12-25 18:13	BAYRK	BAYRAK EBT TABAN SANAYİ VE TİCARET A.Ş.	Özel Durum Açıklaması	Merkez Adres Değişikliği Taşınma İşlemleri Hakkında Bilgilendirme	Özel durum	ODA	-				1717441
+2026-12-25 18:12	SANKO	SANKO PAZARLAMA İTHALAT İHRACAT A.Ş.	Payların Geri Alınmasına İlişkin Bildirim	25.12.2026 Tarihli Pay Geri Alım İşlemleri	Özel durum	STT	-				1717440
+2026-12-25 18:12	BNTAS	BANTAŞ BANDIRMA AMBALAJ SANAYİ VE TİCARET A.Ş.	Payların Geri Alınmasına İlişkin Bildirim	Payların Geri Alınmasına İlişkin Bildirim	Özel durum	STT	-				1717439
+2026-12-25 18:12	DERHL	DERLÜKS YATIRIM HOLDİNG A.Ş.	Payların Geri Alınmasına İlişkin Bildirim	Pay Geri Alım Programının Sonlandırılması	Özel durum	STT	-				1717438
+2026-12-25 18:12	KPEKS	KAPEKS KİMYA SANAYİ A.Ş.	Özel Durum Açıklaması	Manisa ANFO Üretim ve Patlayıcı Madde Depolama Tesis Projesine İlişkin Kapasite Artışı ÇED Olumlu Kararı Alınması	Özel durum	ODA	-				1717437
+2026-12-25 18:12		BORSA İSTANBUL A.Ş.	Birincil Piyasa Duyurusu - Kalan Paylar	Birincil Piyasa Duyurusu	Borsa/kurum	STT	-				1717436
+2026-12-25 18:11	SOHOE	SOHO GİYİM VE ENERJİ A.Ş.	Özel Durum Açıklaması	Bağımsız Yönetim Kurulu Üyesi İstifası ve Yeni Üye Seçimleri	Özel durum	ODA	-			2	1717435
+2026-12-25 18:11	BYDNR	BAYDÖNER RESTORANLARI A.Ş.	Özel Durum Açıklaması	Rekabet Kurulu Soruşturması	Özel durum	ODA	-				1717434
+2026-12-25 18:10	KARCL	KARDEMİR ÇELİK SANAYİ A.Ş.	Özel Durum Açıklaması	Bağlı Ortaklığımız KARDEMİR DIŞ TİCARET A.Ş.'nin Sermaye Artırımına İştirak Edilmesi Hakkında	Özel durum	ODA	-				1717433
+2026-12-25 18:10	PIT	PİRAMİT MENKUL KIYMETLER A.Ş.	Likidite Sağlayıcılık Kapsamındaki İşlemler	MEDTR TIBBİ MALZEME SANAYİ VE TİCARET A.Ş. Paylarında Likidite Sağlayıcılık Kapsamında Gerçekleştirilen İşlemler	Diğer	ODA	-				1717432
+2026-12-25 18:10	PIT	PİRAMİT MENKUL KIYMETLER A.Ş.	Likidite Sağlayıcılık Kapsamındaki İşlemler	LUXERA GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş. Paylarında Likidite Sağlayıcılık Kapsamında Gerçekleştirilen İşlemler	Diğer	ODA	-				1717431
+2026-12-25 18:04	ISMEN,IYM	İŞ YATIRIM MENKUL DEĞERLER A.Ş.	Özel Durum Açıklaması	İştirak sermaye artırımına katılım kararı.	Özel durum	ODA	-				1717426
+2026-12-25 18:04	OYLUM	OYLUM SINAİ YATIRIMLAR A.Ş.	Payların Geri Alınmasına İlişkin Bildirim	Payların Geri Alınmasına İlişkin Bildirim	Özel durum	STT	-				1717425
+2026-12-25 18:01	ISP	İŞ PORTFÖY YÖNETİMİ A.Ş.	Fon Kurucusu Tarafından Yapılan Pay Alım Satım Bildirimi	PAY ALIM / SATIM İŞLEMLERİNE İLİŞKİN ÖZEL DURUM AÇIKLAMASI	Özel durum	ODA	-				1717424
+2026-12-25 18:00	YKB,YKBNK	YAPI VE KREDİ BANKASI A.Ş.	Şirket Genel Bilgi Formu		Diğer	STT	-				1717423
 2026-12-25 17:52	MIATK	MİA TEKNOLOJİ A.Ş.	Özel Durum Açıklaması	MİA Kampüs360 Ar-Ge ve Yazılım Projesinin Onaylanması Hak.	Özel durum	ODA	-				1717415
 2026-12-25 17:48		BORSA İSTANBUL A.Ş.	Borçlanma Araçlarının / Kira Sertifikalarının İşlem Görmeye Başlaması	Borçlanma Araçlarının / Kira Sertifikalarının İşlem Görmeye Başlaması	Borsa/kurum	ODA	-				1717413
 2026-12-25 17:43	SDTTR	SDT UZAY VE SAVUNMA TEKNOLOJİLERİ A.Ş.	Kurumsal Yönetim Bilgi Formu (Güncelleme) - Yönetim Kurulu-2	Kurumsal Yönetim Bilgi Formu Güncelleme	Diğer	ODA	-				1717410
@@ -948,14 +966,4 @@ time	code	company	subject	summary	class	category	period	late	corrective	attach	i
 2026-12-21 17:20	VKFYO	VAKIF MENKUL KIYMET YATIRIM ORTAKLIĞI A.Ş.	Özel Durum Açıklaması	Şirketimizin BİAŞ'da oluşan ağırlıklı ortalama fiyatın, pay başına net aktif değerin 2 katını aşması sebebiyle yapılan açıklamadır.	Özel durum	ODA	-			2	1714444
 2026-12-21 17:20	VKFYO	VAKIF MENKUL KIYMET YATIRIM ORTAKLIĞI A.Ş.	Haftalık Rapor	18.12.2026 Tarihli Haftalık Rapor	Diğer	ODA	2026 50. Hafta				1714443
 2026-12-21 17:17	ATLFA	ATILIM FAKTORİNG A.Ş.	Pay Dışında Sermaye Piyasası Aracı İşlemlerine İlişkin Bildirim (Faiz İçeren)	Kupon Oranı Belirlenmesi	Özel durum	STT	-				1714437
-2026-12-21 17:15	EMVAR	EMLAK VARLIK KİRALAMA A.Ş.	Pay Dışında Sermaye Piyasası Aracı İşlemlerine İlişkin Bildirim (Faizsiz)	Şirketimiz Tarafından İhraç Edilmiş Olan TRDEMVKA2630 ISIN Kodlu Kira Sertifikasının İtfası Hk.	Özel durum	STT	-				1714436
-2026-12-21 17:15	EMVAR	EMLAK VARLIK KİRALAMA A.Ş.	Pay Dışında Sermaye Piyasası Aracı İşlemlerine İlişkin Bildirim (Faizsiz)	Şirketimiz Tarafından İhraç Edilmiş Olan TRDEMVKA2648 ISIN Kodlu Kira Sertifikasının İtfası Hk.	Özel durum	STT	-				1714435
-2026-12-21 17:13	EKTVK	EMLAK KATILIM VARLIK KİRALAMA A.Ş.	Pay Dışında Sermaye Piyasası Aracı İşlemlerine İlişkin Bildirim (Faizsiz)	Şirketimiz Tarafından İhraç Edilmiş Olan TRDEVKSA26F2 ISIN Kodlu Kira Sertifikasının İtfası Hk.	Özel durum	STT	-				1714433
-2026-12-21 17:13	BLKOM	BİLKOM BİLİŞİM HİZMETLERİ A.Ş.	Pay Dışında Sermaye Piyasası Aracı İşlemlerine İlişkin Bildirim (Faiz İçeren)	Nitelikli yatırımcılara finansman bonosu ihracı	Özel durum	STT	-				1714432
-2026-12-21 17:09	BAGFS	BAGFAŞ BANDIRMA GÜBRE FABRİKALARI A.Ş.	Kar Payı Dağıtım İşlemlerine İlişkin Bildirim	Kar Payı Dağıtım İşlemlerine İlişkin Bildirim	Özel durum	STT	-				1714429
-2026-12-21 17:08		KAMUYU AYDINLATMA PLATFORMU	Pay Alım Satım Bildirimi	Pay Alım Satım Bildirimi	Borsa/kurum	ODA	-			1	1714419
-2026-12-21 17:06	BAGFS	BAGFAŞ BANDIRMA GÜBRE FABRİKALARI A.Ş.	Bağımsız Denetim Kuruluşunun Belirlenmesi	Bağımsız Denetim Kuruluşunun Belirlenmesi	Özel durum	ODA	-				1714416
-2026-12-21 17:04	INVEO	INVEO YATIRIM HOLDİNG A.Ş.	Pay Dışında Sermaye Piyasası Aracı İşlemlerine İlişkin Bildirim (Faiz İçeren)	Finansman Bonosu Kupon Faiz Oranı Hk.	Özel durum	STT	-				1714414
-2026-12-21 17:04	CANTE	ÇAN2 TERMİK A.Ş.	Özel Durum Açıklaması	Bağımsız Yönetim Kurulu Üyesi Ataması Hakkında	Özel durum	ODA	-			2	1714413
-2026-12-21 17:00	AYGAZ	AYGAZ A.Ş.	Kar Payı Dağıtım İşlemlerine İlişkin Bildirim	Kar Dağıtım Önerisi'nin Olağanüstü Genel Kurul Toplantısında Onaylanması	Özel durum	STT	-			2	1714406
 ```
