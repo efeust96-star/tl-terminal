@@ -1,7 +1,7 @@
 ## metadata
 market: us
 symbols: XLRE, SMH, IBIT, GLD, SLV, USO, VUG, VTV, SCHD, MTUM
-timestamp: 2026-12-25T11:50:35.753025
+timestamp: 2026-12-25T11:55:41.955267
 source: yfinance
 successful_count: 10
 failed_count: 0
@@ -9,7 +9,7 @@ failed_count: 0
 ```tsv
 symbol	name	market	currency	current_price	volume	pe_ratio	pb_ratio	dividend_yield	week_52_high	week_52_low	avg_volume
 XLRE	State Street Real Estate Select	us	USD	45.17	3007486	30.16		3.3	46.455	39.9	7639146
-SMH	VanEck Semiconductor ETF	us	USD	448.65	4497731	24.22		0.25	671.83	359.86	10366882
+SMH	VanEck Semiconductor ETF	us	USD	448.65	4497731	24.22		0.25	671.83	359.86	10364360
 IBIT	iShares Bitcoin Trust ETF	us	USD	28.1	66728140			0	55.6	24.02	58242449
 GLD	SPDR Gold Shares	us	USD	332.44	2932909		1.96	0	509.7	313.96	9203446
 SLV	iShares Silver Trust	us	USD	38.3	7671006			0	109.83	34.48	20185879
