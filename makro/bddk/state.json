@@ -5098,10 +5098,10 @@
 }
 },
 "last_run": {
-"at": "2026-12-24T05:02Z",
+"at": "2026-12-25T05:04Z",
 "err": 909,
 "req": 0,
-"secs": 1239
+"secs": 1284
 },
 "m_groups": {
 "kalkinma-ve-yatirim": "Kalkınma ve Yatırım",
