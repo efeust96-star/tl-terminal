@@ -1,10 +1,16 @@
 ## metadata
 source: KAP www.kap.org.tr (disclosure/members/byCriteria, BIST şirketleri)
 window: son 7 gün
-updated: 2026-12-28 10:07 Istanbul
+updated: 2026-12-28 10:47 Istanbul
 ## data
 ```tsv
 time	code	company	subject	summary	class	category	period	late	corrective	attach	index
+2026-12-28 10:40	ZERGY	ZERAY GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.	Özel Durum Açıklaması	Portföyde Yatırım Amaçlı Gayrimenkullerin Belirlenmesi	Özel durum	ODA	-			1	1717640
+2026-12-28 10:26	AFB,AKTIF	AKTİF YATIRIM BANKASI A.Ş.	Pay Dışında Sermaye Piyasası Aracı İşlemlerine İlişkin Bildirim (Faiz İçeren)	Finansman Bonosu İhracı: TRFAKYB72713	Özel durum	STT	-				1717625
+2026-12-28 10:24	DNFIN	DENİZ FİNANSAL KİRALAMA A.Ş.	İhraç Tavanına İlişkin Bildirim	İhraç tavanının onaylanması	Özel durum	STT	-			2	1717622
+2026-12-28 10:23	DNFIN	DENİZ FİNANSAL KİRALAMA A.Ş.	İhraç Belgesi	8.000.000.000.-TL ihraç tavanlı Tahvil/Finansman Bonosu SPK Onaylı İhraç Belgesi ve İhraç Başvuru Formu	Diğer	ODA	-			2	1717621
+2026-12-28 10:17	RNPOL	RAİNBOW POLİKARBONAT SANAYİ TİCARET A.Ş.	Şirket Genel Bilgi Formu		Diğer	STT	-				1717615
+2026-12-28 10:10	SAHAR	SAHA KURUMSAL YÖNETİM VE KREDİ DERECELENDİRME HİZMETLERİ A.Ş.	Kurumsal Yönetim İlkelerine Uyum Derecelendirmesi	Kurumsal Yönetim Derecelendirme Not Bildirimi	Özel durum	ODA	-			1	1717602
 2026-12-28 10:05	MOPAS	MOPAŞ MARKETÇİLİK GIDA SANAYİ VE TİCARET A.Ş.	Özel Durum Açıklaması	YENİ ŞUBE AÇILIŞI	Özel durum	ODA	-				1717593
 2026-12-28 10:05	BALSU	BALSU GIDA SANAYİ VE TİCARET A.Ş.	Özel Durum Açıklaması	HENDEX Aktif Karbon Yatırımı Hk.	Özel durum	ODA	-				1717592
 2026-12-28 10:01	CONSE	CONSUS ENERJİ İŞLETMECİLİĞİ VE HİZMETLERİ A.Ş.	Kurumsal Yönetim İlkelerine Uyum Derecelendirmesi	Kurumsal Yönetim İlkelerine Uyum Derecelendirmesi Sözleşmesinin Yenilenmesi (İngilizce açıklaması eklenmiştir.)	Özel durum	ODA	-				1717578
@@ -938,27 +944,4 @@ time	code	company	subject	summary	class	category	period	late	corrective	attach	i
 2026-12-22 10:37	CANTE	ÇAN2 TERMİK A.Ş.	Şirket Genel Bilgi Formu		Diğer	STT	-				1714733
 2026-12-22 10:28	KTKVK	KT KİRA SERTİFİKALARI VARLIK KİRALAMA A.Ş.	Tertip İhraç Belgesi	Tertip İhraç Belgesi 10 Milyar TL	Diğer	ODA	-			1	1714718
 2026-12-22 10:14	CRDFA	CREDITWEST FAKTORİNG A.Ş.	Pay Dışında Sermaye Piyasası Aracı İşlemlerine İlişkin Bildirim (Faiz İçeren)	TRFTPFCA2612 ISIN Kodlu Bono İtfası Yapılmıştır.	Özel durum	STT	-				1714690
-2026-12-22 10:04	DENFA	DENİZ FAKTORİNG A.Ş.	Şirket Genel Bilgi Formu		Diğer	STT	-				1714677
-2026-12-22 10:04	ATLFA	ATILIM FAKTORİNG A.Ş.	Pay Dışında Sermaye Piyasası Aracı İşlemlerine İlişkin Bildirim (Faiz İçeren)	Bono İtfası	Özel durum	STT	-				1714676
-2026-12-22 10:01	OYAYO	OYAK YATIRIM ORTAKLIĞI A.Ş.	Özel Durum Açıklaması	Paylarının BİAŞ'ta oluşan ağırlıklı ortalama fiyatının, pay başına net aktif değerinin 2 katını aşması hakkında.	Özel durum	ODA	-			2	1714665
-2026-12-22 09:57	SAHAR	SAHA KURUMSAL YÖNETİM VE KREDİ DERECELENDİRME HİZMETLERİ A.Ş.	Kurumsal Yönetim İlkelerine Uyum Derecelendirmesi	Kurumsal Yönetim Derecelendirme Not Bildirimi	Özel durum	ODA	-			1	1714655
-2026-12-22 09:56		KAMUYU AYDINLATMA PLATFORMU	Pay Alım Satım Bildirimi	Pay Alım Satım Bildirimi	Borsa/kurum	ODA	-			1	1714654
-2026-12-22 09:35		BORSA İSTANBUL A.Ş.	Pay İşlem Sırası Kapatma / Açma	Pay Sırasının İşleme Kapatılması	Borsa/kurum	ODA	-				1714653
-2026-12-22 09:35	EKTVK	EMLAK KATILIM VARLIK KİRALAMA A.Ş.	Pay Dışında Sermaye Piyasası Aracı İşlemlerine İlişkin Bildirim (Faizsiz)	TRDEVKS32763 ISIN Kodlu Kira Sertifikası İhracının Nitelikli Yatırımcıya Satışının Tamamlanması Hk	Özel durum	STT	-				1714652
-2026-12-22 09:33	DENVA	DENGE VARLIK YÖNETİM A.Ş.	Pay Dışında Sermaye Piyasası Aracı İşlemlerine İlişkin Bildirim (Faiz İçeren)	TRFDNGV62717 ISIN Kodlu Bono Kupon Ödemesi	Özel durum	STT	-				1714651
-2026-12-22 09:27		KAMUYU AYDINLATMA PLATFORMU	Pay Alım Satım Bildirimi	Pay Alım Satım Bildirimi	Borsa/kurum	ODA	-			1	1714650
-2026-12-22 09:25		KAMUYU AYDINLATMA PLATFORMU	Pay Alım Satım Bildirimi	Pay Alım Satım Bildirimi	Borsa/kurum	ODA	-			1	1714649
-2026-12-22 09:23		KAMUYU AYDINLATMA PLATFORMU	Pay Alım Satım Bildirimi	Pay Alım Satım Bildirimi	Borsa/kurum	ODA	-			1	1714648
-2026-12-22 09:23		KAMUYU AYDINLATMA PLATFORMU	Pay Alım Satım Bildirimi	Pay Alım Satım Bildirimi	Borsa/kurum	ODA	-			1	1714647
-2026-12-22 09:21		KAMUYU AYDINLATMA PLATFORMU	Pay Alım Satım Bildirimi	Pay Alım Satım Bildirimi	Borsa/kurum	ODA	-			1	1714646
-2026-12-22 09:21	BFREN	BOSCH FREN SİSTEMLERİ SANAYİ VE TİCARET A.Ş.	İlişkili Taraf İşlemleri	2026 Yılı Yaygın ve Süreklilik Arz Eden İlişkili Taraf İşlemleri Raporu	Özel durum	ODA	-				1714645
-2026-12-22 09:20		KAMUYU AYDINLATMA PLATFORMU	Pay Alım Satım Bildirimi	Pay Alım Satım Bildirimi	Borsa/kurum	ODA	-			1	1714644
-2026-12-22 09:20	TBY,TEBYT	TEB YATIRIM MENKUL DEĞERLER A.Ş.	Yatırım Kuruluşu Varant - Sertifika - Senetlerine İlişkin Bildirim	GUNLUK VARANT ALIM SATIM	Özel durum	ODA	-			1	1714643
-2026-12-22 09:19	ARDYZ	ARD GRUP BİLİŞİM TEKNOLOJİLERİ A.Ş.	Kayıtlı Sermaye Tavanı İşlemlerine İlişkin Bildirim	Kayıtlı Sermaye Tavan Artışı ve Süre Uzatımı için Ticaret Bakanlığı Onayı Hk.	Özel durum	STT	-			1	1714642
-2026-12-22 09:18	BRKT	BEREKET VARLIK KİRALAMA A.Ş.	Pay Dışında Sermaye Piyasası Aracı İşlemlerine İlişkin Bildirim (Faizsiz)	TRDBRKT32732 ISIN Kodlu Yurt İçi Kira Sertifikası Satışının Tamamlanması Hk.	Özel durum	STT	-				1714641
-2026-12-22 09:17		KAMUYU AYDINLATMA PLATFORMU	Pay Alım Satım Bildirimi	Pay Alım Satım Bildirimi	Borsa/kurum	ODA	-			1	1714632
-2026-12-22 09:15		KAMUYU AYDINLATMA PLATFORMU	Pay Alım Satım Bildirimi	Pay Alım Satım Bildirimi	Borsa/kurum	ODA	-			1	1714631
-2026-12-22 09:14		KAMUYU AYDINLATMA PLATFORMU	Pay Alım Satım Bildirimi	Pay Alım Satım Bildirimi	Borsa/kurum	ODA	-			1	1714630
-2026-12-22 09:12		KAMUYU AYDINLATMA PLATFORMU	Pay Alım Satım Bildirimi	Pay Alım Satım Bildirimi	Borsa/kurum	ODA	-			1	1714629
-2026-12-22 09:12		KAMUYU AYDINLATMA PLATFORMU	Pay Alım Satım Bildirimi	Pay Alım Satım Bildirimi	Borsa/kurum	ODA	-			1	1714628
 ```
