@@ -1,7 +1,7 @@
 ## metadata
 market: us
 symbols: EWJ, EWG, EWU, FXI, INDA, EWZ, EWW, TUR, EWY, EZU
-timestamp: 2026-12-25T19:52:23.248219
+timestamp: 2026-12-28T07:05:33.830143
 source: yfinance
 successful_count: 10
 failed_count: 0
@@ -16,6 +16,6 @@ INDA	Ishares MSCI India ETF	us	USD	51.94	2267118	23.27		0	54.58	45.21	6642615
 EWZ	iShares MSCI Brazil ETF	us	USD	30.32	6417120	0.23	0.83	4.39	43.9	28.46	46763714
 EWW	iShares MSCI Mexico ETF	us	USD	71.22	481862	12.36	1.39	3.35	81.65	66.92	1200695
 TUR	iShares MSCI Turkey ETF	us	USD	27.84	30722	9		2.85	43.98	26.94	167617
-EWY	iShares MSCI South Korea ETF	us	USD	126.69	5754531	5.9		1.4	220.89	95.05	15950680
+EWY	iShares MSCI South Korea ETF	us	USD	126.69	5754531	5.9		1.4	220.89	97.22	15950680
 EZU	iShares MSCI Eurozone ETF	us	USD	64.84	464606	17.17		2.89	72.2	59.92	1100017
 ```
