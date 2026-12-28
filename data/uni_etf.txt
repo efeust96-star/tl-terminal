@@ -1,4 +1,4 @@
-updated: 2026-12-26
+updated: 2026-12-29
 symbol	name	market	class
 VOO	Vanguard S&P 500 ETF	etf	Hisse
 IVV	iShares Core S&P 500 ETF	etf	Hisse
@@ -142,9 +142,9 @@ DFIV	Dimensional International Value ETF	etf	Hisse
 SSSPF	SSGA SPDR ETFS Europe I PLC	etf	Hisse
 VYMI	Vanguard International High Dividend Yield ETF	etf	Hisse
 SCHA	Schwab U.S. Small-Cap ETF	etf	Hisse
+BCYIF	IShares Plc.	etf	Hisse
 DFUS	Dimensional U.S. Equity Market ETF	etf	Hisse
 ACWEF	SSGA SPDR ETFS Europe I PLC	etf	Hisse
-BCYIF	IShares Plc.	etf	Hisse
 SEURF	SSGA SPDR ETFS Europe I PLC	etf	Hisse
 VTIP	Vanguard Short-Term Inflation-Protected Securities Index Fund ETF Shares	etf	Sabit getiri
 SHV	iShares 0-1 Year Treasury Bond ETF	etf	Sabit getiri
@@ -181,8 +181,8 @@ ESGU	iShares ESG Aware MSCI USA ETF	etf	Hisse
 IEI	iShares 3-7 Year Treasury Bond ETF	etf	Sabit getiri
 VBIL	Vanguard 0-3 Month Treasury Bill ETF	etf	Sabit getiri
 BINC	iShares Flexible Income Active ETF	etf	Sabit getiri
-IUTSF	BLACKROCK ASSET MANAGEMENT CA LTD ISHARES S&P/TSX 60 INDEX ETF	etf	Hisse
 STIP	iShares 0-5 Year TIPS Bond ETF	etf	Sabit getiri
+IUTSF	BLACKROCK ASSET MANAGEMENT CA LTD ISHARES S&P/TSX 60 INDEX ETF	etf	Hisse
 HDV	iShares Core High Dividend ETF	etf	Hisse
 PVAL	Putnam Focused Large Cap Value ETF	etf	Hisse
 CORO	iShares International Country Rotation Active ETF	etf	Hisse
@@ -217,8 +217,8 @@ PWQQF	Invesco Markets III plc	etf	Hisse
 SCHR	Schwab Intermediate-Term U.S. Treasury ETF	etf	Sabit getiri
 SUB	iShares Short-Term National Muni Bond ETF	etf	Sabit getiri
 IAGG	iShares International Aggregate Bond Fund	etf	Sabit getiri
-IWO	iShares Russell 2000 Growth Fund	etf	Hisse
 CPTFF	XTRACKERS IE PLC	etf	Hisse
+IWO	iShares Russell 2000 Growth Fund	etf	Hisse
 DUHP	Dimensional US High Profitability ETF	etf	Hisse
 IQLT	iShares MSCI Intl Quality Factor ETF	etf	Hisse
 DFAT	U.S. Targeted Value Portfolio ETF Class Shares	etf	Hisse
@@ -310,6 +310,7 @@ VIGI	Vanguard International Dividend Appreciation ETF	etf	Hisse
 IREMF	IShares Plc.	etf	Hisse
 EZU	iShares MSCI Eurozone ETF	etf	Hisse
 VLUE	iShares MSCI USA Value Factor ETF	etf	Hisse
+IMWSF	Ishares III Plc	etf	Hisse
 BBEU	JPMorgan BetaBuilders Europe ETF	etf	Hisse
 DFEM	Dimensional Emerging Markets Core Equity 2 ETF	etf	Hisse
 XLRE	State Street Real Estate Select Sector SPDR ETF	etf	Hisse
@@ -449,6 +450,7 @@ ISTB	iShares Core 1-5 Year USD Bond ETF	etf	Sabit getiri
 FELG	Fidelity Enhanced Large Cap Growth ETF	etf	Hisse
 NEAR	iShares Short Duration Bond Active ETF	etf	Sabit getiri
 XAR	State Street SPDR S&P Aerospace & Defense ETF	etf	Hisse
+UBISF	UBS FUND MANAGEMENT(SWITZERLAND)AG UBS GOLD ETF USD ACC	etf	Emtia
 EWQQF	Invesco Markets III plc	etf	Hisse
 JIVE	JPMorgan International Value ETF	etf	Hisse
 GNR	State Street SPDR S&P Global Natural Resources ETF	etf	Hisse
@@ -561,7 +563,6 @@ RDVI	FT Vest Rising Dividend Achievers Target Income ETF	etf	Alternatif
 FV	First Trust Dorsey Wright Focus 5 ETF	etf	Hisse
 CGGE	Capital Group Global Equity ETF	etf	Hisse
 INTF	iShares International Equity Factor ETF	etf	Hisse
-MLULF	MULTI UNITS LUXEMBOURG AMUNDI MSCI EMERGING EX CHINA ETF ACC	etf	Hisse
 QTEC	First Trust NASDAQ-100- Technology Index Fund	etf	Hisse
 VCRPF	Vanguard Funds PLC	etf	Sabit getiri
 ISRWF	iShares II plc.	etf	Sabit getiri
@@ -569,11 +570,11 @@ IHSFF	iShares II plc.	etf	Sabit getiri
 TOTL	State Street DoubleLine Total Return Tactical ETF	etf	Sabit getiri
 IYF	iShares U.S. Financial ETF	etf	Hisse
 KRE	State Street SPDR S&P Regional Banking ETF	etf	Hisse
-IBBCF	Invesco Markets plc	etf	Emtia
 GRNY	Fundstrat Granny Shots US Large Cap ETF	etf	Hisse
 AAXJ	iShares MSCI All Country Asia ex Japan ETF	etf	Hisse
 VCRM	Vanguard Core Tax-Exempt Bond ETF	etf	Sabit getiri
 ISMJF	IShares VII PLC	etf	Hisse
+MLULF	MULTI UNITS LUXEMBOURG AMUNDI MSCI EMERGING EX CHINA ETF ACC	etf	Hisse
 ISGPF	ISHARES V PLC	etf	Hisse
 BSCS	Invesco BulletShares 2028 Corporate Bond ETF	etf	Sabit getiri
 TECL	Direxion Daily Technology Bull 3X ETF	etf	Hisse
@@ -619,6 +620,8 @@ VNQI	Vanguard Global ex-U.S. Real Estate ETF	etf	Hisse
 EWL	iShares MSCI Switzerland ETF	etf	Hisse
 AVSC	Avantis U.S Small Cap Equity ETF	etf	Hisse
 PTLC	Pacer Trendpilot US Large Cap ETF	etf	Hisse
+INITF	BLACKROCK ASSET MANAGEMENT CA LTD ISHARES CORE CANADIAN SHORT TERM BOND IN	etf	Sabit getiri
+EQSGF	Invesco Markets plc	etf	Hisse
 BDYN	iShares Dynamic Equity Active ETF	etf	Hisse
 VNFGF	Vanguard Funds PLC	etf	Hisse
 NFRA	Northern Trust STOXX Global Broad Infrastructure ETF	etf	Hisse
@@ -626,7 +629,6 @@ ACYN	FT Vest Laddered Autocallable Barrier & Income ETF	etf	Alternatif
 CLOA	iShares AAA CLO Active ETF	etf	Sabit getiri
 ARTY	iShares Future AI & Tech ETF	etf	Hisse
 SOXQ	Invesco PHLX Semiconductor ETF	etf	Hisse
-EQSGF	Invesco Markets plc	etf	Hisse
 XOP	State Street SPDR S&P Oil & Gas Exploration & Production ETF	etf	Hisse
 TSLL	Direxion Daily TSLA Bull 2X ETF	etf	Hisse
 CGNG	Capital Group New Geography Equity ETF	etf	Hisse
@@ -741,13 +743,13 @@ ISPHF	ISHARES PHYSICAL METALS PLC	etf	Emtia
 DFSU	Dimensional US Sustainability Core 1 ETF	etf	Hisse
 XAGG	Eaton Vance Income Opportunities ETF	etf	Sabit getiri
 IHSRF	ISHARES VI PLC	etf	Hisse
+ITTSF	Invesco Markets plc	etf	Hisse
 IBRHF	ISHARES III PLC BROAD USD HIGH YIELD CORP BD UCITS ETF U	etf	Sabit getiri
 GSEW	Goldman Sachs Equal Weight U.S. Large Cap Equity ETF	etf	Hisse
 GUSA	Goldman Sachs MarketBeta U.S. 1000 Equity ETF	etf	Hisse
 TDTT	Northern Trust iBoxx 3-Year Target Duration TIPS ETF	etf	Sabit getiri
 WCMI	First Trust WCM International Equity ETF	etf	Hisse
 IMSIF	iShares II plc.	etf	Hisse
-ITTSF	Invesco Markets plc	etf	Hisse
 HDEF	Xtrackers MSCI EAFE High Dividend Yield Equity ETF	etf	Hisse
 IHCNF	IShares VII PLC	etf	Hisse
 BUFD	FT Vest Laddered Deep Buffer ETF	etf	Alternatif
@@ -768,7 +770,6 @@ AAAU	Goldman Sachs Physical Gold ETF Shares	etf	Emtia
 EBND	State Street SPDR Bloomberg Emerging Markets Local Bond ETF	etf	Sabit getiri
 DFEV	Dimensional Emerging Markets Value ETF	etf	Hisse
 IWL	iShares Russell Top 200 ETF	etf	Hisse
-XTRKF	XTRACKERS IE PLC	etf	Hisse
 FCOM	Fidelity MSCI Communication Services Index ETF	etf	Hisse
 VFEAF	Vanguard Funds PLC	etf	Hisse
 TIPX	State Street SPDR Bloomberg 1a??10 Year TIPS ETF	etf	Sabit getiri
@@ -1095,7 +1096,6 @@ NUSC	Nuveen ESG Small-Cap ETF	etf	Hisse
 HFSI	Hartford Strategic Income ETF	etf	Sabit getiri
 FLHY	Franklin High Yield Corporate ETF	etf	Sabit getiri
 FDV	Federated Hermes U.S. Strategic Dividend ETF	etf	Hisse
-WTAIF	WISDOMTREE ISSUER ICAV	etf	Hisse
 ASHR	Xtrackers Harvest CSI 300 China A-Shares ETF	etf	Hisse
 IBDY	iShares iBonds Dec 2033 Term Corporate ETF	etf	Sabit getiri
 ETH	Grayscale Ethereum Staking Mini ETF Shares	etf	Kripto & döviz
@@ -1218,11 +1218,11 @@ SSGBF	SSGA SPDR ETFS Europe I PLC	etf	Sabit getiri
 GMUB	Goldman Sachs Municipal Income ETF	etf	Sabit getiri
 GSSC	GS ActiveBeta U.S. Small Cap Equity ETF	etf	Hisse
 AVNM	Avantis All International Markets Equity ETF	etf	Hisse
+SPWSF	Invesco Markets plc	etf	Hisse
 INMU	iShares Intermediate Muni Income Active ETF	etf	Sabit getiri
 IISBF	ISHARES V PLC IBONDS DEC 2028 TERM USD CORP UCITS ETF	etf	Sabit getiri
 LGDS	JPMorgan Fundamental Data Science Large Growth ETF	etf	Hisse
 ROCY	JPMorgan Equity Premium Yield ETF	etf	Hisse
-SPWSF	Invesco Markets plc	etf	Hisse
 SYLD	Cambria Shareholder Yield ETF	etf	Hisse
 FHEQ	Fidelity Hedged Equity ETF	etf	Hisse
 HMOP	Hartford Municipal Opportunities ETF	etf	Sabit getiri
@@ -1450,6 +1450,7 @@ ROBT	First Trust Nasdaq Artificial Intelligence and Robotics ETF	etf	Hisse
 SLVP	iShares MSCI Global Silver and Metals Miners ETF	etf	Hisse
 AIS	VistaShares Artificial Intelligence Supercycle ETF	etf	Hisse
 IHVPF	IShares VII PLC	etf	Sabit getiri
+ATMP	iPath Select MLP ETN	etf	Hisse
 HYGH	iShares Interest Rate Hedged High Yield Bond ETF	etf	Sabit getiri
 PSUCF	PURPOSE INVESTMENTS INC.	etf	Sabit getiri
 XCHG	AB US Equity ETF	etf	Hisse
@@ -1461,7 +1462,6 @@ XMLV	Invesco S&P MidCap Low Volatility ETF	etf	Hisse
 TOPT	iShares Top 20 U.S. Stocks ETF	etf	Hisse
 ISCRF	IShares Plc.	etf	Sabit getiri
 SPEU	State Street SPDR Portfolio Europe ETF	etf	Hisse
-ATMP	iPath Select MLP ETN	etf	Hisse
 BLOK	Amplify Blockchain Technology ETF	etf	Hisse
 ISCBF	IShares Plc.	etf	Sabit getiri
 FYLD	Cambria Foreign Shareholder Yield ETF	etf	Hisse
@@ -1575,7 +1575,6 @@ FMAT	Fidelity MSCI Materials Index ETF	etf	Hisse
 AVMC	Avantis U.S. Mid Cap Equity ETF	etf	Hisse
 PSQ	ProShares Short QQQ	etf	Hisse
 LGOV	First Trust Long Duration Opportunities ETF	etf	Sabit getiri
-JPUQF	JPMORGAN ETFS (IRELAND) ICAV US EQ PREMIUM INC ACT UCITS ETF USD DIS	etf	Hisse
 GXUS	Goldman Sachs MarketBeta Total International Equity ETF	etf	Hisse
 EMHY	iShares J.P. Morgan EM High Yield Bond ETF	etf	Sabit getiri
 DIVA	AB Equity Income ETF	etf	Hisse
@@ -1644,7 +1643,6 @@ TNGY	Tortoise Energy ETF	etf	Çok varlıklı
 ASCE	Allspring SMID Core ETF	etf	Hisse
 IBCA	iShares iBonds Dec 2035 Term Corporate ETF	etf	Sabit getiri
 BIBL	Inspire 100 ETF	etf	Hisse
-XTTXF	XTRACKERS IE PLC	etf	Sabit getiri
 ARGT	Global X MSCI Argentina ETF	etf	Hisse
 IAK	iShares U.S. Insurance ETF	etf	Hisse
 JUST	Goldman Sachs JUST U.S. Large Cap Equity ETF	etf	Hisse
@@ -1705,7 +1703,6 @@ TECB	iShares U.S. Tech Breakthrough Multisector ETF	etf	Hisse
 DJUL	FT Vest U.S. Equity Deep Buffer ETF - July	etf	Alternatif
 CSM	ProShares Large Cap Core Plus	etf	Hisse
 PALL	abrdn Physical Palladium Shares ETF	etf	Emtia
-ISSIF	Ishares III Plc	etf	Sabit getiri
 AAEQ	Alpha Architect US Equity 2 ETF	etf	Hisse
 NUBD	Nuveen ESG U.S. Aggregate Bond ETF	etf	Sabit getiri
 MISL	First Trust Indxx Aerospace & Defense ETF	etf	Hisse
@@ -1736,7 +1733,6 @@ MFSG	MFS Active Growth ETF	etf	Hisse
 GVUS	Goldman Sachs MarketBeta Russell 1000 Value Equity ETF	etf	Hisse
 IBD	Inspire Corporate Bond ETF	etf	Sabit getiri
 DNL	WisdomTree Global ex-U.S. Quality Growth Fund	etf	Hisse
-KRANF	KRANESHARES ICAV KRANESHRS CSI CHINA INTRNT UCT ETF USD D	etf	Hisse
 JPUS	JPMorgan Diversified Return U.S. Equity ETF	etf	Hisse
 SVOL	Simplify Volatility Premium ETF	etf	Alternatif
 GOCT	FT Vest U.S. Equity Moderate Buffer ETF - October	etf	Alternatif
@@ -1795,9 +1791,9 @@ RSPS	Invesco S&P 500 Equal Weight Consumer Staples ETF	etf	Hisse
 BINT	Bluemonte Global Equity ETF	etf	Hisse
 SDCI	USCF SummerHaven Dynamic Commodity Strategy No K-1 Fund	etf	Emtia
 BDBT	Bluemonte Core Bond ETF	etf	Sabit getiri
+SPSLF	Invesco Markets plc	etf	Hisse
 FCOR	Fidelity Corporate Bond ETF	etf	Sabit getiri
 AVDS	Avantis International Small Cap Equity ETF	etf	Hisse
-SPSLF	Invesco Markets plc	etf	Hisse
 OCTW	AllianzIM U.S. Large Cap Buffer20 Oct ETF	etf	Alternatif
 PIZ	Invesco Dorsey Wright Developed Markets Momentum ETF	etf	Hisse
 ZCSH	The Zcash ETF Shares	etf	Kripto & döviz
@@ -2007,6 +2003,7 @@ DAPR	FT Vest U.S. Equity Deep Buffer ETF - April	etf	Alternatif
 OAKL	Oakmark U.S. Concentrated ETF	etf	Hisse
 BBHM	BBH Select Mid Cap ETF	etf	Hisse
 GCSH	Guggenheim Ultra Short Income ETF	etf	Sabit getiri
+SSGGF	SSGA SPDR ETFS Europe I PLC	etf	Hisse
 PINK	Simplify Health Care ETF	etf	Hisse
 EQIN	Columbia U.S. Equity Income ETF	etf	Hisse
 BJAN	Innovator U.S. Equity Buffer ETF - January	etf	Alternatif
@@ -2075,10 +2072,10 @@ GSC	Goldman Sachs Small Cap Equity ETF	etf	Hisse
 RFV	Invesco S&P MidCap 400 Pure Value ETF	etf	Hisse
 USDX	SGI Enhanced Core ETF	etf	Sabit getiri
 MFUS	PIMCO RAFI Dynamic Multi-Factor U.S. Equity ETF	etf	Hisse
+SRMKF	Invesco Markets plc	etf	Hisse
 VMSB	Voya Multi-Sector Income ETF	etf	Sabit getiri
 NVDU	Direxion Daily NVDA Bull 2X ETF	etf	Hisse
 USEP	Innovator U.S. Equity Ultra Buffer ETF - September	etf	Alternatif
-SRMKF	Invesco Markets plc	etf	Hisse
 AFOS	ARS Focused Opportunity Strategy ETF	etf	Hisse
 XRP	Bitwise XRP ETF	etf	Kripto & döviz
 MDST	Westwood Salient Enhanced Midstream Income ETF	etf	Hisse
@@ -2101,7 +2098,6 @@ FXZ	First Trust Materials AlphaDEX Fund	etf	Hisse
 FMF	First Trust Managed Futures Strategy Fund	etf	Alternatif
 MKTN	Federated Hermes MDT Market Neutral ETF	etf	Alternatif
 LDRT	iShares iBonds 1-5 Year Treasury Ladder ETF	etf	Sabit getiri
-NNRGF	NINEPOINT ENERGY FD.	etf	Hisse
 DEUS	Xtrackers Russell US Multifactor ETF	etf	Hisse
 GREK	Global X MSCI Greece ETF	etf	Hisse
 EWM	iShares MSCI Malaysia Index Fund	etf	Hisse
@@ -2115,19 +2111,19 @@ GMSTR	Istanbul Silver B Tipi Gumus Borsa Yatirim Fonu	bist	Emtia
 GLDTR	GOLDIST - Istanbul Gold ETF	bist	Emtia
 USDTR	Finans Asset Management American Dollar Foreign ETF	bist	Kripto & döviz
 QTEMZ	DJIST - Dow Jones Istanbul 20	bist	Hisse
-OPTLR	Osmanli Portfoy Bist 30 Endeksi Hisse Senedi Yogun Borsa Yatir	bist	Sabit getiri
-Z30KP	Ziraat Portfoy Katilim 30 Endeksi Hisse Senedi Yogun Borsa Yatirim Fonu ETF Capitalisation Units	bist	Hisse
 ZPLIB	Ziraat Portfoy BIST Likit Banka Endeksi Hisse Senedi Yogun Borsa Yatirim Fonu	bist	Hisse
-OPT25	OSMANLI P BIST TEM 25 END HY BYF	bist	Hisse
-ZGOLD	Ziraat Portfolio Gold Participation ETF	bist	Emtia
-APX30	AK Portfoy BIST 30 Endeksi Hisse Senedi Fonu (Hisse Senedi Yo)	bist	Hisse
-ZPT10	ZIRAAT PORTFOY YILDIZ PAZAR TEKNOLOJI VE ILETISIM 10 ENDEKSI HISSE SENEDI YOGUN BORSA YATIRIM FONU Units Capitalisation	bist	Hisse
-OPX30	Osmanli Portfoy Bi Osmanli Py/Etf	bist	Hisse
-ZRE20	ZIRAAT PORTFOY RISK ESIT BANKA DISI 20 ENDEKSI HISSE SENEDI YOGUN BORSA YATIRIM FONU Units Capitalisation	bist	Hisse
+OPTLR	Osmanli Portfoy Bist 30 Endeksi Hisse Senedi Yogun Borsa Yatir	bist	Sabit getiri
 ISGLK	Is Portfoy Yonetim ETF	bist	Emtia
 ZPBDL	ZIRAAT PORTFOY BIST BANKA DISI LIKIT 10 ENDEKSI HISSE SENEDI YOGUN BORSA YATIRIM FONU Capitalisation Units	bist	Hisse
-APBDL	Ak Portfoy BIST Banka Disi Likit 10 Endeksi Hisse Senedi Yogun	bist	Hisse
-Z30KE	Ziraat Portfoy Katilim 30 Esit Agirlikli Endeksi Hisse Senedi Yogun Borsa Yatirim Fonu Capitalisation Units	bist	Hisse
-OPK30	Osmanli Portfoy Ka Katilim 30 Endeksi Hisse Se	bist	Hisse
-OPTGY	Osmanli Pf. Kar Payi Od. BIST GYO En. Hi. Se. Yogun TL ETF	bist	Hisse
+Z30KP	Ziraat Portfoy Katilim 30 Endeksi Hisse Senedi Yogun Borsa Yatirim Fonu ETF Capitalisation Units	bist	Hisse
+ZGOLD	Ziraat Portfolio Gold Participation ETF	bist	Emtia
+APX30	AK Portfoy BIST 30 Endeksi Hisse Senedi Fonu (Hisse Senedi Yo)	bist	Hisse
 ZSR25	ZIRAAT PORTFOY BIST SURDURULEBILIRLIK 25 ENDEKSI HISSE SENEDI YOGUN BORSA YATIRIM FONU Units -- Distribution	bist	Hisse
+ZPT10	ZIRAAT PORTFOY YILDIZ PAZAR TEKNOLOJI VE ILETISIM 10 ENDEKSI HISSE SENEDI YOGUN BORSA YATIRIM FONU Units Capitalisation	bist	Hisse
+OPT25	OSMANLI P BIST TEM 25 END HY BYF	bist	Hisse
+OPK30	Osmanli Portfoy Ka Katilim 30 Endeksi Hisse Se	bist	Hisse
+OPX30	Osmanli Portfoy Bi Osmanli Py/Etf	bist	Hisse
+Z30KE	Ziraat Portfoy Katilim 30 Esit Agirlikli Endeksi Hisse Senedi Yogun Borsa Yatirim Fonu Capitalisation Units	bist	Hisse
+APBDL	Ak Portfoy BIST Banka Disi Likit 10 Endeksi Hisse Senedi Yogun	bist	Hisse
+OPTGY	Osmanli Pf. Kar Payi Od. BIST GYO En. Hi. Se. Yogun TL ETF	bist	Hisse
+ZRE20	ZIRAAT PORTFOY RISK ESIT BANKA DISI 20 ENDEKSI HISSE SENEDI YOGUN BORSA YATIRIM FONU Units Capitalisation	bist	Hisse
