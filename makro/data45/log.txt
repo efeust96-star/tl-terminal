@@ -1,4 +1,4 @@
-28.12.2026 09:21
+28.12.2026 16:36
 bie_pbpanal1: 13 rows fetched, 202 stored
 bie_pbpanal2: 13 rows fetched, 202 stored
 bie_pbtablo2: 13 rows fetched, 202 stored
@@ -162,7 +162,7 @@ bie_akonutsat4: 14 rows fetched, 167 stored
 bie_inypkl2: 12 rows fetched, 201 stored
 bie_inyprh2: 12 rows fetched, 201 stored
 bie_ackap2: 14 rows fetched, 203 stored
-bie_elektuketim: 33 rows fetched, 4007 stored
+bie_elektuketim: 40 rows fetched, 4014 stored
 bie_tsanay2021: 13 rows fetched, 262 stored
 bie_tsanaymt2021: 13 rows fetched, 262 stored
 bie_tsanaytkvm2021: 13 rows fetched, 262 stored
@@ -259,13 +259,13 @@ bie_ursaat21: 8 rows fetched, 71 stored
 bie_isgucgrd: FAILED HTTPError: HTTP Error 400: Bad Request
 bie_isgucgrdmtea: FAILED HTTPError: HTTP Error 400: Bad Request
 bie_isgucgrdtea: FAILED HTTPError: HTTP Error 400: Bad Request
-bie_abanlbil: 27 rows fetched, 2757 stored
+bie_abanlbil: 28 rows fetched, 2758 stored
 bie_apifon: 28 rows fetched, 2758 stored
 bie_bisttlref: 28 rows fetched, 1981 stored
 bie_fxswap: 0 rows fetched, 547 stored
 bie_mkbrgn: 28 rows fetched, 2757 stored
 bie_onrepofbap: 28 rows fetched, 2004 stored
-bie_ppibsm: 28 rows fetched, 2757 stored
+bie_ppibsm: 29 rows fetched, 2758 stored
 bie_pydovef: 0 rows fetched, 1645 stored
 bie_pyintbnk: 28 rows fetched, 2758 stored
 bie_pyrepo: 14 rows fetched, 203 stored
@@ -300,7 +300,7 @@ bie_mbgven2: 15 rows fetched, 180 stored
 bie_hanebek: 15 rows fetched, 12 stored
 bie_hanebekdag: 15 rows fetched, 12 stored
 bie_hanebekdemog: 15 rows fetched, 12 stored
-bie_ekoguvend: 14 rows fetched, 239 stored
+bie_ekoguvend: 15 rows fetched, 240 stored
 bie_hizsektarnd: 15 rows fetched, 192 stored
 bie_hizsektend: 15 rows fetched, 192 stored
 bie_insatsekguv: 15 rows fetched, 192 stored
@@ -328,7 +328,7 @@ bie_altingr: 14 rows fetched, 203 stored
 bie_goldimprt: 13 rows fetched, 374 stored
 bie_mkaltytl: 8 rows fetched, 609 stored
 bie_uraltin: 13 rows fetched, 226 stored
-bie_brentpetrol: 21 rows fetched, 5514 stored
+bie_brentpetrol: 27 rows fetched, 5520 stored
 bie_gumusbistbul: 28 rows fetched, 2025 stored
 bie_paladiumbistbul: 28 rows fetched, 19 stored
 bie_platinbistbul: 28 rows fetched, 63 stored
