@@ -1,21 +1,21 @@
 ## metadata
 market: us
 symbols: BIL, SGOV, SHV, USFR, TFLO, MINT, JPST, ICSH, GBIL, TBLL
-timestamp: 2026-12-28T17:49:18.328402
+timestamp: 2026-12-28T19:14:10.805813
 source: yfinance
 successful_count: 10
 failed_count: 0
 ## data
 ```tsv
 symbol	name	market	currency	current_price	volume	dividend_yield	week_52_high	week_52_low	avg_volume
-BIL	State Street SPDR Bloomberg 1-3	us	USD	91.33	8071181	3.66	91.71	91.27	12835838
-SGOV	iShares 0-3 Month Treasury Bond	us	USD	100.375	14910454	3.62	100.74	100.28	25619737
-SHV	iShares 0-1 Year Treasury Bond 	us	USD	109.955	2328489	3.64	110.45	109.86	4084232
-USFR	WisdomTree Floating Rate Treasu	us	USD	50.345	4293830	3.73	50.54	50.29	7010022
-TFLO	iShares Treasury Floating Rate 	us	USD	50.4728	2202909	3.73	50.71	50.42	2316024
-MINT	PIMCO Enhanced Short Maturity A	us	USD	100.635	746858	4.06	100.82	100.23	2143967
-JPST	JPMorgan Ultra-Short Income ETF	us	USD	50.3451	2969413	4.13	50.79	50.18	8245417
-ICSH	iShares Ultra Short Duration Bo	us	USD	50.2166	1066127	4.11	50.75	50.15	1879885
-GBIL	Goldman Sachs Access Treasury 0	us	USD	100.123	610073	3.57	100.26	99.82	932283
-TBLL	Invesco Short Term Treasury ETF	us	USD	105.425	146980	3.6	105.86	105.33	387951
+BIL	State Street SPDR Bloomberg 1-3	us	USD	91.34	9771061	3.66	91.71	91.27	12835838
+SGOV	iShares 0-3 Month Treasury Bond	us	USD	100.38	18235890	3.62	100.74	100.28	25619737
+SHV	iShares 0-1 Year Treasury Bond 	us	USD	109.96	3437752	3.64	110.45	109.86	4084232
+USFR	WisdomTree Floating Rate Treasu	us	USD	50.3457	7492573	3.73	50.54	50.29	7010022
+TFLO	iShares Treasury Floating Rate 	us	USD	50.48	2980792	3.73	50.71	50.42	2316024
+MINT	PIMCO Enhanced Short Maturity A	us	USD	100.635	1193878	4.06	100.82	100.23	2143967
+JPST	JPMorgan Ultra-Short Income ETF	us	USD	50.345	3963393	4.13	50.79	50.18	8245417
+ICSH	iShares Ultra Short Duration Bo	us	USD	50.2133	1231697	4.11	50.75	50.15	1879885
+GBIL	Goldman Sachs Access Treasury 0	us	USD	100.1273	750089	3.57	100.26	99.82	932283
+TBLL	Invesco Short Term Treasury ETF	us	USD	105.425	213376	3.6	105.86	105.33	387951
 ```

@@ -1,31 +1,31 @@
 ## metadata
 source: yayıncıların RSS akışları (AA, NTV, BBC Türkçe, Cumhuriyet, Milliyet, Yeni Şafak, Sabah); başlık ve bağlantı yayıncınındır
-updated: 2026-12-28 10:52 Istanbul
+updated: 2026-12-28 22:16 Istanbul
 ## data
 ```tsv
 date	category	headline	source	url
-2026-12-28	Politika	Miraç Kandili 2027. Miraç Kandili ne zaman, hangi gün idrak edilecek?	NTV	https://www.ntv.com.tr/turkiye/galeri-mirac-kandili-2027-mirac-kandili-ne-zaman-hangi-gun-idrak-edilecek-1757579
-2026-12-28	Politika	Sınırın sıfır noktasında -20 derecede vatan nöbeti. Hudut kartalları geçit vermiyor	NTV	https://www.ntv.com.tr/turkiye/galeri-sinirin-sifir-noktasinda-20-derecede-vatan-nobeti-hudut-kartallari-gecit-vermiyor-1757584
-2026-12-28	Politika	Osman Kavala'dan yeni açıklama: 'İnsan hayatıyla oynamak bu kadar kolay olmamalı'	Cumhuriyet	https://www.cumhuriyet.com.tr/siyaset/osman-kavala-dan-yeni-aciklama-insan-hayatiyla-oynamak-bu-kadar-kolay-olmamali-2568596
-2026-12-28	Politika	Son dakika deprem mi oldu? Az önce deprem nerede oldu? İstanbul, Ankara, İzmir ve il il AFAD son depremler 28 Aralık 2026	NTV	https://www.ntv.com.tr/turkiye/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-izmir-ve-il-il-afad-son-depremler-28-aralik-2026-1757541
-2026-12-28	Politika	'Yüksek fiyat' tepkilerine yanıt verdi: Bakan Uraloğlu'ndan 'İstanbul Havalimanı' açıklaması	Cumhuriyet	https://www.cumhuriyet.com.tr/siyaset/yuksek-fiyat-tepkilerine-yanit-verdi-bakan-uraloglu-ndan-istanbul-havalimani-aciklamasi-2568572
-2026-12-28	Politika	Özgür Özel'den 'fon vurgunu tahliyelerine' sert tepki! İlk kez açıkladı: 'Bize bu bilgi geldikten iki gün sonra...'	Cumhuriyet	https://www.cumhuriyet.com.tr/siyaset/ozgur-ozel-den-fon-vurgunu-tahliyelerine-sert-tepki-ilk-kez-acikladi-bize-bu-bilgi-geldikten-iki-gun-sonra-2568562
-2026-12-28	Ekonomi	TCMB'den "Yapay Zeka Yatırımları Türkiye'nin Küresel İhracattaki Payını Nasıl Etkiliyor?" analizi	AA	https://www.aa.com.tr/tr/yapay-zeka/tcmbden-yapay-zeka-yatirimlari-turkiyenin-kuresel-ihracattaki-payini-nasil-etkiliyor-analizi/4172955
-2026-12-28	Ekonomi	Borsa güne düşüşle başladı	AA	https://www.aa.com.tr/tr/ekonomi/borsa-gune-dususle-basladi/4172908
-2026-12-28	Ekonomi	Küresel piyasalar yılın son haftasına negatif başladı	AA	https://www.aa.com.tr/tr/ekonomi/kuresel-piyasalar-yilin-son-haftasina-negatif-basladi/4172861
-2026-12-28	Ekonomi	Trump, Fed'i ABD'nin "en büyük ve en tehlikeli düşmanı" olarak nitelendirdi	AA	https://www.aa.com.tr/tr/ekonomi/trump-fedi-abdnin-en-buyuk-ve-en-tehlikeli-dusmani-olarak-nitelendirdi/4172834
-2026-12-27	Ekonomi	Bitcoin yeniden 50 bin doların üzerine çıktı	AA	https://www.aa.com.tr/tr/ekonomi/bitcoin-yeniden-50-bin-dolarin-uzerine-cikti/4172761
-2026-12-27	Ekonomi	Türkiye Şeker Fabrikaları AŞ 259 sürekli işçi alacak	AA	https://www.aa.com.tr/tr/ekonomi/turkiye-seker-fabrikalari-as-259-surekli-isci-alacak/4172584
-2026-12-28	Dünya	Eski İsrail Savunma Bakanı Katz, Gazze'nin kalan yüzde 30'unu da yok etme tehdidinde bulundu	AA	https://www.aa.com.tr/tr/dunya/eski-israil-savunma-bakani-katz-gazzenin-kalan-yuzde-30unu-da-yok-etme-tehdidinde-bulundu/4172978
-2026-12-28	Dünya	ABD Başkanı Trump, Küba'ya saldırı düzenlediklerini duyurdu	AA	https://www.aa.com.tr/tr/dunya/abd-baskani-trump-kubaya-saldiri-duzenlediklerini-duyurdu/4172917
-2026-12-28	Dünya	Singapur'da, Nvidia çiplerinin aktarılmasında rol oynadığı iddiasıyla Megaspeed'e suçlama yöneltildi	AA	https://www.aa.com.tr/tr/dunya/singapurda-nvidia-ciplerinin-aktarilmasinda-rol-oynadigi-iddiasiyla-megaspeede-suclama-yoneltildi/4172909
-2026-12-28	Dünya	İran: Hürmüz Boğazı'nda mayına çarpan 3 petrol tankerinde patlama meydana geldi	AA	https://www.aa.com.tr/tr/dunya/iran-hurmuz-bogazinda-mayina-carpan-3-petrol-tankerinde-patlama-meydana-geldi/4172894
-2026-12-28	Dünya	Rapor: ABD'nin silah stoklarını Çin'le olası savaşa yetecek seviyeye çıkarması 5-10 yılı bulabilir	AA	https://www.aa.com.tr/tr/dunya/rapor-abdnin-silah-stoklarini-cinle-olasi-savasa-yetecek-seviyeye-cikarmasi-5-10-yili-bulabilir/4172891
-2026-12-28	Dünya	ABD'de Sih tapınağında düzenlenen silahlı saldırıda 6 kişi yaralandı	AA	https://www.aa.com.tr/tr/dunya/abdde-sih-tapinaginda-duzenlenen-silahli-saldirida-6-kisi-yaralandi/4172873
-2026-12-28	Spor	NBA'de Rockets, Alperen Şengün'ün 36 sayı attığı maçta Thunder'a yenildi	AA	https://www.aa.com.tr/tr/spor/nbade-rockets-alperen-sengunun-36-sayi-attigi-macta-thundera-yenildi/4172910
-2026-12-28	Spor	Bahçeşehir Koleji, BKT Avrupa Kupası'nda PAOK'a konuk olacak	AA	https://www.aa.com.tr/tr/spor/bahcesehir-koleji-bkt-avrupa-kupasinda-paoka-konuk-olacak/4172892
-2026-12-28	Spor	Fenerbahçe Tarfin, Basketbol Avrupa Ligi'nde yarın Panathinaikos'u ağırlayacak	AA	https://www.aa.com.tr/tr/spor/fenerbahce-tarfin-basketbol-avrupa-liginde-yarin-panathinaikosu-agirlayacak/4172889
-2026-12-28	Spor	Milli sporcu Eray Kılıç, Türk satranççıların gelişimi için şampiyonayı çok önemli buluyor	AA	https://www.aa.com.tr/tr/spor/milli-sporcu-eray-kilic-turk-satranccilarin-gelisimi-icin-sampiyonayi-cok-onemli-buluyor/4172814
-2026-12-28	Spor	Milli basketbolcu Ömer Kutluay, El Clasico tarihinin en genç 3. oyuncusu oldu	AA	https://www.aa.com.tr/tr/spor/milli-basketbolcu-omer-kutluay-el-clasico-tarihinin-en-genc-3-oyuncusu-oldu/4172798
-2026-12-27	Spor	2026 Dünya Hızlı ve Yıldırım Satranç Şampiyonası'nda ikinci gün tamamlandı	AA	https://www.aa.com.tr/tr/spor/2026-dunya-hizli-ve-yildirim-satranc-sampiyonasinda-ikinci-gun-tamamlandi/4172724
+2026-12-28	Politika	YENİ Partili Uzgel'den, Dışişleri'nin 'Küba' açıklamasına tepki: 'Bütün dünya kınarken...'	Cumhuriyet	https://www.cumhuriyet.com.tr/siyaset/yeni-partili-uzgel-den-disisleri-nin-kuba-aciklamasina-tepki-butun-dunya-kinarken-2568781
+2026-12-28	Politika	Bakan Fidan, Suudi Arabistanlı mevkidaşıyla görüştü	NTV	https://www.ntv.com.tr/turkiye/bakan-fidan-suudi-arabistanli-mevkidasiyla-gorustu-1757684
+2026-12-28	Politika	Sayısal Loto sonuçları açıklandı: Dev ikramiye sahibini buldu mu? 28 Aralık 2026 MPİ Çılgın Sayısal Loto bilet sorgulama ekranı	NTV	https://www.ntv.com.tr/turkiye/galeri-sayisal-loto-sonuclari-aciklandi-dev-ikramiye-sahibini-buldu-mu-mpi-cilgin-sayisal-loto-sorgulama-1757681
+2026-12-28	Politika	Bakan Ersoy ve Bakan Çiftçi'den vize zirvesi	NTV	https://www.ntv.com.tr/turkiye/bakan-ersoy-ve-bakan-ciftciden-vize-zirvesi-1757682
+2026-12-28	Politika	Özgür Özel'den çarpıcı 'fon vurgunu' açıklamaları: 'Bu soruşturmada etkin suskunluk ile karşı karşıyayız'	Cumhuriyet	https://www.cumhuriyet.com.tr/siyaset/ozgur-ozel-den-carpici-fon-vurgunu-aciklamalari-bu-sorusturmada-etkin-suskunluk-ile-karsi-karsiyayiz-2568778
+2026-12-28	Politika	Fon vurgununda yeni iddia: Gürsel Tekin, Fatma Betül Sayan Kaya ile aynı hisseye para yatırmış!	Cumhuriyet	https://www.cumhuriyet.com.tr/siyaset/fon-vurgununda-yeni-iddia-gursel-tekin-fatma-betul-sayan-kaya-ile-ayni-hisseye-para-yatirmis-2568776
+2026-12-28	Ekonomi	Borsa günü düşüşle tamamladı	AA	https://www.aa.com.tr/tr/ekonomi/borsa-gunu-dususle-tamamladi/4173800
+2026-12-28	Ekonomi	Bakan Kacır: 78 binden fazla kadın girişimciye 23,5 milyar lira destek sunduk	AA	https://www.aa.com.tr/tr/ekonomi/bakan-kacir-78-binden-fazla-kadin-girisimciye-23-5-milyar-lira-destek-sunduk/4173661
+2026-12-28	Ekonomi	Bakan Işıkhan: İş sağlığı ve güvenliğinin bir yükümlülükten öte bir yaşam kültürü haline gelmesini istiyoruz	AA	https://www.aa.com.tr/tr/ekonomi/bakan-isikhan-is-sagligi-ve-guvenliginin-bir-yukumlulukten-ote-bir-yasam-kulturu-haline-gelmesini-istiyoruz/4173579
+2026-12-28	Ekonomi	THY'den KKTC seferlerinde avantajlı bilet kampanyası	AA	https://www.aa.com.tr/tr/ekonomi/thyden-kktc-seferlerinde-avantajli-bilet-kampanyasi/4173548
+2026-12-28	Ekonomi	60 saniyede ekonomide bugün (28 Aralık 2026)	AA	https://www.aa.com.tr/tr/ekonomi/60-saniyede-ekonomide-bugun-28-aralik-2026/4173547
+2026-12-28	Ekonomi	Lojistik sektörü "Dijital Dönüşüm Programı"nı değerlendirdi	AA	https://www.aa.com.tr/tr/ekonomi/lojistik-sektoru-dijital-donusum-programini-degerlendirdi/4173501
+2026-12-28	Dünya	İngiltere Deniz Ticaret Operasyonları: Umman açıklarında bir tanker vuruldu	AA	https://www.aa.com.tr/tr/dunya/ingiltere-deniz-ticaret-operasyonlari-umman-aciklarinda-bir-tanker-vuruldu/4173930
+2026-12-28	Dünya	ABD'nin Küba'ya saldırısı, iki ülke arasındaki 67 yıllık gerilimi yeniden alevlendirdi	AA	https://www.aa.com.tr/tr/dunya/abdnin-kubaya-saldirisi-iki-ulke-arasindaki-67-yillik-gerilimi-yeniden-alevlendirdi/4173912
+2026-12-28	Dünya	Putin, Avrupa ile ilişkilerin Avrupalılara bağlı olduğunu belirtti	AA	https://www.aa.com.tr/tr/dunya/putin-avrupa-ile-iliskilerin-avrupalilara-bagli-oldugunu-belirtti-/4173902
+2026-12-28	Dünya	Yemen Başkanlık Konseyi, Husilerin Taiz kuşatmasını kırma operasyonunu yöneten komutanın öldüğünü duyurdu	AA	https://www.aa.com.tr/tr/dunya/yemen-baskanlik-konseyi-husilerin-taiz-kusatmasini-kirma-operasyonunu-yoneten-komutanin-oldugunu-duyurdu/4173880
+2026-12-28	Dünya	İsrail'den işgal altındaki Batı Şeria'da Filistinlilere ait 79 dönüm araziye daha el koyma kararı	AA	https://www.aa.com.tr/tr/dunya/israilden-isgal-altindaki-bati-seriada-filistinlilere-ait-79-donum-araziye-daha-el-koyma-karari/4173866
+2026-12-28	Dünya	Ukrayna: Rusya'da havacılık fabrikasına saldırı düzenledik	AA	https://www.aa.com.tr/tr/dunya/ukrayna-rusyada-havacilik-fabrikasina-saldiri-duzenledik-/4173862
+2026-12-28	Spor	Fabinho ve Onana, Trabzonspor'da başarıya odaklandı	AA	https://www.aa.com.tr/tr/spor/fabinho-ve-onana-trabzonsporda-basariya-odaklandi/4173971
+2026-12-28	Spor	Arda Güler "Maradona Ödülü"nün sahibi oldu	AA	https://www.aa.com.tr/tr/spor/arda-guler-maradona-odulunun-sahibi-oldu/4173951
+2026-12-28	Spor	Basketbol Halkbank Kadınlar Türkiye Kupası finalinde Galatasaray Çağdaş Faktoring şampiyon oldu	AA	https://www.aa.com.tr/tr/spor/basketbol-halkbank-kadinlar-turkiye-kupasi-finalinde-galatasaray-cagdas-faktoring-sampiyon-oldu/4173813
+2026-12-28	Spor	Trendyol Süper Lig'in 17. hafta programında değişiklik	AA	https://www.aa.com.tr/tr/spor/trendyol-super-ligin-17-hafta-programinda-degisiklik/4173762
+2026-12-28	Spor	Ziraat Türkiye Kupası'nda son 16 turu maçlarının programı açıklandı	AA	https://www.aa.com.tr/tr/spor/ziraat-turkiye-kupasinda-son-16-turu-maclarinin-programi-aciklandi/4173640
+2026-12-28	Spor	Dünya Spor Zirvesi, Dubai'de başladı	AA	https://www.aa.com.tr/tr/spor/dunya-spor-zirvesi-dubaide-basladi/4173633
 ```

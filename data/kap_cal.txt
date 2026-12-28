@@ -1,18 +1,10 @@
 ## metadata
 source: KAP beklenen bildirimler (expected-disclosure-inquiry)
 window: önümüzdeki 60 gün
-updated: 2026-12-28 10:47 Istanbul
+updated: 2026-12-28 22:10 Istanbul
 ## data
 ```tsv
 start	end	code	company	subject	period
-2026-12-23	2026-12-28	ATLAS	ATLAS MENKUL KIYMETLER YATIRIM ORTAKLIĞI A.Ş.	Haftalık Rapor	2026 51. Hafta
-2026-12-23	2026-12-28	EUKYO	EURO KAPİTAL YATIRIM ORTAKLIĞI A.Ş.	Haftalık Rapor	2026 51. Hafta
-2026-12-23	2026-12-28	EUYO	EURO MENKUL KIYMET YATIRIM ORTAKLIĞI A.Ş.	Haftalık Rapor	2026 51. Hafta
-2026-12-23	2026-12-28	ETYAT	EURO TREND YATIRIM ORTAKLIĞI A.Ş.	Haftalık Rapor	2026 51. Hafta
-2026-12-23	2026-12-28	ISYAT	İŞ YATIRIM ORTAKLIĞI A.Ş.	Haftalık Rapor	2026 51. Hafta
-2026-12-23	2026-12-28	MTRYO	METRO YATIRIM ORTAKLIĞI A.Ş.	Haftalık Rapor	2026 51. Hafta
-2026-12-23	2026-12-28	OYAYO	OYAK YATIRIM ORTAKLIĞI A.Ş.	Haftalık Rapor	2026 51. Hafta
-2026-12-23	2026-12-28	VKFYO	VAKIF MENKUL KIYMET YATIRIM ORTAKLIĞI A.Ş.	Haftalık Rapor	2026 51. Hafta
 2026-10-01	2026-12-29	PAPIL	PAPİLON SAVUNMA TEKNOLOJİ VE TİCARET A.Ş.	Finansal Rapor	2026 9 Aylık
 2026-10-01	2026-12-29	PAPIL	PAPİLON SAVUNMA TEKNOLOJİ VE TİCARET A.Ş.	Sorumluluk Beyanı (Konsolide)	2026 9 Aylık
 2026-10-01	2026-12-29	PAPIL	PAPİLON SAVUNMA TEKNOLOJİ VE TİCARET A.Ş.	Faaliyet Raporu (Konsolide)	2026 9 Aylık

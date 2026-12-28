@@ -1,7 +1,7 @@
 ## metadata
 market: bist
 symbols: XU100
-timestamp: 2026-12-28T07:51:55.987428
+timestamp: 2026-12-28T19:16:17.963791
 source: yfinance
 successful_count: 1
 failed_count: 0
@@ -11,7 +11,10 @@ timeframe: 1d
 ## stocks
 ```tsv
 symbol	name	close	change	volume	additional_indicators
-GLYHO	GLYHO	15.15	-4.17	1173372	{}
-CVKMD	CVKMD	10.56	-4	7134250	{}
+ECZYT	ECZYT	133.6	-8.18	1519903	{}
+ECILC	ECILC	44	-7.37	28428252	{}
+BTCIM	BTCIM	1.47	-6.37	148169471	{}
+CVKMD	CVKMD	10.48	-4.73	37157093	{}
+GLYHO	GLYHO	15.27	-3.42	5757722	{}
 ```
-total_count: 2
+total_count: 5
