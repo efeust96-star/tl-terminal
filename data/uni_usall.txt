@@ -1,4 +1,4 @@
-updated: 2026-12-27
+updated: 2026-12-28
 symbol	name	exchange	sector	cap
 AAPL	Apple Inc.	NASDAQ	Electronic Technology	mega
 GOOGL	Alphabet Inc.	NASDAQ	Technology Services	mega
@@ -2252,8 +2252,8 @@ INN	Summit Hotel Properties, Inc.	NYSE	Finance	small
 CVLG	Covenant Logistics Group, Inc.	NYSE	Transportation	small
 REPX	Riley Exploration Permian, Inc.	AMEX	Energy Minerals	small
 HAFC	Hanmi Financial Corporation	NASDAQ	Finance	small
-TSAT	Telesat Corporation	NASDAQ	Communications	small
 MAX	MediaAlpha, Inc.	NYSE	Technology Services	small
+TSAT	Telesat Corporation	NASDAQ	Communications	small
 GSBD	Goldman Sachs BDC, Inc.	NYSE	Miscellaneous	small
 COLL	Collegium Pharmaceutical, Inc.	NASDAQ	Health Technology	small
 ASC	Ardmore Shipping Corporation	NYSE	Transportation	small
@@ -2431,9 +2431,9 @@ RCEL	Avita Medical, Inc.	NASDAQ	Health Technology	small
 PANL	Pangaea Logistics Solutions Ltd.	NASDAQ	Transportation	small
 BCAX	Bicara Therapeutics Inc.	NASDAQ	Health Technology	small
 ZIP	ZipRecruiter, Inc.	NYSE	Technology Services	small
-LAR	Lithium Argentina AG	NYSE	Non-Energy Minerals	small
 EVAC	EQV Ventures Acquisition Corp. II	NYSE	Finance	small
 JANX	Janux Therapeutics, Inc.	NASDAQ	Health Technology	small
+LAR	Lithium Argentina AG	NYSE	Non-Energy Minerals	small
 AGCC	Agencia Comercial Spirits Ltd	NASDAQ	Distribution Services	small
 CASS	Cass Information Systems, Inc	NASDAQ	Commercial Services	small
 NEXN	Nexxen International Ltd.	NASDAQ	Technology Services	small
@@ -2477,8 +2477,8 @@ CXII	Churchill Capital Corp XII	NASDAQ	Finance	small
 BNED	Barnes & Noble Education, Inc	NYSE	Retail Trade	small
 NAVI	Navient Holdings, Inc.	NASDAQ	Finance	small
 IRD	Opus Genetics, Inc.	NASDAQ	Health Technology	small
-ASTL	Algoma Steel Group Inc.	NASDAQ	Producer Manufacturing	small
 QDEL	QuidelOrtho Corporation	NASDAQ	Health Technology	small
+ASTL	Algoma Steel Group Inc.	NASDAQ	Producer Manufacturing	small
 TATT	TAT Technologies Ltd.	NASDAQ	Electronic Technology	small
 AII	American Integrity Insurance Group, Inc.	NYSE	Finance	small
 AVR	Anteris Technologies Global Corp.	NASDAQ	Health Technology	small
@@ -2529,9 +2529,9 @@ TKNO	Alpha Teknova, Inc.	NASDAQ	Health Technology	small
 HQ	Horizon Quantum Holdings Ltd.	NASDAQ	Technology Services	small
 SCHL	Scholastic Corporation	NASDAQ	Consumer Services	small
 INDP	Indaptus Therapeutics, Inc.	NASDAQ	Health Technology	small
+KMDA	Kamada Ltd.	NASDAQ	Health Technology	small
 TRTX	TPG RE Finance Trust, Inc.	NYSE	Finance	small
 FMC	FMC Corporation	NYSE	Process Industries	small
-KMDA	Kamada Ltd.	NASDAQ	Health Technology	small
 RXT	Rackspace Technology, Inc.	NASDAQ	Technology Services	small
 PACB	Pacific Biosciences of California, Inc.	NASDAQ	Health Technology	small
 TBLA	Taboola.com Ltd.	NASDAQ	Technology Services	small
@@ -2633,8 +2633,8 @@ WNC	Wabash National Corporation	NYSE	Producer Manufacturing	small
 GYRE	Gyre Therapeutics, Inc.	NASDAQ	Health Technology	small
 CHCT	Community Healthcare Trust Incorporated	NYSE	Finance	small
 EVH	Evolent Health, Inc	NYSE	Commercial Services	small
-SGML	Sigma Lithium Corporation	NASDAQ	Non-Energy Minerals	small
 ALMS	Alumis Inc.	NASDAQ	Health Technology	small
+SGML	Sigma Lithium Corporation	NASDAQ	Non-Energy Minerals	small
 OBT	Orange County Bancorp, Inc.	NASDAQ	Finance	small
 PHOE	Phoenix Asia Holdings Limited	NASDAQ	Industrial Services	small
 CTMX	CytomX Therapeutics, Inc.	NASDAQ	Health Technology	small
@@ -3071,9 +3071,9 @@ KXIN	Kaixin Holdings	NASDAQ	Retail Trade	micro
 LXEO	Lexeo Therapeutics, Inc.	NASDAQ	Health Technology	micro
 TRGS	TRG Latin America Acquisitions Corp.	NASDAQ	Finance	micro
 RM	Regional Management Corp.	NYSE	Finance	micro
+ELLO	Ellomay Capital Ltd	AMEX	Utilities	micro
 CMTV	Community Bancorp.	NASDAQ	Finance	micro
 SZZL	Sizzle Acquisition Corp. II	NASDAQ	Finance	micro
-ELLO	Ellomay Capital Ltd	AMEX	Utilities	micro
 INO	Inovio Pharmaceuticals, Inc.	NASDAQ	Health Technology	micro
 CAMP	CAMP4 Therapeutics Corporation	NASDAQ	Health Technology	micro
 RWAY	Runway Growth Finance Corp.	NASDAQ	Finance	micro
