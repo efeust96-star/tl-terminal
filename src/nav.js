@@ -101,6 +101,7 @@
   ['CPIM', 'TUFE', 'CORECPI', 'OKTG'].forEach((k) => { if (!ALIAS[k]) ALIAS[k] = ['eco', 'INFL']; });
   ['VCR', 'ROIC', 'RONIC', 'EVA', 'VALUE'].forEach((k) => { if (!ALIAS[k]) ALIAS[k] = ['analiz', 'VCR']; });
   ['FCST', 'FORECAST', 'DRIVERS', 'TAHMIN', 'MARGIN'].forEach((k) => { if (!ALIAS[k]) ALIAS[k] = ['analiz', 'FCST']; });
+  ['AI', 'AIFCST', 'TIMESFM', 'CHRONOS', 'ML', 'PREDICT', 'ONGORU', 'ÖNGÖRÜ'].forEach((k) => { if (!ALIAS[k]) ALIAS[k] = ['analiz', 'AI']; });
   ['REF', 'DAMODARAN', 'DAMO', 'FRENCH', 'FAMA', 'FF', 'ERP', 'CRP', 'BETAS', 'RESEARCH'].forEach((k) => { if (!ALIAS[k]) ALIAS[k] = ['analiz', 'REF']; });
   ALIAS.BETF = MOVED['funds/BETF']; ALIAS.CARRY = ['fx', 'FRD']; ALIAS.HMAP = ['equity', 'HMAP']; ALIAS.TOP = ['piyasa', 'NEWS'];
   function go(text) {

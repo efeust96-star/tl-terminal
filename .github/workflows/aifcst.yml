@@ -1,0 +1,75 @@
+name: AI price forecasts (TimesFM 3.0, Chronos-2, Chronos-3-Base & LightGBM)
+# Updates data/ai_fcst.json and data/ai_fcst_hist.json on free ubuntu-latest CPU runners.
+# Daily (1D + 1M, 50 BIST 100 stocks) at 00:50 Istanbul (right after pxhist.yml at 00:25).
+# Hourly (1H, 25 liquid stocks) at :15 past each hour 10:15-18:15 Istanbul on weekdays.
+on:
+  schedule:
+    - cron: '50 21 * * 1-5'
+    - cron: '15 7-15 * * 1-5'
+  workflow_dispatch:
+    inputs:
+      horizons:
+        description: 'Horizons to run (1d,1m | 1h | all)'
+        required: false
+        default: 'all'
+      n_stocks:
+        description: 'Daily universe size (BIST 100)'
+        required: false
+        default: '50'
+      n_hourly:
+        description: 'Hourly universe size'
+        required: false
+        default: '25'
+permissions:
+  contents: write
+concurrency:
+  group: aifcst
+  cancel-in-progress: false
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 65
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/cache@v4
+        with:
+          path: |
+            ~/.cache/pip
+            ~/.cache/huggingface/hub
+          key: aifcst-${{ runner.os }}-py312-v1
+          restore-keys: |
+            aifcst-${{ runner.os }}-py312-
+      - name: Install CPU-only PyTorch and forecasting stack
+        run: |
+          pip install --quiet --upgrade pip
+          pip install --quiet torch --index-url https://download.pytorch.org/whl/cpu
+          pip install --quiet "chronos-forecasting>=3.0" yfinance lightgbm scikit-learn scipy pandas pyarrow huggingface_hub safetensors einops transformers
+          pip install --quiet --no-deps git+https://github.com/google-research/timesfm.git
+      - name: Run probabilistic forecasting pipeline
+        env:
+          HF_HUB_DISABLE_PROGRESS_BARS: '1'
+          TOKENIZERS_PARALLELISM: 'false'
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            python3 scripts/aifcst.py --horizons "${{ inputs.horizons || 'all' }}" --n-stocks "${{ inputs.n_stocks || '50' }}" --n-hourly "${{ inputs.n_hourly || '25' }}" --device cpu
+          elif [ "${{ github.event.schedule }}" = "50 21 * * 1-5" ]; then
+            python3 scripts/aifcst.py --horizons 1d,1m --n-stocks 50 --device cpu
+          else
+            python3 scripts/aifcst.py --horizons 1h --n-hourly 25 --device cpu
+          fi
+      - name: Commit and push forecasts
+        run: |
+          git config user.name "aifcst-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/ai_fcst.json data/ai_fcst_hist.json
+          if git diff --cached --quiet; then echo "no change"; exit 0; fi
+          git commit -q -m "AI forecasts $(TZ=Europe/Istanbul date +'%d.%m.%Y %H:%M')"
+          for i in 1 2 3 4; do
+            git pull -q --rebase -X theirs origin main || { git rebase --abort; exit 1; }
+            git push -q origin HEAD:main && exit 0
+            sleep 10
+          done
+          exit 1
