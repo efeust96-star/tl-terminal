@@ -1,36 +1,36 @@
 ## metadata
-source: Investing.com sovereign CDS (5Y, USD) · scripts/cds.py · 16 of 29 countries quoted this run; the rest keep their last quote and date
-updated: 2026-12-29 18:25 Istanbul
+source: Investing.com sovereign CDS (5Y, USD) · scripts/cds.py · 20 of 29 countries quoted this run; the rest keep their last quote and date
+updated: 2026-12-28 14:26 Istanbul
 ## data
 ```tsv
 country	sp	cds5y	var1m	var6m	pd	date
 Switzerland	AAA	7.00	-0.14		0.12	24 Dec
 Sweden	AAA	9.40	-7.93	21.45	0.16	25 Nov
 Denmark	AAA	9.98	-2.16	17.41	0.17	25 Nov
-Germany	AAA	13.01	-0.38		0.22	25 Dec
+Germany	AAA	13.01	-0.38		0.22	24 Dec
 Netherlands	AAA	13.12	-3.81	70.83	0.22	26 Nov
 Finland	AA+	15.16	-2.19	26.76	0.25	22 Nov
-Australia	AAA	16.19	-3.11		0.27	28 Dec
+Australia	AAA	16.18	-3.17		0.27	24 Dec
 Ireland	AA+	17.12	-2.95	19.80	0.29	22 Nov
 Austria	AA+	18.29	0.49	56.19	0.30	22 Nov
-South Korea	AA	22.07	-2.39		0.37	28 Dec
+South Korea	AA	22.40	-0.93		0.37	25 Dec
 United Kingdom	AA	24.11	-5.93		0.40	25 Dec
 Portugal	A+	24.23	-3.62	61.43	0.40	25 Nov
-Spain	A+	26.86	-9.38		0.45	25 Dec
-Japan	A+	30.61	6.77		0.51	28 Dec
+Spain	A+	26.86	-9.38		0.45	24 Dec
+Japan	A+	30.60	6.73		0.51	24 Dec
 United States	AA+	31.53	-10.65		0.53	24 Dec
 China	A+	33.70	-1.81		0.56	25 Dec
 Canada	AAA	39.60	0.00	0.00	0.66	26 Nov
 Belgium	AA-	46.18	18.44	153.04	0.77	22 Nov
 Greece	BBB	48.66	-3.97		0.81	22 Dec
-Italy	BBB+	57.62	-7.98		0.96	25 Dec
-Israel	A	60.57	-4.21		1.01	25 Dec
-France	A+	77.56	-13.56		1.29	25 Dec
+Italy	BBB+	57.62	-7.98		0.96	24 Dec
+Israel	A	60.57	-4.21		1.01	24 Dec
+France	A+	77.55	-13.57		1.29	24 Dec
 India	BBB	87.67	0.00	0.00	1.46	26 Nov
-Mexico	BBB	98.50	-6.04		1.64	28 Dec
-Indonesia	BBB	103.49	0.43		1.72	28 Dec
+Mexico	BBB	99.00	-5.56		1.65	25 Dec
+Indonesia	BBB	103.99	0.91		1.73	24 Dec
 South Africa	BB	140.48	-5.59		2.34	25 Dec
-Brazil	BB	141.49	-17.40		2.36	28 Dec
-Turkey	BB-	278.57	6.28		4.64	25 Dec
-Egypt	B	342.52	-8.72		5.71	25 Dec
+Brazil	BB	140.82	-17.79		2.35	25 Dec
+Turkey	BB-	278.56	6.28		4.64	24 Dec
+Egypt	B	342.51	-8.73		5.71	24 Dec
 ```
