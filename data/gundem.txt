@@ -1,31 +1,31 @@
 ## metadata
 source: yayıncıların RSS akışları (AA, NTV, BBC Türkçe, Cumhuriyet, Milliyet, Yeni Şafak, Sabah); başlık ve bağlantı yayıncınındır
-updated: 2026-12-29 18:14 Istanbul
+updated: 2026-12-30 00:58 Istanbul
 ## data
 ```tsv
 date	category	headline	source	url
-2026-12-29	Politika	ABD, Küba'ya saldırdı: O görüntüler ortaya çıktı	Cumhuriyet	https://www.cumhuriyet.com.tr/siyaset/abd-kuba-ya-saldirdi-o-goruntuler-ortaya-cikti-2569059
-2026-12-29	Politika	Erdoğan, DSP Genel Başkanı Aksakal'la görüştü	Cumhuriyet	https://www.cumhuriyet.com.tr/siyaset/erdogan-dsp-genel-baskani-aksakal-la-gorustu-2569048
-2026-12-29	Politika	'Küba' eylemleri üzerine ABD'den Türkiye'deki vatandaşlarına uyarılar: 'Dikkat çekmemeye çalışın'	Cumhuriyet	https://www.cumhuriyet.com.tr/siyaset/kuba-eylemleri-uzerine-abd-den-turkiye-deki-vatandaslarina-uyarilar-dikkat-cekmemeye-calisin-2569035
-2026-12-29	Politika	İzmir’in yeni nesil durağına taşlı saldırı	NTV	https://www.ntv.com.tr/turkiye/video-izmirin-yeni-nesil-duragina-tasli-saldiri-1757835
-2026-12-29	Politika	Danıştay'dan Şahap Kavcıoğlu kararı	NTV	https://www.ntv.com.tr/turkiye/danistaydan-sahap-kavcioglu-karari-1757830
-2026-12-29	Politika	Nilperi Şahinkaya’nın uyuşturucu testiyle ilgili açıklama: "Sehven hata yapıldı"	NTV	https://www.ntv.com.tr/turkiye/galeri-nilperi-sahinkayanin-uyusturucu-testiyle-ilgili-aciklama-sehven-hata-yapildi-1757826
-2026-12-29	Ekonomi	Singapur'da piyango şirketine yönelik siber saldırıda 494 bin müşterinin verileri ele geçirildi	AA	https://www.aa.com.tr/tr/ekonomi/singapurda-piyango-sirketine-yonelik-siber-saldirida-494-bin-musterinin-verileri-ele-gecirildi/4174855
-2026-12-29	Ekonomi	Bakan Bolat: Temel önceliğimiz AB ile inşa ettiğimiz rekabetçi üretim ve tedarik zincirlerinin korunmasıdır	AA	https://www.aa.com.tr/tr/ekonomi/bakan-bolat-temel-onceligimiz-ab-ile-insa-ettigimiz-rekabetci-uretim-ve-tedarik-zincirlerinin-korunmasidir/4174830
-2026-12-29	Ekonomi	Rusya'nın petrol ve doğal gaz gelirleri hedefin 1 trilyon ruble altında kalacak	AA	https://www.aa.com.tr/tr/ekonomi/rusyanin-petrol-ve-dogal-gaz-gelirleri-hedefin-1-trilyon-ruble-altinda-kalacak/4174828
-2026-12-29	Ekonomi	ABD'nin deniz ablukası nedeniyle ihracı düşen İran, ham petrolü fon olarak halka satmaya hazırlanıyor	AA	https://www.aa.com.tr/tr/ekonomi/abdnin-deniz-ablukasi-nedeniyle-ihraci-dusen-iran-ham-petrolu-fon-olarak-halka-satmaya-hazirlaniyor/4174790
-2026-12-29	Ekonomi	YEKA GES-2026 ve RES-2026 yarışmalarının sözleşmeleri imzalandı	AA	https://www.aa.com.tr/tr/ekonomi/yeka-ges-2026-ve-res-2026-yarismalarinin-sozlesmeleri-imzalandi/4174775
-2026-12-29	Ekonomi	Türk Yatırım Fonundan Özbekistan'daki KOBİ'lere yönelik 10 milyon dolarlık finansman	AA	https://www.aa.com.tr/tr/ekonomi/turk-yatirim-fonundan-ozbekistandaki-kobilere-yonelik-10-milyon-dolarlik-finansman/4174758
-2026-12-29	Dünya	5 bin 735 göçmen yıl başından bu yana İspanya'ya ulaşmaya çalışırken öldü	AA	https://www.aa.com.tr/tr/dunya/5-bin-735-gocmen-yil-basindan-bu-yana-ispanyaya-ulasmaya-calisirken-oldu/4174845
-2026-12-29	Dünya	İsrail’in barınma malzemesi engeli sürerken Gazze’de çadırları yine su bastı	AA	https://www.aa.com.tr/tr/dunya/israil-in-barinma-malzemesi-engeli-surerken-gazze-de-cadirlari-yine-su-basti/4174832
-2026-12-29	Dünya	İsrail ateşkese rağmen Lübnan'ın güneyindeki Muhaybib beldesinin çevresine hava saldırıları düzenledi	AA	https://www.aa.com.tr/tr/dunya/israil-ateskese-ragmen-lubnanin-guneyindeki-muhaybib-beldesinin-cevresine-hava-saldirilari-duzenledi/4174779
-2026-12-29	Dünya	Irak'ta 2 askeri birliğin Nuceba Hareketi'yle bağlantısının kesilmesi ve Haşdi Şabi'ye dahil edilmesi talimatı	AA	https://www.aa.com.tr/tr/dunya/irakta-2-askeri-birligin-nuceba-hareketiyle-baglantisinin-kesilmesi-ve-hasdi-sabiye-dahil-edilmesi-talimati/4174707
-2026-12-29	Dünya	İsrail, Gazze'de yaklaşık 22 bin çocuğun öldürüldüğü saldırılara rağmen UNICEF İcra Kurulunda yer alacak	AA	https://www.aa.com.tr/tr/dunya/israil-gazzede-yaklasik-22-bin-cocugun-olduruldugu-saldirilara-ragmen-unicef-icra-kurulunda-yer-alacak/4174653
-2026-12-29	Dünya	Nijerya'da trafik kazasında 41 kişi hayatını kaybetti, 71 kişi yaralandı	AA	https://www.aa.com.tr/tr/dunya/nijeryada-trafik-kazasinda-41-kisi-hayatini-kaybetti-71-kisi-yaralandi/4174648
-2026-12-29	Spor	Emre Belözoğlu başarıya inanıyor	AA	https://www.aa.com.tr/tr/spor/emre-belozoglu-basariya-inaniyor/4174850
-2026-12-29	Spor	Türkiye Atletizm Federasyonu Başkanı Ahmet Karadağ ve milli sporcular 2026 yılını değerlendirdi	AA	https://www.aa.com.tr/tr/spor/turkiye-atletizm-federasyonu-baskani-ahmet-karadag-ve-milli-sporcular-2026-yilini-degerlendirdi/4174718
-2026-12-29	Spor	Trabzonspor'un yıldızı Muhammed Salah'ın ismi yaşadığı sokağa verildi	AA	https://www.aa.com.tr/tr/spor/trabzonsporun-yildizi-muhammed-salahin-ismi-yasadigi-sokaga-verildi/4174641
-2026-12-29	Spor	Gençlerbirliği, altyapısında yetişen Arda Güler'i tebrik etti	AA	https://www.aa.com.tr/tr/spor/genclerbirligi-altyapisinda-yetisen-arda-guleri-tebrik-etti/4174434
-2026-12-29	Spor	Erzurum dünyanın dört bir yanından genç eskrimcileri ağırlamaya hazırlanıyor	AA	https://www.aa.com.tr/tr/spor/erzurum-dunyanin-dort-bir-yanindan-genc-eskrimcileri-agirlamaya-hazirlaniyor/4174280
-2026-12-29	Spor	2027 Buz Tırmanışı Türkiye Şampiyonası, 16-17 Ocak'ta Erzurum'da yapılacak	AA	https://www.aa.com.tr/tr/spor/2027-buz-tirmanisi-turkiye-sampiyonasi-16-17-ocakta-erzurumda-yapilacak/4174278
+2026-12-30	Politika	Sağlık Bakanlığı'na 29 bin personel alınacak	NTV	https://www.ntv.com.tr/turkiye/saglik-bakanligina-29-bin-personel-alinacak-1757865
+2026-12-30	Politika	Son dakika deprem mi oldu? Az önce deprem nerede oldu? İstanbul, Ankara, İzmir ve il il AFAD son depremler 30 Aralık 2026	NTV	https://www.ntv.com.tr/turkiye/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-izmir-ve-il-il-afad-son-depremler-30-aralik-2026-1757862
+2026-12-30	Politika	1 Ocak'ta Marmaray, İZBAN ve Başkentray ücretsiz olacak	NTV	https://www.ntv.com.tr/turkiye/1-ocakta-marmaray-izban-ve-baskentray-ucretsiz-olacak-1757864
+2026-12-29	Politika	'Sözlerim bağlamından koparıldı' dedi: Ahmet Türk o ifadelerine açıklık getirdi	Cumhuriyet	https://www.cumhuriyet.com.tr/siyaset/sozlerim-baglamindan-koparildi-dedi-ahmet-turk-o-ifadelerine-aciklik-getirdi-2569142
+2026-12-29	Politika	Engin Altay'dan Özgür Özel'e tepki: 'Siz de o tohumun mahsulüsünüz'	Cumhuriyet	https://www.cumhuriyet.com.tr/siyaset/engin-altay-dan-ozgur-ozel-e-tepki-siz-de-o-tohumun-mahsulusunuz-2569122
+2026-12-29	Politika	YENİ Partili Yücel'den 'doğalgazda kademeli tarife' tepkisi... Bakan Bayraktar'a zor sorular: 'İade edilecek mi?'	Cumhuriyet	https://www.cumhuriyet.com.tr/siyaset/yeni-partili-yucel-den-dogalgazda-kademeli-tarife-tepkisi-bakan-bayraktar-a-zor-sorular-iade-edilecek-mi-2569087
+2026-12-29	Ekonomi	ATAK’tan GÖKBEY’e Türkiye’nin helikopter vizyonu	AA	https://www.aa.com.tr/tr/ekonomi/atak-tan-gokbey-e-turkiye-nin-helikopter-vizyonu/4174970
+2026-12-29	Ekonomi	Bangladeş'in amiral gemisi ASELSAN'ın savaş sistemleriyle modernize edilecek	AA	https://www.aa.com.tr/tr/ekonomi/bangladesin-amiral-gemisi-aselsanin-savas-sistemleriyle-modernize-edilecek/4174968
+2026-12-29	Ekonomi	Nissan geri görüş kamerasındaki yazılım hatası nedeniyle ABD'de 196 bini aşkın aracı geri çağırıyor	AA	https://www.aa.com.tr/tr/ekonomi/nissan-geri-gorus-kamerasindaki-yazilim-hatasi-nedeniyle-abdde-196-bini-askin-araci-geri-cagiriyor/4174937
+2026-12-29	Ekonomi	Besilik hayvan üreticileri ESK'nin fiyat politikasından memnun	AA	https://www.aa.com.tr/tr/ekonomi/besilik-hayvan-ureticileri-esknin-fiyat-politikasindan-memnun/4174922
+2026-12-29	Ekonomi	NHTSA, Tesla'nın kapı kollarına yönelik soruşturmasını genişletti	AA	https://www.aa.com.tr/tr/ekonomi/nhtsa-teslanin-kapi-kollarina-yonelik-sorusturmasini-genisletti/4174919
+2026-12-29	Ekonomi	Borsa günü yükselişle tamamladı	AA	https://www.aa.com.tr/tr/ekonomi/borsa-gunu-yukselisle-tamamladi/4174891
+2026-12-30	Dünya	ABD'de hava üssündeki pistte 2 adet F-16 savaş uçağı çarpıştı	AA	https://www.aa.com.tr/tr/dunya/abdde-hava-ussundeki-pistte-2-adet-f-16-savas-ucagi-carpisti-/4175132
+2026-12-30	Dünya	İngiltere'de 2027'de 65 yaş üzeri nüfusun 18 yaş altı nüfusu geçmesi bekleniyor	AA	https://www.aa.com.tr/tr/dunya/ingilterede-2027de-65-yas-uzeri-nufusun-18-yas-alti-nufusu-gecmesi-bekleniyor/4175118
+2026-12-30	Dünya	Husiler: Suudi Arabistan'ın çeşitli bölgelerinde 4 farklı noktayı hedef aldık	AA	https://www.aa.com.tr/tr/dunya/husiler-suudi-arabistanin-cesitli-bolgelerinde-4-farkli-noktayi-hedef-aldik/4175114
+2026-12-29	Dünya	Hizbullah, Beyrut'taki patlamaların yaşandığı yerde İHA üretim tesisi bulunduğu iddialarını yalanladı	AA	https://www.aa.com.tr/tr/dunya/hizbullah-beyruttaki-patlamalarin-yasandigi-yerde-iha-uretim-tesisi-bulundugu-iddialarini-yalanladi/4175080
+2026-12-29	Dünya	Suudi Arabistan'ın Cazan kentinde erken uyarı sistemi devreye girdi	AA	https://www.aa.com.tr/tr/dunya/suudi-arabistanin-cazan-kentinde-erken-uyari-sistemi-devreye-girdi/4175075
+2026-12-29	Dünya	Lübnan'da Hizbullah destekçileri Beyrut'taki bazı yolları trafiğe kapatarak protestolarını sürdürdü	AA	https://www.aa.com.tr/tr/dunya/lubnanda-hizbullah-destekcileri-beyruttaki-bazi-yollari-trafige-kapatarak-protestolarini-surdurdu/4175025
+2026-12-29	Spor	Eyüpspor'da sportif direktörlüğe Zafer Turan getirildi	AA	https://www.aa.com.tr/tr/spor/eyupsporda-sportif-direktorluge-zafer-turan-getirildi/4175088
+2026-12-29	Spor	Fenerbahçe Tarfin, Yunanistan temsilcisi Panathinaikos'u 76-72 yendi	AA	https://www.aa.com.tr/tr/spor/fenerbahce-tarfin-yunanistan-temsilcisi-panathinaikosu-76-72-yendi/4175083
+2026-12-29	Spor	Türk Telekom, London Lions'ı farklı mağlup etti	AA	https://www.aa.com.tr/tr/spor/turk-telekom-london-lionsi-farkli-maglup-etti/4175043
+2026-12-29	Spor	NBA All-Star oylamasında ilk sonuçlar açıklandı	AA	https://www.aa.com.tr/tr/spor/nba-all-star-oylamasinda-ilk-sonuclar-aciklandi/4175040
+2026-12-29	Spor	Fenerbahçe'de "Süper Kupa" motivasyonu	AA	https://www.aa.com.tr/tr/spor/fenerbahcede-super-kupa-motivasyonu/4174887
+2026-12-29	Spor	Dünya Spor Zirvesi sona erdi	AA	https://www.aa.com.tr/tr/spor/dunya-spor-zirvesi-sona-erdi/4174883
 ```
