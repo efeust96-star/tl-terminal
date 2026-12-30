@@ -1,7 +1,7 @@
 ## metadata
 market: fund
 symbols: GTA
-timestamp: 2026-12-30T18:07:37
+timestamp: 2026-12-30T18:19:34
 source: TEFAS (tefas.gov.tr)
 successful_count: 1
 failed_count: 0
