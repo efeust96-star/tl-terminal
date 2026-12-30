@@ -1,4 +1,4 @@
-updated: 2026-12-29
+updated: 2026-12-30
 symbol	name
 AAPL	Apple Inc.
 MSFT	Microsoft Corp
@@ -11,9 +11,9 @@ GOOG	Alphabet Inc. Class C Capital Stock
 TSLA	Tesla, Inc. Common Stock
 LLY	Eli Lilly & Co.
 WMT	Walmart Inc. Common Stock
-MU	Micron Technology, Inc.
 V	VISA Inc.
 JPM	JPMorgan Chase & Co.
+MU	Micron Technology, Inc.
 AMD	Advanced Micro Devices
 XOM	ExxonMobil Holdings Corporation
 JNJ	Johnson & Johnson
@@ -22,10 +22,10 @@ CSCO	Cisco Systems, Inc. Common Stock (DE)
 ABBV	ABBVIE INC.
 PLTR	Palantir Technologies Inc. Class A Common Stock
 COST	Costco Wholesale Corp
-CVX	Chevron Corporation
 PANW	Palo Alto Networks, Inc. Common Stock
-KO	Coca-Cola Company
+CVX	Chevron Corporation
 PG	Procter & Gamble Company
+KO	Coca-Cola Company
 GE	GE Aerospace
 ORCL	Oracle Corp
 MRK	Merck & Co., Inc.
@@ -38,14 +38,14 @@ PM	Philip Morris International Inc.
 RTX	RTX Corporation
 CRWD	CrowdStrike Holdings, Inc. Class A Common Stock
 TMO	Thermo Fisher Scientific, Inc.
-CAT	Caterpillar Inc.
-TXN	Texas Instruments Incorporated
 IBM	International Business Machines Corporation
-NFLX	NetFlix Inc
+TXN	Texas Instruments Incorporated
+CAT	Caterpillar Inc.
 MS	Morgan Stanley
+NFLX	NetFlix Inc
 AMGN	Amgen Inc
-WFC	Wells Fargo & Co.
 AMAT	Applied Materials Inc
+WFC	Wells Fargo & Co.
 GS	Goldman Sachs Group Inc.
 LIN	Linde plc Ordinary Share
 DIS	The Walt Disney Company
@@ -53,451 +53,451 @@ LRCX	Lam Research Corp
 DELL	Dell Technologies Inc.
 GEV	GE Vernova Inc.
 VZ	Verizon Communications
-AXP	American Express Company
 GILD	Gilead Sciences Inc
+AXP	American Express Company
 MCD	McDonald's Corporation
 APH	Amphenol Corporation
 WELL	Welltower Inc.
 PEP	PepsiCo, Inc.
-C	Citigroup Inc.
 ABT	Abbott Laboratories
+C	Citigroup Inc.
 KLAC	KLA Corporation Common Stock
 TMUS	T-Mobile US, Inc.
-BLK	Blackrock, Inc.
 NEE	NextEra Energy, Inc.
 QCOM	Qualcomm Inc
-UNP	Union Pacific Corp.
+BLK	Blackrock, Inc.
 ADI	Analog Devices, Inc.
+UNP	Union Pacific Corp.
 DE	Deere & Company
 DHR	Danaher Corporation
-T	AT&T Inc.
 SCHW	The Charles Schwab Corporation
-APP	Applovin Corporation Class A Common Stock
 COP	ConocoPhillips
+T	AT&T Inc.
+APP	Applovin Corporation Class A Common Stock
+FTNT	Fortinet, Inc.
 TJX	TJX Companies, Inc. (The)
 PFE	Pfizer Inc.
 ISRG	Intuitive Surgical Inc.
-FTNT	Fortinet, Inc.
 MRVL	Marvell Technology, Inc. Common Stock
 LMT	Lockheed Martin Corp.
-STX	Seagate Technology Holdings PLC Ordinary Shares (Ireland)
 CB	Chubb Limited
-SPGI	S&P Global Inc.
+STX	Seagate Technology Holdings PLC Ordinary Shares (Ireland)
 ACN	Accenture PLC
-WDC	Western Digital Corp.
+SPGI	S&P Global Inc.
 PGR	Progressive Corporation
+WDC	Western Digital Corp.
 VRTX	Vertex Pharmaceuticals Inc
 ETN	Eaton Corporation, plc Ordinary Shares
 MO	Altria Group, Inc.
-BA	Boeing Company
 MCK	McKesson Corporation
-PLD	PROLOGIS, INC.
+BA	Boeing Company
 ADP	Automatic Data Processing
+PLD	PROLOGIS, INC.
 CRM	Salesforce, Inc.
-UBER	Uber Technologies, Inc.
 LOW	Lowe's Companies Inc.
 SBUX	Starbucks Corp
 PH	Parker-Hannifin Corporation
-BMY	Bristol-Myers Squibb Co.
+UBER	Uber Technologies, Inc.
 CME	CME Group Inc.
+BMY	Bristol-Myers Squibb Co.
 MDT	Medtronic plc
 SYK	Stryker Corporation
 BKNG	Booking Holdings Inc. Common Stock
 NEM	Newmont Corporation
 SO	The Southern Company
 REGN	Regeneron Pharmaceuticals Inc
+EQIX	Equinix, Inc. Common Stock REIT
 ABNB	Airbnb, Inc. Class A Common Stock
 HCA	HCA Healthcare, Inc.
-EQIX	Equinix, Inc. Common Stock REIT
 MAR	Marriott International Class A Common Stock
-COF	Capital One Financial
-GD	General Dynamics Corporation
-CVS	CVS HEALTH CORPORATION
 VLO	Valero Energy Corporation
-ICE	Intercontinental Exchange  Inc.
 MRSH	Marsh
+CVS	CVS HEALTH CORPORATION
+GD	General Dynamics Corporation
+COF	Capital One Financial
+MPC	MARATHON PETROLEUM CORPORATION
+MRNA	Moderna, Inc. Common Stock
+PSX	PHILLIPS 66
+ICE	Intercontinental Exchange  Inc.
 PWR	Quanta Services, Inc.
 DUK	Duke Energy Corporation
-MPC	MARATHON PETROLEUM CORPORATION
-PSX	PHILLIPS 66
-HWM	Howmet Aerospace Inc.
 SNDK	Sandisk Corporation Common Stock
+HWM	Howmet Aerospace Inc.
 UPS	United Parcel Service, Inc. Class B
+CEG	Constellation Energy Corporation Common Stock
 MMM	3M Company
 CMCSA	Comcast Corp
 WM	Waste Management, Inc.
-CEG	Constellation Energy Corporation Common Stock
 BNY	Bank of New York Mellon Corporation
-MRNA	Moderna, Inc. Common Stock
 MSI	Motorola Solutions, Inc. New
 AMT	American Tower Corporation
 WMB	Williams Companies Inc.
 CSX	CSX Corporation
+CTAS	Cintas Corp
 GLW	Corning Incorporated
 BX	Blackstone Inc.
-CTAS	Cintas Corp
 EMR	Emerson Electric Co.
 MNST	Monster Beverage Corporation
 TT	Trane Technologies plc
-ECL	Ecolab, Inc.
 JCI	Johnson Controls International plc
+ECL	Ecolab, Inc.
 ELV	Elevance Health, Inc.
 KKR	KKR & Co. Inc.
 NOW	SERVICENOW, INC.
 MCO	Moody's Corporation
-USB	U.S. Bancorp
 SHW	The Sherwin-Williams Company
+USB	U.S. Bancorp
 NOC	Northrop Grumman Corp.
 MDLZ	Mondelez International, Inc. Class A
 RCL	Royal Caribbean Group
 PNC	PNC Financial Services Group
-ADBE	Adobe Inc.
-SNPS	Synopsys Inc
-ITW	Illinois Tool Works Inc.
 HLT	Hilton Worldwide Holdings Inc. Common Stock
+SNPS	Synopsys Inc
+ADBE	Adobe Inc.
 TRV	The Travelers Companies, Inc.
-EOG	EOG Resources, Inc.
-GM	General Motors Company Common Stock
+ITW	Illinois Tool Works Inc.
 RSG	Republic Services Inc.
 CDNS	Cadence Design Systems
+GM	General Motors Company Common Stock
+EOG	EOG Resources, Inc.
 DASH	DoorDash, Inc. Class A Common Stock
 CL	Colgate-Palmolive Company
 KMI	Kinder Morgan, Inc.
-NSC	Norfolk Southern Corp.
 HON	Honeywell International, Inc.
-INTU	Intuit Inc
+NSC	Norfolk Southern Corp.
 AJG	Arthur J. Gallagher & Co.
 FDX	FedEx Corporation
-FCX	Freeport-McMoran Inc.
+INTU	Intuit Inc
 TGT	Target Corporation
+FCX	Freeport-McMoran Inc.
 ORLY	O'Reilly Automotive, Inc.
 SPG	Simon Property Group, Inc.
 VRT	Vertiv Holdings Co Class A Common Stock
 DDOG	Datadog, Inc. Class A Common Stock
 TDG	TransDigm Group Incorporated
-URI	United Rentals, Inc.
-AON	Aon plc Class A
-CI	The Cigna Group
-SLB	SLB Limited
-COR	Cencora, Inc.
 MPWR	Monolithic Power Systems, Inc.
-APO	Apollo Global Management, Inc.
-AEP	American Electric Power Company, Inc.
-BSX	Boston Scientific Corp.
+AON	Aon plc Class A
+COR	Cencora, Inc.
+CI	The Cigna Group
+URI	United Rentals, Inc.
+SLB	SLB Limited
 TRGP	Targa Resources Corp.
+APO	Apollo Global Management, Inc.
 NXPI	NXP Semiconductors N.V.
+AEP	American Electric Power Company, Inc.
 GWW	W.W. Grainger, Inc.
-DLR	Digital Realty Trust, Inc.
+BSX	Boston Scientific Corp.
 APD	Air Products & Chemicals, Inc.
+DLR	Digital Realty Trust, Inc.
+CAH	Cardinal Health, Inc.
+ALL	The Allstate Corporation
 HOOD	Robinhood Markets, Inc. Class A Common Stock
 HPE	Hewlett Packard Enterprise Company
-ALL	The Allstate Corporation
-CAH	Cardinal Health, Inc.
 LNG	Cheniere Energy Inc
 NDAQ	Nasdaq, Inc. Common Stock
-BE	Bloom Energy Corporation
 NUE	Nucor Corporation
-KMB	Kimberly-Clark Corp.
 ROST	Ross Stores Inc
-TEL	TE Connectivity plc
 CMI	Cummins Inc.
+BE	Bloom Energy Corporation
+TEL	TE Connectivity plc
+KMB	Kimberly-Clark Corp.
 EW	Edwards Lifesciences Corp
-PSA	Public Storage
 FAST	Fastenal Co
+PSA	Public Storage
 OKE	Oneok, Inc.
-CRH	CRH Public Limited Company
 D	Dominion Energy, Inc Common Stock
+CRH	CRH Public Limited Company
 MET	MetLife, Inc.
-AFL	Aflac Inc.
-BDX	Becton, Dickinson and Co.
 CVNA	Carvana Co.
 IDXX	Idexx Laboratories Inc
+AFL	Aflac Inc.
 LITE	Lumentum Holdings Inc. Common Stock
-O	Realty Income Corporation
+BDX	Becton, Dickinson and Co.
 PCAR	Paccar Inc
-AME	Ametek, Inc.
-HONA	Honeywell Aerospace Inc. Common Stock
-GRMN	Garmin Ltd
+O	Realty Income Corporation
 DAL	Delta Air Lines, Inc.
-OXY	Occidental Petroleum Corporation
+AME	Ametek, Inc.
+GRMN	Garmin Ltd
+HONA	Honeywell Aerospace Inc. Common Stock
 HUM	Humana Inc.
 VMRK	Vivmark Residential
 A	Agilent Technologies Inc.
+OXY	Occidental Petroleum Corporation
 KEYS	Keysight Technologies, Inc.
 SRE	Sempra
-TFC	Truist Financial Corporation
 XEL	Xcel Energy, Inc.
+TFC	Truist Financial Corporation
 ETR	Entergy Corporation
 LHX	L3Harris Technologies, Inc.
-NKE	Nike, Inc.
-F	Ford Motor Company
 VST	Vistra Corp.
-COHR	Coherent Corp.
+F	Ford Motor Company
 DVN	Devon Energy Corporation
-FANG	Diamondback Energy, Inc.
-VTR	Ventas, Inc.
-WAB	Wabtec Inc.
+NKE	Nike, Inc.
+COHR	Coherent Corp.
 AZO	AutoZone, Inc.
+WAB	Wabtec Inc.
+VTR	Ventas, Inc.
 BKR	Baker Hughes Company
+FANG	Diamondback Energy, Inc.
 WAT	Waters Corp
 KDP	Keurig Dr Pepper Inc.
-PYPL	PayPal Holdings, Inc. Common Stock
-FERG	Ferguson Enterprises Inc.
-MSCI	MSCI, Inc.
 CMG	Chipotle Mexican Grill, Inc.
-P	Everpure, Inc.
+FERG	Ferguson Enterprises Inc.
+PYPL	PayPal Holdings, Inc. Common Stock
+MSCI	MSCI, Inc.
+ADSK	Autodesk Inc
 LYV	Live Nation Entertainment Inc.
-VEEV	Veeva Systems Inc.
 EXC	Exelon Corporation
 IQV	IQVIA Holdings Inc.
-ADSK	Autodesk Inc
-SKYD	Skydance Corporation
-ROP	Roper Technologies, Inc. Common Stock
-XYZ	Block, Inc.
-VYLR	Vylor Inc.
+P	Everpure, Inc.
+VEEV	Veeva Systems Inc.
 BIIB	Biogen Inc. Common Stock
-ROK	Rockwell Automation, Inc.
 YUM	Yum! Brands, Inc.
-RKT	Rocket Companies, Inc.
-ED	Consolidated Edison, Inc.
-STT	State Street Corporation
-EBAY	eBay Inc
-FITB	Fifth Third Bancorp
-AMP	Ameriprise Financial, Inc.
-CARR	Carrier Global Corporation
-FIX	Comfort Systems USA, Inc.
+VYLR	Vylor Inc.
+ROP	Roper Technologies, Inc. Common Stock
+ROK	Rockwell Automation, Inc.
 OKTA	Okta, Inc. Class A Common Stock
+XYZ	Block, Inc.
+SKYD	Skydance Corporation
+ED	Consolidated Edison, Inc.
+RKT	Rocket Companies, Inc.
+EBAY	eBay Inc
+STT	State Street Corporation
+FITB	Fifth Third Bancorp
+CARR	Carrier Global Corporation
+AMP	Ameriprise Financial, Inc.
+FIX	Comfort Systems USA, Inc.
 PAYX	Paychex Inc
-KR	The Kroger Co.
+CCL	Carnival Corporation Ltd.
 AIG	American International Group, Inc.
 CBRE	CBRE GROUP, INC.
-MLM	Martin Marietta Materials
-CCL	Carnival Corporation Ltd.
 WDAY	Workday, Inc. Class A Common Stock
-CBOE	Cboe Global Markets, Inc.
-TTWO	Take-Two Interactive Software Inc
 NTAP	NetApp, Inc
+MLM	Martin Marietta Materials
+KR	The Kroger Co.
+CBOE	Cboe Global Markets, Inc.
 SYY	Sysco Holdings Corporation
-CCI	Crown Castle Inc.
+TTWO	Take-Two Interactive Software Inc
 WEC	WEC Energy Group, Inc.
+CCI	Crown Castle Inc.
 PRU	Prudential Financial, Inc.
-PEG	Public Service Enterprise Group Incorporated
 CIEN	Ciena Corporation
-EL	The Estee Lauder Companies Inc. Class A
-IBKR	Interactive Brokers Group, Inc. Class A Common Stock
 VMC	Vulcan Materials Company(Holding Company)
+IBKR	Interactive Brokers Group, Inc. Class A Common Stock
+EL	The Estee Lauder Companies Inc. Class A
+PEG	Public Service Enterprise Group Incorporated
 MCHP	Microchip Technology Inc
 GEHC	GE HealthCare Technologies Inc. Common Stock
 HSY	The Hershey Company
+UAL	United Airlines Holdings, Inc. Common Stock
 ILMN	Illumina Inc
 ODFL	Old Dominion Freight Line
 AXON	Axon Enterprise, Inc. Common Stock
 DHI	D.R. Horton Inc.
 TER	Teradyne, Inc. Common Stock
-UAL	United Airlines Holdings, Inc. Common Stock
 SN	SharkNinja, Inc.
 HIG	The Hartford Insurance Group, Inc.
+MTD	Mettler-Toledo International
+ACGL	Arch Capital Group Ltd
 IRM	Iron Mountain Inc.
 ZTS	ZOETIS INC.
-ACGL	Arch Capital Group Ltd
 RMD	ResMed Inc.
-MTD	Mettler-Toledo International
-EXR	Extra Space Storage, Inc.
-WTW	Willis Towers Watson Public Limited Company Ordinary Shares
 PCG	PG&E Corporation
-IR	Ingersoll Rand Inc. Common Stock
+WTW	Willis Towers Watson Public Limited Company Ordinary Shares
+EXR	Extra Space Storage, Inc.
+FLEX	Flex Ltd. Ordinary Shares
 STLD	Steel Dynamics Inc
 CNC	Centene Corporation
-ROIV	Roivant Sciences Ltd. Common Shares
-FLEX	Flex Ltd. Ordinary Shares
-DG	Dollar General Corp.
-LH	Labcorp Holdings Inc.
+IR	Ingersoll Rand Inc. Common Stock
 VRSN	VeriSign Inc
-TDY	Teledyne Technologies Incorporated
-AWK	American Water Works Company, Inc
+DG	Dollar General Corp.
+ROIV	Roivant Sciences Ltd. Common Shares
+LH	Labcorp Holdings Inc.
 JBL	Jabil Inc.
 DXCM	DexCom, Inc.
-AEE	Ameren Corporation
-CPAY	Corpay, Inc.
+TDY	Teledyne Technologies Incorporated
+AWK	American Water Works Company, Inc
 EME	EMCOR Group, Inc.
+AEE	Ameren Corporation
 DGX	Quest Diagnostics Inc.
 ARES	Ares Management Corporation Class A Common Stock
+CPAY	Corpay, Inc.
+ECHO	EchoStar Corporation
 ADM	Archer Daniels Midland Company
 CPRT	Copart Inc
-RJF	Raymond James Financial, Inc.
 EQT	EQT CORP
-ECHO	EchoStar Corporation
-HPQ	HP Inc.
+RJF	Raymond James Financial, Inc.
 KHC	The Kraft Heinz Company
+HPQ	HP Inc.
 CASY	Casey's General Stores Inc
 VLTO	Veralto Corporation
-DLTR	Dollar Tree Inc.
 DTE	DTE Energy Company
-NTRS	Northern Trust Corp
 ATO	Atmos Energy Corporation
-CINF	Cincinnati Financial Corp
-WRB	W.R. Berkley Corporation
-EXPE	Expedia Group, Inc. Common Stock
-VRSK	Verisk Analytics, Inc. Common Stock
+NTRS	Northern Trust Corp
+DLTR	Dollar Tree Inc.
 DRI	Darden Restaurants, Inc.
+WRB	W.R. Berkley Corporation
+VRSK	Verisk Analytics, Inc. Common Stock
+EXPE	Expedia Group, Inc. Common Stock
 CTSH	Cognizant Technology Solutions
 MTB	M&T Bank Corp.
-HBAN	Huntington Bancshares Inc
-FISV	Fiserv, Inc. Common Stock
-OTIS	Otis Worldwide Corporation
-CNP	CenterPoint Energy, Inc.
 TWLO	Twilio Inc.
-FE	FirstEnergy Corp.
-WST	West Pharmaceutical Services, Inc.
-VICI	VICI Properties Inc. Common Stock
-ON	ON Semiconductor Corp
-ES	Eversource Energy
-EXPD	Expeditors International of Washington, Inc.
+OTIS	Otis Worldwide Corporation
+HBAN	Huntington Bancshares Inc
 DOV	Dover Corporation
-HAL	Halliburton Company
-PPG	PPG Industries, Inc.
-TPR	Tapestry, Inc. Common Stock
-COIN	Coinbase Global, Inc. Class A Common Stock
+CNP	CenterPoint Energy, Inc.
+CINF	Cincinnati Financial Corp
+EXPD	Expeditors International of Washington, Inc.
+FE	FirstEnergy Corp.
+FISV	Fiserv, Inc. Common Stock
+ON	ON Semiconductor Corp
+WST	West Pharmaceutical Services, Inc.
 FFIV	F5, Inc. Common Stock
+ES	Eversource Energy
+VICI	VICI Properties Inc. Common Stock
+TPR	Tapestry, Inc. Common Stock
+PPG	PPG Industries, Inc.
+HAL	Halliburton Company
 CHD	Church & Dwight Co., Inc.
+COIN	Coinbase Global, Inc. Class A Common Stock
 ULTA	Ulta Beauty, Inc. Common Stock
 PPL	PPL Corporation
 EIX	Edison International
-BRO	Brown & Brown, Inc.
 OMC	Omnicom Group Inc.
+BRO	Brown & Brown, Inc.
 STE	STERIS plc
-GPN	Global Payments, Inc.
 CDW	CDW Corporation
 HUBB	Hubbell Incorporated
+GPN	Global Payments, Inc.
 CFG	Citizens Financial Group, Inc.
+NRG	NRG Energy, Inc.
 INCY	Incyte Genomics Inc
 LVS	Las Vegas Sands Corp.
 Q	Qnity Electronics, Inc.
-XYL	Xylem Inc
-NRG	NRG Energy, Inc.
-RL	Ralph Lauren Corporation
 BR	Broadridge Financial Solutions Inc
-CMS	CMS Energy Corporation
-VTRS	Viatris Inc. Common Stock
+XYL	Xylem Inc
 STZ	Constellation Brands, Inc.
+RL	Ralph Lauren Corporation
 TSN	Tyson Foods, Inc.
-L	Loews Corporation
+VTRS	Viatris Inc. Common Stock
+CMS	CMS Energy Corporation
 PTC	PTC, INC
-RDDT	Reddit, Inc.
-CHTR	Charter Comm Inc Del CL A New
-PFG	Principal Financial Group, Inc.
-JBHT	JB Hunt Transport Services Inc
+L	Loews Corporation
 LUV	Southwest Airlines Co.
+PFG	Principal Financial Group, Inc.
+PKG	Packaging Corp of America
 NI	NiSource Inc.
 RF	Regions Financial Corp.
+RDDT	Reddit, Inc.
 PHM	Pultegroup, Inc.
-PKG	Packaging Corp of America
+CHTR	Charter Comm Inc Del CL A New
+JBHT	JB Hunt Transport Services Inc
+DD	DuPont de Nemours, Inc. Common Stock
 SW	Smurfit Westrock plc
 WSM	Williams-Sonoma, Inc.
 EFX	Equifax, Incorporated
-TROW	T Rowe Price Group Inc
-DD	DuPont de Nemours, Inc. Common Stock
-ZBH	Zimmer Biomet Holdings, Inc.
 FOXA	Fox Corporation Class A Common Stock
-SBAC	SBA Communications Corp
-SYF	SYNCHRONY FINANCIAL
-BBY	Best Buy Company, Inc.
+TROW	T Rowe Price Group Inc
+GEN	Gen Digital Inc. Common Stock
+ZBH	Zimmer Biomet Holdings, Inc.
 EVRG	Evergy, Inc.
+BBY	Best Buy Company, Inc.
+SYF	SYNCHRONY FINANCIAL
 IFF	International Flavors & Fragrances Inc.
 FOX	Fox Corporation Class B Common Stock
 TPL	Texas Pacific Land Corporation
-GEN	Gen Digital Inc. Common Stock
-DOW	Dow Inc.
 FTV	Fortive Corporation
+SBAC	SBA Communications Corp
+DOW	Dow Inc.
 KEY	KeyCorp
-AMCR	Amcor plc Ordinary Shares
 EXE	Expand Energy Corporation Common Stock
+AMCR	Amcor plc Ordinary Shares
 TSCO	Tractor Supply Co
-FDXF	FedEx Freight Holding Company, Inc.
 ROL	Rollins, Inc.
-SWKS	Skyworks Solutions Inc
 LNT	Alliant Energy Corporation Common Stock
+FDXF	FedEx Freight Holding Company, Inc.
+SWKS	Skyworks Solutions Inc
 SNA	Snap-on Incorporated
-ESS	Essex Property Trust, Inc
+AKAM	Akamai Technologies Inc
 NDSN	Nordson Corp
+ESS	Essex Property Trust, Inc
 RVTY	Revvity, Inc.
 SMCI	Super Micro Computer, Inc. Common Stock
 CRL	Charles River Laboratories International, Inc.
-AKAM	Akamai Technologies Inc
-BG	Bunge Global SA
-J	Jacobs Solutions Inc.
-CHRW	C.H. Robinson Worldwide, Inc.
-BALL	Ball Corporation
 LDOS	Leidos Holdings, Inc.
+BALL	Ball Corporation
 IEX	IDEX Corporation
-GIS	General Mills, Inc.
+CHRW	C.H. Robinson Worldwide, Inc.
+BG	Bunge Global SA
 KIM	Kimco Realty Corp.
+J	Jacobs Solutions Inc.
 HST	Host Hotels & Resorts, Inc.
+GIS	General Mills, Inc.
 TYL	Tyler Technologies, Inc.
 CF	CF Industries Holding, Inc.
-TKO	TKO Group Holdings, Inc.
-GPC	Genuine Parts Company
 IP	International Paper Co.
+GPC	Genuine Parts Company
 FSLR	First Solar, Inc.
+TKO	TKO Group Holdings, Inc.
 BEN	Franklin Templeton, Inc.
 INVH	Invitation Homes Inc. Common Stock
-ZBRA	Zebra Technologies Corporation
-LYB	LyondellBasell Industries N.V. Class A
 ALLE	Allegion Public Limited Company
-SWK	Stanley Black & Decker, Inc.
+LYB	LyondellBasell Industries N.V. Class A
+ZBRA	Zebra Technologies Corporation
 LEN	Lennar Corporation Class A
-SOLV	Solventum Corporation
-HAS	Hasbro, Inc.
 EG	Everest Group, Ltd.
+SWK	Stanley Black & Decker, Inc.
+SOLV	Solventum Corporation
 AIZ	Assurant, Inc.
+HAS	Hasbro, Inc.
 MAS	Masco Corporation
-DOC	Healthpeak Properties, Inc.
 APA	APA Corporation Common Stock
 GNRC	GENERAC HOLDINGS INC
+DOC	Healthpeak Properties, Inc.
 MAA	Mid-America Apartment Communities, Inc.
-WY	Weyerhaeuser Company
 SJM	The J.M. Smucker Company
+WY	Weyerhaeuser Company
 TXT	Textron, Inc.
-FICO	Fair Isaac Corporation
-BAX	Baxter International Inc.
 REG	Regency Centers Corporation
-AVY	Avery Dennison Corp.
+BAX	Baxter International Inc.
+FICO	Fair Isaac Corporation
 ERIE	Erie Indemnity Co
+AVY	Avery Dennison Corp.
 TRMB	Trimble Inc. Common Stock
-FIS	Fidelity National Information Services, Inc.
-NVR	NVR, Inc.
-MKC	McCormick & Company, Incorporated Non-VTG CS
 CSGP	CoStar Group Inc
+FIS	Fidelity National Information Services, Inc.
 GDDY	GoDaddy Inc
-DPZ	Domino's Pizza Inc.
+MKC	McCormick & Company, Incorporated Non-VTG CS
 HII	Huntington Ingalls Industries, Inc.
+NVR	NVR, Inc.
 CLX	Clorox Company
+DPZ	Domino's Pizza Inc.
 IVZ	Invesco LTD
-UDR	UDR, Inc.
 LII	Lennox International Inc.
+UDR	UDR, Inc.
 PNW	Pinnacle West Capital Corporation
 UHS	Universal Health Services, Inc. Class B
 IT	Gartner, Inc.
-FDS	Factset Research Systems
 JKHY	Henry (Jack) & Associates
 COO	The Cooper Companies, Inc. Common Stock
+FDS	Factset Research Systems
 GL	Globe Life Inc.
-LULU	lululemon athletica inc.
 PNR	Pentair plc
+LULU	lululemon athletica inc.
 HRL	Hormel Foods Corporation
-DVA	DaVita Inc.
 ALGN	Align Technology Inc
+DVA	DaVita Inc.
 BXP	BXP, Inc.
 CPT	Camden Property Trust
 DECK	Deckers Outdoor Corp
-PODD	Insulet Corporation
 ALB	Albemarle Corporation
-NWSA	News Corporation Class A Common Stock
-FRT	Federal Realty Investment Trust
 HSIC	Henry Schein Inc
-MGM	MGM RESORTS INTERNATIONAL
+PODD	Insulet Corporation
+FRT	Federal Realty Investment Trust
+NWSA	News Corporation Class A Common Stock
 WYNN	Wynn Resorts Ltd
-AOS	A.O. Smith Corporation
+MGM	MGM RESORTS INTERNATIONAL
 NCLH	Norwegian Cruise Line Holdings Ltd. Ordinary Shares
+AOS	A.O. Smith Corporation
 APTV	Aptiv PLC
 NWS	News Corporation Class B Common Stock
