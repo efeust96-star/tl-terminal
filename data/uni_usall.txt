@@ -1,4 +1,4 @@
-updated: 2026-12-29
+updated: 2026-12-30
 symbol	name	exchange	sector	cap
 AAPL	Apple Inc.	NASDAQ	Electronic Technology	mega
 GOOGL	Alphabet Inc.	NASDAQ	Technology Services	mega
@@ -1555,6 +1555,7 @@ CTRI	Centuri Holdings, Inc.	NYSE	Utilities	mid
 BKD	Brookdale Senior Living Inc.	NYSE	Health Services	mid
 FG	F&G Annuities & Life, Inc.	NYSE	Finance	mid
 SEPN	Septerna, Inc.	NASDAQ	Health Technology	mid
+SES	SES AI Corporation	NYSE	Producer Manufacturing	mid
 AVEX	AEVEX Corp.	NYSE	Electronic Technology	mid
 FCPT	Four Corners Property Trust, Inc.	NYSE	Finance	mid
 RNW	ReNew Energy Global plc	NASDAQ	Utilities	mid
@@ -1919,6 +1920,7 @@ ALNT	Allient Inc.	NASDAQ	Producer Manufacturing	small
 ANRO	Alto Neuroscience, Inc.	NYSE	Health Technology	small
 EZPW	EZCORP, Inc.	NASDAQ	Finance	small
 ARCO	Arcos Dorados Holdings Inc.	NYSE	Consumer Services	small
+NHP	National Healthcare Properties, Inc.	NASDAQ	Finance	small
 VOYG	Voyager Technologies, Inc.	NYSE	Technology Services	small
 HOPE	Hope Bancorp, Inc.	NASDAQ	Finance	small
 CXM	Sprinklr, Inc.	NYSE	Technology Services	small
@@ -1959,7 +1961,6 @@ DMLP	Dorchester Minerals, L.P.	NASDAQ	Miscellaneous	small
 IBTA	Ibotta, Inc.	NYSE	Technology Services	small
 LKFN	Lakeland Financial Corporation	NASDAQ	Finance	small
 SEDG	SolarEdge Technologies, Inc.	NASDAQ	Producer Manufacturing	small
-NHP	National Healthcare Properties, Inc.	NASDAQ	Finance	small
 ALX	Alexander's, Inc.	NYSE	Finance	small
 ATEC	Alphatec Holdings, Inc.	NASDAQ	Health Technology	small
 CRI	Carter's, Inc.	NYSE	Retail Trade	small
@@ -2624,7 +2625,6 @@ SFIX	Stitch Fix, Inc.	NASDAQ	Retail Trade	small
 LWLG	Lightwave Logic, Inc.	NASDAQ	Process Industries	small
 QVCG	QVC Group, Inc.	NASDAQ	Retail Trade	small
 DIN	Dine Brands Global, Inc. Common Stock	NYSE	Consumer Services	small
-FPH	Five Point Holdings, LLC	NYSE	Finance	small
 CHCT	Community Healthcare Trust Incorporated	NYSE	Finance	small
 OPFI	OppFi Inc.	NYSE	Finance	small
 TLWR	Talawar Tx Inc.	NASDAQ	Health Technology	small
@@ -2955,6 +2955,7 @@ BRBS	Blue Ridge Bankshares, Inc.	AMEX	Finance	small
 PINE	Alpine Income Property Trust, Inc.	NYSE	Finance	small
 KDK	Kodiak AI, Inc.	NASDAQ	Producer Manufacturing	small
 GPAC	General Purpose Acquisition Corp.	NASDAQ	Finance	micro
+FPH	Five Point Holdings, LLC	NYSE	Finance	micro
 GBLI	Global Indemnity Group, LLC	NASDAQ	Finance	micro
 CTRN	Citi Trends, Inc.	NASDAQ	Retail Trade	micro
 ARL	American Realty Investors, Inc.	NYSE	Finance	micro
@@ -3333,7 +3334,6 @@ MSB	Mesabi Trust	NYSE	Non-Energy Minerals	micro
 SCM	Stellus Capital Investment Corporation	NYSE	Miscellaneous	micro
 ZUMZ	Zumiez Inc.	NASDAQ	Retail Trade	micro
 GEMI	Gemini Space Station, Inc.	NASDAQ	Finance	micro
-KRMD	KORU Medical Systems, Inc.	NASDAQ	Health Technology	micro
 DIBS	1stdibs.com, Inc.	NASDAQ	Retail Trade	micro
 AGXI	Ace Green Holdings, Inc.	NASDAQ	Miscellaneous	micro
 CTAA	ClearThink 1 Acquisition Corp.	NASDAQ	Finance	micro
@@ -3345,6 +3345,7 @@ SPCE	Virgin Galactic Holdings, Inc.	NYSE	Electronic Technology	micro
 OCLT	OceanLight Acquisition Corporation	NASDAQ	Finance	micro
 SBFG	SB Financial Group, Inc.	NASDAQ	Finance	micro
 ABLV	Able View Global Inc.	NASDAQ	Retail Trade	micro
+DUO	Fangdd Network Group Ltd.	NASDAQ	Technology Services	micro
 PAMT	PAMT CORP	NASDAQ	Transportation	micro
 TE	T1 Energy Inc.	NYSE	Producer Manufacturing	micro
 SVCC	Stellar V Capital Corp.	NASDAQ	Finance	micro
@@ -3364,6 +3365,7 @@ RICK	RCI Hospitality Holdings, Inc.	NASDAQ	Consumer Services	micro
 HDSN	Hudson Technologies, Inc.	NASDAQ	Distribution Services	micro
 EMIS	Emmis Acquisition Corp.	NASDAQ	Finance	micro
 QRED	QuasarEdge Acquisition Corporation	NYSE	Finance	micro
+KRMD	KORU Medical Systems, Inc.	NASDAQ	Health Technology	micro
 WENC	West Enclave Merger Corp.	NYSE	Finance	micro
 GLED	GalaxyEdge Acquisition Corporation	NYSE	Finance	micro
 LKSP	Lake Superior Acquisition Corp.	NASDAQ	Finance	micro
@@ -3512,7 +3514,6 @@ ZSQR	Z Squared Inc.	NASDAQ	Technology Services	micro
 SUPA	Superplanet, Inc.	NASDAQ	Technology Services	micro
 HOFT	Hooker Furnishings Corporation	NASDAQ	Consumer Durables	micro
 EXFY	Expensify, Inc.	NASDAQ	Technology Services	micro
-SES	SES AI Corporation	NYSE	Producer Manufacturing	micro
 MPAA	Motorcar Parts of America, Inc.	NASDAQ	Producer Manufacturing	micro
 LANV	Lanvin Group Holdings Limited	NYSE	Consumer Non-Durables	micro
 SRBK	SR Bancorp, Inc.	NASDAQ	Finance	micro
