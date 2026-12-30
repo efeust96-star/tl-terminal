@@ -1,4 +1,4 @@
-30.12.2026 00:35
+30.12.2026 15:48
 cb_ab: 6 rows
 cb_res: 6 rows
 cb_liqd: 10 rows
@@ -57,10 +57,10 @@ fis_gen: 3 rows
 fis_gel: 3 rows
 fis_gid: 3 rows
 fis_debt: 3 rows
-lab_sa: 2 rows
-lab_y: 2 rows
-lab_nsa: 2 rows
-lab_ynsa: 2 rows
+lab_sa: 3 rows
+lab_y: 3 rows
+lab_nsa: 3 rows
+lab_ynsa: 3 rows
 gdp_sa: 4 rows
 gdp_inc: 4 rows
 gdp_prod: 4 rows
