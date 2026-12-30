@@ -1,20 +1,19 @@
 ## metadata
 source: VİOP USD/TRY implied TRY yields (forward-forward) + TLREF, scripts/fxfwd.py least squares
-updated: 2026-12-30 03:39 Istanbul
+updated: 2026-12-30 17:29 Istanbul
 tlref: 38.991
 tlref_date: 28-12-2026
 policy: 36
 aofm: 39
 basis: 0
 basis_src: default 0 (with TLREF at the policy rate, the front implied yield ≈ TLREF)
-rmse_bp: 1220.0995
-n_obs: 5
-free_basis: -15.0937
-free_first: 46.3279
+rmse_bp: 1860.7267
+n_obs: 4
+free_basis: -19.6729
+free_first: 50.2447
 ## data
 ```tsv
 meeting	rate_after	change_bp	cum_bp	vs_policy_bp	policy_step_bp
-2027-01-21	34.7395	-425.1455	-425.1455	-126.0455	-126.0455
-2027-03-18	33.9159	-82.3684	-507.5139	-208.4139	-82.3684
-2027-04-22	33.6879	-22.7984	-530.3123	-231.2123	-22.7984
+2027-01-21	35.2985	-369.2464	-369.2464	-70.1464	-70.1464
+2027-03-18	35.0856	-21.2966	-390.543	-91.443	-21.2966
 ```
