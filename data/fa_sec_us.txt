@@ -1,7 +1,7 @@
 ## metadata
 source: TradingView scanner (america); sektör medyanları scripts/fundamentals.py
 universe: ABD · tüm şirketler (DCF / VCR evreni)
-updated: 2026-12-30 00:58 Istanbul
+updated: 2026-12-30 03:44 Istanbul
 ## data
 ```tsv
 sector	n	n100	mcap	pe	pe_w	pb	ev_ebitda	roe	net_margin	rev_g	dy	de	fscore	cheap	rich

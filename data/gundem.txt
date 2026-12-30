@@ -1,31 +1,31 @@
 ## metadata
 source: yayıncıların RSS akışları (AA, NTV, BBC Türkçe, Cumhuriyet, Milliyet, Yeni Şafak, Sabah); başlık ve bağlantı yayıncınındır
-updated: 2026-12-30 00:58 Istanbul
+updated: 2026-12-30 03:43 Istanbul
 ## data
 ```tsv
 date	category	headline	source	url
-2026-12-30	Politika	Sağlık Bakanlığı'na 29 bin personel alınacak	NTV	https://www.ntv.com.tr/turkiye/saglik-bakanligina-29-bin-personel-alinacak-1757865
 2026-12-30	Politika	Son dakika deprem mi oldu? Az önce deprem nerede oldu? İstanbul, Ankara, İzmir ve il il AFAD son depremler 30 Aralık 2026	NTV	https://www.ntv.com.tr/turkiye/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-izmir-ve-il-il-afad-son-depremler-30-aralik-2026-1757862
 2026-12-30	Politika	1 Ocak'ta Marmaray, İZBAN ve Başkentray ücretsiz olacak	NTV	https://www.ntv.com.tr/turkiye/1-ocakta-marmaray-izban-ve-baskentray-ucretsiz-olacak-1757864
+2026-12-30	Politika	Depo görünümlü kaçak sigara imalathanesine operasyon. 32 şüpheli gözaltına alındı	NTV	https://www.ntv.com.tr/turkiye/depo-gorunumlu-kacak-sigara-imalathanesine-operasyon-32-supheli-gozaltina-alindi-1757870
 2026-12-29	Politika	'Sözlerim bağlamından koparıldı' dedi: Ahmet Türk o ifadelerine açıklık getirdi	Cumhuriyet	https://www.cumhuriyet.com.tr/siyaset/sozlerim-baglamindan-koparildi-dedi-ahmet-turk-o-ifadelerine-aciklik-getirdi-2569142
 2026-12-29	Politika	Engin Altay'dan Özgür Özel'e tepki: 'Siz de o tohumun mahsulüsünüz'	Cumhuriyet	https://www.cumhuriyet.com.tr/siyaset/engin-altay-dan-ozgur-ozel-e-tepki-siz-de-o-tohumun-mahsulusunuz-2569122
 2026-12-29	Politika	YENİ Partili Yücel'den 'doğalgazda kademeli tarife' tepkisi... Bakan Bayraktar'a zor sorular: 'İade edilecek mi?'	Cumhuriyet	https://www.cumhuriyet.com.tr/siyaset/yeni-partili-yucel-den-dogalgazda-kademeli-tarife-tepkisi-bakan-bayraktar-a-zor-sorular-iade-edilecek-mi-2569087
+2026-12-30	Ekonomi	Johnson & Johnson'ın talk davalarında 5,5 milyar dolarlık uzlaşma süreci ilerliyor	AA	https://www.aa.com.tr/tr/ekonomi/johnson-johnsonin-talk-davalarinda-5-5-milyar-dolarlik-uzlasma-sureci-ilerliyor-/4175139
 2026-12-29	Ekonomi	ATAK’tan GÖKBEY’e Türkiye’nin helikopter vizyonu	AA	https://www.aa.com.tr/tr/ekonomi/atak-tan-gokbey-e-turkiye-nin-helikopter-vizyonu/4174970
 2026-12-29	Ekonomi	Bangladeş'in amiral gemisi ASELSAN'ın savaş sistemleriyle modernize edilecek	AA	https://www.aa.com.tr/tr/ekonomi/bangladesin-amiral-gemisi-aselsanin-savas-sistemleriyle-modernize-edilecek/4174968
 2026-12-29	Ekonomi	Nissan geri görüş kamerasındaki yazılım hatası nedeniyle ABD'de 196 bini aşkın aracı geri çağırıyor	AA	https://www.aa.com.tr/tr/ekonomi/nissan-geri-gorus-kamerasindaki-yazilim-hatasi-nedeniyle-abdde-196-bini-askin-araci-geri-cagiriyor/4174937
 2026-12-29	Ekonomi	Besilik hayvan üreticileri ESK'nin fiyat politikasından memnun	AA	https://www.aa.com.tr/tr/ekonomi/besilik-hayvan-ureticileri-esknin-fiyat-politikasindan-memnun/4174922
 2026-12-29	Ekonomi	NHTSA, Tesla'nın kapı kollarına yönelik soruşturmasını genişletti	AA	https://www.aa.com.tr/tr/ekonomi/nhtsa-teslanin-kapi-kollarina-yonelik-sorusturmasini-genisletti/4174919
-2026-12-29	Ekonomi	Borsa günü yükselişle tamamladı	AA	https://www.aa.com.tr/tr/ekonomi/borsa-gunu-yukselisle-tamamladi/4174891
+2026-12-30	Dünya	ABD'de bomba ihbarı yapılan yolcu uçağı New York'taki havalimanına indi	AA	https://www.aa.com.tr/tr/dunya/abdde-bomba-ihbari-yapilan-yolcu-ucagi-new-yorktaki-havalimanina-indi/4175151
+2026-12-30	Dünya	UKMTO: Hürmüz Boğazı'nda bir tankere tanımlanamayan bir mühimmat isabet etti	AA	https://www.aa.com.tr/tr/dunya/ukmto-hurmuz-bogazinda-bir-tankere-tanimlanamayan-bir-muhimmat-isabet-etti/4175145
+2026-12-30	Dünya	İngiltere'de geçen yıl çocukların ebeveynlerine karşı işlediği suçlar 18 bini aştı	AA	https://www.aa.com.tr/tr/dunya/ingilterede-gecen-yil-cocuklarin-ebeveynlerine-karsi-isledigi-suclar-18-bini-asti/4175140
+2026-12-30	Dünya	İsrail hapishanesinde tutukluyken kanser olan eski Filistinli kadın esir hayatını kaybetti	AA	https://www.aa.com.tr/tr/dunya/israil-hapishanesinde-tutukluyken-kanser-olan-eski-filistinli-kadin-esir-hayatini-kaybetti/4175137
 2026-12-30	Dünya	ABD'de hava üssündeki pistte 2 adet F-16 savaş uçağı çarpıştı	AA	https://www.aa.com.tr/tr/dunya/abdde-hava-ussundeki-pistte-2-adet-f-16-savas-ucagi-carpisti-/4175132
-2026-12-30	Dünya	İngiltere'de 2027'de 65 yaş üzeri nüfusun 18 yaş altı nüfusu geçmesi bekleniyor	AA	https://www.aa.com.tr/tr/dunya/ingilterede-2027de-65-yas-uzeri-nufusun-18-yas-alti-nufusu-gecmesi-bekleniyor/4175118
-2026-12-30	Dünya	Husiler: Suudi Arabistan'ın çeşitli bölgelerinde 4 farklı noktayı hedef aldık	AA	https://www.aa.com.tr/tr/dunya/husiler-suudi-arabistanin-cesitli-bolgelerinde-4-farkli-noktayi-hedef-aldik/4175114
-2026-12-29	Dünya	Hizbullah, Beyrut'taki patlamaların yaşandığı yerde İHA üretim tesisi bulunduğu iddialarını yalanladı	AA	https://www.aa.com.tr/tr/dunya/hizbullah-beyruttaki-patlamalarin-yasandigi-yerde-iha-uretim-tesisi-bulundugu-iddialarini-yalanladi/4175080
-2026-12-29	Dünya	Suudi Arabistan'ın Cazan kentinde erken uyarı sistemi devreye girdi	AA	https://www.aa.com.tr/tr/dunya/suudi-arabistanin-cazan-kentinde-erken-uyari-sistemi-devreye-girdi/4175075
-2026-12-29	Dünya	Lübnan'da Hizbullah destekçileri Beyrut'taki bazı yolları trafiğe kapatarak protestolarını sürdürdü	AA	https://www.aa.com.tr/tr/dunya/lubnanda-hizbullah-destekcileri-beyruttaki-bazi-yollari-trafige-kapatarak-protestolarini-surdurdu/4175025
+2026-12-30	Dünya	Çocuk katliamları nedeniyle İsrail'in UNICEF İcra Kurulu üyeliğine Filistin'den tepki	AA	https://www.aa.com.tr/tr/dunya/cocuk-katliamlari-nedeniyle-israilin-unicef-icra-kurulu-uyeligine-filistinden-tepki/4175125
+2026-12-30	Spor	Milli sporcu Tuana'nın hedefi judoda ilk Türk kadın olimpiyat şampiyonu olmak	AA	https://www.aa.com.tr/tr/spor/milli-sporcu-tuananin-hedefi-judoda-ilk-turk-kadin-olimpiyat-sampiyonu-olmak/4175122
 2026-12-29	Spor	Eyüpspor'da sportif direktörlüğe Zafer Turan getirildi	AA	https://www.aa.com.tr/tr/spor/eyupsporda-sportif-direktorluge-zafer-turan-getirildi/4175088
 2026-12-29	Spor	Fenerbahçe Tarfin, Yunanistan temsilcisi Panathinaikos'u 76-72 yendi	AA	https://www.aa.com.tr/tr/spor/fenerbahce-tarfin-yunanistan-temsilcisi-panathinaikosu-76-72-yendi/4175083
 2026-12-29	Spor	Türk Telekom, London Lions'ı farklı mağlup etti	AA	https://www.aa.com.tr/tr/spor/turk-telekom-london-lionsi-farkli-maglup-etti/4175043
 2026-12-29	Spor	NBA All-Star oylamasında ilk sonuçlar açıklandı	AA	https://www.aa.com.tr/tr/spor/nba-all-star-oylamasinda-ilk-sonuclar-aciklandi/4175040
 2026-12-29	Spor	Fenerbahçe'de "Süper Kupa" motivasyonu	AA	https://www.aa.com.tr/tr/spor/fenerbahcede-super-kupa-motivasyonu/4174887
-2026-12-29	Spor	Dünya Spor Zirvesi sona erdi	AA	https://www.aa.com.tr/tr/spor/dunya-spor-zirvesi-sona-erdi/4174883
 ```
