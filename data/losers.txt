@@ -1,7 +1,7 @@
 ## metadata
 market: bist
 symbols: XU100
-timestamp: 2026-12-31T00:33:16.460322
+timestamp: 2026-12-31T14:45:33.178793
 source: yfinance
 successful_count: 1
 failed_count: 0
@@ -11,6 +11,6 @@ timeframe: 1d
 ## stocks
 ```tsv
 symbol	name	close	change	volume	additional_indicators
-
+BRSAN	BRSAN	644.5	-3.23	2396976	{}
 ```
-total_count: 0
+total_count: 1
