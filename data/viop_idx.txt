@@ -1,6 +1,6 @@
 ## metadata
 source: VİOP endeks vadeli (İş Yatırım, ~15 dk gecikmeli) · spot endeks Yahoo Finance
-updated: 2026-12-31 00:34 Istanbul
+updated: 2026-12-31 03:33 Istanbul
 tlref: 38.9909
 ## data
 ```tsv

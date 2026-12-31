@@ -1,7 +1,7 @@
 ## metadata
 market: us
 symbols: ^N225, ^HSI, 000001.SS, ^KS11, ^TWII, ^BSESN, ^AXJO, ^JKSE
-timestamp: 2026-12-30T21:32:43.679856
+timestamp: 2026-12-31T00:32:35.567369
 source: yfinance
 successful_count: 8
 failed_count: 0
@@ -14,6 +14,6 @@ symbol	name	market	currency	current_price	volume	week_52_high	week_52_low	avg_vo
 ^KS11	KOSPI Composite Index	us	KRW	5177.8	170302	9385.59	4216.68	242954
 ^TWII	TSEC CAPITALIZATION WEIGHTED ST	us	TWD	39075.91		49968.92	28687.9	4229446
 ^BSESN	S&P BSE SENSEX	us	INR	81642.69		85883.5	71292.88	23316
-^AXJO	S&P/ASX 200 [XJO]	us	AUD	9075.8		9296.7	8262.4	814230
+^AXJO	S&P/ASX 200 [XJO]	us	AUD	9000		9296.7	8262.4	814230
 ^JKSE	IDX COMPOSITE	us	IDR	5151.489		9174.474	4824.364	294142398
 ```
