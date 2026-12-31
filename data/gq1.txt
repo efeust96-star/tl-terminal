@@ -1,21 +1,21 @@
 ## metadata
 market: us
 symbols: ^IRX, ^FVX, ^TNX, ^TYX, TLT, IEF, SHY, EMB, EMLC, HYG
-timestamp: 2026-12-31T14:43:37.357475
+timestamp: 2026-12-31T21:29:29.565692
 source: yfinance
 successful_count: 10
 failed_count: 0
 ## data
 ```tsv
 symbol	name	market	currency	current_price	volume	pe_ratio	pb_ratio	dividend_yield	week_52_high	week_52_low	avg_volume
-^IRX	13 WEEK TREASURY BILL	us	USD	4.298					4.353	3.507	
-^FVX	Treasury Yield 5 Years	us	USD	4.989					5.153	3.507	
-^TNX	10-Year Bond	us	USD	5.171					5.364	3.956	
-^TYX	Treasury Yield 30 Years	us	USD	5.564					5.732	4.627	
-TLT	iShares 20+ Year Treasury Bond 	us	USD	78.21	5408380		0.53	4.8	90.86	76.43	37795080
-IEF	iShares 7-10 Year Treasury Bond	us	USD	89.92	821434		0.77	4.06	98.05	88.64	11174538
-SHY	iShares 1-3 Year Treasury Bond 	us	USD	81.0966	251667	3686.21	0.94	3.6	83.2	80.95	4929766
-EMB	iShares J.P. Morgan USD Emergin	us	USD	88.93	351530			5.41	97.8	88.92	7235171
-EMLC	VanEck J. P. Morgan EM Local Cu	us	USD	23.61	70234			6.13	26.63	23.6	2399968
-HYG	iShares iBoxx $ High Yield Corp	us	USD	75.87	1657106	10.43	0.86	6.12	81.24	75.83	44021476
+^IRX	13 WEEK TREASURY BILL	us	USD	4.307					4.353	3.507	
+^FVX	Treasury Yield 5 Years	us	USD	5.031					5.153	3.507	
+^TNX	10-Year Bond	us	USD	5.2					5.364	3.956	
+^TYX	Treasury Yield 30 Years	us	USD	5.581					5.732	4.627	
+TLT	iShares 20+ Year Treasury Bond 	us	USD	77.79	55012449		0.52	4.8	90.86	76.43	37795080
+IEF	iShares 7-10 Year Treasury Bond	us	USD	89.62	11870885		0.76	4.06	98.05	88.64	11174538
+SHY	iShares 1-3 Year Treasury Bond 	us	USD	80.92	8811464	3678.18	0.94	3.6	83.2	80.92	4929766
+EMB	iShares J.P. Morgan USD Emergin	us	USD	88.62	5399363			5.41	97.8	88.485	7235171
+EMLC	VanEck J. P. Morgan EM Local Cu	us	USD	23.53	1935738			6.13	26.63	23.525	2399968
+HYG	iShares iBoxx $ High Yield Corp	us	USD	75.58	40737787	10.39	0.86	6.12	81.24	75.58	44021476
 ```
