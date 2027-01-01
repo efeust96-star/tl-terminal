@@ -1,7 +1,7 @@
 ## metadata
 market: bist
 symbols: TAVHL, TCELL, THYAO, TOASO, TRALT, TRMET, TTKOM, TUPRS, VAKBN, YKBNK
-timestamp: 2027-01-01T14:30:12.997343
+timestamp: 2027-01-01T15:04:53.123859
 source: yfinance
 successful_count: 10
 failed_count: 0
