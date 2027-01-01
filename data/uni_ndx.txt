@@ -1,4 +1,4 @@
-updated: 2026-12-31
+updated: 2027-01-01
 symbol	name
 AAPL	Apple Inc.
 MSFT	Microsoft Corporation
@@ -12,8 +12,8 @@ GOOGL	Alphabet Inc. (A)
 GOOG	Alphabet Inc. (C)
 TSLA	Tesla, Inc.
 WMT	Walmart Inc.
-MU	Micron Technology, Inc.
 AMD	Advanced Micro Devices, Inc.
+MU	Micron Technology, Inc.
 CSCO	Cisco Systems, Inc.
 ASML	ASML Holding N.V.
 PLTR	Palantir Technologies Inc.
@@ -40,8 +40,8 @@ FTNT	Fortinet, Inc.
 ISRG	Intuitive Surgical, Inc.
 MRVL	Marvell Technology, Inc.
 STX	Seagate Technology Holdings plc
-WDC	Western Digital Corporation
 VRTX	Vertex Pharmaceuticals Incorporated
+WDC	Western Digital Corporation
 ADP	Automatic Data Processing, Inc.
 PDD	PDD Holdings Inc.
 SBUX	Starbucks Corporation
@@ -57,19 +57,19 @@ CSX	CSX Corporation
 CTAS	Cintas Corporation
 MNST	Monster Beverage Corporation
 MDLZ	Mondelez International, Inc.
-HLT	Hilton Worldwide Holdings Inc. Common Stock
 ADBE	Adobe Inc.
+HLT	Hilton Worldwide Holdings Inc. Common Stock
 SNPS	Synopsys, Inc.
 GM	General Motors Company Common Stock
 DASH	DoorDash, Inc.
-CDNS	Cadence Design Systems, Inc.
 MELI	MercadoLibre, Inc.
+CDNS	Cadence Design Systems, Inc.
 DDOG	Datadog, Inc.
-HON	Honeywell International Inc.
 INTU	Intuit Inc.
+HON	Honeywell International Inc.
 ORLY	O'Reilly Automotive, Inc.
-AEP	American Electric Power Company, Inc.
 MPWR	Monolithic Power Systems, Inc.
+AEP	American Electric Power Company, Inc.
 NXPI	NXP Semiconductors N.V.
 ROST	Ross Stores, Inc.
 KMB	Kimberly-Clark Corp.
@@ -83,8 +83,8 @@ CCEP	Coca-Cola Europacific Partners PLC
 FANG	Diamondback Energy, Inc.
 BKR	Baker Hughes Company
 KDP	Keurig Dr Pepper Inc.
-PYPL	PayPal Holdings, Inc.
 ADSK	Autodesk, Inc.
+PYPL	PayPal Holdings, Inc.
 ROP	Roper Technologies, Inc.
 EXC	Exelon Corporation
 TRI	Thomson Reuters Corporation
@@ -92,8 +92,8 @@ FER	Ferrovial N.V.
 PAYX	Paychex, Inc.
 WDAY	Workday, Inc.
 TTWO	Take-Two Interactive Software, Inc.
-MDLN	Medline Inc. Class A common stock
 GEHC	GE HealthCare Technologies Inc.
+MDLN	Medline Inc. Class A common stock
 RKLB	Rocket Lab Corporation
 AXON	Axon Enterprise, Inc.
 ALAB	Astera Labs, Inc.

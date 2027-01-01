@@ -1,20 +1,20 @@
 ## metadata
 market: us
 symbols: CLF27.NYM, CLG27.NYM, CLH27.NYM, CLJ27.NYM, CLK27.NYM, CLM27.NYM, CLU27.NYM, CLZ27.NYM, CLM28.NYM, CLZ28.NYM
-timestamp: 2027-01-01T00:37:37.859827
+timestamp: 2027-01-01T14:30:38.119878
 source: yfinance
 successful_count: 9
 failed_count: 1
 ## data
 ```tsv
-symbol	name	market	currency	current_price	week_52_high	week_52_low	avg_volume
-CLG27.NYM	Crude Oil Feb 27	us	USD	80.64	100.72	55.89	102521
-CLH27.NYM	Crude Oil Mar 27	us	USD	80.24	98.21	55.95	71424
-CLJ27.NYM	Crude Oil Apr 27	us	USD	79.53	95.81	56.04	32432
-CLK27.NYM	Crude Oil May 27	us	USD	78.57	93.6	56.16	25572
-CLM27.NYM	Crude Oil Jun 27	us	USD	77.61	91.64	56.25	48497
-CLU27.NYM	Crude Oil Sep 27	us	USD	74.2	86.38	56.59	12487
-CLZ27.NYM	Crude Oil Dec 27	us	USD	71.21	82.51	56.96	35081
-CLM28.NYM	Crude Oil Jun 28	us	USD	67.84	78.06	57.83	7251
-CLZ28.NYM	Crude Oil Dec 28	us	USD	66.46	75.49	58.26	13434
+symbol	name	market	currency	current_price	volume	week_52_high	week_52_low	avg_volume
+CLG27.NYM	Crude Oil Feb 27	us	USD	80.64	175447	100.72	55.89	104711
+CLH27.NYM	Crude Oil Mar 27	us	USD	80.24	94204	98.21	55.95	72145
+CLJ27.NYM	Crude Oil Apr 27	us	USD	79.53	43895	95.81	56.04	32732
+CLK27.NYM	Crude Oil May 27	us	USD	78.57	27956	93.6	56.16	25737
+CLM27.NYM	Crude Oil Jun 27	us	USD	77.61	48272	91.64	56.25	48636
+CLU27.NYM	Crude Oil Sep 27	us	USD	74.2	19273	86.38	56.59	12715
+CLZ27.NYM	Crude Oil Dec 27	us	USD	71.21	27323	82.51	56.96	34921
+CLM28.NYM	Crude Oil Jun 28	us	USD	67.84	5714	78.06	57.83	7283
+CLZ28.NYM	Crude Oil Dec 28	us	USD	66.46	11175	75.49	58.26	13464
 ```
