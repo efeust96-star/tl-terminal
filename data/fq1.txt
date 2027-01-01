@@ -1,7 +1,7 @@
 ## metadata
 market: fund
 symbols: TI2, TTE, AFT, YAY, IPJ, MAC, TCD, GTA, KUT, IPB
-timestamp: 2026-12-31T18:21:29
+timestamp: 2027-01-01T18:42:25
 source: TEFAS (tefas.gov.tr)
 successful_count: 10
 failed_count: 0
