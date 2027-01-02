@@ -1,6 +1,6 @@
 ## metadata
 source: scripts/stories.py — data/*.txt ve makro/bddk bültenlerinden üretilmiş başlıklar
-updated: 2027-01-02 00:48 Istanbul
+updated: 2027-01-02 03:49 Istanbul
 ## data
 ```tsv
 id	tag	headline	src	page	fn	weight	asof
@@ -34,7 +34,7 @@ breadth	BIST GENİŞLİK	Borsa İstanbul'da BIST 100 hisselerinin yalnızca %20 
 breadth_ndx	NASDAQ GENİŞLİK	Nasdaq-100'de hisselerin %51 kadarı 200 günlük ortalamasının üzerinde işlem görüyor.	ısı	heat	NDX	1	
 fa_top	TEMEL+TEKNİK	Temel ve teknik analizi birleştiren skorda BIST 100'ün zirvesinde TUPRS, GRSEL ve AYGAZ yer alıyor.	skor	heat	TEMEL	2	
 fa_div	TEMEL+TEKNİK	Bilançosu güçlü ama fiyatı zayıf seyreden hisseler: MAVI, KRDMD. Bu hisselerde temel skor 100 üzerinden 70 puana kadar çıkıyor.	skor	heat	TEMEL	1	
-fa_pe	DEĞERLEME	BIST 100'de en ucuz sektör 4,9 medyan F/K ile Finans, en pahalısı 23,2 F/K ile Metal ve madencilik oldu.	skor	heat	TEMEL	1	
+fa_pe	DEĞERLEME	BIST 100'de en ucuz sektör 4,9 medyan F/K ile Finans, en pahalısı 38,2 F/K ile Elektronik teknoloji oldu.	skor	heat	TEMEL	1	
 funds	FONLAR	Son bir yılın en çok kazandıran fonları: hisse senedi fonlarında PTO (%74), değişken fonlarında SGT (%81), katılım fonlarında ZA2 (%56), serbest fonlarında BHO (%1.254).	tefas	funds		1	
 fmm	PARA PİYASASI FONU	Para piyasası fonlarında son bir ayın lideri %4,53 getiriyle BVF oldu; bu tempo yıllık yaklaşık %70'e denk geliyor.	tefas	funds		1	
 ```

@@ -1,6 +1,6 @@
 ## metadata
 source: COMEX/NYMEX vadeli (Yahoo Finance, ~10-15 dk gecikmeli), VİOP kıymetli maden vadeli (İş Yatırım), spot borsapy
-updated: 2027-01-02 00:44 Istanbul
+updated: 2027-01-02 03:44 Istanbul
 usd_rate: 4.307
 ## data
 ```tsv

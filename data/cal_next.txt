@@ -2,7 +2,7 @@
 market: fx
 symbols: calendar
 source: doviz.com ekonomik takvim (borsapy)
-timestamp: 2027-01-02T00:48:21
+timestamp: 2027-01-02T03:48:51
 period: next_week
 country_filter: TR
 importance: mid ve üstü
