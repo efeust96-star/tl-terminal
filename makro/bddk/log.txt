@@ -4,13 +4,13 @@ bdmk fs: tables [] from 2008
 bdmk vys: tables [] from 2008
 89 jobs, budget 2520s, 12 workers
 daily: home failed
-monthly t4 TL: 0 months
-monthly t8 TL: 0 months
-monthly t9 TL: 0 months
 monthly t3 TL: 0 months
-monthly t2 TL: 0 months
+monthly t9 TL: 0 months
 monthly t1 TL: 0 months
+monthly t8 TL: 0 months
 monthly t7 TL: 0 months
+monthly t4 TL: 0 months
+monthly t2 TL: 0 months
 monthly t12 TL: 0 months
 weekly: home failed
 weekly: home failed
@@ -19,11 +19,11 @@ weekly: home failed
 weekly: home failed
 weekly: home failed
 weekly: home failed
-monthly t14 TL: 0 months
 weekly: home failed
+monthly t14 TL: 0 months
+monthly t16 TL: 0 months
 weekly: home failed
 monthly t17 TL: 0 months
-monthly t16 TL: 0 months
 monthly t1 USD: 0 months
 monthly t15 TL: 0 months
 weekly: home failed
@@ -39,7 +39,13 @@ weekly: home failed
 weekly: home failed
 weekly: home failed
 weekly: home failed
-checkpoint: 0 files, {'req': 0, 'err': 518}
+weekly: home failed
+checkpoint: 0 files, {'req': 0, 'err': 519}
+weekly: home failed
+weekly: home failed
+weekly: home failed
+weekly: home failed
+weekly: home failed
 weekly: home failed
 weekly: home failed
 weekly: home failed
@@ -76,17 +82,11 @@ weekly: home failed
 weekly: home failed
 weekly: home failed
 weekly: home failed
-weekly: home failed
-weekly: home failed
-weekly: home failed
-weekly: home failed
-weekly: home failed
-weekly: home failed
-checkpoint: 0 files, {'req': 0, 'err': 790}
+checkpoint: 0 files, {'req': 0, 'err': 792}
 monthly t5 TL: 0 months
 monthly t10 TL: 0 months
-checkpoint: 0 files, {'req': 0, 'err': 880}
+checkpoint: 0 files, {'req': 0, 'err': 884}
 monthly t6 TL: 0 months
-checkpoint: 0 files, {'req': 0, 'err': 957}
+checkpoint: 0 files, {'req': 0, 'err': 959}
 monthly t11 TL: 0 months
-done: 0 files written, {'req': 0, 'err': 963}, 1358s
+done: 0 files written, {'req': 0, 'err': 963}, 1344s
